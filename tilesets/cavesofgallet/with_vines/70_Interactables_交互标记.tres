@@ -1,0 +1,44 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/cavesofgallet/objects_16.png" id="1_75tsg"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_w43xd"]
+resource_name = "Caves of Gallet / 终端箱体"
+tile_data = PackedInt32Array(0, 331698, 2, 65536, 331698, 3)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g2o1i"]
+resource_name = "Caves of Gallet / 终端与箱体"
+texture = ExtResource("1_75tsg")
+5:2/0 = 0
+5:2/0/custom_data_0 = "cavesofgallet/5_2"
+5:2/0/custom_data_1 = "终端与箱体 [5,2]"
+5:2/0/custom_data_2 = "70_Interactables_交互标记"
+5:2/0/custom_data_3 = "marker"
+5:2/0/custom_data_4 = "cavesofgallet"
+5:3/0 = 0
+5:3/0/custom_data_0 = "cavesofgallet/5_3"
+5:3/0/custom_data_1 = "终端与箱体 [5,3]"
+5:3/0/custom_data_2 = "70_Interactables_交互标记"
+5:3/0/custom_data_3 = "marker"
+5:3/0/custom_data_4 = "cavesofgallet"
+
+[resource]
+resource_name = "Caves of Gallet / 70_Interactables_交互标记"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/4018 = SubResource("TileSetAtlasSource_g2o1i")
+pattern_0 = SubResource("TileMapPattern_w43xd")

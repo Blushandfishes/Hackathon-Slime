@@ -6,7 +6,7 @@ const REPORT_PATH: String = "res://docs/whitebox_validation.json"
 const EXPECTED_ROOMS: Vector2i = Vector2i(8, 3)
 const EXPECTED_ROOM_SIZE: Vector2i = Vector2i(320, 176)
 const EXPECTED_EXTENT: Vector2 = Vector2(2560, 528)
-const ACTIVE_TILESET_ROOT: String = "res://tilesets/combined/"
+const ACTIVE_TILESET_ROOT: String = "res://tilesets/library_all/"
 const NEW_TEXTURE_ROOT: String = "res://assets/jam_scene/atlases/"
 
 var _checks: int = 0
@@ -103,13 +103,13 @@ func _run() -> void:
 				var tile_coords: Vector2i = atlas.get_tile_id(tile_index)
 				if atlas.get_tile_size_in_atlas(tile_coords) != Vector2i.ONE:
 					all_tiles_single_cell = false
-			if atlas.resource_name.begins_with("新素材 / "):
+			if atlas.resource_name.begins_with("新素材 / ") or atlas.resource_name.begins_with("ADVE / ") or atlas.resource_name.begins_with("Caves of Gallet / "):
 				_check(all_tiles_single_cell, "%s new atlas %d uses independent single-cell tiles" % [layer.name, index])
 			var texture: Texture2D = atlas.texture
 			_check(texture != null, "%s atlas %d has a texture" % [layer.name, index])
 			if texture == null:
 				continue
-			var texture_path_valid: bool = texture.resource_path.begins_with(NEW_TEXTURE_ROOT) or texture.resource_path.begins_with("res://assets/atlases/") or texture.resource_path.begins_with("res://assets/tiles/")
+			var texture_path_valid: bool = texture.resource_path.begins_with(NEW_TEXTURE_ROOT) or texture.resource_path.begins_with("res://assets/atlases/") or texture.resource_path.begins_with("res://assets/tiles/") or texture.resource_path.begins_with("res://assets/adve/") or texture.resource_path.begins_with("res://assets/cavesofgallet/")
 			_check(texture_path_valid, "%s atlas %d uses a retained old or new texture" % [layer.name, index])
 			_check(texture.get_width() > 0 and texture.get_height() > 0, "%s texture dimensions are valid" % texture.resource_path)
 			if not _textures.has(texture.resource_path):

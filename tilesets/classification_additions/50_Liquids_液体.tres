@@ -1,0 +1,49 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/adve/adve_objects_16.png" id="1_qi5qn"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_36py8"]
+resource_name = "ADVE / 液体 / 带土壁出水口 / 左侧出水口"
+tile_data = PackedInt32Array(0, 1381458, 3)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_o3hyp"]
+resource_name = "ADVE / 液体 / 带土壁出水口 / 右侧出水口"
+tile_data = PackedInt32Array(0, 1446994, 3)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_84eqt"]
+resource_name = "ADVE / 液体 / 带土壁出水口"
+texture = ExtResource("1_qi5qn")
+21:3/0 = 0
+21:3/0/custom_data_0 = "adve/classified/21_3"
+21:3/0/custom_data_1 = "左侧出水口 [21,3]"
+21:3/0/custom_data_2 = "50_Liquids_液体"
+21:3/0/custom_data_3 = "liquid"
+21:3/0/custom_data_4 = "adve"
+22:3/0 = 0
+22:3/0/custom_data_0 = "adve/classified/22_3"
+22:3/0/custom_data_1 = "右侧出水口 [22,3]"
+22:3/0/custom_data_2 = "50_Liquids_液体"
+22:3/0/custom_data_3 = "liquid"
+22:3/0/custom_data_4 = "adve"
+
+[resource]
+resource_name = "已确认分类 / 50_Liquids_液体"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/5202 = SubResource("TileSetAtlasSource_84eqt")
+pattern_0 = SubResource("TileMapPattern_36py8")
+pattern_1 = SubResource("TileMapPattern_o3hyp")

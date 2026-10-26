@@ -1,0 +1,2927 @@
+{
+  "schema_version": 1,
+  "tile_size": 16,
+  "source_root": "C:\\Users\\24569\\Desktop\\黑客松Jam\\白盒素材\\cavesofgallet",
+  "original_file_sha256": {
+    "cavesofgallet.png": "b7d9440254f25cad41334fc4207f61cc95a13c877234bd778690e53d72f8dddf",
+    "cavesofgallet_tiles.png": "950531666f0854767b9c549633b64d4ae42ec7a265443e68dae1b5eae5e90eb8"
+  },
+  "decor_background_key_rgba": [
+    33,
+    38,
+    63,
+    255
+  ],
+  "categories": [
+    {
+      "key": "00_Background_背景墙",
+      "behavior": "background",
+      "scene_node": "00_Background_背景墙",
+      "groups": [
+        {
+          "id": 4005,
+          "name": "Caves of Gallet / 深色底墙",
+          "texture": "res://assets/cavesofgallet/tiles_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                0,
+                0
+              ],
+              "display_name": "深色底墙 [0,0]",
+              "asset_key": "cavesofgallet/0_0",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": []
+        },
+        {
+          "id": 4006,
+          "name": "Caves of Gallet / 岩砖与梁柱",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                1,
+                0
+              ],
+              "display_name": "岩砖与梁柱 [1,0]",
+              "asset_key": "cavesofgallet/1_0",
+              "alpha_bounds": [
+                0,
+                4,
+                14,
+                12
+              ]
+            },
+            {
+              "coords": [
+                2,
+                0
+              ],
+              "display_name": "岩砖与梁柱 [2,0]",
+              "asset_key": "cavesofgallet/2_0",
+              "alpha_bounds": [
+                0,
+                4,
+                14,
+                10
+              ]
+            },
+            {
+              "coords": [
+                3,
+                0
+              ],
+              "display_name": "岩砖与梁柱 [3,0]",
+              "asset_key": "cavesofgallet/3_0",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                14
+              ]
+            },
+            {
+              "coords": [
+                4,
+                0
+              ],
+              "display_name": "岩砖与梁柱 [4,0]",
+              "asset_key": "cavesofgallet/4_0",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                14
+              ]
+            },
+            {
+              "coords": [
+                5,
+                0
+              ],
+              "display_name": "岩砖与梁柱 [5,0]",
+              "asset_key": "cavesofgallet/5_0",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                16
+              ]
+            },
+            {
+              "coords": [
+                6,
+                0
+              ],
+              "display_name": "岩砖与梁柱 [6,0]",
+              "asset_key": "cavesofgallet/6_0",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                14
+              ]
+            },
+            {
+              "coords": [
+                2,
+                7
+              ],
+              "display_name": "岩砖与梁柱 [2,7]",
+              "asset_key": "cavesofgallet/2_7",
+              "alpha_bounds": [
+                0,
+                2,
+                14,
+                14
+              ]
+            },
+            {
+              "coords": [
+                3,
+                7
+              ],
+              "display_name": "岩砖与梁柱 [3,7]",
+              "asset_key": "cavesofgallet/3_7",
+              "alpha_bounds": [
+                0,
+                8,
+                14,
+                4
+              ]
+            },
+            {
+              "coords": [
+                5,
+                7
+              ],
+              "display_name": "岩砖与梁柱 [5,7]",
+              "asset_key": "cavesofgallet/5_7",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": []
+        },
+        {
+          "id": 4007,
+          "name": "Caves of Gallet / 苔藓背景",
+          "texture": "res://assets/cavesofgallet/tiles_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                0,
+                1
+              ],
+              "display_name": "苔藓背景 [0,1]",
+              "asset_key": "cavesofgallet/0_1",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                1,
+                1
+              ],
+              "display_name": "苔藓背景 [1,1]",
+              "asset_key": "cavesofgallet/1_1",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                1
+              ],
+              "display_name": "苔藓背景 [2,1]",
+              "asset_key": "cavesofgallet/2_1",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                0,
+                2
+              ],
+              "display_name": "苔藓背景 [0,2]",
+              "asset_key": "cavesofgallet/0_2",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                1,
+                2
+              ],
+              "display_name": "苔藓背景 [1,2]",
+              "asset_key": "cavesofgallet/1_2",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                2
+              ],
+              "display_name": "苔藓背景 [2,2]",
+              "asset_key": "cavesofgallet/2_2",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                0,
+                3
+              ],
+              "display_name": "苔藓背景 [0,3]",
+              "asset_key": "cavesofgallet/0_3",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                1,
+                3
+              ],
+              "display_name": "苔藓背景 [1,3]",
+              "asset_key": "cavesofgallet/1_3",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                3
+              ],
+              "display_name": "苔藓背景 [2,3]",
+              "asset_key": "cavesofgallet/2_3",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 苔藓背景",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    1
+                  ],
+                  "coords": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    1
+                  ],
+                  "coords": [
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    2
+                  ],
+                  "coords": [
+                    0,
+                    3
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    2
+                  ],
+                  "coords": [
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    2
+                  ],
+                  "coords": [
+                    2,
+                    3
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4008,
+          "name": "Caves of Gallet / 灰岩背景",
+          "texture": "res://assets/cavesofgallet/tiles_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                0,
+                4
+              ],
+              "display_name": "灰岩背景 [0,4]",
+              "asset_key": "cavesofgallet/0_4",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                1,
+                4
+              ],
+              "display_name": "灰岩背景 [1,4]",
+              "asset_key": "cavesofgallet/1_4",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                4
+              ],
+              "display_name": "灰岩背景 [2,4]",
+              "asset_key": "cavesofgallet/2_4",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                0,
+                5
+              ],
+              "display_name": "灰岩背景 [0,5]",
+              "asset_key": "cavesofgallet/0_5",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                5
+              ],
+              "display_name": "灰岩背景 [2,5]",
+              "asset_key": "cavesofgallet/2_5",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                6
+              ],
+              "display_name": "灰岩背景 [2,6]",
+              "asset_key": "cavesofgallet/2_6",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 灰岩背景",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    0,
+                    4
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    1,
+                    4
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    4
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    0,
+                    5
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    1
+                  ],
+                  "coords": [
+                    2,
+                    5
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    2
+                  ],
+                  "coords": [
+                    2,
+                    6
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4009,
+          "name": "Caves of Gallet / 泥土背景",
+          "texture": "res://assets/cavesofgallet/tiles_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                3,
+                4
+              ],
+              "display_name": "泥土背景 [3,4]",
+              "asset_key": "cavesofgallet/3_4",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                4,
+                4
+              ],
+              "display_name": "泥土背景 [4,4]",
+              "asset_key": "cavesofgallet/4_4",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                5,
+                4
+              ],
+              "display_name": "泥土背景 [5,4]",
+              "asset_key": "cavesofgallet/5_4",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                3,
+                5
+              ],
+              "display_name": "泥土背景 [3,5]",
+              "asset_key": "cavesofgallet/3_5",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                4,
+                5
+              ],
+              "display_name": "泥土背景 [4,5]",
+              "asset_key": "cavesofgallet/4_5",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                3,
+                6
+              ],
+              "display_name": "泥土背景 [3,6]",
+              "asset_key": "cavesofgallet/3_6",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                4,
+                6
+              ],
+              "display_name": "泥土背景 [4,6]",
+              "asset_key": "cavesofgallet/4_6",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                5,
+                6
+              ],
+              "display_name": "泥土背景 [5,6]",
+              "asset_key": "cavesofgallet/5_6",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 泥土背景",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    4,
+                    4
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    5,
+                    4
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    3,
+                    5
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    1
+                  ],
+                  "coords": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    2
+                  ],
+                  "coords": [
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    2
+                  ],
+                  "coords": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    2
+                  ],
+                  "coords": [
+                    5,
+                    6
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "10_装饰_前后景共用",
+      "behavior": "decoration",
+      "scene_node": "10_BackDecor_后景装饰",
+      "groups": [
+        {
+          "id": 4019,
+          "name": "Caves of Gallet / 植物与苔藓装饰",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                5,
+                10
+              ],
+              "display_name": "植物与苔藓装饰 [5,10]",
+              "asset_key": "cavesofgallet/5_10",
+              "alpha_bounds": [
+                2,
+                0,
+                14,
+                14
+              ]
+            },
+            {
+              "coords": [
+                6,
+                10
+              ],
+              "display_name": "植物与苔藓装饰 [6,10]",
+              "asset_key": "cavesofgallet/6_10",
+              "alpha_bounds": [
+                2,
+                0,
+                14,
+                16
+              ]
+            },
+            {
+              "coords": [
+                7,
+                10
+              ],
+              "display_name": "植物与苔藓装饰 [7,10]",
+              "asset_key": "cavesofgallet/7_10",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 植物装饰",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    5,
+                    10
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    6,
+                    10
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    7,
+                    10
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4020,
+          "name": "Caves of Gallet / 静态蓝色飞行物",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                1,
+                5
+              ],
+              "display_name": "静态蓝色飞行物 [1,5]",
+              "asset_key": "cavesofgallet/1_5",
+              "alpha_bounds": [
+                2,
+                6,
+                12,
+                6
+              ]
+            },
+            {
+              "coords": [
+                0,
+                6
+              ],
+              "display_name": "静态蓝色飞行物 [0,6]",
+              "asset_key": "cavesofgallet/0_6",
+              "alpha_bounds": [
+                6,
+                8,
+                8,
+                8
+              ]
+            },
+            {
+              "coords": [
+                1,
+                6
+              ],
+              "display_name": "静态蓝色飞行物 [1,6]",
+              "asset_key": "cavesofgallet/1_6",
+              "alpha_bounds": [
+                2,
+                6,
+                12,
+                6
+              ]
+            }
+          ],
+          "patterns": []
+        },
+        {
+          "id": 4021,
+          "name": "Caves of Gallet / 静态橙色飞行物",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                7,
+                3
+              ],
+              "display_name": "静态橙色飞行物 [7,3]",
+              "asset_key": "cavesofgallet/7_3",
+              "alpha_bounds": [
+                2,
+                6,
+                12,
+                6
+              ]
+            },
+            {
+              "coords": [
+                6,
+                4
+              ],
+              "display_name": "静态橙色飞行物 [6,4]",
+              "asset_key": "cavesofgallet/6_4",
+              "alpha_bounds": [
+                2,
+                6,
+                12,
+                6
+              ]
+            },
+            {
+              "coords": [
+                7,
+                4
+              ],
+              "display_name": "静态橙色飞行物 [7,4]",
+              "asset_key": "cavesofgallet/7_4",
+              "alpha_bounds": [
+                6,
+                8,
+                8,
+                8
+              ]
+            }
+          ],
+          "patterns": []
+        },
+        {
+          "id": 4022,
+          "name": "Caves of Gallet / 碎片与木构件",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                6,
+                2
+              ],
+              "display_name": "碎片与木构件 [6,2]",
+              "asset_key": "cavesofgallet/6_2",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                7,
+                2
+              ],
+              "display_name": "碎片与木构件 [7,2]",
+              "asset_key": "cavesofgallet/7_2",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                6,
+                3
+              ],
+              "display_name": "碎片与木构件 [6,3]",
+              "asset_key": "cavesofgallet/6_3",
+              "alpha_bounds": [
+                12,
+                0,
+                4,
+                16
+              ]
+            },
+            {
+              "coords": [
+                5,
+                5
+              ],
+              "display_name": "碎片与木构件 [5,5]",
+              "asset_key": "cavesofgallet/5_5",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": []
+        }
+      ]
+    },
+    {
+      "key": "20_Solid_实体地形",
+      "behavior": "solid",
+      "scene_node": "20_Solid_实体地形",
+      "groups": [
+        {
+          "id": 4000,
+          "name": "Caves of Gallet / 苔藓地形",
+          "texture": "res://assets/cavesofgallet/tiles_16.png",
+          "terrain_rect": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "cells": [
+            {
+              "coords": [
+                0,
+                1
+              ],
+              "display_name": "苔藓地形 [0,1]",
+              "asset_key": "cavesofgallet/0_1",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                1,
+                1
+              ],
+              "display_name": "苔藓地形 [1,1]",
+              "asset_key": "cavesofgallet/1_1",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                1
+              ],
+              "display_name": "苔藓地形 [2,1]",
+              "asset_key": "cavesofgallet/2_1",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                0,
+                2
+              ],
+              "display_name": "苔藓地形 [0,2]",
+              "asset_key": "cavesofgallet/0_2",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                1,
+                2
+              ],
+              "display_name": "苔藓地形 [1,2]",
+              "asset_key": "cavesofgallet/1_2",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                2
+              ],
+              "display_name": "苔藓地形 [2,2]",
+              "asset_key": "cavesofgallet/2_2",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                0,
+                3
+              ],
+              "display_name": "苔藓地形 [0,3]",
+              "asset_key": "cavesofgallet/0_3",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                1,
+                3
+              ],
+              "display_name": "苔藓地形 [1,3]",
+              "asset_key": "cavesofgallet/1_3",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                3
+              ],
+              "display_name": "苔藓地形 [2,3]",
+              "asset_key": "cavesofgallet/2_3",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 苔藓地块",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    1
+                  ],
+                  "coords": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    1
+                  ],
+                  "coords": [
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    2
+                  ],
+                  "coords": [
+                    0,
+                    3
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    2
+                  ],
+                  "coords": [
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    2
+                  ],
+                  "coords": [
+                    2,
+                    3
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4001,
+          "name": "Caves of Gallet / 灰岩边缘",
+          "texture": "res://assets/cavesofgallet/tiles_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                0,
+                4
+              ],
+              "display_name": "灰岩边缘 [0,4]",
+              "asset_key": "cavesofgallet/0_4",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                1,
+                4
+              ],
+              "display_name": "灰岩边缘 [1,4]",
+              "asset_key": "cavesofgallet/1_4",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                4
+              ],
+              "display_name": "灰岩边缘 [2,4]",
+              "asset_key": "cavesofgallet/2_4",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                0,
+                5
+              ],
+              "display_name": "灰岩边缘 [0,5]",
+              "asset_key": "cavesofgallet/0_5",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                5
+              ],
+              "display_name": "灰岩边缘 [2,5]",
+              "asset_key": "cavesofgallet/2_5",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                6
+              ],
+              "display_name": "灰岩边缘 [2,6]",
+              "asset_key": "cavesofgallet/2_6",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 灰岩边缘",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    0,
+                    4
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    1,
+                    4
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    4
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    0,
+                    5
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    1
+                  ],
+                  "coords": [
+                    2,
+                    5
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    2
+                  ],
+                  "coords": [
+                    2,
+                    6
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4002,
+          "name": "Caves of Gallet / 泥土边缘",
+          "texture": "res://assets/cavesofgallet/tiles_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                3,
+                4
+              ],
+              "display_name": "泥土边缘 [3,4]",
+              "asset_key": "cavesofgallet/3_4",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                4,
+                4
+              ],
+              "display_name": "泥土边缘 [4,4]",
+              "asset_key": "cavesofgallet/4_4",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                5,
+                4
+              ],
+              "display_name": "泥土边缘 [5,4]",
+              "asset_key": "cavesofgallet/5_4",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                3,
+                5
+              ],
+              "display_name": "泥土边缘 [3,5]",
+              "asset_key": "cavesofgallet/3_5",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                4,
+                5
+              ],
+              "display_name": "泥土边缘 [4,5]",
+              "asset_key": "cavesofgallet/4_5",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                3,
+                6
+              ],
+              "display_name": "泥土边缘 [3,6]",
+              "asset_key": "cavesofgallet/3_6",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                4,
+                6
+              ],
+              "display_name": "泥土边缘 [4,6]",
+              "asset_key": "cavesofgallet/4_6",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                5,
+                6
+              ],
+              "display_name": "泥土边缘 [5,6]",
+              "asset_key": "cavesofgallet/5_6",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 泥土地块",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    4,
+                    4
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    5,
+                    4
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    3,
+                    5
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    1
+                  ],
+                  "coords": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    2
+                  ],
+                  "coords": [
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    2
+                  ],
+                  "coords": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    2
+                  ],
+                  "coords": [
+                    5,
+                    6
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4003,
+          "name": "Caves of Gallet / 雪地斜坡",
+          "texture": "res://assets/cavesofgallet/tiles_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                5,
+                8
+              ],
+              "display_name": "雪地斜坡 [5,8]",
+              "asset_key": "cavesofgallet/5_8",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                6,
+                8
+              ],
+              "display_name": "雪地斜坡 [6,8]",
+              "asset_key": "cavesofgallet/6_8",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ],
+              "collision_polygon": [
+                [
+                  -8,
+                  8
+                ],
+                [
+                  8,
+                  -8
+                ],
+                [
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "coords": [
+                7,
+                8
+              ],
+              "display_name": "雪地斜坡 [7,8]",
+              "asset_key": "cavesofgallet/7_8",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                5,
+                9
+              ],
+              "display_name": "雪地斜坡 [5,9]",
+              "asset_key": "cavesofgallet/5_9",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                6,
+                9
+              ],
+              "display_name": "雪地斜坡 [6,9]",
+              "asset_key": "cavesofgallet/6_9",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                7,
+                9
+              ],
+              "display_name": "雪地斜坡 [7,9]",
+              "asset_key": "cavesofgallet/7_9",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 雪地斜坡",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    5,
+                    9
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    1
+                  ],
+                  "coords": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    1
+                  ],
+                  "coords": [
+                    7,
+                    9
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4004,
+          "name": "Caves of Gallet / 工业框架",
+          "texture": "res://assets/cavesofgallet/tiles_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                3,
+                1
+              ],
+              "display_name": "工业框架 [3,1]",
+              "asset_key": "cavesofgallet/3_1",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                4,
+                1
+              ],
+              "display_name": "工业框架 [4,1]",
+              "asset_key": "cavesofgallet/4_1",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                5,
+                1
+              ],
+              "display_name": "工业框架 [5,1]",
+              "asset_key": "cavesofgallet/5_1",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                3,
+                2
+              ],
+              "display_name": "工业框架 [3,2]",
+              "asset_key": "cavesofgallet/3_2",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                4,
+                2
+              ],
+              "display_name": "工业框架 [4,2]",
+              "asset_key": "cavesofgallet/4_2",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                3,
+                3
+              ],
+              "display_name": "工业框架 [3,3]",
+              "asset_key": "cavesofgallet/3_3",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                4,
+                3
+              ],
+              "display_name": "工业框架 [4,3]",
+              "asset_key": "cavesofgallet/4_3",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 工业框架",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    4,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    5,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    1
+                  ],
+                  "coords": [
+                    4,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    2
+                  ],
+                  "coords": [
+                    3,
+                    3
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    2
+                  ],
+                  "coords": [
+                    4,
+                    3
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "30_OneWay_单向平台",
+      "behavior": "oneway",
+      "scene_node": "30_OneWay_单向平台",
+      "groups": [
+        {
+          "id": 4010,
+          "name": "Caves of Gallet / 木平台",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                6,
+                1
+              ],
+              "display_name": "木平台 [6,1]",
+              "asset_key": "cavesofgallet/6_1",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                2
+              ]
+            },
+            {
+              "coords": [
+                7,
+                1
+              ],
+              "display_name": "木平台 [7,1]",
+              "asset_key": "cavesofgallet/7_1",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                14
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 木平台",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    6,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    7,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "40_Climb_梯子藤蔓",
+      "behavior": "climb",
+      "scene_node": "40_Climb_梯子藤蔓",
+      "groups": [
+        {
+          "id": 4011,
+          "name": "Caves of Gallet / 木梯",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                6,
+                5
+              ],
+              "display_name": "木梯 [6,5]",
+              "asset_key": "cavesofgallet/6_5",
+              "alpha_bounds": [
+                2,
+                10,
+                12,
+                6
+              ]
+            },
+            {
+              "coords": [
+                6,
+                6
+              ],
+              "display_name": "木梯 [6,6]",
+              "asset_key": "cavesofgallet/6_6",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                16
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 木梯",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    6,
+                    5
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    6,
+                    6
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4012,
+          "name": "Caves of Gallet / 金属梯",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                7,
+                5
+              ],
+              "display_name": "金属梯 [7,5]",
+              "asset_key": "cavesofgallet/7_5",
+              "alpha_bounds": [
+                2,
+                10,
+                12,
+                6
+              ]
+            },
+            {
+              "coords": [
+                7,
+                6
+              ],
+              "display_name": "金属梯 [7,6]",
+              "asset_key": "cavesofgallet/7_6",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                16
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 金属梯",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    7,
+                    5
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    7,
+                    6
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4013,
+          "name": "Caves of Gallet / 铁链",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                7,
+                0
+              ],
+              "display_name": "铁链 [7,0]",
+              "asset_key": "cavesofgallet/7_0",
+              "alpha_bounds": [
+                6,
+                0,
+                6,
+                16
+              ]
+            }
+          ],
+          "patterns": []
+        }
+      ]
+    },
+    {
+      "key": "50_Liquids_液体",
+      "behavior": "liquid",
+      "scene_node": "50_Liquids_液体",
+      "groups": [
+        {
+          "id": 4014,
+          "name": "Caves of Gallet / 静态水面与水流",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                0,
+                7
+              ],
+              "display_name": "静态水面与水流 [0,7]",
+              "asset_key": "cavesofgallet/0_7",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                12
+              ]
+            },
+            {
+              "coords": [
+                6,
+                7
+              ],
+              "display_name": "静态水面与水流 [6,7]",
+              "asset_key": "cavesofgallet/6_7",
+              "alpha_bounds": [
+                12,
+                4,
+                4,
+                8
+              ]
+            },
+            {
+              "coords": [
+                7,
+                7
+              ],
+              "display_name": "静态水面与水流 [7,7]",
+              "asset_key": "cavesofgallet/7_7",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                4
+              ]
+            },
+            {
+              "coords": [
+                0,
+                8
+              ],
+              "display_name": "静态水面与水流 [0,8]",
+              "asset_key": "cavesofgallet/0_8",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                16
+              ]
+            },
+            {
+              "coords": [
+                1,
+                8
+              ],
+              "display_name": "静态水面与水流 [1,8]",
+              "asset_key": "cavesofgallet/1_8",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                8
+              ],
+              "display_name": "静态水面与水流 [2,8]",
+              "asset_key": "cavesofgallet/2_8",
+              "alpha_bounds": [
+                4,
+                0,
+                8,
+                16
+              ]
+            },
+            {
+              "coords": [
+                0,
+                9
+              ],
+              "display_name": "静态水面与水流 [0,9]",
+              "asset_key": "cavesofgallet/0_9",
+              "alpha_bounds": [
+                6,
+                4,
+                10,
+                12
+              ]
+            },
+            {
+              "coords": [
+                1,
+                9
+              ],
+              "display_name": "静态水面与水流 [1,9]",
+              "asset_key": "cavesofgallet/1_9",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                9
+              ],
+              "display_name": "静态水面与水流 [2,9]",
+              "asset_key": "cavesofgallet/2_9",
+              "alpha_bounds": [
+                0,
+                2,
+                14,
+                14
+              ]
+            },
+            {
+              "coords": [
+                3,
+                9
+              ],
+              "display_name": "静态水面与水流 [3,9]",
+              "asset_key": "cavesofgallet/3_9",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                16
+              ]
+            },
+            {
+              "coords": [
+                0,
+                10
+              ],
+              "display_name": "静态水面与水流 [0,10]",
+              "asset_key": "cavesofgallet/0_10",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                1,
+                10
+              ],
+              "display_name": "静态水面与水流 [1,10]",
+              "asset_key": "cavesofgallet/1_10",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                2,
+                10
+              ],
+              "display_name": "静态水面与水流 [2,10]",
+              "asset_key": "cavesofgallet/2_10",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                3,
+                10
+              ],
+              "display_name": "静态水面与水流 [3,10]",
+              "asset_key": "cavesofgallet/3_10",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                0,
+                11
+              ],
+              "display_name": "静态水面与水流 [0,11]",
+              "asset_key": "cavesofgallet/0_11",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                14
+              ]
+            },
+            {
+              "coords": [
+                1,
+                11
+              ],
+              "display_name": "静态水面与水流 [1,11]",
+              "asset_key": "cavesofgallet/1_11",
+              "alpha_bounds": [
+                14,
+                0,
+                2,
+                14
+              ]
+            },
+            {
+              "coords": [
+                2,
+                11
+              ],
+              "display_name": "静态水面与水流 [2,11]",
+              "asset_key": "cavesofgallet/2_11",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                3,
+                11
+              ],
+              "display_name": "静态水面与水流 [3,11]",
+              "asset_key": "cavesofgallet/3_11",
+              "alpha_bounds": [
+                0,
+                0,
+                4,
+                16
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 垂直水流",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    9
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    3,
+                    10
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    2
+                  ],
+                  "coords": [
+                    3,
+                    11
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Caves of Gallet / 水池边缘",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    0,
+                    9
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    1,
+                    9
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    9
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    0,
+                    10
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    1
+                  ],
+                  "coords": [
+                    1,
+                    10
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    1
+                  ],
+                  "coords": [
+                    2,
+                    10
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    2
+                  ],
+                  "coords": [
+                    0,
+                    11
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    2
+                  ],
+                  "coords": [
+                    1,
+                    11
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    2
+                  ],
+                  "coords": [
+                    2,
+                    11
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4015,
+          "name": "Caves of Gallet / 静态绿色液体",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                1,
+                7
+              ],
+              "display_name": "静态绿色液体 [1,7]",
+              "asset_key": "cavesofgallet/1_7",
+              "alpha_bounds": [
+                0,
+                2,
+                14,
+                12
+              ]
+            }
+          ],
+          "patterns": []
+        },
+        {
+          "id": 4016,
+          "name": "Caves of Gallet / 静态熔岩",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                4,
+                7
+              ],
+              "display_name": "静态熔岩 [4,7]",
+              "asset_key": "cavesofgallet/4_7",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                3,
+                8
+              ],
+              "display_name": "静态熔岩 [3,8]",
+              "asset_key": "cavesofgallet/3_8",
+              "alpha_bounds": [
+                0,
+                0,
+                12,
+                16
+              ]
+            },
+            {
+              "coords": [
+                4,
+                8
+              ],
+              "display_name": "静态熔岩 [4,8]",
+              "asset_key": "cavesofgallet/4_8",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                4,
+                9
+              ],
+              "display_name": "静态熔岩 [4,9]",
+              "asset_key": "cavesofgallet/4_9",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                4,
+                10
+              ],
+              "display_name": "静态熔岩 [4,10]",
+              "asset_key": "cavesofgallet/4_10",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            },
+            {
+              "coords": [
+                4,
+                11
+              ],
+              "display_name": "静态熔岩 [4,11]",
+              "asset_key": "cavesofgallet/4_11",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                4
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 垂直熔岩流",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    2
+                  ],
+                  "coords": [
+                    4,
+                    9
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    3
+                  ],
+                  "coords": [
+                    4,
+                    10
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    4
+                  ],
+                  "coords": [
+                    4,
+                    11
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "60_Hazards_危险物",
+      "behavior": "hazard",
+      "scene_node": "60_Hazards_危险物",
+      "groups": [
+        {
+          "id": 4017,
+          "name": "Caves of Gallet / 静态火焰",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                4,
+                7
+              ],
+              "display_name": "静态火焰 [4,7]",
+              "asset_key": "cavesofgallet/4_7",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": []
+        }
+      ]
+    },
+    {
+      "key": "70_Interactables_交互标记",
+      "behavior": "marker",
+      "scene_node": "70_Interactables_交互标记",
+      "groups": [
+        {
+          "id": 4018,
+          "name": "Caves of Gallet / 终端与箱体",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                5,
+                2
+              ],
+              "display_name": "终端与箱体 [5,2]",
+              "asset_key": "cavesofgallet/5_2",
+              "alpha_bounds": [
+                4,
+                0,
+                8,
+                16
+              ]
+            },
+            {
+              "coords": [
+                5,
+                3
+              ],
+              "display_name": "终端与箱体 [5,3]",
+              "asset_key": "cavesofgallet/5_3",
+              "alpha_bounds": [
+                0,
+                2,
+                16,
+                14
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 终端箱体",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    5,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    5,
+                    3
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "native_tile_px": 8,
+    "working_tile_px": 16,
+    "native_grid": [
+      8,
+      12
+    ],
+    "visible_art_cells": 92,
+    "covered_unique_art_cells": 92,
+    "category_count": 8,
+    "source_count": 23,
+    "tile_count": 117,
+    "category_tile_counts": {
+      "00_Background_背景墙": 33,
+      "10_装饰_前后景共用": 13,
+      "20_Solid_实体地形": 36,
+      "30_OneWay_单向平台": 2,
+      "40_Climb_梯子藤蔓": 5,
+      "50_Liquids_液体": 25,
+      "60_Hazards_危险物": 1,
+      "70_Interactables_交互标记": 2
+    },
+    "pattern_count": 16,
+    "animations_in_source": 0
+  }
+}

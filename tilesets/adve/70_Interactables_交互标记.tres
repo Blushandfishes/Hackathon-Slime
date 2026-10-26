@@ -1,0 +1,61 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/adve/adve_objects_16.png" id="1_3cmp8"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_quroi"]
+resource_name = "ADVE / 蓝色旗帜"
+tile_data = PackedInt32Array(0, 1444817, 10, 65536, 1444817, 11)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8tj3r"]
+resource_name = "ADVE / 金币与罐"
+texture = ExtResource("1_3cmp8")
+21:8/0 = 0
+21:8/0/custom_data_0 = "adve/21_8"
+21:8/0/custom_data_1 = "金币与罐 [21,8]"
+21:8/0/custom_data_2 = "70_Interactables_交互标记"
+21:8/0/custom_data_3 = "marker"
+21:8/0/custom_data_4 = "adve"
+22:8/0 = 0
+22:8/0/custom_data_0 = "adve/22_8"
+22:8/0/custom_data_1 = "金币与罐 [22,8]"
+22:8/0/custom_data_2 = "70_Interactables_交互标记"
+22:8/0/custom_data_3 = "marker"
+22:8/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rd4m8"]
+resource_name = "ADVE / 蓝色旗帜"
+texture = ExtResource("1_3cmp8")
+22:10/0 = 0
+22:10/0/custom_data_0 = "adve/22_10"
+22:10/0/custom_data_1 = "蓝色旗帜 [22,10]"
+22:10/0/custom_data_2 = "70_Interactables_交互标记"
+22:10/0/custom_data_3 = "marker"
+22:10/0/custom_data_4 = "adve"
+22:11/0 = 0
+22:11/0/custom_data_0 = "adve/22_11"
+22:11/0/custom_data_1 = "蓝色旗帜 [22,11]"
+22:11/0/custom_data_2 = "70_Interactables_交互标记"
+22:11/0/custom_data_3 = "marker"
+22:11/0/custom_data_4 = "adve"
+
+[resource]
+resource_name = "ADVE / 70_Interactables_交互标记"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/3024 = SubResource("TileSetAtlasSource_8tj3r")
+sources/3025 = SubResource("TileSetAtlasSource_rd4m8")
+pattern_0 = SubResource("TileMapPattern_quroi")

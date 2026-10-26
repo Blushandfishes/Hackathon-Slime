@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "tile_size": 16,
+  "pack_id": "cavesofgallet",
+  "source_root": "C:\\Users\\24569\\Desktop\\黑客松Jam\\白盒素材\\cavesofgallet",
+  "decor_background_key_rgba": [
+    33,
+    38,
+    63,
+    255
+  ],
+  "original_file_sha256": {
+    "cavesofgallet_tiles.png": "950531666f0854767b9c549633b64d4ae42ec7a265443e68dae1b5eae5e90eb8"
+  },
+  "working_texture_sha256": "11cde898ab30edf59cae6650429499a840b024a47e39642f41e95228c886d398",
+  "categories": [
+    {
+      "key": "00_Background_背景墙",
+      "behavior": "background",
+      "scene_node": "00_Background_背景墙",
+      "groups": []
+    },
+    {
+      "key": "10_装饰_前后景共用",
+      "behavior": "decoration",
+      "scene_node": "10_BackDecor_后景装饰",
+      "groups": []
+    },
+    {
+      "key": "20_Solid_实体地形",
+      "behavior": "solid",
+      "scene_node": "20_Solid_实体地形",
+      "groups": []
+    },
+    {
+      "key": "30_OneWay_单向平台",
+      "behavior": "oneway",
+      "scene_node": "30_OneWay_单向平台",
+      "groups": []
+    },
+    {
+      "key": "40_Climb_梯子藤蔓",
+      "behavior": "climb",
+      "scene_node": "40_Climb_梯子藤蔓",
+      "groups": [
+        {
+          "id": 5000,
+          "name": "Caves of Gallet / 藤蔓 / 分枝·直垂·弯曲",
+          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                5,
+                10
+              ],
+              "display_name": "分枝藤叶 [5,10]",
+              "asset_key": "cavesofgallet/vines/5_10",
+              "alpha_bounds": [
+                2,
+                0,
+                14,
+                14
+              ]
+            },
+            {
+              "coords": [
+                6,
+                10
+              ],
+              "display_name": "直垂藤蔓 [6,10]",
+              "asset_key": "cavesofgallet/vines/6_10",
+              "alpha_bounds": [
+                2,
+                0,
+                14,
+                16
+              ]
+            },
+            {
+              "coords": [
+                7,
+                10
+              ],
+              "display_name": "弯曲藤蔓 [7,10]",
+              "asset_key": "cavesofgallet/vines/7_10",
+              "alpha_bounds": [
+                0,
+                0,
+                16,
+                16
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Caves of Gallet / 藤蔓 / 分枝藤叶",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    5,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Caves of Gallet / 藤蔓 / 直垂藤蔓",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    6,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Caves of Gallet / 藤蔓 / 弯曲藤蔓",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    7,
+                    10
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "50_Liquids_液体",
+      "behavior": "liquid",
+      "scene_node": "50_Liquids_液体",
+      "groups": []
+    },
+    {
+      "key": "60_Hazards_危险物",
+      "behavior": "hazard",
+      "scene_node": "60_Hazards_危险物",
+      "groups": []
+    },
+    {
+      "key": "70_Interactables_交互标记",
+      "behavior": "marker",
+      "scene_node": "70_Interactables_交互标记",
+      "groups": []
+    }
+  ],
+  "stats": {
+    "native_tile_px": 8,
+    "working_tile_px": 16,
+    "native_grid": [
+      8,
+      12
+    ],
+    "category_count": 8,
+    "nonempty_category_count": 1,
+    "source_count": 1,
+    "source_ids": [
+      5000
+    ],
+    "tile_count": 3,
+    "pattern_count": 3,
+    "vine_coords": [
+      [
+        5,
+        10
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        7,
+        10
+      ]
+    ],
+    "working_visible_pixel_counts": [
+      96,
+      72,
+      76
+    ],
+    "category_tile_counts": {
+      "00_Background_背景墙": 0,
+      "10_装饰_前后景共用": 0,
+      "20_Solid_实体地形": 0,
+      "30_OneWay_单向平台": 0,
+      "40_Climb_梯子藤蔓": 3,
+      "50_Liquids_液体": 0,
+      "60_Hazards_危险物": 0,
+      "70_Interactables_交互标记": 0
+    },
+    "existing_decoration_sources_preserved": true,
+    "animations_in_source": 0
+  }
+}

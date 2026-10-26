@@ -90,7 +90,7 @@ func _run() -> void:
 		var layer: TileMapLayer = node as TileMapLayer
 		layer_counts[str(layer.name)] = layer.get_used_cells().size()
 		var tileset: TileSet = layer.tile_set
-		if not tileset.resource_path.begins_with("res://tilesets/combined/"):
+		if not tileset.resource_path.begins_with("res://tilesets/library_all/"):
 			_errors.append("Layer is not using the combined palette: %s" % layer.name)
 		for cell: Vector2i in layer.get_used_cells():
 			if layer.get_cell_tile_data(cell) == null:
@@ -99,6 +99,8 @@ func _run() -> void:
 			continue
 		var new_sources: int = 0
 		var old_sources: int = 0
+		var adve_sources: int = 0
+		var caves_sources: int = 0
 		for index: int in range(tileset.get_source_count()):
 			var id: int = tileset.get_source_id(index)
 			var atlas: TileSetAtlasSource = tileset.get_source(id) as TileSetAtlasSource
@@ -109,11 +111,15 @@ func _run() -> void:
 				new_sources += 1
 			elif atlas.resource_name.begins_with("旧素材 / "):
 				old_sources += 1
+			elif atlas.resource_name.begins_with("ADVE / "):
+				adve_sources += 1
+			elif atlas.resource_name.begins_with("Caves of Gallet / "):
+				caves_sources += 1
 			else:
 				_errors.append("Palette source is not labelled: %s" % atlas.resource_name)
-		if new_sources == 0 or old_sources == 0:
+		if new_sources == 0 or old_sources == 0 or adve_sources == 0 or caves_sources == 0:
 			_errors.append("Palette is missing one material family: %s" % tileset.resource_path)
-		unique_tilesets[tileset.resource_path] = {"new_sources": new_sources, "old_sources": old_sources}
+		unique_tilesets[tileset.resource_path] = {"new_sources": new_sources, "old_sources": old_sources, "adve_sources": adve_sources, "cavesofgallet_sources": caves_sources}
 	var report: Dictionary = {"status": "passed" if _errors.is_empty() else "failed", "existing_layout_preserved": preserved, "exact_layout_match": exact_match, "additional_cells_since_snapshot": added_cells, "room_grid": snapshot["map_rooms"], "layer_cell_counts": layer_counts, "palettes": unique_tilesets, "layout_differences": differences, "errors": _errors}
 	var file: FileAccess = FileAccess.open("res://docs/combined_scene_validation.json", FileAccess.WRITE)
 	file.store_string(JSON.stringify(report, "\t") + "\n")

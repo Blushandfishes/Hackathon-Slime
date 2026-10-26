@@ -1,0 +1,85 @@
+{
+  "status": "passed",
+  "camera_zoom": [
+    2,
+    2
+  ],
+  "legacy_3040_foreground_cells_preserved": [
+    [
+      158,
+      51,
+      3040,
+      0,
+      10,
+      0
+    ],
+    [
+      156,
+      53,
+      3040,
+      6,
+      10,
+      0
+    ],
+    [
+      139,
+      48,
+      3040,
+      6,
+      10,
+      0
+    ]
+  ],
+  "creature_sources": [
+    {
+      "source_id": 5200,
+      "source_name": "ADVE / 生物 / 地面生物",
+      "tile_behavior": [
+        [
+          "23:0/0",
+          "ground_creature"
+        ]
+      ],
+      "collision_properties": []
+    },
+    {
+      "source_id": 5205,
+      "source_name": "Caves of Gallet / 生物 / 蓝色飞行生物·姿态",
+      "tile_behavior": [
+        [
+          "1:5/0",
+          "flying_creature"
+        ],
+        [
+          "0:6/0",
+          "flying_creature"
+        ],
+        [
+          "1:6/0",
+          "flying_creature"
+        ]
+      ],
+      "collision_properties": []
+    },
+    {
+      "source_id": 5206,
+      "source_name": "Caves of Gallet / 生物 / 橙色飞行生物·姿态",
+      "tile_behavior": [
+        [
+          "7:3/0",
+          "flying_creature"
+        ],
+        [
+          "6:4/0",
+          "flying_creature"
+        ],
+        [
+          "7:4/0",
+          "flying_creature"
+        ]
+      ],
+      "collision_properties": []
+    }
+  ],
+  "method": "Read-only saved TSCN/resource text, no editor state mutated"
+}

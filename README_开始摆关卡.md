@@ -14,9 +14,27 @@
 
 ## 绘制关卡
 
-选择场景树中的 `TileMapLayer`，在底部 TileMap 面板选择图集和瓦片并绘制。当前九层同时提供新旧两套素材，来源列表和 **图案 / Patterns** 中分别以 **新素材 / …**、**旧素材 / …** 标注，可以在同一图层混合摆放。
+选择场景树中的 `TileMapLayer`，在底部 TileMap 面板选择图集和瓦片并绘制。当前九层同时提供四套素材，来源列表和 **图案 / Patterns** 中分别以 **新素材 / …**、**旧素材 / …**、**ADVE / …**、**Caves of Gallet / …** 标注，可以在同一图层混合摆放。
 
-当前场景使用 `tilesets/combined/` 中的合并素材面板。旧素材仍完整保留在 `assets/atlases/`、`assets/tiles/` 和 `tilesets/` 根目录；新素材及独立分类集也继续保留。两套来源使用独立编号，已有地编和新素材的动画配置均保留。
+当前场景使用 `tilesets/library_all/` 中的分类素材库。旧素材保留在 `assets/atlases/`、`assets/tiles/` 和 `tilesets/` 根目录；新素材及独立分类集也继续保留。各套来源使用独立编号，已有地编和动画配置均保留。
+
+ADVE 来自 `C:\Users\24569\Desktop\黑客松Jam\白盒素材\adve`，已按背景、装饰、实体地形、单向平台、攀爬、液体、危险物和交互标记分类。六套地形提供完整地块图案和边缘连接；桥、梯子、旗帜和背景框架等也可直接从图案盖章。液体按原图提供静态的水面、水流、熔岩面及熔岩管分段。
+
+ADVE 原生为 8×8，绘制版使用最近邻放大为 16×16，配合现有 0.5 图层缩放保持原像素比例。装饰版已处理统一底色透明，地形和填充格保留原底色。独立分类 TileSet 在 `tilesets/adve/`，绘制图集在 `assets/adve/`；原图、Tiled 示例和预览保存在 `assets/adve/source/`。原图署名为 EGORDORICHEV，随原文件保留。
+
+ADVE 地形更外一圈现已单独整理在 **ADVE / 前景装饰 / …** 来源和图案中，包括 24 格外围植物、侧边和下挂装饰，以及六套共 24 格独立碎块。选择 `80_Foreground_前景装饰` 即可在前景绘制；这些瓦片使用透明底、没有实体碰撞。砖土地形原图没有额外外圈，独立碎块已保留。含补充内容的完整 ADVE 独立分类集在 `tilesets/adve/with_foreground/`。
+
+Caves of Gallet 同样按原生 8×8 切片并最近邻放大为 16×16，已按八种用途整理，包含洞窟地形、背景、木桥、梯子与链条、静态液体、火焰、终端箱体和装饰。独立分类集在 `tilesets/cavesofgallet/`，图集与原文件在 `assets/cavesofgallet/`；水流和熔岩按原图的静态拼接段提供。
+
+Caves 原版与 V2 共用的三种藤蔓已从普通植物装饰中识别出来，并补入 `40_Climb_梯子藤蔓` 的 **Caves of Gallet / 藤蔓 / 分枝·直垂·弯曲** 来源。图案中可以单独选择分枝藤叶、直垂藤蔓和弯曲藤蔓；旧装饰来源继续兼容已有摆放。含藤蔓的原版独立分类集在 `tilesets/cavesofgallet/with_vines/`。
+
+补充的 `cog_tileset_version2.png` 已归入 **Caves of Gallet / V2 / …** 来源：六套扩展地形、内角和宽梯保持独立分类；拼接示例和黑白辅助模板放在装饰类的参考来源中。V2 原图为 8×8 网格，绘制版同样使用 16×16 切片；有效美术已去除半透明辅助底，参考模板另保留原样。原有 Caves 瓦片编号和已摆内容继续保留。
+
+当前场景的完整分类素材库位于 `tilesets/library_all/classified/`，包含上述藤蔓、前景补充和已确认用途的素材。`data/caves_vines_manifest.json`、`data/adve_foreground_manifest.json` 记录精确切割坐标；`docs/material_details_build.json` 记录此前的保存重载、透明底、无实体碰撞和既有资源保留检查。
+
+已确认的生物来源在 `70_Interactables_交互标记`：**ADVE / 生物 / 地面生物**、**Caves of Gallet / 生物 / 蓝色飞行生物·姿态** 和 **橙色飞行生物·姿态**。来源内的姿态可逐格选取，图案中也有单格预设。绿色卷曲物归入装饰类的 **ADVE / 植物装饰 / 绿色卷曲植物**；蓝绿方块归入背景类的 **Caves of Gallet / 背景装饰 / 蓝绿方块**。
+
+火把、木支架、工业壁灯与顶灯已在装饰类独立命名，木告示牌在交互标记类，带土壁出水口在液体类。原有混合来源继续保留并标注“旧分类兼容”，用于兼容既有摆放；新绘制优先选清楚命名的分类来源。本次新增来源和原位置对照见 `data/confirmed_classification_manifest.json`，资源核对见 `docs/confirmed_classification_build.json`。
 
 新素材共 582 张 PNG，已无损整理为 79 张分类图集、736 个独立的 16×16 静态切片。原图副本保存在 `assets/jam_scene/source/`，绘制用图集在 `assets/jam_scene/atlases/`，八类 TileSet 在 `tilesets/jam_scene/`；前后景装饰共用装饰类。
 
@@ -57,8 +75,10 @@ Godot AI 4.3.0 已启用，运行辅助 autoload 已配置。项目使用本机�
 
 ## 检查
 
-`docs/whitebox_validation.json` 记录当前 8×3 场景的尺寸、图层、素材引用和导航检查结果。`docs/combined_tilesets_build.json` 记录两套素材的合并结果，`docs/combined_scene_validation.json` 检查合并前后已摆瓦片和图层位置是否保持一致。`docs/jam_tileset_build.json` 和 `data/jam_scene_manifest.json` 保留新素材的生成与切片记录。
+`docs/whitebox_validation.json` 记录当前 8×3 场景的尺寸、图层、素材引用和导航检查结果。`docs/adve_tilesets_build.json`、`docs/cavesofgallet_tilesets_build.json` 和对应的 `data/*_manifest.json` 记录两套新增素材的分类导入结果；`docs/combined_scene_validation.json` 检查导入前后已摆瓦片和图层位置是否保留。此前两套素材的记录见 `docs/combined_tilesets_build.json`、`docs/jam_tileset_build.json` 和 `data/jam_scene_manifest.json`。
 
 日常摆关卡不需要运行生成脚本。`tools/prepare_jam_assets.py` 和 `tools/build_jam_tilesets.gd` 会覆盖新生成的图集和 TileSet；`tools/build_combined_tilesets.gd` 会重新生成合并素材面板。手工调整这些资源后请先另存副本。
+
+新增包的原图准备脚本为 `tools/prepare_adve_assets.py`、`tools/prepare_cavesofgallet_assets.py`。`tools/build_adve_tilesets.gd` 负责首次追加这些分类集，导入完成后可直接绘制，不需要再次运行。
 
 历史场景备份保存在 `docs/backups/`。`docs/reference_layout_copy.json` 与 `docs/godot_ai_connection.json` 保留此前的复制和连接验收记录。`tools/import_reference_layout.gd` 保留此前 8×4 地图的迁移逻辑，日常摆放不需要运行此脚本。

@@ -1,0 +1,88 @@
+{
+	"categories": [
+		{
+			"adve_patterns": 8,
+			"adve_sources": 9,
+			"adve_tiles": 169,
+			"category": "00_Background_背景墙",
+			"existing_sources_preserved": 38,
+			"library_path": "res://tilesets/library/00_Background_背景墙.tres",
+			"library_sources": 47,
+			"standalone_path": "res://tilesets/adve/00_Background_背景墙.tres"
+		},
+		{
+			"adve_patterns": 14,
+			"adve_sources": 15,
+			"adve_tiles": 54,
+			"category": "10_装饰_前后景共用",
+			"existing_sources_preserved": 34,
+			"library_path": "res://tilesets/library/10_装饰_前后景共用.tres",
+			"library_sources": 49,
+			"standalone_path": "res://tilesets/adve/10_装饰_前后景共用.tres"
+		},
+		{
+			"adve_patterns": 7,
+			"adve_sources": 7,
+			"adve_tiles": 158,
+			"category": "20_Solid_实体地形",
+			"existing_sources_preserved": 32,
+			"library_path": "res://tilesets/library/20_Solid_实体地形.tres",
+			"library_sources": 39,
+			"standalone_path": "res://tilesets/adve/20_Solid_实体地形.tres"
+		},
+		{
+			"adve_patterns": 1,
+			"adve_sources": 1,
+			"adve_tiles": 5,
+			"category": "30_OneWay_单向平台",
+			"existing_sources_preserved": 21,
+			"library_path": "res://tilesets/library/30_OneWay_单向平台.tres",
+			"library_sources": 22,
+			"standalone_path": "res://tilesets/adve/30_OneWay_单向平台.tres"
+		},
+		{
+			"adve_patterns": 1,
+			"adve_sources": 2,
+			"adve_tiles": 4,
+			"category": "40_Climb_梯子藤蔓",
+			"existing_sources_preserved": 6,
+			"library_path": "res://tilesets/library/40_Climb_梯子藤蔓.tres",
+			"library_sources": 8,
+			"standalone_path": "res://tilesets/adve/40_Climb_梯子藤蔓.tres"
+		},
+		{
+			"adve_patterns": 4,
+			"adve_sources": 4,
+			"adve_tiles": 11,
+			"category": "50_Liquids_液体",
+			"existing_sources_preserved": 15,
+			"library_path": "res://tilesets/library/50_Liquids_液体.tres",
+			"library_sources": 19,
+			"standalone_path": "res://tilesets/adve/50_Liquids_液体.tres"
+		},
+		{
+			"adve_patterns": 0,
+			"adve_sources": 1,
+			"adve_tiles": 1,
+			"category": "60_Hazards_危险物",
+			"existing_sources_preserved": 6,
+			"library_path": "res://tilesets/library/60_Hazards_危险物.tres",
+			"library_sources": 7,
+			"standalone_path": "res://tilesets/adve/60_Hazards_危险物.tres"
+		},
+		{
+			"adve_patterns": 1,
+			"adve_sources": 2,
+			"adve_tiles": 4,
+			"category": "70_Interactables_交互标记",
+			"existing_sources_preserved": 30,
+			"library_path": "res://tilesets/library/70_Interactables_交互标记.tres",
+			"library_sources": 32,
+			"standalone_path": "res://tilesets/adve/70_Interactables_交互标记.tres"
+		}
+	],
+	"category_count": 8,
+	"errors": [],
+	"existing_palette_files_unchanged": true,
+	"status": "passed"
+}

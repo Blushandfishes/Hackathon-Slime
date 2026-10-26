@@ -1,0 +1,150 @@
+{
+  "pack": "ADVE",
+  "visible_art_cells": 226,
+  "credit_excluded": [
+    [
+      15,
+      19
+    ],
+    [
+      16,
+      19
+    ],
+    [
+      17,
+      19
+    ],
+    [
+      18,
+      19
+    ],
+    [
+      19,
+      19
+    ],
+    [
+      20,
+      19
+    ],
+    [
+      21,
+      19
+    ],
+    [
+      22,
+      19
+    ]
+  ],
+  "playable_art_cells": 218,
+  "uncovered_art_cells": [],
+  "external_source_unchanged": true,
+  "catchall_source": 3040,
+  "catchall_coords": [
+    [
+      23,
+      0
+    ],
+    [
+      23,
+      1
+    ],
+    [
+      21,
+      3
+    ],
+    [
+      22,
+      3
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      19,
+      12
+    ],
+    [
+      20,
+      12
+    ]
+  ],
+  "already_refined_in_foreground": [
+    [
+      0,
+      10
+    ],
+    [
+      6,
+      10
+    ]
+  ],
+  "clear_refinements": [
+    {
+      "coords": [
+        [
+          21,
+          3
+        ],
+        [
+          22,
+          3
+        ]
+      ],
+      "label": "水流出口左右土壁",
+      "category": "50_Liquids_液体",
+      "note": "静态水流带土壁的起点，两种朝向"
+    },
+    {
+      "coords": [
+        [
+          19,
+          12
+        ]
+      ],
+      "label": "火把",
+      "category": "10_装饰_前后景共用"
+    },
+    {
+      "coords": [
+        [
+          20,
+          12
+        ]
+      ],
+      "label": "木告示牌",
+      "category": "70_Interactables_交互标记"
+    }
+  ],
+  "needs_user_choice": [
+    {
+      "coords": [
+        [
+          23,
+          0
+        ]
+      ],
+      "appearance": "红色人形",
+      "question": "作为角色/敌人，还是关卡出生点标记？"
+    },
+    {
+      "coords": [
+        [
+          23,
+          1
+        ]
+      ],
+      "appearance": "绿色卷曲物，原示例放在地面",
+      "question": "作为植物装饰、可攀爬藤蔓，还是蛇类敌人？"
+    }
+  ],
+  "all_original_resources_unmodified": true,
+  "audit_images": [
+    "res://docs/adve_category_candidates.png",
+    "res://docs/adve_category_context.png"
+  ]
+}

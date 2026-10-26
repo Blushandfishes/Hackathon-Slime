@@ -1,0 +1,929 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/adve/adve_objects_16.png" id="1_5wh7x"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_7vxdc"]
+resource_name = "ADVE / 泥土碎块"
+tile_data = PackedInt32Array(0, 461778, 1, 1, 527314, 1, 65536, 461778, 2, 65537, 527314, 2)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_y736y"]
+resource_name = "ADVE / 石砖碎块"
+tile_data = PackedInt32Array(0, 986067, 1, 1, 1051603, 1, 65536, 986067, 2, 65537, 1051603, 2)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_opmun"]
+resource_name = "ADVE / 雪地植物"
+tile_data = PackedInt32Array(0, 134108, 14, 1, 199644, 14)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_p5q4g"]
+resource_name = "ADVE / 泥土垂挂"
+tile_data = PackedInt32Array(0, 68573, 6, 1, 134109, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_8sgxh"]
+resource_name = "ADVE / 苔藓垂挂"
+tile_data = PackedInt32Array(0, 134110, 13, 1, 199646, 13, 2, 265182, 13)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_k1bus"]
+resource_name = "ADVE / 冰柱垂挂"
+tile_data = PackedInt32Array(0, 134111, 20, 1, 199647, 20)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_fe8m3"]
+resource_name = "ADVE / 前景装饰 / 泥土外圈整体"
+tile_data = PackedInt32Array(0, 70636, 0, 1, 136172, 0, 2, 201708, 0, 3, 267244, 0, 4, 332780, 0, 393216, 70636, 6, 393217, 136172, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ssjjj"]
+resource_name = "ADVE / 前景装饰 / 泥土外圈上沿"
+tile_data = PackedInt32Array(0, 70636, 0, 1, 136172, 0, 2, 201708, 0, 3, 267244, 0, 4, 332780, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_e0xlg"]
+resource_name = "ADVE / 前景装饰 / 泥土外圈下挂"
+tile_data = PackedInt32Array(0, 70636, 6, 1, 136172, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_wxe7x"]
+resource_name = "ADVE / 前景装饰 / 石砖外圈整体"
+tile_data = PackedInt32Array(0, 660461, 0, 1, 725997, 0, 2, 791533, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ahdr5"]
+resource_name = "ADVE / 前景装饰 / 苔藓外圈整体"
+tile_data = PackedInt32Array(2, 136174, 7, 3, 201710, 7, 4, 267246, 7, 196608, 5102, 10, 196614, 398318, 10, 393218, 136174, 13, 393219, 201710, 13, 393220, 267246, 13)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_iuqlj"]
+resource_name = "ADVE / 前景装饰 / 苔藓外圈上沿"
+tile_data = PackedInt32Array(0, 136174, 7, 1, 201710, 7, 2, 267246, 7)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_cniil"]
+resource_name = "ADVE / 苔藓碎块"
+tile_data = PackedInt32Array(0, 461780, 8, 1, 527316, 8, 65536, 461780, 9, 65537, 527316, 9)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_q2byi"]
+resource_name = "ADVE / 前景装饰 / 苔藓外圈左侧"
+tile_data = PackedInt32Array(0, 5102, 10)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_mcw8x"]
+resource_name = "ADVE / 前景装饰 / 苔藓外圈右侧"
+tile_data = PackedInt32Array(0, 398318, 10)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_jya4r"]
+resource_name = "ADVE / 前景装饰 / 苔藓外圈下挂"
+tile_data = PackedInt32Array(0, 136174, 13, 1, 201710, 13, 2, 267246, 13)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_m18vq"]
+resource_name = "ADVE / 前景装饰 / 暗岩外圈整体"
+tile_data = PackedInt32Array(0, 660463, 7, 1, 725999, 7)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_wv1do"]
+resource_name = "ADVE / 前景装饰 / 雪地外圈整体"
+tile_data = PackedInt32Array(0, 136176, 14, 1, 201712, 14, 393216, 136176, 20, 393217, 201712, 20)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_11v16"]
+resource_name = "ADVE / 前景装饰 / 雪地外圈上沿"
+tile_data = PackedInt32Array(0, 136176, 14, 1, 201712, 14)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_8kp44"]
+resource_name = "ADVE / 前景装饰 / 雪地外圈下挂"
+tile_data = PackedInt32Array(0, 136176, 20, 1, 201712, 20)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_6tp0c"]
+resource_name = "ADVE / 前景装饰 / 泥土独立碎块完整"
+tile_data = PackedInt32Array(0, 463857, 1, 1, 529393, 1, 65536, 463857, 2, 65537, 529393, 2)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_3c07p"]
+resource_name = "ADVE / 前景装饰 / 石砖独立碎块完整"
+tile_data = PackedInt32Array(0, 988146, 1, 1, 1053682, 1, 65536, 988146, 2, 65537, 1053682, 2)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_f4uex"]
+resource_name = "ADVE / 前景装饰 / 苔藓独立碎块完整"
+tile_data = PackedInt32Array(0, 463859, 8, 1, 529395, 8, 65536, 463859, 9, 65537, 529395, 9)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_pmpjj"]
+resource_name = "ADVE / 暗岩碎块"
+tile_data = PackedInt32Array(0, 986069, 8, 1, 1051605, 8, 65536, 986069, 9, 65537, 1051605, 9)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_2ieqo"]
+resource_name = "ADVE / 前景装饰 / 暗岩独立碎块完整"
+tile_data = PackedInt32Array(0, 988148, 8, 1, 1053684, 8, 65536, 988148, 9, 65537, 1053684, 9)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_h46xx"]
+resource_name = "ADVE / 前景装饰 / 雪地独立碎块完整"
+tile_data = PackedInt32Array(0, 463861, 15, 1, 529397, 15, 65536, 463861, 16, 65537, 529397, 16)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_owcvi"]
+resource_name = "ADVE / 前景装饰 / 砖土独立碎块完整"
+tile_data = PackedInt32Array(0, 988150, 15, 1, 1053686, 15, 65536, 988150, 16, 65537, 1053686, 16)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ilay5"]
+resource_name = "ADVE / 雪地碎块"
+tile_data = PackedInt32Array(0, 461782, 15, 1, 527318, 15, 65536, 461782, 16, 65537, 527318, 16)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_kd1sy"]
+resource_name = "ADVE / 砖土碎块"
+tile_data = PackedInt32Array(0, 986071, 15, 1, 1051607, 15, 65536, 986071, 16, 65537, 1051607, 16)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_3j177"]
+resource_name = "ADVE / 草木和蘑菇"
+tile_data = PackedInt32Array(0, 68568, 0, 1, 134104, 0, 2, 199640, 0, 3, 265176, 0, 4, 330712, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ci7el"]
+resource_name = "ADVE / 木栅栏"
+tile_data = PackedInt32Array(0, 658393, 0, 1, 723929, 0, 2, 789465, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_t6r5j"]
+resource_name = "ADVE / 花草"
+tile_data = PackedInt32Array(0, 134106, 7, 1, 199642, 7, 2, 265178, 7)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ap8bv"]
+resource_name = "ADVE / 岩顶碎草"
+tile_data = PackedInt32Array(0, 658395, 7, 1, 723931, 7)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_a5wle"]
+resource_name = "ADVE / 泥土碎块"
+texture = ExtResource("1_5wh7x")
+7:1/0 = 0
+7:1/0/custom_data_0 = "adve/7_1"
+7:1/0/custom_data_1 = "泥土碎块 [7,1]"
+7:1/0/custom_data_2 = "10_装饰_前后景共用"
+7:1/0/custom_data_3 = "decoration"
+7:1/0/custom_data_4 = "adve"
+8:1/0 = 0
+8:1/0/custom_data_0 = "adve/8_1"
+8:1/0/custom_data_1 = "泥土碎块 [8,1]"
+8:1/0/custom_data_2 = "10_装饰_前后景共用"
+8:1/0/custom_data_3 = "decoration"
+8:1/0/custom_data_4 = "adve"
+7:2/0 = 0
+7:2/0/custom_data_0 = "adve/7_2"
+7:2/0/custom_data_1 = "泥土碎块 [7,2]"
+7:2/0/custom_data_2 = "10_装饰_前后景共用"
+7:2/0/custom_data_3 = "decoration"
+7:2/0/custom_data_4 = "adve"
+8:2/0 = 0
+8:2/0/custom_data_0 = "adve/8_2"
+8:2/0/custom_data_1 = "泥土碎块 [8,2]"
+8:2/0/custom_data_2 = "10_装饰_前后景共用"
+8:2/0/custom_data_3 = "decoration"
+8:2/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6qtbn"]
+resource_name = "ADVE / 石砖碎块"
+texture = ExtResource("1_5wh7x")
+15:1/0 = 0
+15:1/0/custom_data_0 = "adve/15_1"
+15:1/0/custom_data_1 = "石砖碎块 [15,1]"
+15:1/0/custom_data_2 = "10_装饰_前后景共用"
+15:1/0/custom_data_3 = "decoration"
+15:1/0/custom_data_4 = "adve"
+16:1/0 = 0
+16:1/0/custom_data_0 = "adve/16_1"
+16:1/0/custom_data_1 = "石砖碎块 [16,1]"
+16:1/0/custom_data_2 = "10_装饰_前后景共用"
+16:1/0/custom_data_3 = "decoration"
+16:1/0/custom_data_4 = "adve"
+15:2/0 = 0
+15:2/0/custom_data_0 = "adve/15_2"
+15:2/0/custom_data_1 = "石砖碎块 [15,2]"
+15:2/0/custom_data_2 = "10_装饰_前后景共用"
+15:2/0/custom_data_3 = "decoration"
+15:2/0/custom_data_4 = "adve"
+16:2/0 = 0
+16:2/0/custom_data_0 = "adve/16_2"
+16:2/0/custom_data_1 = "石砖碎块 [16,2]"
+16:2/0/custom_data_2 = "10_装饰_前后景共用"
+16:2/0/custom_data_3 = "decoration"
+16:2/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4e8wu"]
+resource_name = "ADVE / 苔藓碎块"
+texture = ExtResource("1_5wh7x")
+7:8/0 = 0
+7:8/0/custom_data_0 = "adve/7_8"
+7:8/0/custom_data_1 = "苔藓碎块 [7,8]"
+7:8/0/custom_data_2 = "10_装饰_前后景共用"
+7:8/0/custom_data_3 = "decoration"
+7:8/0/custom_data_4 = "adve"
+8:8/0 = 0
+8:8/0/custom_data_0 = "adve/8_8"
+8:8/0/custom_data_1 = "苔藓碎块 [8,8]"
+8:8/0/custom_data_2 = "10_装饰_前后景共用"
+8:8/0/custom_data_3 = "decoration"
+8:8/0/custom_data_4 = "adve"
+7:9/0 = 0
+7:9/0/custom_data_0 = "adve/7_9"
+7:9/0/custom_data_1 = "苔藓碎块 [7,9]"
+7:9/0/custom_data_2 = "10_装饰_前后景共用"
+7:9/0/custom_data_3 = "decoration"
+7:9/0/custom_data_4 = "adve"
+8:9/0 = 0
+8:9/0/custom_data_0 = "adve/8_9"
+8:9/0/custom_data_1 = "苔藓碎块 [8,9]"
+8:9/0/custom_data_2 = "10_装饰_前后景共用"
+8:9/0/custom_data_3 = "decoration"
+8:9/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rwuph"]
+resource_name = "ADVE / 暗岩碎块"
+texture = ExtResource("1_5wh7x")
+15:8/0 = 0
+15:8/0/custom_data_0 = "adve/15_8"
+15:8/0/custom_data_1 = "暗岩碎块 [15,8]"
+15:8/0/custom_data_2 = "10_装饰_前后景共用"
+15:8/0/custom_data_3 = "decoration"
+15:8/0/custom_data_4 = "adve"
+16:8/0 = 0
+16:8/0/custom_data_0 = "adve/16_8"
+16:8/0/custom_data_1 = "暗岩碎块 [16,8]"
+16:8/0/custom_data_2 = "10_装饰_前后景共用"
+16:8/0/custom_data_3 = "decoration"
+16:8/0/custom_data_4 = "adve"
+15:9/0 = 0
+15:9/0/custom_data_0 = "adve/15_9"
+15:9/0/custom_data_1 = "暗岩碎块 [15,9]"
+15:9/0/custom_data_2 = "10_装饰_前后景共用"
+15:9/0/custom_data_3 = "decoration"
+15:9/0/custom_data_4 = "adve"
+16:9/0 = 0
+16:9/0/custom_data_0 = "adve/16_9"
+16:9/0/custom_data_1 = "暗岩碎块 [16,9]"
+16:9/0/custom_data_2 = "10_装饰_前后景共用"
+16:9/0/custom_data_3 = "decoration"
+16:9/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s0uv2"]
+resource_name = "ADVE / 雪地碎块"
+texture = ExtResource("1_5wh7x")
+7:15/0 = 0
+7:15/0/custom_data_0 = "adve/7_15"
+7:15/0/custom_data_1 = "雪地碎块 [7,15]"
+7:15/0/custom_data_2 = "10_装饰_前后景共用"
+7:15/0/custom_data_3 = "decoration"
+7:15/0/custom_data_4 = "adve"
+8:15/0 = 0
+8:15/0/custom_data_0 = "adve/8_15"
+8:15/0/custom_data_1 = "雪地碎块 [8,15]"
+8:15/0/custom_data_2 = "10_装饰_前后景共用"
+8:15/0/custom_data_3 = "decoration"
+8:15/0/custom_data_4 = "adve"
+7:16/0 = 0
+7:16/0/custom_data_0 = "adve/7_16"
+7:16/0/custom_data_1 = "雪地碎块 [7,16]"
+7:16/0/custom_data_2 = "10_装饰_前后景共用"
+7:16/0/custom_data_3 = "decoration"
+7:16/0/custom_data_4 = "adve"
+8:16/0 = 0
+8:16/0/custom_data_0 = "adve/8_16"
+8:16/0/custom_data_1 = "雪地碎块 [8,16]"
+8:16/0/custom_data_2 = "10_装饰_前后景共用"
+8:16/0/custom_data_3 = "decoration"
+8:16/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mjr7t"]
+resource_name = "ADVE / 砖土碎块"
+texture = ExtResource("1_5wh7x")
+15:15/0 = 0
+15:15/0/custom_data_0 = "adve/15_15"
+15:15/0/custom_data_1 = "砖土碎块 [15,15]"
+15:15/0/custom_data_2 = "10_装饰_前后景共用"
+15:15/0/custom_data_3 = "decoration"
+15:15/0/custom_data_4 = "adve"
+16:15/0 = 0
+16:15/0/custom_data_0 = "adve/16_15"
+16:15/0/custom_data_1 = "砖土碎块 [16,15]"
+16:15/0/custom_data_2 = "10_装饰_前后景共用"
+16:15/0/custom_data_3 = "decoration"
+16:15/0/custom_data_4 = "adve"
+15:16/0 = 0
+15:16/0/custom_data_0 = "adve/15_16"
+15:16/0/custom_data_1 = "砖土碎块 [15,16]"
+15:16/0/custom_data_2 = "10_装饰_前后景共用"
+15:16/0/custom_data_3 = "decoration"
+15:16/0/custom_data_4 = "adve"
+16:16/0 = 0
+16:16/0/custom_data_0 = "adve/16_16"
+16:16/0/custom_data_1 = "砖土碎块 [16,16]"
+16:16/0/custom_data_2 = "10_装饰_前后景共用"
+16:16/0/custom_data_3 = "decoration"
+16:16/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_csy6l"]
+resource_name = "ADVE / 草木和蘑菇"
+texture = ExtResource("1_5wh7x")
+1:0/0 = 0
+1:0/0/custom_data_0 = "adve/1_0"
+1:0/0/custom_data_1 = "草木和蘑菇 [1,0]"
+1:0/0/custom_data_2 = "10_装饰_前后景共用"
+1:0/0/custom_data_3 = "decoration"
+1:0/0/custom_data_4 = "adve"
+2:0/0 = 0
+2:0/0/custom_data_0 = "adve/2_0"
+2:0/0/custom_data_1 = "草木和蘑菇 [2,0]"
+2:0/0/custom_data_2 = "10_装饰_前后景共用"
+2:0/0/custom_data_3 = "decoration"
+2:0/0/custom_data_4 = "adve"
+3:0/0 = 0
+3:0/0/custom_data_0 = "adve/3_0"
+3:0/0/custom_data_1 = "草木和蘑菇 [3,0]"
+3:0/0/custom_data_2 = "10_装饰_前后景共用"
+3:0/0/custom_data_3 = "decoration"
+3:0/0/custom_data_4 = "adve"
+4:0/0 = 0
+4:0/0/custom_data_0 = "adve/4_0"
+4:0/0/custom_data_1 = "草木和蘑菇 [4,0]"
+4:0/0/custom_data_2 = "10_装饰_前后景共用"
+4:0/0/custom_data_3 = "decoration"
+4:0/0/custom_data_4 = "adve"
+5:0/0 = 0
+5:0/0/custom_data_0 = "adve/5_0"
+5:0/0/custom_data_1 = "草木和蘑菇 [5,0]"
+5:0/0/custom_data_2 = "10_装饰_前后景共用"
+5:0/0/custom_data_3 = "decoration"
+5:0/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h8gdw"]
+resource_name = "ADVE / 木栅栏"
+texture = ExtResource("1_5wh7x")
+10:0/0 = 0
+10:0/0/custom_data_0 = "adve/10_0"
+10:0/0/custom_data_1 = "木栅栏 [10,0]"
+10:0/0/custom_data_2 = "10_装饰_前后景共用"
+10:0/0/custom_data_3 = "decoration"
+10:0/0/custom_data_4 = "adve"
+11:0/0 = 0
+11:0/0/custom_data_0 = "adve/11_0"
+11:0/0/custom_data_1 = "木栅栏 [11,0]"
+11:0/0/custom_data_2 = "10_装饰_前后景共用"
+11:0/0/custom_data_3 = "decoration"
+11:0/0/custom_data_4 = "adve"
+12:0/0 = 0
+12:0/0/custom_data_0 = "adve/12_0"
+12:0/0/custom_data_1 = "木栅栏 [12,0]"
+12:0/0/custom_data_2 = "10_装饰_前后景共用"
+12:0/0/custom_data_3 = "decoration"
+12:0/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cyooc"]
+resource_name = "ADVE / 花草"
+texture = ExtResource("1_5wh7x")
+2:7/0 = 0
+2:7/0/custom_data_0 = "adve/2_7"
+2:7/0/custom_data_1 = "花草 [2,7]"
+2:7/0/custom_data_2 = "10_装饰_前后景共用"
+2:7/0/custom_data_3 = "decoration"
+2:7/0/custom_data_4 = "adve"
+3:7/0 = 0
+3:7/0/custom_data_0 = "adve/3_7"
+3:7/0/custom_data_1 = "花草 [3,7]"
+3:7/0/custom_data_2 = "10_装饰_前后景共用"
+3:7/0/custom_data_3 = "decoration"
+3:7/0/custom_data_4 = "adve"
+4:7/0 = 0
+4:7/0/custom_data_0 = "adve/4_7"
+4:7/0/custom_data_1 = "花草 [4,7]"
+4:7/0/custom_data_2 = "10_装饰_前后景共用"
+4:7/0/custom_data_3 = "decoration"
+4:7/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bby7m"]
+resource_name = "ADVE / 岩顶碎草"
+texture = ExtResource("1_5wh7x")
+10:7/0 = 0
+10:7/0/custom_data_0 = "adve/10_7"
+10:7/0/custom_data_1 = "岩顶碎草 [10,7]"
+10:7/0/custom_data_2 = "10_装饰_前后景共用"
+10:7/0/custom_data_3 = "decoration"
+10:7/0/custom_data_4 = "adve"
+11:7/0 = 0
+11:7/0/custom_data_0 = "adve/11_7"
+11:7/0/custom_data_1 = "岩顶碎草 [11,7]"
+11:7/0/custom_data_2 = "10_装饰_前后景共用"
+11:7/0/custom_data_3 = "decoration"
+11:7/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0y56s"]
+resource_name = "ADVE / 雪地植物"
+texture = ExtResource("1_5wh7x")
+2:14/0 = 0
+2:14/0/custom_data_0 = "adve/2_14"
+2:14/0/custom_data_1 = "雪地植物 [2,14]"
+2:14/0/custom_data_2 = "10_装饰_前后景共用"
+2:14/0/custom_data_3 = "decoration"
+2:14/0/custom_data_4 = "adve"
+3:14/0 = 0
+3:14/0/custom_data_0 = "adve/3_14"
+3:14/0/custom_data_1 = "雪地植物 [3,14]"
+3:14/0/custom_data_2 = "10_装饰_前后景共用"
+3:14/0/custom_data_3 = "decoration"
+3:14/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_335x7"]
+resource_name = "ADVE / 泥土垂挂"
+texture = ExtResource("1_5wh7x")
+1:6/0 = 0
+1:6/0/custom_data_0 = "adve/1_6"
+1:6/0/custom_data_1 = "泥土垂挂 [1,6]"
+1:6/0/custom_data_2 = "10_装饰_前后景共用"
+1:6/0/custom_data_3 = "decoration"
+1:6/0/custom_data_4 = "adve"
+2:6/0 = 0
+2:6/0/custom_data_0 = "adve/2_6"
+2:6/0/custom_data_1 = "泥土垂挂 [2,6]"
+2:6/0/custom_data_2 = "10_装饰_前后景共用"
+2:6/0/custom_data_3 = "decoration"
+2:6/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vicpn"]
+resource_name = "ADVE / 苔藓垂挂"
+texture = ExtResource("1_5wh7x")
+2:13/0 = 0
+2:13/0/custom_data_0 = "adve/2_13"
+2:13/0/custom_data_1 = "苔藓垂挂 [2,13]"
+2:13/0/custom_data_2 = "10_装饰_前后景共用"
+2:13/0/custom_data_3 = "decoration"
+2:13/0/custom_data_4 = "adve"
+3:13/0 = 0
+3:13/0/custom_data_0 = "adve/3_13"
+3:13/0/custom_data_1 = "苔藓垂挂 [3,13]"
+3:13/0/custom_data_2 = "10_装饰_前后景共用"
+3:13/0/custom_data_3 = "decoration"
+3:13/0/custom_data_4 = "adve"
+4:13/0 = 0
+4:13/0/custom_data_0 = "adve/4_13"
+4:13/0/custom_data_1 = "苔藓垂挂 [4,13]"
+4:13/0/custom_data_2 = "10_装饰_前后景共用"
+4:13/0/custom_data_3 = "decoration"
+4:13/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_51k6j"]
+resource_name = "ADVE / 冰柱垂挂"
+texture = ExtResource("1_5wh7x")
+2:20/0 = 0
+2:20/0/custom_data_0 = "adve/2_20"
+2:20/0/custom_data_1 = "冰柱垂挂 [2,20]"
+2:20/0/custom_data_2 = "10_装饰_前后景共用"
+2:20/0/custom_data_3 = "decoration"
+2:20/0/custom_data_4 = "adve"
+3:20/0 = 0
+3:20/0/custom_data_0 = "adve/3_20"
+3:20/0/custom_data_1 = "冰柱垂挂 [3,20]"
+3:20/0/custom_data_2 = "10_装饰_前后景共用"
+3:20/0/custom_data_3 = "decoration"
+3:20/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_51qsq"]
+resource_name = "ADVE / 火把植物与边角装饰"
+texture = ExtResource("1_5wh7x")
+23:0/0 = 0
+23:0/0/custom_data_0 = "adve/23_0"
+23:0/0/custom_data_1 = "火把植物与边角装饰 [23,0]"
+23:0/0/custom_data_2 = "10_装饰_前后景共用"
+23:0/0/custom_data_3 = "decoration"
+23:0/0/custom_data_4 = "adve"
+23:1/0 = 0
+23:1/0/custom_data_0 = "adve/23_1"
+23:1/0/custom_data_1 = "火把植物与边角装饰 [23,1]"
+23:1/0/custom_data_2 = "10_装饰_前后景共用"
+23:1/0/custom_data_3 = "decoration"
+23:1/0/custom_data_4 = "adve"
+21:3/0 = 0
+21:3/0/custom_data_0 = "adve/21_3"
+21:3/0/custom_data_1 = "火把植物与边角装饰 [21,3]"
+21:3/0/custom_data_2 = "10_装饰_前后景共用"
+21:3/0/custom_data_3 = "decoration"
+21:3/0/custom_data_4 = "adve"
+22:3/0 = 0
+22:3/0/custom_data_0 = "adve/22_3"
+22:3/0/custom_data_1 = "火把植物与边角装饰 [22,3]"
+22:3/0/custom_data_2 = "10_装饰_前后景共用"
+22:3/0/custom_data_3 = "decoration"
+22:3/0/custom_data_4 = "adve"
+0:10/0 = 0
+0:10/0/custom_data_0 = "adve/0_10"
+0:10/0/custom_data_1 = "火把植物与边角装饰 [0,10]"
+0:10/0/custom_data_2 = "10_装饰_前后景共用"
+0:10/0/custom_data_3 = "decoration"
+0:10/0/custom_data_4 = "adve"
+6:10/0 = 0
+6:10/0/custom_data_0 = "adve/6_10"
+6:10/0/custom_data_1 = "火把植物与边角装饰 [6,10]"
+6:10/0/custom_data_2 = "10_装饰_前后景共用"
+6:10/0/custom_data_3 = "decoration"
+6:10/0/custom_data_4 = "adve"
+19:12/0 = 0
+19:12/0/custom_data_0 = "adve/19_12"
+19:12/0/custom_data_1 = "火把植物与边角装饰 [19,12]"
+19:12/0/custom_data_2 = "10_装饰_前后景共用"
+19:12/0/custom_data_3 = "decoration"
+19:12/0/custom_data_4 = "adve"
+20:12/0 = 0
+20:12/0/custom_data_0 = "adve/20_12"
+20:12/0/custom_data_1 = "火把植物与边角装饰 [20,12]"
+20:12/0/custom_data_2 = "10_装饰_前后景共用"
+20:12/0/custom_data_3 = "decoration"
+20:12/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lepkj"]
+resource_name = "ADVE / 前景装饰 / 泥土外圈"
+texture = ExtResource("1_5wh7x")
+1:0/0 = 0
+1:0/0/custom_data_0 = "adve/foreground/1_0"
+1:0/0/custom_data_1 = "泥土外圈 [1,0]"
+1:0/0/custom_data_2 = "10_装饰_前后景共用"
+1:0/0/custom_data_3 = "decoration"
+1:0/0/custom_data_4 = "adve"
+2:0/0 = 0
+2:0/0/custom_data_0 = "adve/foreground/2_0"
+2:0/0/custom_data_1 = "泥土外圈 [2,0]"
+2:0/0/custom_data_2 = "10_装饰_前后景共用"
+2:0/0/custom_data_3 = "decoration"
+2:0/0/custom_data_4 = "adve"
+3:0/0 = 0
+3:0/0/custom_data_0 = "adve/foreground/3_0"
+3:0/0/custom_data_1 = "泥土外圈 [3,0]"
+3:0/0/custom_data_2 = "10_装饰_前后景共用"
+3:0/0/custom_data_3 = "decoration"
+3:0/0/custom_data_4 = "adve"
+4:0/0 = 0
+4:0/0/custom_data_0 = "adve/foreground/4_0"
+4:0/0/custom_data_1 = "泥土外圈 [4,0]"
+4:0/0/custom_data_2 = "10_装饰_前后景共用"
+4:0/0/custom_data_3 = "decoration"
+4:0/0/custom_data_4 = "adve"
+5:0/0 = 0
+5:0/0/custom_data_0 = "adve/foreground/5_0"
+5:0/0/custom_data_1 = "泥土外圈 [5,0]"
+5:0/0/custom_data_2 = "10_装饰_前后景共用"
+5:0/0/custom_data_3 = "decoration"
+5:0/0/custom_data_4 = "adve"
+1:6/0 = 0
+1:6/0/custom_data_0 = "adve/foreground/1_6"
+1:6/0/custom_data_1 = "泥土外圈 [1,6]"
+1:6/0/custom_data_2 = "10_装饰_前后景共用"
+1:6/0/custom_data_3 = "decoration"
+1:6/0/custom_data_4 = "adve"
+2:6/0 = 0
+2:6/0/custom_data_0 = "adve/foreground/2_6"
+2:6/0/custom_data_1 = "泥土外圈 [2,6]"
+2:6/0/custom_data_2 = "10_装饰_前后景共用"
+2:6/0/custom_data_3 = "decoration"
+2:6/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lufby"]
+resource_name = "ADVE / 前景装饰 / 石砖外圈"
+texture = ExtResource("1_5wh7x")
+10:0/0 = 0
+10:0/0/custom_data_0 = "adve/foreground/10_0"
+10:0/0/custom_data_1 = "石砖外圈 [10,0]"
+10:0/0/custom_data_2 = "10_装饰_前后景共用"
+10:0/0/custom_data_3 = "decoration"
+10:0/0/custom_data_4 = "adve"
+11:0/0 = 0
+11:0/0/custom_data_0 = "adve/foreground/11_0"
+11:0/0/custom_data_1 = "石砖外圈 [11,0]"
+11:0/0/custom_data_2 = "10_装饰_前后景共用"
+11:0/0/custom_data_3 = "decoration"
+11:0/0/custom_data_4 = "adve"
+12:0/0 = 0
+12:0/0/custom_data_0 = "adve/foreground/12_0"
+12:0/0/custom_data_1 = "石砖外圈 [12,0]"
+12:0/0/custom_data_2 = "10_装饰_前后景共用"
+12:0/0/custom_data_3 = "decoration"
+12:0/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h8ahw"]
+resource_name = "ADVE / 前景装饰 / 苔藓外圈"
+texture = ExtResource("1_5wh7x")
+2:7/0 = 0
+2:7/0/custom_data_0 = "adve/foreground/2_7"
+2:7/0/custom_data_1 = "苔藓外圈 [2,7]"
+2:7/0/custom_data_2 = "10_装饰_前后景共用"
+2:7/0/custom_data_3 = "decoration"
+2:7/0/custom_data_4 = "adve"
+3:7/0 = 0
+3:7/0/custom_data_0 = "adve/foreground/3_7"
+3:7/0/custom_data_1 = "苔藓外圈 [3,7]"
+3:7/0/custom_data_2 = "10_装饰_前后景共用"
+3:7/0/custom_data_3 = "decoration"
+3:7/0/custom_data_4 = "adve"
+4:7/0 = 0
+4:7/0/custom_data_0 = "adve/foreground/4_7"
+4:7/0/custom_data_1 = "苔藓外圈 [4,7]"
+4:7/0/custom_data_2 = "10_装饰_前后景共用"
+4:7/0/custom_data_3 = "decoration"
+4:7/0/custom_data_4 = "adve"
+0:10/0 = 0
+0:10/0/custom_data_0 = "adve/foreground/0_10"
+0:10/0/custom_data_1 = "苔藓外圈 [0,10]"
+0:10/0/custom_data_2 = "10_装饰_前后景共用"
+0:10/0/custom_data_3 = "decoration"
+0:10/0/custom_data_4 = "adve"
+6:10/0 = 0
+6:10/0/custom_data_0 = "adve/foreground/6_10"
+6:10/0/custom_data_1 = "苔藓外圈 [6,10]"
+6:10/0/custom_data_2 = "10_装饰_前后景共用"
+6:10/0/custom_data_3 = "decoration"
+6:10/0/custom_data_4 = "adve"
+2:13/0 = 0
+2:13/0/custom_data_0 = "adve/foreground/2_13"
+2:13/0/custom_data_1 = "苔藓外圈 [2,13]"
+2:13/0/custom_data_2 = "10_装饰_前后景共用"
+2:13/0/custom_data_3 = "decoration"
+2:13/0/custom_data_4 = "adve"
+3:13/0 = 0
+3:13/0/custom_data_0 = "adve/foreground/3_13"
+3:13/0/custom_data_1 = "苔藓外圈 [3,13]"
+3:13/0/custom_data_2 = "10_装饰_前后景共用"
+3:13/0/custom_data_3 = "decoration"
+3:13/0/custom_data_4 = "adve"
+4:13/0 = 0
+4:13/0/custom_data_0 = "adve/foreground/4_13"
+4:13/0/custom_data_1 = "苔藓外圈 [4,13]"
+4:13/0/custom_data_2 = "10_装饰_前后景共用"
+4:13/0/custom_data_3 = "decoration"
+4:13/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lq7lr"]
+resource_name = "ADVE / 前景装饰 / 暗岩外圈"
+texture = ExtResource("1_5wh7x")
+10:7/0 = 0
+10:7/0/custom_data_0 = "adve/foreground/10_7"
+10:7/0/custom_data_1 = "暗岩外圈 [10,7]"
+10:7/0/custom_data_2 = "10_装饰_前后景共用"
+10:7/0/custom_data_3 = "decoration"
+10:7/0/custom_data_4 = "adve"
+11:7/0 = 0
+11:7/0/custom_data_0 = "adve/foreground/11_7"
+11:7/0/custom_data_1 = "暗岩外圈 [11,7]"
+11:7/0/custom_data_2 = "10_装饰_前后景共用"
+11:7/0/custom_data_3 = "decoration"
+11:7/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lc0ky"]
+resource_name = "ADVE / 前景装饰 / 雪地外圈"
+texture = ExtResource("1_5wh7x")
+2:14/0 = 0
+2:14/0/custom_data_0 = "adve/foreground/2_14"
+2:14/0/custom_data_1 = "雪地外圈 [2,14]"
+2:14/0/custom_data_2 = "10_装饰_前后景共用"
+2:14/0/custom_data_3 = "decoration"
+2:14/0/custom_data_4 = "adve"
+3:14/0 = 0
+3:14/0/custom_data_0 = "adve/foreground/3_14"
+3:14/0/custom_data_1 = "雪地外圈 [3,14]"
+3:14/0/custom_data_2 = "10_装饰_前后景共用"
+3:14/0/custom_data_3 = "decoration"
+3:14/0/custom_data_4 = "adve"
+2:20/0 = 0
+2:20/0/custom_data_0 = "adve/foreground/2_20"
+2:20/0/custom_data_1 = "雪地外圈 [2,20]"
+2:20/0/custom_data_2 = "10_装饰_前后景共用"
+2:20/0/custom_data_3 = "decoration"
+2:20/0/custom_data_4 = "adve"
+3:20/0 = 0
+3:20/0/custom_data_0 = "adve/foreground/3_20"
+3:20/0/custom_data_1 = "雪地外圈 [3,20]"
+3:20/0/custom_data_2 = "10_装饰_前后景共用"
+3:20/0/custom_data_3 = "decoration"
+3:20/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tifin"]
+resource_name = "ADVE / 前景装饰 / 泥土独立碎块"
+texture = ExtResource("1_5wh7x")
+7:1/0 = 0
+7:1/0/custom_data_0 = "adve/foreground/7_1"
+7:1/0/custom_data_1 = "泥土独立碎块 [7,1]"
+7:1/0/custom_data_2 = "10_装饰_前后景共用"
+7:1/0/custom_data_3 = "decoration"
+7:1/0/custom_data_4 = "adve"
+8:1/0 = 0
+8:1/0/custom_data_0 = "adve/foreground/8_1"
+8:1/0/custom_data_1 = "泥土独立碎块 [8,1]"
+8:1/0/custom_data_2 = "10_装饰_前后景共用"
+8:1/0/custom_data_3 = "decoration"
+8:1/0/custom_data_4 = "adve"
+7:2/0 = 0
+7:2/0/custom_data_0 = "adve/foreground/7_2"
+7:2/0/custom_data_1 = "泥土独立碎块 [7,2]"
+7:2/0/custom_data_2 = "10_装饰_前后景共用"
+7:2/0/custom_data_3 = "decoration"
+7:2/0/custom_data_4 = "adve"
+8:2/0 = 0
+8:2/0/custom_data_0 = "adve/foreground/8_2"
+8:2/0/custom_data_1 = "泥土独立碎块 [8,2]"
+8:2/0/custom_data_2 = "10_装饰_前后景共用"
+8:2/0/custom_data_3 = "decoration"
+8:2/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p5otj"]
+resource_name = "ADVE / 前景装饰 / 石砖独立碎块"
+texture = ExtResource("1_5wh7x")
+15:1/0 = 0
+15:1/0/custom_data_0 = "adve/foreground/15_1"
+15:1/0/custom_data_1 = "石砖独立碎块 [15,1]"
+15:1/0/custom_data_2 = "10_装饰_前后景共用"
+15:1/0/custom_data_3 = "decoration"
+15:1/0/custom_data_4 = "adve"
+16:1/0 = 0
+16:1/0/custom_data_0 = "adve/foreground/16_1"
+16:1/0/custom_data_1 = "石砖独立碎块 [16,1]"
+16:1/0/custom_data_2 = "10_装饰_前后景共用"
+16:1/0/custom_data_3 = "decoration"
+16:1/0/custom_data_4 = "adve"
+15:2/0 = 0
+15:2/0/custom_data_0 = "adve/foreground/15_2"
+15:2/0/custom_data_1 = "石砖独立碎块 [15,2]"
+15:2/0/custom_data_2 = "10_装饰_前后景共用"
+15:2/0/custom_data_3 = "decoration"
+15:2/0/custom_data_4 = "adve"
+16:2/0 = 0
+16:2/0/custom_data_0 = "adve/foreground/16_2"
+16:2/0/custom_data_1 = "石砖独立碎块 [16,2]"
+16:2/0/custom_data_2 = "10_装饰_前后景共用"
+16:2/0/custom_data_3 = "decoration"
+16:2/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hu1em"]
+resource_name = "ADVE / 前景装饰 / 苔藓独立碎块"
+texture = ExtResource("1_5wh7x")
+7:8/0 = 0
+7:8/0/custom_data_0 = "adve/foreground/7_8"
+7:8/0/custom_data_1 = "苔藓独立碎块 [7,8]"
+7:8/0/custom_data_2 = "10_装饰_前后景共用"
+7:8/0/custom_data_3 = "decoration"
+7:8/0/custom_data_4 = "adve"
+8:8/0 = 0
+8:8/0/custom_data_0 = "adve/foreground/8_8"
+8:8/0/custom_data_1 = "苔藓独立碎块 [8,8]"
+8:8/0/custom_data_2 = "10_装饰_前后景共用"
+8:8/0/custom_data_3 = "decoration"
+8:8/0/custom_data_4 = "adve"
+7:9/0 = 0
+7:9/0/custom_data_0 = "adve/foreground/7_9"
+7:9/0/custom_data_1 = "苔藓独立碎块 [7,9]"
+7:9/0/custom_data_2 = "10_装饰_前后景共用"
+7:9/0/custom_data_3 = "decoration"
+7:9/0/custom_data_4 = "adve"
+8:9/0 = 0
+8:9/0/custom_data_0 = "adve/foreground/8_9"
+8:9/0/custom_data_1 = "苔藓独立碎块 [8,9]"
+8:9/0/custom_data_2 = "10_装饰_前后景共用"
+8:9/0/custom_data_3 = "decoration"
+8:9/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yqgw5"]
+resource_name = "ADVE / 前景装饰 / 暗岩独立碎块"
+texture = ExtResource("1_5wh7x")
+15:8/0 = 0
+15:8/0/custom_data_0 = "adve/foreground/15_8"
+15:8/0/custom_data_1 = "暗岩独立碎块 [15,8]"
+15:8/0/custom_data_2 = "10_装饰_前后景共用"
+15:8/0/custom_data_3 = "decoration"
+15:8/0/custom_data_4 = "adve"
+16:8/0 = 0
+16:8/0/custom_data_0 = "adve/foreground/16_8"
+16:8/0/custom_data_1 = "暗岩独立碎块 [16,8]"
+16:8/0/custom_data_2 = "10_装饰_前后景共用"
+16:8/0/custom_data_3 = "decoration"
+16:8/0/custom_data_4 = "adve"
+15:9/0 = 0
+15:9/0/custom_data_0 = "adve/foreground/15_9"
+15:9/0/custom_data_1 = "暗岩独立碎块 [15,9]"
+15:9/0/custom_data_2 = "10_装饰_前后景共用"
+15:9/0/custom_data_3 = "decoration"
+15:9/0/custom_data_4 = "adve"
+16:9/0 = 0
+16:9/0/custom_data_0 = "adve/foreground/16_9"
+16:9/0/custom_data_1 = "暗岩独立碎块 [16,9]"
+16:9/0/custom_data_2 = "10_装饰_前后景共用"
+16:9/0/custom_data_3 = "decoration"
+16:9/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5a06c"]
+resource_name = "ADVE / 前景装饰 / 雪地独立碎块"
+texture = ExtResource("1_5wh7x")
+7:15/0 = 0
+7:15/0/custom_data_0 = "adve/foreground/7_15"
+7:15/0/custom_data_1 = "雪地独立碎块 [7,15]"
+7:15/0/custom_data_2 = "10_装饰_前后景共用"
+7:15/0/custom_data_3 = "decoration"
+7:15/0/custom_data_4 = "adve"
+8:15/0 = 0
+8:15/0/custom_data_0 = "adve/foreground/8_15"
+8:15/0/custom_data_1 = "雪地独立碎块 [8,15]"
+8:15/0/custom_data_2 = "10_装饰_前后景共用"
+8:15/0/custom_data_3 = "decoration"
+8:15/0/custom_data_4 = "adve"
+7:16/0 = 0
+7:16/0/custom_data_0 = "adve/foreground/7_16"
+7:16/0/custom_data_1 = "雪地独立碎块 [7,16]"
+7:16/0/custom_data_2 = "10_装饰_前后景共用"
+7:16/0/custom_data_3 = "decoration"
+7:16/0/custom_data_4 = "adve"
+8:16/0 = 0
+8:16/0/custom_data_0 = "adve/foreground/8_16"
+8:16/0/custom_data_1 = "雪地独立碎块 [8,16]"
+8:16/0/custom_data_2 = "10_装饰_前后景共用"
+8:16/0/custom_data_3 = "decoration"
+8:16/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rkky3"]
+resource_name = "ADVE / 前景装饰 / 砖土独立碎块"
+texture = ExtResource("1_5wh7x")
+15:15/0 = 0
+15:15/0/custom_data_0 = "adve/foreground/15_15"
+15:15/0/custom_data_1 = "砖土独立碎块 [15,15]"
+15:15/0/custom_data_2 = "10_装饰_前后景共用"
+15:15/0/custom_data_3 = "decoration"
+15:15/0/custom_data_4 = "adve"
+16:15/0 = 0
+16:15/0/custom_data_0 = "adve/foreground/16_15"
+16:15/0/custom_data_1 = "砖土独立碎块 [16,15]"
+16:15/0/custom_data_2 = "10_装饰_前后景共用"
+16:15/0/custom_data_3 = "decoration"
+16:15/0/custom_data_4 = "adve"
+15:16/0 = 0
+15:16/0/custom_data_0 = "adve/foreground/15_16"
+15:16/0/custom_data_1 = "砖土独立碎块 [15,16]"
+15:16/0/custom_data_2 = "10_装饰_前后景共用"
+15:16/0/custom_data_3 = "decoration"
+15:16/0/custom_data_4 = "adve"
+16:16/0 = 0
+16:16/0/custom_data_0 = "adve/foreground/16_16"
+16:16/0/custom_data_1 = "砖土独立碎块 [16,16]"
+16:16/0/custom_data_2 = "10_装饰_前后景共用"
+16:16/0/custom_data_3 = "decoration"
+16:16/0/custom_data_4 = "adve"
+
+[resource]
+resource_name = "ADVE / 10_装饰_前后景共用"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/3026 = SubResource("TileSetAtlasSource_a5wle")
+sources/3027 = SubResource("TileSetAtlasSource_6qtbn")
+sources/3028 = SubResource("TileSetAtlasSource_4e8wu")
+sources/3029 = SubResource("TileSetAtlasSource_rwuph")
+sources/3030 = SubResource("TileSetAtlasSource_s0uv2")
+sources/3031 = SubResource("TileSetAtlasSource_mjr7t")
+sources/3032 = SubResource("TileSetAtlasSource_csy6l")
+sources/3033 = SubResource("TileSetAtlasSource_h8gdw")
+sources/3034 = SubResource("TileSetAtlasSource_cyooc")
+sources/3035 = SubResource("TileSetAtlasSource_bby7m")
+sources/3036 = SubResource("TileSetAtlasSource_0y56s")
+sources/3037 = SubResource("TileSetAtlasSource_335x7")
+sources/3038 = SubResource("TileSetAtlasSource_vicpn")
+sources/3039 = SubResource("TileSetAtlasSource_51k6j")
+sources/3040 = SubResource("TileSetAtlasSource_51qsq")
+sources/5100 = SubResource("TileSetAtlasSource_lepkj")
+sources/5101 = SubResource("TileSetAtlasSource_lufby")
+sources/5102 = SubResource("TileSetAtlasSource_h8ahw")
+sources/5103 = SubResource("TileSetAtlasSource_lq7lr")
+sources/5104 = SubResource("TileSetAtlasSource_lc0ky")
+sources/5105 = SubResource("TileSetAtlasSource_tifin")
+sources/5106 = SubResource("TileSetAtlasSource_p5otj")
+sources/5107 = SubResource("TileSetAtlasSource_hu1em")
+sources/5108 = SubResource("TileSetAtlasSource_yqgw5")
+sources/5109 = SubResource("TileSetAtlasSource_5a06c")
+sources/5110 = SubResource("TileSetAtlasSource_rkky3")
+pattern_0 = SubResource("TileMapPattern_7vxdc")
+pattern_1 = SubResource("TileMapPattern_y736y")
+pattern_2 = SubResource("TileMapPattern_cniil")
+pattern_3 = SubResource("TileMapPattern_pmpjj")
+pattern_4 = SubResource("TileMapPattern_ilay5")
+pattern_5 = SubResource("TileMapPattern_kd1sy")
+pattern_6 = SubResource("TileMapPattern_3j177")
+pattern_7 = SubResource("TileMapPattern_ci7el")
+pattern_8 = SubResource("TileMapPattern_t6r5j")
+pattern_9 = SubResource("TileMapPattern_ap8bv")
+pattern_10 = SubResource("TileMapPattern_opmun")
+pattern_11 = SubResource("TileMapPattern_p5q4g")
+pattern_12 = SubResource("TileMapPattern_8sgxh")
+pattern_13 = SubResource("TileMapPattern_k1bus")
+pattern_14 = SubResource("TileMapPattern_fe8m3")
+pattern_15 = SubResource("TileMapPattern_ssjjj")
+pattern_16 = SubResource("TileMapPattern_e0xlg")
+pattern_17 = SubResource("TileMapPattern_wxe7x")
+pattern_18 = SubResource("TileMapPattern_ahdr5")
+pattern_19 = SubResource("TileMapPattern_iuqlj")
+pattern_20 = SubResource("TileMapPattern_q2byi")
+pattern_21 = SubResource("TileMapPattern_mcw8x")
+pattern_22 = SubResource("TileMapPattern_jya4r")
+pattern_23 = SubResource("TileMapPattern_m18vq")
+pattern_24 = SubResource("TileMapPattern_wv1do")
+pattern_25 = SubResource("TileMapPattern_11v16")
+pattern_26 = SubResource("TileMapPattern_8kp44")
+pattern_27 = SubResource("TileMapPattern_6tp0c")
+pattern_28 = SubResource("TileMapPattern_3c07p")
+pattern_29 = SubResource("TileMapPattern_f4uex")
+pattern_30 = SubResource("TileMapPattern_2ieqo")
+pattern_31 = SubResource("TileMapPattern_h46xx")
+pattern_32 = SubResource("TileMapPattern_owcvi")

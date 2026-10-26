@@ -1,0 +1,128 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/adve/adve_objects_16.png" id="1_2e8q0"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_h1agj"]
+resource_name = "ADVE / 静态水面"
+tile_data = PackedInt32Array(0, 1117131, 1, 1, 1182667, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_pixyk"]
+resource_name = "ADVE / 静态熔岩面"
+tile_data = PackedInt32Array(0, 1248204, 1, 1, 1313740, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_025g2"]
+resource_name = "ADVE / 静态垂直水流"
+tile_data = PackedInt32Array(0, 1379277, 4, 65536, 1379277, 5, 131072, 1379277, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ofg87"]
+resource_name = "ADVE / 静态熔岩管"
+tile_data = PackedInt32Array(0, 1510350, 3, 65536, 1510350, 4, 131072, 1510350, 5, 196608, 1510350, 6)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_21inh"]
+resource_name = "ADVE / 静态水面"
+texture = ExtResource("1_2e8q0")
+17:1/0 = 0
+17:1/0/custom_data_0 = "adve/17_1"
+17:1/0/custom_data_1 = "静态水面 [17,1]"
+17:1/0/custom_data_2 = "50_Liquids_液体"
+17:1/0/custom_data_3 = "liquid"
+17:1/0/custom_data_4 = "adve"
+18:1/0 = 0
+18:1/0/custom_data_0 = "adve/18_1"
+18:1/0/custom_data_1 = "静态水面 [18,1]"
+18:1/0/custom_data_2 = "50_Liquids_液体"
+18:1/0/custom_data_3 = "liquid"
+18:1/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_a484x"]
+resource_name = "ADVE / 静态熔岩面"
+texture = ExtResource("1_2e8q0")
+19:1/0 = 0
+19:1/0/custom_data_0 = "adve/19_1"
+19:1/0/custom_data_1 = "静态熔岩面 [19,1]"
+19:1/0/custom_data_2 = "50_Liquids_液体"
+19:1/0/custom_data_3 = "liquid"
+19:1/0/custom_data_4 = "adve"
+20:1/0 = 0
+20:1/0/custom_data_0 = "adve/20_1"
+20:1/0/custom_data_1 = "静态熔岩面 [20,1]"
+20:1/0/custom_data_2 = "50_Liquids_液体"
+20:1/0/custom_data_3 = "liquid"
+20:1/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lyldy"]
+resource_name = "ADVE / 静态垂直水流"
+texture = ExtResource("1_2e8q0")
+21:4/0 = 0
+21:4/0/custom_data_0 = "adve/21_4"
+21:4/0/custom_data_1 = "静态垂直水流 [21,4]"
+21:4/0/custom_data_2 = "50_Liquids_液体"
+21:4/0/custom_data_3 = "liquid"
+21:4/0/custom_data_4 = "adve"
+21:5/0 = 0
+21:5/0/custom_data_0 = "adve/21_5"
+21:5/0/custom_data_1 = "静态垂直水流 [21,5]"
+21:5/0/custom_data_2 = "50_Liquids_液体"
+21:5/0/custom_data_3 = "liquid"
+21:5/0/custom_data_4 = "adve"
+21:6/0 = 0
+21:6/0/custom_data_0 = "adve/21_6"
+21:6/0/custom_data_1 = "静态垂直水流 [21,6]"
+21:6/0/custom_data_2 = "50_Liquids_液体"
+21:6/0/custom_data_3 = "liquid"
+21:6/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hxfvp"]
+resource_name = "ADVE / 静态熔岩管"
+texture = ExtResource("1_2e8q0")
+23:3/0 = 0
+23:3/0/custom_data_0 = "adve/23_3"
+23:3/0/custom_data_1 = "静态熔岩管 [23,3]"
+23:3/0/custom_data_2 = "50_Liquids_液体"
+23:3/0/custom_data_3 = "liquid"
+23:3/0/custom_data_4 = "adve"
+23:4/0 = 0
+23:4/0/custom_data_0 = "adve/23_4"
+23:4/0/custom_data_1 = "静态熔岩管 [23,4]"
+23:4/0/custom_data_2 = "50_Liquids_液体"
+23:4/0/custom_data_3 = "liquid"
+23:4/0/custom_data_4 = "adve"
+23:5/0 = 0
+23:5/0/custom_data_0 = "adve/23_5"
+23:5/0/custom_data_1 = "静态熔岩管 [23,5]"
+23:5/0/custom_data_2 = "50_Liquids_液体"
+23:5/0/custom_data_3 = "liquid"
+23:5/0/custom_data_4 = "adve"
+23:6/0 = 0
+23:6/0/custom_data_0 = "adve/23_6"
+23:6/0/custom_data_1 = "静态熔岩管 [23,6]"
+23:6/0/custom_data_2 = "50_Liquids_液体"
+23:6/0/custom_data_3 = "liquid"
+23:6/0/custom_data_4 = "adve"
+
+[resource]
+resource_name = "ADVE / 50_Liquids_液体"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/3019 = SubResource("TileSetAtlasSource_21inh")
+sources/3020 = SubResource("TileSetAtlasSource_a484x")
+sources/3021 = SubResource("TileSetAtlasSource_lyldy")
+sources/3022 = SubResource("TileSetAtlasSource_hxfvp")
+pattern_0 = SubResource("TileMapPattern_h1agj")
+pattern_1 = SubResource("TileMapPattern_pixyk")
+pattern_2 = SubResource("TileMapPattern_025g2")
+pattern_3 = SubResource("TileMapPattern_ofg87")

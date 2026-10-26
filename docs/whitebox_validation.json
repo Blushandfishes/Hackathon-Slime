@@ -1,7 +1,7 @@
 {
-	"active_tileset_root": "res://tilesets/combined/",
-	"atlas_sources_checked": 216,
-	"checks": 1419,
+	"active_tileset_root": "res://tilesets/library_all/",
+	"atlas_sources_checked": 357,
+	"checks": 2272,
 	"controls_checked": [
 		"arrows",
 		"edge_wrap",
@@ -15,57 +15,57 @@
 	"layers": [
 		{
 			"name": "00_Background_背景墙",
-			"sources": 38,
-			"tileset": "res://tilesets/combined/00_Background_背景墙.tres",
+			"sources": 54,
+			"tileset": "res://tilesets/library_all/classified/00_Background_背景墙.tres",
 			"used_cells": 1
 		},
 		{
 			"name": "10_BackDecor_后景装饰",
-			"sources": 34,
-			"tileset": "res://tilesets/combined/10_装饰_前后景共用.tres",
+			"sources": 71,
+			"tileset": "res://tilesets/library_all/classified/10_装饰_前后景共用.tres",
 			"used_cells": 0
 		},
 		{
 			"name": "20_Solid_实体地形",
-			"sources": 32,
-			"tileset": "res://tilesets/combined/20_Solid_实体地形.tres",
-			"used_cells": 138
-		},
-		{
-			"name": "30_OneWay_单向平台",
-			"sources": 21,
-			"tileset": "res://tilesets/combined/30_OneWay_单向平台.tres",
-			"used_cells": 0
+			"sources": 56,
+			"tileset": "res://tilesets/library_all/classified/20_Solid_实体地形.tres",
+			"used_cells": 2599
 		},
 		{
 			"name": "40_Climb_梯子藤蔓",
-			"sources": 6,
-			"tileset": "res://tilesets/combined/40_Climb_梯子藤蔓.tres",
-			"used_cells": 0
+			"sources": 14,
+			"tileset": "res://tilesets/library_all/classified/40_Climb_梯子藤蔓.tres",
+			"used_cells": 10
+		},
+		{
+			"name": "30_OneWay_单向平台",
+			"sources": 23,
+			"tileset": "res://tilesets/library_all/classified/30_OneWay_单向平台.tres",
+			"used_cells": 4
 		},
 		{
 			"name": "50_Liquids_液体",
-			"sources": 15,
-			"tileset": "res://tilesets/combined/50_Liquids_液体.tres",
-			"used_cells": 0
+			"sources": 23,
+			"tileset": "res://tilesets/library_all/classified/50_Liquids_液体.tres",
+			"used_cells": 620
 		},
 		{
 			"name": "60_Hazards_危险物",
-			"sources": 6,
-			"tileset": "res://tilesets/combined/60_Hazards_危险物.tres",
+			"sources": 8,
+			"tileset": "res://tilesets/library_all/classified/60_Hazards_危险物.tres",
 			"used_cells": 0
 		},
 		{
 			"name": "70_Interactables_交互标记",
-			"sources": 30,
-			"tileset": "res://tilesets/combined/70_Interactables_交互标记.tres",
-			"used_cells": 0
+			"sources": 37,
+			"tileset": "res://tilesets/library_all/classified/70_Interactables_交互标记.tres",
+			"used_cells": 14
 		},
 		{
 			"name": "80_Foreground_前景装饰",
-			"sources": 34,
-			"tileset": "res://tilesets/combined/10_装饰_前后景共用.tres",
-			"used_cells": 0
+			"sources": 71,
+			"tileset": "res://tilesets/library_all/classified/10_装饰_前后景共用.tres",
+			"used_cells": 25
 		}
 	],
 	"map_size_px": [
@@ -84,5 +84,5 @@
 	],
 	"scene": "res://scenes/levels/whitebox_test1.tscn",
 	"status": "passed",
-	"unique_textures_checked": 144
+	"unique_textures_checked": 151
 }

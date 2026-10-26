@@ -1,0 +1,249 @@
+{
+  "old_art_positions": 92,
+  "old_uncovered_positions": [],
+  "v2_new_art_positions": 129,
+  "v2_uncovered_positions": [],
+  "known_refinements": [
+    {
+      "old_source_id": 4022,
+      "coords": [
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "suggested_name": "木支架与接头",
+      "suggested_category": "10_装饰_前后景共用"
+    },
+    {
+      "old_source_id": 4022,
+      "coords": [
+        [
+          5,
+          5
+        ]
+      ],
+      "suggested_name": "墙面火把",
+      "suggested_category": "10_装饰_前后景共用",
+      "preview_matches": [
+        [
+          240,
+          16
+        ],
+        [
+          128,
+          32
+        ],
+        [
+          360,
+          40
+        ],
+        [
+          112,
+          72
+        ],
+        [
+          144,
+          120
+        ],
+        [
+          488,
+          160
+        ]
+      ]
+    },
+    {
+      "old_source_id": 4014,
+      "coords": [
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "suggested_name": "工业壁灯与顶灯",
+      "suggested_category": "10_装饰_前后景共用",
+      "preview_matches": {
+        "6,7": [
+          [
+            280,
+            64
+          ],
+          [
+            280,
+            88
+          ]
+        ],
+        "7,7": [
+          [
+            304,
+            24
+          ],
+          [
+            200,
+            56
+          ],
+          [
+            216,
+            56
+          ],
+          [
+            240,
+            56
+          ],
+          [
+            216,
+            136
+          ]
+        ]
+      }
+    }
+  ],
+  "pending_questions": [
+    {
+      "label": "C1",
+      "old_source_id": 4020,
+      "coords": [
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "observed": "蓝色振翅飞行物三姿态",
+      "question": "环境装饰生物还是敌人/角色？"
+    },
+    {
+      "label": "C2",
+      "old_source_id": 4021,
+      "coords": [
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "observed": "橙色振翅飞行物三姿态",
+      "question": "环境装饰生物还是敌人/角色？"
+    },
+    {
+      "label": "C3",
+      "old_sources": [
+        {
+          "id": 4014,
+          "coords": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "id": 4015,
+          "coords": [
+            [
+              1,
+              7
+            ]
+          ]
+        }
+      ],
+      "observed": "工业平台上的蓝色及绿色方块；目前误放液体。",
+      "question": "场景装饰、实体箱子还是交互物？",
+      "preview_matches": {
+        "0,7": [
+          [
+            264,
+            72
+          ],
+          [
+            256,
+            96
+          ],
+          [
+            240,
+            144
+          ]
+        ],
+        "1,7": [
+          [
+            320,
+            32
+          ],
+          [
+            200,
+            72
+          ],
+          [
+            256,
+            88
+          ],
+          [
+            272,
+            96
+          ],
+          [
+            320,
+            96
+          ]
+        ]
+      }
+    }
+  ],
+  "v2_references": {
+    "colored_source_id": 4515,
+    "colored_tile_count": 27,
+    "bw_source_id": 4516,
+    "bw_tile_count": 342,
+    "classification": "参考模板已经明确分类，不是未分类；用途是地形拼接示范，建议继续保留参考标签。"
+  },
+  "no_resource_changes": true,
+  "liquid_audit": {
+    "original_liquid_tile_count": 25,
+    "incorrectly_classified_coords": [
+      [
+        0,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "remaining_confirmed_liquid_tile_count": 21,
+    "notes": "(0,9)/(2,9) 为预览水池瀑布水花；(3,8) 为熔岩右侧边缘；(2,7) 属4006背景，不在液体集。"
+  }
+}

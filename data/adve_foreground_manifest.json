@@ -1,0 +1,1817 @@
+{
+  "schema_version": 1,
+  "tile_size": 16,
+  "source_root": "D:\\Hackathon Slime\\assets\\adve\\source",
+  "original_file_sha256": {
+    "tiles.png": "eba1b0e695091919d6b4db11e0e91ba95f11e9a818589213185ffa1c78d32bb2"
+  },
+  "working_texture_sha256": "dc9a018db15f160f16fe6f447c2cfd849469fd86029c42e865789a046eb58cf9",
+  "decor_background_key_rgba": [
+    14,
+    7,
+    27,
+    255
+  ],
+  "foreground_scene_node": "80_Foreground_前景装饰",
+  "theme_fringe_audit": [
+    {
+      "theme": "泥土",
+      "terrain_rect": [
+        1,
+        1,
+        5,
+        5
+      ],
+      "fringe_coords": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "fringe_tiles": 7,
+      "no_fringe_art_in_source": false
+    },
+    {
+      "theme": "石砖",
+      "terrain_rect": [
+        9,
+        1,
+        5,
+        5
+      ],
+      "fringe_coords": [
+        [
+          10,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "fringe_tiles": 3,
+      "no_fringe_art_in_source": false
+    },
+    {
+      "theme": "苔藓",
+      "terrain_rect": [
+        1,
+        8,
+        5,
+        5
+      ],
+      "fringe_coords": [
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          13
+        ]
+      ],
+      "fringe_tiles": 8,
+      "no_fringe_art_in_source": false
+    },
+    {
+      "theme": "暗岩",
+      "terrain_rect": [
+        9,
+        8,
+        5,
+        5
+      ],
+      "fringe_coords": [
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "fringe_tiles": 2,
+      "no_fringe_art_in_source": false
+    },
+    {
+      "theme": "雪地",
+      "terrain_rect": [
+        1,
+        15,
+        5,
+        5
+      ],
+      "fringe_coords": [
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          20
+        ]
+      ],
+      "fringe_tiles": 4,
+      "no_fringe_art_in_source": false
+    },
+    {
+      "theme": "砖土",
+      "terrain_rect": [
+        9,
+        15,
+        5,
+        5
+      ],
+      "fringe_coords": [],
+      "fringe_tiles": 0,
+      "no_fringe_art_in_source": true
+    }
+  ],
+  "categories": [
+    {
+      "key": "00_Background_背景墙",
+      "behavior": "background",
+      "scene_node": "00_Background_背景墙",
+      "groups": []
+    },
+    {
+      "key": "10_装饰_前后景共用",
+      "behavior": "decoration",
+      "scene_node": "10_BackDecor_后景装饰",
+      "groups": [
+        {
+          "id": 5100,
+          "name": "ADVE / 前景装饰 / 泥土外圈",
+          "texture": "res://assets/adve/adve_objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                1,
+                0
+              ],
+              "display_name": "泥土外圈 [1,0]",
+              "asset_key": "adve/foreground/1_0",
+              "alpha_bounds": [
+                2,
+                4,
+                12,
+                12
+              ]
+            },
+            {
+              "coords": [
+                2,
+                0
+              ],
+              "display_name": "泥土外圈 [2,0]",
+              "asset_key": "adve/foreground/2_0",
+              "alpha_bounds": [
+                4,
+                6,
+                6,
+                10
+              ]
+            },
+            {
+              "coords": [
+                3,
+                0
+              ],
+              "display_name": "泥土外圈 [3,0]",
+              "asset_key": "adve/foreground/3_0",
+              "alpha_bounds": [
+                4,
+                4,
+                6,
+                12
+              ]
+            },
+            {
+              "coords": [
+                4,
+                0
+              ],
+              "display_name": "泥土外圈 [4,0]",
+              "asset_key": "adve/foreground/4_0",
+              "alpha_bounds": [
+                0,
+                10,
+                16,
+                6
+              ]
+            },
+            {
+              "coords": [
+                5,
+                0
+              ],
+              "display_name": "泥土外圈 [5,0]",
+              "asset_key": "adve/foreground/5_0",
+              "alpha_bounds": [
+                4,
+                10,
+                8,
+                6
+              ]
+            },
+            {
+              "coords": [
+                1,
+                6
+              ],
+              "display_name": "泥土外圈 [1,6]",
+              "asset_key": "adve/foreground/1_6",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                12
+              ]
+            },
+            {
+              "coords": [
+                2,
+                6
+              ],
+              "display_name": "泥土外圈 [2,6]",
+              "asset_key": "adve/foreground/2_6",
+              "alpha_bounds": [
+                6,
+                0,
+                6,
+                10
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "ADVE / 前景装饰 / 泥土外圈整体",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    0
+                  ]
+                },
+                {
+                  "position": [
+                    3,
+                    0
+                  ],
+                  "coords": [
+                    4,
+                    0
+                  ]
+                },
+                {
+                  "position": [
+                    4,
+                    0
+                  ],
+                  "coords": [
+                    5,
+                    0
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    6
+                  ],
+                  "coords": [
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    6
+                  ],
+                  "coords": [
+                    2,
+                    6
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "ADVE / 前景装饰 / 泥土外圈上沿",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    0
+                  ]
+                },
+                {
+                  "position": [
+                    3,
+                    0
+                  ],
+                  "coords": [
+                    4,
+                    0
+                  ]
+                },
+                {
+                  "position": [
+                    4,
+                    0
+                  ],
+                  "coords": [
+                    5,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "ADVE / 前景装饰 / 泥土外圈下挂",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    6
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5101,
+          "name": "ADVE / 前景装饰 / 石砖外圈",
+          "texture": "res://assets/adve/adve_objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                10,
+                0
+              ],
+              "display_name": "石砖外圈 [10,0]",
+              "asset_key": "adve/foreground/10_0",
+              "alpha_bounds": [
+                0,
+                2,
+                16,
+                14
+              ]
+            },
+            {
+              "coords": [
+                11,
+                0
+              ],
+              "display_name": "石砖外圈 [11,0]",
+              "asset_key": "adve/foreground/11_0",
+              "alpha_bounds": [
+                0,
+                2,
+                16,
+                14
+              ]
+            },
+            {
+              "coords": [
+                12,
+                0
+              ],
+              "display_name": "石砖外圈 [12,0]",
+              "asset_key": "adve/foreground/12_0",
+              "alpha_bounds": [
+                0,
+                2,
+                16,
+                14
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "ADVE / 前景装饰 / 石砖外圈整体",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    10,
+                    0
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    11,
+                    0
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    12,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5102,
+          "name": "ADVE / 前景装饰 / 苔藓外圈",
+          "texture": "res://assets/adve/adve_objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                2,
+                7
+              ],
+              "display_name": "苔藓外圈 [2,7]",
+              "asset_key": "adve/foreground/2_7",
+              "alpha_bounds": [
+                2,
+                8,
+                10,
+                8
+              ]
+            },
+            {
+              "coords": [
+                3,
+                7
+              ],
+              "display_name": "苔藓外圈 [3,7]",
+              "asset_key": "adve/foreground/3_7",
+              "alpha_bounds": [
+                4,
+                2,
+                10,
+                14
+              ]
+            },
+            {
+              "coords": [
+                4,
+                7
+              ],
+              "display_name": "苔藓外圈 [4,7]",
+              "asset_key": "adve/foreground/4_7",
+              "alpha_bounds": [
+                0,
+                10,
+                16,
+                6
+              ]
+            },
+            {
+              "coords": [
+                0,
+                10
+              ],
+              "display_name": "苔藓外圈 [0,10]",
+              "asset_key": "adve/foreground/0_10",
+              "alpha_bounds": [
+                4,
+                2,
+                12,
+                14
+              ]
+            },
+            {
+              "coords": [
+                6,
+                10
+              ],
+              "display_name": "苔藓外圈 [6,10]",
+              "asset_key": "adve/foreground/6_10",
+              "alpha_bounds": [
+                0,
+                2,
+                14,
+                12
+              ]
+            },
+            {
+              "coords": [
+                2,
+                13
+              ],
+              "display_name": "苔藓外圈 [2,13]",
+              "asset_key": "adve/foreground/2_13",
+              "alpha_bounds": [
+                2,
+                0,
+                14,
+                14
+              ]
+            },
+            {
+              "coords": [
+                3,
+                13
+              ],
+              "display_name": "苔藓外圈 [3,13]",
+              "asset_key": "adve/foreground/3_13",
+              "alpha_bounds": [
+                2,
+                0,
+                10,
+                6
+              ]
+            },
+            {
+              "coords": [
+                4,
+                13
+              ],
+              "display_name": "苔藓外圈 [4,13]",
+              "asset_key": "adve/foreground/4_13",
+              "alpha_bounds": [
+                2,
+                0,
+                10,
+                8
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "ADVE / 前景装饰 / 苔藓外圈整体",
+              "cells": [
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    7
+                  ]
+                },
+                {
+                  "position": [
+                    3,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    7
+                  ]
+                },
+                {
+                  "position": [
+                    4,
+                    0
+                  ],
+                  "coords": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    3
+                  ],
+                  "coords": [
+                    0,
+                    10
+                  ]
+                },
+                {
+                  "position": [
+                    6,
+                    3
+                  ],
+                  "coords": [
+                    6,
+                    10
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    6
+                  ],
+                  "coords": [
+                    2,
+                    13
+                  ]
+                },
+                {
+                  "position": [
+                    3,
+                    6
+                  ],
+                  "coords": [
+                    3,
+                    13
+                  ]
+                },
+                {
+                  "position": [
+                    4,
+                    6
+                  ],
+                  "coords": [
+                    4,
+                    13
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "ADVE / 前景装饰 / 苔藓外圈上沿",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    7
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    7
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    4,
+                    7
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "ADVE / 前景装饰 / 苔藓外圈左侧",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    0,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "ADVE / 前景装饰 / 苔藓外圈右侧",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    6,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "ADVE / 前景装饰 / 苔藓外圈下挂",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    13
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    13
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    4,
+                    13
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5103,
+          "name": "ADVE / 前景装饰 / 暗岩外圈",
+          "texture": "res://assets/adve/adve_objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                10,
+                7
+              ],
+              "display_name": "暗岩外圈 [10,7]",
+              "asset_key": "adve/foreground/10_7",
+              "alpha_bounds": [
+                2,
+                2,
+                10,
+                14
+              ]
+            },
+            {
+              "coords": [
+                11,
+                7
+              ],
+              "display_name": "暗岩外圈 [11,7]",
+              "asset_key": "adve/foreground/11_7",
+              "alpha_bounds": [
+                2,
+                2,
+                12,
+                14
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "ADVE / 前景装饰 / 暗岩外圈整体",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    10,
+                    7
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    11,
+                    7
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5104,
+          "name": "ADVE / 前景装饰 / 雪地外圈",
+          "texture": "res://assets/adve/adve_objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                2,
+                14
+              ],
+              "display_name": "雪地外圈 [2,14]",
+              "asset_key": "adve/foreground/2_14",
+              "alpha_bounds": [
+                6,
+                4,
+                8,
+                12
+              ]
+            },
+            {
+              "coords": [
+                3,
+                14
+              ],
+              "display_name": "雪地外圈 [3,14]",
+              "asset_key": "adve/foreground/3_14",
+              "alpha_bounds": [
+                2,
+                2,
+                12,
+                14
+              ]
+            },
+            {
+              "coords": [
+                2,
+                20
+              ],
+              "display_name": "雪地外圈 [2,20]",
+              "asset_key": "adve/foreground/2_20",
+              "alpha_bounds": [
+                4,
+                0,
+                8,
+                16
+              ]
+            },
+            {
+              "coords": [
+                3,
+                20
+              ],
+              "display_name": "雪地外圈 [3,20]",
+              "asset_key": "adve/foreground/3_20",
+              "alpha_bounds": [
+                4,
+                0,
+                8,
+                10
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "ADVE / 前景装饰 / 雪地外圈整体",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    14
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    14
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    6
+                  ],
+                  "coords": [
+                    2,
+                    20
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    6
+                  ],
+                  "coords": [
+                    3,
+                    20
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "ADVE / 前景装饰 / 雪地外圈上沿",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    14
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    14
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "ADVE / 前景装饰 / 雪地外圈下挂",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    20
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    20
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5105,
+          "name": "ADVE / 前景装饰 / 泥土独立碎块",
+          "texture": "res://assets/adve/adve_objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                7,
+                1
+              ],
+              "display_name": "泥土独立碎块 [7,1]",
+              "asset_key": "adve/foreground/7_1",
+              "alpha_bounds": [
+                6,
+                6,
+                10,
+                10
+              ]
+            },
+            {
+              "coords": [
+                8,
+                1
+              ],
+              "display_name": "泥土独立碎块 [8,1]",
+              "asset_key": "adve/foreground/8_1",
+              "alpha_bounds": [
+                0,
+                6,
+                6,
+                10
+              ]
+            },
+            {
+              "coords": [
+                7,
+                2
+              ],
+              "display_name": "泥土独立碎块 [7,2]",
+              "asset_key": "adve/foreground/7_2",
+              "alpha_bounds": [
+                6,
+                0,
+                10,
+                10
+              ]
+            },
+            {
+              "coords": [
+                8,
+                2
+              ],
+              "display_name": "泥土独立碎块 [8,2]",
+              "asset_key": "adve/foreground/8_2",
+              "alpha_bounds": [
+                0,
+                0,
+                6,
+                10
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "ADVE / 前景装饰 / 泥土独立碎块完整",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    7,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    8,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    7,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    1
+                  ],
+                  "coords": [
+                    8,
+                    2
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5106,
+          "name": "ADVE / 前景装饰 / 石砖独立碎块",
+          "texture": "res://assets/adve/adve_objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                15,
+                1
+              ],
+              "display_name": "石砖独立碎块 [15,1]",
+              "asset_key": "adve/foreground/15_1",
+              "alpha_bounds": [
+                12,
+                12,
+                4,
+                4
+              ]
+            },
+            {
+              "coords": [
+                16,
+                1
+              ],
+              "display_name": "石砖独立碎块 [16,1]",
+              "asset_key": "adve/foreground/16_1",
+              "alpha_bounds": [
+                0,
+                12,
+                4,
+                4
+              ]
+            },
+            {
+              "coords": [
+                15,
+                2
+              ],
+              "display_name": "石砖独立碎块 [15,2]",
+              "asset_key": "adve/foreground/15_2",
+              "alpha_bounds": [
+                12,
+                0,
+                4,
+                4
+              ]
+            },
+            {
+              "coords": [
+                16,
+                2
+              ],
+              "display_name": "石砖独立碎块 [16,2]",
+              "asset_key": "adve/foreground/16_2",
+              "alpha_bounds": [
+                0,
+                0,
+                4,
+                4
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "ADVE / 前景装饰 / 石砖独立碎块完整",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    15,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    16,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    15,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    1
+                  ],
+                  "coords": [
+                    16,
+                    2
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5107,
+          "name": "ADVE / 前景装饰 / 苔藓独立碎块",
+          "texture": "res://assets/adve/adve_objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                7,
+                8
+              ],
+              "display_name": "苔藓独立碎块 [7,8]",
+              "asset_key": "adve/foreground/7_8",
+              "alpha_bounds": [
+                12,
+                12,
+                4,
+                4
+              ]
+            },
+            {
+              "coords": [
+                8,
+                8
+              ],
+              "display_name": "苔藓独立碎块 [8,8]",
+              "asset_key": "adve/foreground/8_8",
+              "alpha_bounds": [
+                0,
+                12,
+                4,
+                4
+              ]
+            },
+            {
+              "coords": [
+                7,
+                9
+              ],
+              "display_name": "苔藓独立碎块 [7,9]",
+              "asset_key": "adve/foreground/7_9",
+              "alpha_bounds": [
+                12,
+                0,
+                4,
+                4
+              ]
+            },
+            {
+              "coords": [
+                8,
+                9
+              ],
+              "display_name": "苔藓独立碎块 [8,9]",
+              "asset_key": "adve/foreground/8_9",
+              "alpha_bounds": [
+                0,
+                0,
+                4,
+                4
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "ADVE / 前景装饰 / 苔藓独立碎块完整",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    8,
+                    8
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    7,
+                    9
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    1
+                  ],
+                  "coords": [
+                    8,
+                    9
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5108,
+          "name": "ADVE / 前景装饰 / 暗岩独立碎块",
+          "texture": "res://assets/adve/adve_objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                15,
+                8
+              ],
+              "display_name": "暗岩独立碎块 [15,8]",
+              "asset_key": "adve/foreground/15_8",
+              "alpha_bounds": [
+                6,
+                6,
+                10,
+                10
+              ]
+            },
+            {
+              "coords": [
+                16,
+                8
+              ],
+              "display_name": "暗岩独立碎块 [16,8]",
+              "asset_key": "adve/foreground/16_8",
+              "alpha_bounds": [
+                0,
+                6,
+                6,
+                10
+              ]
+            },
+            {
+              "coords": [
+                15,
+                9
+              ],
+              "display_name": "暗岩独立碎块 [15,9]",
+              "asset_key": "adve/foreground/15_9",
+              "alpha_bounds": [
+                6,
+                0,
+                10,
+                10
+              ]
+            },
+            {
+              "coords": [
+                16,
+                9
+              ],
+              "display_name": "暗岩独立碎块 [16,9]",
+              "asset_key": "adve/foreground/16_9",
+              "alpha_bounds": [
+                0,
+                0,
+                6,
+                10
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "ADVE / 前景装饰 / 暗岩独立碎块完整",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    15,
+                    8
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    16,
+                    8
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    15,
+                    9
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    1
+                  ],
+                  "coords": [
+                    16,
+                    9
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5109,
+          "name": "ADVE / 前景装饰 / 雪地独立碎块",
+          "texture": "res://assets/adve/adve_objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                7,
+                15
+              ],
+              "display_name": "雪地独立碎块 [7,15]",
+              "asset_key": "adve/foreground/7_15",
+              "alpha_bounds": [
+                12,
+                12,
+                4,
+                4
+              ]
+            },
+            {
+              "coords": [
+                8,
+                15
+              ],
+              "display_name": "雪地独立碎块 [8,15]",
+              "asset_key": "adve/foreground/8_15",
+              "alpha_bounds": [
+                0,
+                12,
+                4,
+                4
+              ]
+            },
+            {
+              "coords": [
+                7,
+                16
+              ],
+              "display_name": "雪地独立碎块 [7,16]",
+              "asset_key": "adve/foreground/7_16",
+              "alpha_bounds": [
+                12,
+                0,
+                4,
+                4
+              ]
+            },
+            {
+              "coords": [
+                8,
+                16
+              ],
+              "display_name": "雪地独立碎块 [8,16]",
+              "asset_key": "adve/foreground/8_16",
+              "alpha_bounds": [
+                0,
+                0,
+                4,
+                4
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "ADVE / 前景装饰 / 雪地独立碎块完整",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    7,
+                    15
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    8,
+                    15
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    7,
+                    16
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    1
+                  ],
+                  "coords": [
+                    8,
+                    16
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5110,
+          "name": "ADVE / 前景装饰 / 砖土独立碎块",
+          "texture": "res://assets/adve/adve_objects_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                15,
+                15
+              ],
+              "display_name": "砖土独立碎块 [15,15]",
+              "asset_key": "adve/foreground/15_15",
+              "alpha_bounds": [
+                12,
+                12,
+                4,
+                4
+              ]
+            },
+            {
+              "coords": [
+                16,
+                15
+              ],
+              "display_name": "砖土独立碎块 [16,15]",
+              "asset_key": "adve/foreground/16_15",
+              "alpha_bounds": [
+                0,
+                12,
+                4,
+                4
+              ]
+            },
+            {
+              "coords": [
+                15,
+                16
+              ],
+              "display_name": "砖土独立碎块 [15,16]",
+              "asset_key": "adve/foreground/15_16",
+              "alpha_bounds": [
+                12,
+                0,
+                4,
+                4
+              ]
+            },
+            {
+              "coords": [
+                16,
+                16
+              ],
+              "display_name": "砖土独立碎块 [16,16]",
+              "asset_key": "adve/foreground/16_16",
+              "alpha_bounds": [
+                0,
+                0,
+                4,
+                4
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "ADVE / 前景装饰 / 砖土独立碎块完整",
+              "cells": [
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    15,
+                    15
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    16,
+                    15
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    1
+                  ],
+                  "coords": [
+                    15,
+                    16
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    1
+                  ],
+                  "coords": [
+                    16,
+                    16
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "20_Solid_实体地形",
+      "behavior": "solid",
+      "scene_node": "20_Solid_实体地形",
+      "groups": []
+    },
+    {
+      "key": "30_OneWay_单向平台",
+      "behavior": "oneway",
+      "scene_node": "30_OneWay_单向平台",
+      "groups": []
+    },
+    {
+      "key": "40_Climb_梯子藤蔓",
+      "behavior": "climb",
+      "scene_node": "40_Climb_梯子藤蔓",
+      "groups": []
+    },
+    {
+      "key": "50_Liquids_液体",
+      "behavior": "liquid",
+      "scene_node": "50_Liquids_液体",
+      "groups": []
+    },
+    {
+      "key": "60_Hazards_危险物",
+      "behavior": "hazard",
+      "scene_node": "60_Hazards_危险物",
+      "groups": []
+    },
+    {
+      "key": "70_Interactables_交互标记",
+      "behavior": "marker",
+      "scene_node": "70_Interactables_交互标记",
+      "groups": []
+    }
+  ],
+  "stats": {
+    "native_tile_px": 8,
+    "working_tile_px": 16,
+    "native_grid": [
+      24,
+      21
+    ],
+    "source_count": 11,
+    "tile_count": 48,
+    "terrain_fringe_cells": 24,
+    "independent_fragment_cells": 24,
+    "pattern_count": 19,
+    "category_count": 8,
+    "nonempty_category_count": 1,
+    "all_tiles_have_transparent_background": true,
+    "existing_texture_reused_pixel_exactly": true,
+    "all_existing_source_ids_preserved": true,
+    "category_tile_counts": {
+      "00_Background_背景墙": 0,
+      "10_装饰_前后景共用": 48,
+      "20_Solid_实体地形": 0,
+      "30_OneWay_单向平台": 0,
+      "40_Climb_梯子藤蔓": 0,
+      "50_Liquids_液体": 0,
+      "60_Hazards_危险物": 0,
+      "70_Interactables_交互标记": 0
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "pack": "jam_scene",
+  "source_png_count": 582,
+  "manifest_picture_count": 582,
+  "png_missing_from_manifest": [],
+  "source_ids_verified": 79,
+  "static_tiles_verified": 736,
+  "classification_origin": "user-supplied category folders, retained",
+  "category_tile_counts": {
+    "00_Background_背景墙": 204,
+    "10_装饰_前后景共用": 150,
+    "20_Solid_实体地形": 151,
+    "30_OneWay_单向平台": 49,
+    "40_Climb_梯子藤蔓": 10,
+    "50_Liquids_液体": 75,
+    "60_Hazards_危险物": 15,
+    "70_Interactables_交互标记": 82
+  },
+  "png_pixel_and_copy_checks": 582,
+  "active_library": "res://tilesets/library_all/material_details",
+  "unclassified_items": [],
+  "needs_user_decision": [],
+  "errors": []
+}

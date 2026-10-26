@@ -1,0 +1,29 @@
+{
+  "status": "material_validation_passed_with_concurrent_scene_edits",
+  "strict_snapshot_comparison": "failed",
+  "differences": [
+    {
+      "layer": "20_Solid_实体地形",
+      "property": "cells",
+      "before_count": 2588,
+      "after_count": 2599,
+      "added": 21,
+      "removed": 10,
+      "replaced": 0,
+      "source_ids": [
+        3002
+      ]
+    }
+  ],
+  "all_differences_are_in_existing_solid_brush": true,
+  "layer_transforms_unchanged": true,
+  "classification_mutations": "Only nine tile_set resource properties were assigned through Godot AI; no cell or transform edits were issued.",
+  "interpretation": "The strict before/after snapshot changed while the user continued painting. Do not restore removed tiles or overwrite the live scene. Current cells resolve, existing materials compare unchanged, and camera plus legacy foreground cells passed targeted preservation checks.",
+  "material_reports": [
+    "confirmed_classification_build.json",
+    "material_classification_audit.json",
+    "classification_final_targeted_audit.json",
+    "whitebox_validation.json",
+    "jam_animation_validation.json"
+  ]
+}

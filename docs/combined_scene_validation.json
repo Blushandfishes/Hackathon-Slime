@@ -1,1262 +1,301 @@
 {
-	"additional_cells_since_snapshot": 138,
-	"errors": [],
+	"additional_cells_since_snapshot": 11,
+	"errors": [
+		"Existing user tiles or layer transforms changed"
+	],
 	"exact_layout_match": false,
-	"existing_layout_preserved": true,
+	"existing_layout_preserved": false,
 	"layer_cell_counts": {
 		"00_Background_背景墙": 1,
 		"10_BackDecor_后景装饰": 0,
-		"20_Solid_实体地形": 138,
-		"30_OneWay_单向平台": 0,
-		"40_Climb_梯子藤蔓": 0,
-		"50_Liquids_液体": 0,
+		"20_Solid_实体地形": 2599,
+		"30_OneWay_单向平台": 4,
+		"40_Climb_梯子藤蔓": 10,
+		"50_Liquids_液体": 620,
 		"60_Hazards_危险物": 0,
-		"70_Interactables_交互标记": 0,
-		"80_Foreground_前景装饰": 0
+		"70_Interactables_交互标记": 14,
+		"80_Foreground_前景装饰": 25
 	},
 	"layout_differences": [
 		{
-			"after_count": 138,
-			"before_count": 0,
+			"after_count": 2599,
+			"before_count": 2588,
 			"changed": {
-				"200,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"200,42": {
-					"after": [
-						48.0,
+				"2,23": {
+					"after": null,
+					"before": [
+						3002.0,
+						9.0,
 						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
+						12288.0
+					]
 				},
-				"200,43": {
-					"after": [
-						48.0,
+				"2,24": {
+					"after": null,
+					"before": [
+						3002.0,
+						9.0,
+						3.0,
+						12288.0
+					]
+				},
+				"2,25": {
+					"after": null,
+					"before": [
+						3002.0,
+						9.0,
 						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
+						12288.0
+					]
 				},
-				"201,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"201,42": {
-					"after": [
-						48.0,
+				"2,26": {
+					"after": null,
+					"before": [
+						3002.0,
+						9.0,
 						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
+						12288.0
+					]
 				},
-				"201,43": {
-					"after": [
-						48.0,
+				"2,27": {
+					"after": null,
+					"before": [
+						3002.0,
+						9.0,
+						3.0,
+						12288.0
+					]
+				},
+				"2,28": {
+					"after": null,
+					"before": [
+						3002.0,
+						9.0,
 						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
+						12288.0
+					]
 				},
-				"202,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"202,42": {
-					"after": [
-						48.0,
+				"2,29": {
+					"after": null,
+					"before": [
+						3002.0,
+						9.0,
 						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
+						12288.0
+					]
 				},
-				"202,43": {
+				"37,22": {
 					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"203,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"203,42": {
-					"after": [
-						48.0,
+						3002.0,
+						9.0,
 						4.0,
-						0.0,
-						0.0
+						12288.0
 					],
 					"before": null
 				},
-				"203,43": {
+				"37,23": {
 					"after": [
-						48.0,
+						3002.0,
+						9.0,
+						3.0,
+						12288.0
+					],
+					"before": null
+				},
+				"37,24": {
+					"after": [
+						3002.0,
+						9.0,
 						2.0,
-						0.0,
-						0.0
+						12288.0
 					],
 					"before": null
 				},
-				"204,41": {
+				"37,25": {
 					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"204,42": {
-					"after": [
-						48.0,
+						3002.0,
+						9.0,
 						4.0,
-						0.0,
-						0.0
+						12288.0
 					],
 					"before": null
 				},
-				"204,43": {
+				"37,26": {
 					"after": [
-						48.0,
+						3002.0,
+						9.0,
+						3.0,
+						12288.0
+					],
+					"before": null
+				},
+				"37,27": {
+					"after": [
+						3002.0,
+						9.0,
 						2.0,
-						0.0,
-						0.0
+						12288.0
 					],
 					"before": null
 				},
-				"205,41": {
+				"37,28": {
 					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"205,42": {
-					"after": [
-						48.0,
+						3002.0,
+						9.0,
 						4.0,
-						0.0,
-						0.0
+						12288.0
 					],
 					"before": null
 				},
-				"205,43": {
+				"37,29": {
 					"after": [
-						48.0,
+						3002.0,
+						9.0,
+						3.0,
+						12288.0
+					],
+					"before": null
+				},
+				"37,30": {
+					"after": [
+						3002.0,
+						9.0,
 						2.0,
-						0.0,
-						0.0
+						12288.0
 					],
 					"before": null
 				},
-				"206,41": {
+				"37,31": {
 					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"206,42": {
-					"after": [
-						48.0,
+						3002.0,
+						9.0,
 						4.0,
-						0.0,
-						0.0
+						12288.0
 					],
 					"before": null
 				},
-				"206,43": {
+				"37,32": {
 					"after": [
-						48.0,
+						3002.0,
+						9.0,
+						3.0,
+						12288.0
+					],
+					"before": null
+				},
+				"37,33": {
+					"after": [
+						3002.0,
+						9.0,
 						2.0,
-						0.0,
-						0.0
+						12288.0
 					],
 					"before": null
 				},
-				"207,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"207,42": {
-					"after": [
-						48.0,
+				"38,34": {
+					"after": null,
+					"before": [
+						3002.0,
+						9.0,
 						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
+						12288.0
+					]
 				},
-				"207,43": {
-					"after": [
-						48.0,
+				"38,35": {
+					"after": null,
+					"before": [
+						3002.0,
+						9.0,
+						3.0,
+						12288.0
+					]
+				},
+				"38,36": {
+					"after": null,
+					"before": [
+						3002.0,
+						9.0,
 						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
+						12288.0
+					]
 				},
-				"208,41": {
+				"6,21": {
 					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"208,42": {
-					"after": [
-						48.0,
+						3002.0,
+						13.0,
 						4.0,
-						0.0,
-						0.0
+						12288.0
 					],
 					"before": null
 				},
-				"208,43": {
+				"6,22": {
 					"after": [
-						48.0,
+						3002.0,
+						13.0,
+						3.0,
+						12288.0
+					],
+					"before": null
+				},
+				"6,23": {
+					"after": [
+						3002.0,
+						13.0,
 						2.0,
-						0.0,
-						0.0
+						12288.0
 					],
 					"before": null
 				},
-				"209,41": {
+				"6,24": {
 					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"209,42": {
-					"after": [
-						48.0,
+						3002.0,
+						13.0,
 						4.0,
-						0.0,
-						0.0
+						12288.0
 					],
 					"before": null
 				},
-				"209,43": {
+				"6,25": {
 					"after": [
-						48.0,
+						3002.0,
+						13.0,
+						3.0,
+						12288.0
+					],
+					"before": null
+				},
+				"6,26": {
+					"after": [
+						3002.0,
+						13.0,
 						2.0,
-						0.0,
-						0.0
+						12288.0
 					],
 					"before": null
 				},
-				"210,41": {
+				"9,24": {
 					"after": [
-						48.0,
+						3002.0,
+						13.0,
 						2.0,
-						0.0,
 						0.0
 					],
 					"before": null
 				},
-				"210,42": {
+				"9,25": {
 					"after": [
-						48.0,
+						3002.0,
+						13.0,
+						3.0,
+						0.0
+					],
+					"before": null
+				},
+				"9,26": {
+					"after": [
+						3002.0,
+						13.0,
 						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"210,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"211,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"211,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"211,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"212,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"212,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"212,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"213,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"213,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"213,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"214,37": {
-					"after": [
-						44.0,
-						1.0,
-						1.0,
-						0.0
-					],
-					"before": null
-				},
-				"214,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"214,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"214,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"215,37": {
-					"after": [
-						44.0,
-						1.0,
-						1.0,
-						0.0
-					],
-					"before": null
-				},
-				"215,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"215,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"215,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"216,36": {
-					"after": [
-						44.0,
-						1.0,
-						1.0,
-						0.0
-					],
-					"before": null
-				},
-				"216,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"216,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"216,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"217,35": {
-					"after": [
-						44.0,
-						1.0,
-						1.0,
-						0.0
-					],
-					"before": null
-				},
-				"217,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"217,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"217,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"218,34": {
-					"after": [
-						44.0,
-						0.0,
-						1.0,
-						0.0
-					],
-					"before": null
-				},
-				"218,35": {
-					"after": [
-						44.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"218,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"218,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"218,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"219,34": {
-					"after": [
-						44.0,
-						1.0,
-						1.0,
-						0.0
-					],
-					"before": null
-				},
-				"219,35": {
-					"after": [
-						44.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"219,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"219,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"219,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"220,34": {
-					"after": [
-						44.0,
-						1.0,
-						1.0,
-						0.0
-					],
-					"before": null
-				},
-				"220,35": {
-					"after": [
-						44.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"220,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"220,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"220,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"221,34": {
-					"after": [
-						44.0,
-						1.0,
-						1.0,
-						0.0
-					],
-					"before": null
-				},
-				"221,35": {
-					"after": [
-						44.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"221,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"221,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"221,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"222,34": {
-					"after": [
-						44.0,
-						1.0,
-						1.0,
-						0.0
-					],
-					"before": null
-				},
-				"222,35": {
-					"after": [
-						44.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"222,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"222,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"222,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"223,35": {
-					"after": [
-						44.0,
-						1.0,
-						1.0,
-						0.0
-					],
-					"before": null
-				},
-				"223,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"223,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"223,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"224,35": {
-					"after": [
-						44.0,
-						1.0,
-						1.0,
-						0.0
-					],
-					"before": null
-				},
-				"224,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"224,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"224,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"225,36": {
-					"after": [
-						44.0,
-						1.0,
-						1.0,
-						0.0
-					],
-					"before": null
-				},
-				"225,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"225,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"225,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"226,37": {
-					"after": [
-						44.0,
-						1.0,
-						1.0,
-						0.0
-					],
-					"before": null
-				},
-				"226,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"226,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"226,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"227,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"227,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"227,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"228,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"228,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"228,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"229,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"229,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"229,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"230,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"230,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"230,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"231,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"231,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"231,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"232,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"232,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"232,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"233,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"233,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"233,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"234,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"234,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"234,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"235,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"235,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"235,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"236,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"236,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"236,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"237,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"237,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"237,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"238,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"238,42": {
-					"after": [
-						48.0,
-						4.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"238,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"239,41": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"239,42": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
-						0.0
-					],
-					"before": null
-				},
-				"239,43": {
-					"after": [
-						48.0,
-						2.0,
-						0.0,
 						0.0
 					],
 					"before": null
@@ -1267,35 +306,51 @@
 		}
 	],
 	"palettes": {
-		"res://tilesets/combined/00_Background_背景墙.tres": {
+		"res://tilesets/library_all/classified/00_Background_背景墙.tres": {
+			"adve_sources": 9,
+			"cavesofgallet_sources": 7,
 			"new_sources": 19,
 			"old_sources": 19
 		},
-		"res://tilesets/combined/10_装饰_前后景共用.tres": {
+		"res://tilesets/library_all/classified/10_装饰_前后景共用.tres": {
+			"adve_sources": 28,
+			"cavesofgallet_sources": 9,
 			"new_sources": 17,
 			"old_sources": 17
 		},
-		"res://tilesets/combined/20_Solid_实体地形.tres": {
+		"res://tilesets/library_all/classified/20_Solid_实体地形.tres": {
+			"adve_sources": 7,
+			"cavesofgallet_sources": 17,
 			"new_sources": 16,
 			"old_sources": 16
 		},
-		"res://tilesets/combined/30_OneWay_单向平台.tres": {
+		"res://tilesets/library_all/classified/30_OneWay_单向平台.tres": {
+			"adve_sources": 1,
+			"cavesofgallet_sources": 1,
 			"new_sources": 6,
 			"old_sources": 15
 		},
-		"res://tilesets/combined/40_Climb_梯子藤蔓.tres": {
+		"res://tilesets/library_all/classified/40_Climb_梯子藤蔓.tres": {
+			"adve_sources": 2,
+			"cavesofgallet_sources": 6,
 			"new_sources": 3,
 			"old_sources": 3
 		},
-		"res://tilesets/combined/50_Liquids_液体.tres": {
+		"res://tilesets/library_all/classified/50_Liquids_液体.tres": {
+			"adve_sources": 5,
+			"cavesofgallet_sources": 3,
 			"new_sources": 9,
 			"old_sources": 6
 		},
-		"res://tilesets/combined/60_Hazards_危险物.tres": {
+		"res://tilesets/library_all/classified/60_Hazards_危险物.tres": {
+			"adve_sources": 1,
+			"cavesofgallet_sources": 1,
 			"new_sources": 3,
 			"old_sources": 3
 		},
-		"res://tilesets/combined/70_Interactables_交互标记.tres": {
+		"res://tilesets/library_all/classified/70_Interactables_交互标记.tres": {
+			"adve_sources": 4,
+			"cavesofgallet_sources": 3,
 			"new_sources": 16,
 			"old_sources": 14
 		}
@@ -1304,5 +359,5 @@
 		8,
 		3
 	],
-	"status": "passed"
+	"status": "failed"
 }

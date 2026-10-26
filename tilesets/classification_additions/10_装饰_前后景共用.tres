@@ -1,0 +1,141 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/adve/adve_objects_16.png" id="1_ate2s"]
+[ext_resource type="Texture2D" path="res://assets/cavesofgallet/objects_16.png" id="2_o7qhw"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_pu8kk"]
+resource_name = "ADVE / 植物装饰 / 绿色卷曲植物 / 绿色卷曲植物"
+tile_data = PackedInt32Array(0, 1512529, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ud8un"]
+resource_name = "ADVE / 装饰 / 火把 / 火把"
+tile_data = PackedInt32Array(0, 1250387, 12)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_trw16"]
+resource_name = "Caves of Gallet / 装饰 / 木支架与接头 / 木支架转角"
+tile_data = PackedInt32Array(0, 398424, 2)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_1j70i"]
+resource_name = "Caves of Gallet / 装饰 / 木支架与接头 / 木接头"
+tile_data = PackedInt32Array(0, 463960, 2)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_wbxq7"]
+resource_name = "Caves of Gallet / 装饰 / 木支架与接头 / 竖向木支架"
+tile_data = PackedInt32Array(0, 398424, 3)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_iq8n3"]
+resource_name = "Caves of Gallet / 装饰 / 木支架与接头 / 完整接头组合"
+tile_data = PackedInt32Array(0, 398424, 2, 1, 463960, 2, 65536, 398424, 3)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_2wweh"]
+resource_name = "Caves of Gallet / 装饰 / 墙面火把 / 墙面火把"
+tile_data = PackedInt32Array(0, 332889, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_tbi5l"]
+resource_name = "Caves of Gallet / 装饰 / 工业壁灯与顶灯 / 竖向工业壁灯"
+tile_data = PackedInt32Array(0, 398426, 7)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_8x78l"]
+resource_name = "Caves of Gallet / 装饰 / 工业壁灯与顶灯 / 横向工业顶灯"
+tile_data = PackedInt32Array(0, 463962, 7)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gcvdf"]
+resource_name = "ADVE / 植物装饰 / 绿色卷曲植物"
+texture = ExtResource("1_ate2s")
+23:1/0 = 0
+23:1/0/custom_data_0 = "adve/classified/23_1"
+23:1/0/custom_data_1 = "绿色卷曲植物 [23,1]"
+23:1/0/custom_data_2 = "10_装饰_前后景共用"
+23:1/0/custom_data_3 = "decoration"
+23:1/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tcsir"]
+resource_name = "ADVE / 装饰 / 火把"
+texture = ExtResource("1_ate2s")
+19:12/0 = 0
+19:12/0/custom_data_0 = "adve/classified/19_12"
+19:12/0/custom_data_1 = "火把 [19,12]"
+19:12/0/custom_data_2 = "10_装饰_前后景共用"
+19:12/0/custom_data_3 = "decoration"
+19:12/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_thsim"]
+resource_name = "Caves of Gallet / 装饰 / 木支架与接头"
+texture = ExtResource("2_o7qhw")
+6:2/0 = 0
+6:2/0/custom_data_0 = "cavesofgallet/classified/6_2"
+6:2/0/custom_data_1 = "木支架转角 [6,2]"
+6:2/0/custom_data_2 = "10_装饰_前后景共用"
+6:2/0/custom_data_3 = "decoration"
+6:2/0/custom_data_4 = "cavesofgallet"
+7:2/0 = 0
+7:2/0/custom_data_0 = "cavesofgallet/classified/7_2"
+7:2/0/custom_data_1 = "木接头 [7,2]"
+7:2/0/custom_data_2 = "10_装饰_前后景共用"
+7:2/0/custom_data_3 = "decoration"
+7:2/0/custom_data_4 = "cavesofgallet"
+6:3/0 = 0
+6:3/0/custom_data_0 = "cavesofgallet/classified/6_3"
+6:3/0/custom_data_1 = "竖向木支架 [6,3]"
+6:3/0/custom_data_2 = "10_装饰_前后景共用"
+6:3/0/custom_data_3 = "decoration"
+6:3/0/custom_data_4 = "cavesofgallet"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ixe13"]
+resource_name = "Caves of Gallet / 装饰 / 墙面火把"
+texture = ExtResource("2_o7qhw")
+5:5/0 = 0
+5:5/0/custom_data_0 = "cavesofgallet/classified/5_5"
+5:5/0/custom_data_1 = "墙面火把 [5,5]"
+5:5/0/custom_data_2 = "10_装饰_前后景共用"
+5:5/0/custom_data_3 = "decoration"
+5:5/0/custom_data_4 = "cavesofgallet"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_axooj"]
+resource_name = "Caves of Gallet / 装饰 / 工业壁灯与顶灯"
+texture = ExtResource("2_o7qhw")
+6:7/0 = 0
+6:7/0/custom_data_0 = "cavesofgallet/classified/6_7"
+6:7/0/custom_data_1 = "竖向工业壁灯 [6,7]"
+6:7/0/custom_data_2 = "10_装饰_前后景共用"
+6:7/0/custom_data_3 = "decoration"
+6:7/0/custom_data_4 = "cavesofgallet"
+7:7/0 = 0
+7:7/0/custom_data_0 = "cavesofgallet/classified/7_7"
+7:7/0/custom_data_1 = "横向工业顶灯 [7,7]"
+7:7/0/custom_data_2 = "10_装饰_前后景共用"
+7:7/0/custom_data_3 = "decoration"
+7:7/0/custom_data_4 = "cavesofgallet"
+
+[resource]
+resource_name = "已确认分类 / 10_装饰_前后景共用"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/5201 = SubResource("TileSetAtlasSource_gcvdf")
+sources/5203 = SubResource("TileSetAtlasSource_tcsir")
+sources/5208 = SubResource("TileSetAtlasSource_thsim")
+sources/5209 = SubResource("TileSetAtlasSource_ixe13")
+sources/5210 = SubResource("TileSetAtlasSource_axooj")
+pattern_0 = SubResource("TileMapPattern_pu8kk")
+pattern_1 = SubResource("TileMapPattern_ud8un")
+pattern_2 = SubResource("TileMapPattern_trw16")
+pattern_3 = SubResource("TileMapPattern_1j70i")
+pattern_4 = SubResource("TileMapPattern_wbxq7")
+pattern_5 = SubResource("TileMapPattern_iq8n3")
+pattern_6 = SubResource("TileMapPattern_2wweh")
+pattern_7 = SubResource("TileMapPattern_tbi5l")
+pattern_8 = SubResource("TileMapPattern_8x78l")
