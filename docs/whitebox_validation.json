@@ -28,37 +28,37 @@
 			"name": "20_Solid_实体地形",
 			"sources": 16,
 			"tileset": "res://tilesets/01_实体地形.tres",
-			"used_cells": 1846
+			"used_cells": 0
 		},
 		{
 			"name": "30_OneWay_单向平台",
 			"sources": 15,
 			"tileset": "res://tilesets/02_单向平台.tres",
-			"used_cells": 44
+			"used_cells": 0
 		},
 		{
 			"name": "40_Climb_梯子藤蔓",
 			"sources": 3,
 			"tileset": "res://tilesets/05_攀爬.tres",
-			"used_cells": 8
+			"used_cells": 0
 		},
 		{
 			"name": "50_Liquids_液体",
 			"sources": 6,
 			"tileset": "res://tilesets/06_液体.tres",
-			"used_cells": 632
+			"used_cells": 0
 		},
 		{
 			"name": "60_Hazards_危险物",
 			"sources": 3,
 			"tileset": "res://tilesets/07_危险物.tres",
-			"used_cells": 48
+			"used_cells": 0
 		},
 		{
 			"name": "70_Interactables_交互标记",
 			"sources": 14,
 			"tileset": "res://tilesets/08_交互标记.tres",
-			"used_cells": 52
+			"used_cells": 0
 		},
 		{
 			"name": "80_Foreground_前景装饰",
@@ -69,12 +69,12 @@
 	],
 	"map_size_px": [
 		2560,
-		704
+		528
 	],
-	"room_count": 32,
+	"room_count": 24,
 	"room_grid": [
 		8,
-		4
+		3
 	],
 	"room_size_px": [
 		320,

@@ -4,13 +4,13 @@
 
 ## 地图规格
 
-- 横向 8 间、纵向 4 间，共 32 间；房间按行编号 001—032。
+- 横向 8 间、纵向 3 间，共 24 间；房间按行编号 001—024。
 - 每间 40×22 格，每格实际 8×8 像素，每间尺寸 320×176。
-- 全图尺寸 2560×704 像素，即 320×88 格；坐标从左上角 (0,0) 开始。
+- 全图尺寸 2560×528 像素，即 320×66 格；坐标从左上角 (0,0) 开始。
 - 内部预览画面 320×180，房间上下各多显示 2 像素，与参考项目一致。
 - 项目保留参考工程的 640×360 全局画面、1280×720 窗口、GL Compatibility、最近邻过滤、物理层和像素吸附设置。
 
-已复制参考工程 `whitebox_test1.tscn` 中全部 2630 个瓦片，包括实体地形、单向平台、攀爬物、液体、危险物和交互标记。为放入当前 8×4 地图，所有图层统一上移 9 个房间（198 格、1584 世界像素），保留原有相对排布和房间对齐，没有缩放或裁剪。内容位于前 7 列、前 3 行房间中，剩余区域可继续扩建。标尺只是辅助线，没有墙体碰撞；布局预览不包含测试角色。
+当前场景为 8×3 个空白房间，九个绘制图层中的瓦片内容已全部清空；房间标尺、素材和预览功能保留，可直接重新摆放关卡。标尺只是辅助线，没有墙体碰撞；布局预览不包含测试角色。
 
 ## 绘制关卡
 
@@ -45,10 +45,10 @@
 
 Godot AI 4.3.0 已启用，运行辅助 autoload 已配置。项目使用本机现有的 Godot AI 服务（HTTP 8001 / WebSocket 9501），与参考工程共用服务，并以独立项目会话连接。打开编辑器后可在 Godot AI 面板确认连接状态。
 
-本机 Codex 保留原有定制连接方式，因此插件的客户端检测可能显示“Codex needs to be re-configured”；绿色“Server connected”和本项目实际验收结果表明连接可用。已完成读取场景、启动游戏、截图、切换全图和点击第 032 间的实际操作验证。
+本机 Codex 保留原有定制连接方式，因此插件的客户端检测可能显示“Codex needs to be re-configured”；绿色“Server connected”和本项目此前的实际验收结果表明连接可用。
 
 ## 检查
 
-`docs/whitebox_validation.json` 记录场景尺寸、图层、依赖和导航检查结果。`docs/reference_layout_copy.json` 记录本次复制的各层数量和统一位移。`docs/godot_ai_connection.json` 记录实际连接验收。`tools/validate_whitebox.gd` 可在 Godot 无窗口模式下复查白盒。
+`docs/whitebox_validation.json` 记录当前 8×3 空白场景的尺寸、图层、依赖和导航检查结果。`tools/validate_whitebox.gd` 可在 Godot 无窗口模式下复查白盒。`docs/reference_layout_copy.json` 与 `docs/godot_ai_connection.json` 保留此前的复制和连接验收记录。
 
-复制前的目标场景保存在 `docs/backups/`。`tools/import_reference_layout.gd` 是本次迁移脚本，重新运行会用参考场景重建目标的瓦片内容。
+历史场景备份保存在 `docs/backups/`。`tools/import_reference_layout.gd` 保留此前 8×4 地图的迁移逻辑；当前空白场景不需要运行此脚本。

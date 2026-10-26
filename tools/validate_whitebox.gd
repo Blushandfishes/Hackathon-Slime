@@ -3,9 +3,9 @@ extends SceneTree
 
 const SCENE_PATH: String = "res://scenes/levels/whitebox_test1.tscn"
 const REPORT_PATH: String = "res://docs/whitebox_validation.json"
-const EXPECTED_ROOMS: Vector2i = Vector2i(8, 4)
+const EXPECTED_ROOMS: Vector2i = Vector2i(8, 3)
 const EXPECTED_ROOM_SIZE: Vector2i = Vector2i(320, 176)
-const EXPECTED_EXTENT: Vector2 = Vector2(2560, 704)
+const EXPECTED_EXTENT: Vector2 = Vector2(2560, 528)
 
 var _checks: int = 0
 var _failures: Array[String] = []
@@ -50,7 +50,7 @@ func _run() -> void:
 	await process_frame
 	var root_script: Script = _scene.get_script() as Script
 	_check(root_script != null and root_script.resource_path == "res://scripts/animal_well_whitebox.gd", "Original room-preview script is attached")
-	_check(_scene.get("map_rooms") == EXPECTED_ROOMS, "Root has exactly 8 x 4 rooms")
+	_check(_scene.get("map_rooms") == EXPECTED_ROOMS, "Root has exactly 8 x 3 rooms")
 	var guides: Node2D = _scene.get_node_or_null("90_LayoutGuides_房间标尺") as Node2D
 	_check(guides != null, "Layout guides exist")
 	var camera: Camera2D = _scene.get_node_or_null("Camera2D") as Camera2D
@@ -62,12 +62,12 @@ func _run() -> void:
 		return
 	var guide_script: Script = guides.get_script() as Script
 	_check(guide_script != null and guide_script.resource_path == "res://scripts/animal_well_layout_guides.gd", "Original ruler script is attached")
-	_check(guides.get("map_rooms") == EXPECTED_ROOMS, "Guides have exactly 8 x 4 rooms")
+	_check(guides.get("map_rooms") == EXPECTED_ROOMS, "Guides have exactly 8 x 3 rooms")
 	_check(guides.get("room_size") == EXPECTED_ROOM_SIZE, "Room dimensions are 320 x 176 pixels")
 	_check(guides.get("tile_size") == 8, "Effective grid is 8 pixels")
 	var map_rect: Rect2 = guides.call("get_map_rect")
-	_check(map_rect == Rect2(Vector2.ZERO, EXPECTED_EXTENT), "Map extent is 2560 x 704 pixels")
-	_check(str(guides.call("get_room_label", Vector2i(7, 3), false)) == "032", "Last room number is 032")
+	_check(map_rect == Rect2(Vector2.ZERO, EXPECTED_EXTENT), "Map extent is 2560 x 528 pixels")
+	_check(str(guides.call("get_room_label", Vector2i(7, 2), false)) == "024", "Last room number is 024")
 	var layer_count: int = 0
 	for child: Node in _scene.get_children():
 		if not child is TileMapLayer:
@@ -75,11 +75,7 @@ func _run() -> void:
 		layer_count += 1
 		var layer: TileMapLayer = child as TileMapLayer
 		_check(layer.scale == Vector2(0.5, 0.5), "%s uses half-scale tiles" % layer.name)
-		var cells_valid: bool = true
-		for cell: Vector2i in layer.get_used_cells():
-			if not Rect2i(0, 0, 320, 88).has_point(cell) or layer.get_cell_tile_data(cell) == null:
-				cells_valid = false
-		_check(cells_valid, "%s tiles fit inside the 8 x 4 map and resolve to valid resources" % layer.name)
+		_check(layer.get_used_cells().is_empty(), "%s is empty" % layer.name)
 		var tiles: TileSet = layer.tile_set
 		_check(tiles != null, "%s has a TileSet" % layer.name)
 		if tiles == null:
@@ -118,7 +114,7 @@ func _run() -> void:
 	_key(KEY_LEFT)
 	_check(_scene.get("preview_room") == Vector2i(7, 0), "Left wraps at map edge")
 	_key(KEY_UP)
-	_check(_scene.get("preview_room") == Vector2i(7, 3), "Up wraps at map edge")
+	_check(_scene.get("preview_room") == Vector2i(7, 2), "Up wraps at map edge")
 	_key(KEY_RIGHT)
 	_key(KEY_DOWN)
 	_check(_scene.get("preview_room") == Vector2i.ZERO, "Right and Down wrap to origin")
@@ -126,7 +122,7 @@ func _run() -> void:
 	_check(bool(_scene.get("overview")), "M enables overview")
 	_check(camera.position.is_equal_approx(EXPECTED_EXTENT * 0.5), "Overview camera centers complete map")
 	var expected_zoom: float = minf(320.0 / EXPECTED_EXTENT.x, 180.0 / EXPECTED_EXTENT.y)
-	_check(camera.zoom.is_equal_approx(Vector2.ONE * expected_zoom), "Overview fits all 32 rooms")
+	_check(camera.zoom.is_equal_approx(Vector2.ONE * expected_zoom), "Overview fits all 24 rooms")
 	_key(KEY_M)
 	_check(not bool(_scene.get("overview")), "M returns to room preview")
 	_key(KEY_G)
@@ -156,10 +152,10 @@ func _finish() -> void:
 		"scene": SCENE_PATH,
 		"checks": _checks,
 		"failures": _failures,
-		"room_grid": [8, 4],
-		"room_count": 32,
+		"room_grid": [8, 3],
+		"room_count": 24,
 		"room_size_px": [320, 176],
-		"map_size_px": [2560, 704],
+		"map_size_px": [2560, 528],
 		"effective_tile_px": 8,
 		"atlas_sources_checked": _atlas_sources,
 		"unique_textures_checked": _textures.size(),
