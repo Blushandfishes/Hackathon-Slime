@@ -6,6 +6,8 @@ const REPORT_PATH: String = "res://docs/whitebox_validation.json"
 const EXPECTED_ROOMS: Vector2i = Vector2i(8, 3)
 const EXPECTED_ROOM_SIZE: Vector2i = Vector2i(320, 176)
 const EXPECTED_EXTENT: Vector2 = Vector2(2560, 528)
+const ACTIVE_TILESET_ROOT: String = "res://tilesets/combined/"
+const NEW_TEXTURE_ROOT: String = "res://assets/jam_scene/atlases/"
 
 var _checks: int = 0
 var _failures: Array[String] = []
@@ -75,23 +77,40 @@ func _run() -> void:
 		layer_count += 1
 		var layer: TileMapLayer = child as TileMapLayer
 		_check(layer.scale == Vector2(0.5, 0.5), "%s uses half-scale tiles" % layer.name)
-		_check(layer.get_used_cells().is_empty(), "%s is empty" % layer.name)
+		var cells_valid: bool = true
+		for cell: Vector2i in layer.get_used_cells():
+			if not Rect2i(0, 0, 320, 66).has_point(cell) or layer.get_cell_tile_data(cell) == null:
+				cells_valid = false
+		_check(cells_valid, "%s placed tiles fit the map and resolve to valid resources" % layer.name)
 		var tiles: TileSet = layer.tile_set
 		_check(tiles != null, "%s has a TileSet" % layer.name)
 		if tiles == null:
 			continue
+		_check(tiles.resource_path.begins_with(ACTIVE_TILESET_ROOT), "%s uses the combined material palette" % layer.name)
 		_check(tiles.tile_size == Vector2i(16, 16), "%s TileSet uses 16px tiles" % layer.name)
 		_check(tiles.get_source_count() > 0, "%s has paintable atlas sources" % layer.name)
 		for index: int in range(tiles.get_source_count()):
-			var source: TileSetSource = tiles.get_source(tiles.get_source_id(index))
+			var source_id: int = tiles.get_source_id(index)
+			_check(source_id >= 0 and source_id <= 32767, "%s source ID survives TileMap storage" % layer.name)
+			var source: TileSetSource = tiles.get_source(source_id)
 			if not source is TileSetAtlasSource:
 				continue
 			_atlas_sources += 1
 			var atlas: TileSetAtlasSource = source as TileSetAtlasSource
+			_check(atlas.texture_region_size == Vector2i(16, 16), "%s atlas %d is sliced into 16px regions" % [layer.name, index])
+			var all_tiles_single_cell: bool = true
+			for tile_index: int in range(atlas.get_tiles_count()):
+				var tile_coords: Vector2i = atlas.get_tile_id(tile_index)
+				if atlas.get_tile_size_in_atlas(tile_coords) != Vector2i.ONE:
+					all_tiles_single_cell = false
+			if atlas.resource_name.begins_with("新素材 / "):
+				_check(all_tiles_single_cell, "%s new atlas %d uses independent single-cell tiles" % [layer.name, index])
 			var texture: Texture2D = atlas.texture
 			_check(texture != null, "%s atlas %d has a texture" % [layer.name, index])
 			if texture == null:
 				continue
+			var texture_path_valid: bool = texture.resource_path.begins_with(NEW_TEXTURE_ROOT) or texture.resource_path.begins_with("res://assets/atlases/") or texture.resource_path.begins_with("res://assets/tiles/")
+			_check(texture_path_valid, "%s atlas %d uses a retained old or new texture" % [layer.name, index])
 			_check(texture.get_width() > 0 and texture.get_height() > 0, "%s texture dimensions are valid" % texture.resource_path)
 			if not _textures.has(texture.resource_path):
 				var reloaded: Texture2D = load(texture.resource_path) as Texture2D
@@ -157,6 +176,8 @@ func _finish() -> void:
 		"room_size_px": [320, 176],
 		"map_size_px": [2560, 528],
 		"effective_tile_px": 8,
+		"active_tileset_root": ACTIVE_TILESET_ROOT,
+		"new_material_root": NEW_TEXTURE_ROOT,
 		"atlas_sources_checked": _atlas_sources,
 		"unique_textures_checked": _textures.size(),
 		"layers": _layers,

@@ -1,0 +1,125 @@
+extends SceneTree
+## --capture-before snapshots the user's layout before switching palettes.
+
+const SCENE_PATH: String = "res://scenes/levels/whitebox_test1.tscn"
+const SNAPSHOT_PATH: String = "res://docs/combined_scene_before.json"
+var _errors: Array[String] = []
+
+
+func _initialize() -> void:
+	call_deferred("_run")
+
+
+func _snapshot(scene: Node) -> Dictionary:
+	var layers: Dictionary = {}
+	for node: Node in scene.get_children():
+		if not node is TileMapLayer:
+			continue
+		var layer: TileMapLayer = node as TileMapLayer
+		var cells: Dictionary = {}
+		for cell: Vector2i in layer.get_used_cells():
+			var atlas: Vector2i = layer.get_cell_atlas_coords(cell)
+			cells["%d,%d" % [cell.x, cell.y]] = [layer.get_cell_source_id(cell), atlas.x, atlas.y, layer.get_cell_alternative_tile(cell)]
+		var transform: Transform2D = layer.transform
+		layers[str(layer.name)] = {"transform": [transform.x.x, transform.x.y, transform.y.x, transform.y.y, transform.origin.x, transform.origin.y], "z_index": layer.z_index, "visible": layer.visible, "modulate": layer.modulate.to_html(true), "self_modulate": layer.self_modulate.to_html(true), "cells": cells}
+	var rooms: Vector2i = scene.get("map_rooms")
+	var preview: Vector2i = scene.get("preview_room")
+	return {"map_rooms": [rooms.x, rooms.y], "preview_room": [preview.x, preview.y], "layers": layers}
+
+
+func _run() -> void:
+	var packed: PackedScene = load(SCENE_PATH) as PackedScene
+	if packed == null:
+		push_error("Scene cannot load")
+		quit(1)
+		return
+	var scene: Node = packed.instantiate()
+	var snapshot: Dictionary = _snapshot(scene)
+	if "--capture-before" in OS.get_cmdline_user_args():
+		var capture: FileAccess = FileAccess.open(SNAPSHOT_PATH, FileAccess.WRITE)
+		capture.store_string(JSON.stringify(snapshot, "\t") + "\n")
+		capture.close()
+		scene.free()
+		print("User scene snapshot captured")
+		quit(0)
+		return
+	var before: Variant = JSON.parse_string(FileAccess.get_file_as_string(SNAPSHOT_PATH))
+	var normalized: Variant = JSON.parse_string(JSON.stringify(snapshot))
+	var exact_match: bool = before == normalized
+	var preserved: bool = before is Dictionary and normalized is Dictionary
+	var added_cells: int = 0
+	if preserved:
+		preserved = before.get("map_rooms") == normalized.get("map_rooms") and before.get("preview_room") == normalized.get("preview_room")
+		for layer_name: String in before["layers"]:
+			var old_layer: Dictionary = before["layers"][layer_name]
+			var current_layer: Dictionary = normalized["layers"].get(layer_name, {})
+			for property: String in old_layer:
+				if property == "cells":
+					var old_cells: Dictionary = old_layer["cells"]
+					var new_cells: Dictionary = current_layer.get("cells", {})
+					for coord: String in old_cells:
+						if old_cells[coord] != new_cells.get(coord):
+							preserved = false
+					added_cells += maxi(new_cells.size() - old_cells.size(), 0)
+				elif old_layer[property] != current_layer.get(property):
+					preserved = false
+	var differences: Array[Dictionary] = []
+	if before is Dictionary and normalized is Dictionary:
+		for layer_name: String in normalized["layers"]:
+			var current_layer: Dictionary = normalized["layers"][layer_name]
+			var old_layer: Dictionary = before["layers"].get(layer_name, {})
+			for property: String in current_layer:
+				if old_layer.get(property) != current_layer[property]:
+					if property == "cells":
+						var old_cells: Dictionary = old_layer.get("cells", {})
+						var new_cells: Dictionary = current_layer["cells"]
+						var changed: Dictionary = {}
+						for coord: String in old_cells.keys() + new_cells.keys():
+							if old_cells.get(coord) != new_cells.get(coord):
+								changed[coord] = {"before": old_cells.get(coord), "after": new_cells.get(coord)}
+						differences.append({"layer": layer_name, "property": property, "before_count": old_cells.size(), "after_count": new_cells.size(), "changed": changed})
+					else:
+						differences.append({"layer": layer_name, "property": property, "before": old_layer.get(property), "after": current_layer[property]})
+	if not preserved:
+		_errors.append("Existing user tiles or layer transforms changed")
+	var unique_tilesets: Dictionary = {}
+	var layer_counts: Dictionary = {}
+	for node: Node in scene.get_children():
+		if not node is TileMapLayer:
+			continue
+		var layer: TileMapLayer = node as TileMapLayer
+		layer_counts[str(layer.name)] = layer.get_used_cells().size()
+		var tileset: TileSet = layer.tile_set
+		if not tileset.resource_path.begins_with("res://tilesets/combined/"):
+			_errors.append("Layer is not using the combined palette: %s" % layer.name)
+		for cell: Vector2i in layer.get_used_cells():
+			if layer.get_cell_tile_data(cell) == null:
+				_errors.append("Placed tile is invalid: %s %s" % [layer.name, cell])
+		if unique_tilesets.has(tileset.resource_path):
+			continue
+		var new_sources: int = 0
+		var old_sources: int = 0
+		for index: int in range(tileset.get_source_count()):
+			var id: int = tileset.get_source_id(index)
+			var atlas: TileSetAtlasSource = tileset.get_source(id) as TileSetAtlasSource
+			if id < 0 or id > 32767 or atlas == null or atlas.texture == null:
+				_errors.append("Invalid combined source: %s %s" % [tileset.resource_path, id])
+				continue
+			if atlas.resource_name.begins_with("新素材 / "):
+				new_sources += 1
+			elif atlas.resource_name.begins_with("旧素材 / "):
+				old_sources += 1
+			else:
+				_errors.append("Palette source is not labelled: %s" % atlas.resource_name)
+		if new_sources == 0 or old_sources == 0:
+			_errors.append("Palette is missing one material family: %s" % tileset.resource_path)
+		unique_tilesets[tileset.resource_path] = {"new_sources": new_sources, "old_sources": old_sources}
+	var report: Dictionary = {"status": "passed" if _errors.is_empty() else "failed", "existing_layout_preserved": preserved, "exact_layout_match": exact_match, "additional_cells_since_snapshot": added_cells, "room_grid": snapshot["map_rooms"], "layer_cell_counts": layer_counts, "palettes": unique_tilesets, "layout_differences": differences, "errors": _errors}
+	var file: FileAccess = FileAccess.open("res://docs/combined_scene_validation.json", FileAccess.WRITE)
+	file.store_string(JSON.stringify(report, "\t") + "\n")
+	file.close()
+	for message: String in _errors:
+		push_error(message)
+	scene.free()
+	print("Combined scene validation: %s (%d palettes, layout preserved=%s)" % [report["status"], unique_tilesets.size(), preserved])
+	quit(0 if _errors.is_empty() else 1)

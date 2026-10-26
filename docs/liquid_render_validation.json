@@ -1,0 +1,30 @@
+{
+	"liquid_animations": [
+		{
+			"distinct_rendered_frames": 4,
+			"expected_frames": 4,
+			"name": "blue",
+			"passed": true
+		},
+		{
+			"distinct_rendered_frames": 4,
+			"expected_frames": 4,
+			"name": "crimson",
+			"passed": true
+		},
+		{
+			"distinct_rendered_frames": 2,
+			"expected_frames": 2,
+			"name": "lava",
+			"passed": true
+		},
+		{
+			"distinct_rendered_frames": 2,
+			"expected_frames": 2,
+			"name": "swamp",
+			"passed": true
+		}
+	],
+	"original_liquid_cells_preserved": 17,
+	"status": "passed"
+}

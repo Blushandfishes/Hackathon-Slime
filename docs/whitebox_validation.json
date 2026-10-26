@@ -1,6 +1,7 @@
 {
-	"atlas_sources_checked": 110,
-	"checks": 365,
+	"active_tileset_root": "res://tilesets/combined/",
+	"atlas_sources_checked": 216,
+	"checks": 1419,
 	"controls_checked": [
 		"arrows",
 		"edge_wrap",
@@ -14,56 +15,56 @@
 	"layers": [
 		{
 			"name": "00_Background_背景墙",
-			"sources": 19,
-			"tileset": "res://tilesets/03_背景墙.tres",
-			"used_cells": 0
+			"sources": 38,
+			"tileset": "res://tilesets/combined/00_Background_背景墙.tres",
+			"used_cells": 1
 		},
 		{
 			"name": "10_BackDecor_后景装饰",
-			"sources": 17,
-			"tileset": "res://tilesets/04_装饰.tres",
+			"sources": 34,
+			"tileset": "res://tilesets/combined/10_装饰_前后景共用.tres",
 			"used_cells": 0
 		},
 		{
 			"name": "20_Solid_实体地形",
-			"sources": 16,
-			"tileset": "res://tilesets/01_实体地形.tres",
-			"used_cells": 0
+			"sources": 32,
+			"tileset": "res://tilesets/combined/20_Solid_实体地形.tres",
+			"used_cells": 138
 		},
 		{
 			"name": "30_OneWay_单向平台",
-			"sources": 15,
-			"tileset": "res://tilesets/02_单向平台.tres",
+			"sources": 21,
+			"tileset": "res://tilesets/combined/30_OneWay_单向平台.tres",
 			"used_cells": 0
 		},
 		{
 			"name": "40_Climb_梯子藤蔓",
-			"sources": 3,
-			"tileset": "res://tilesets/05_攀爬.tres",
+			"sources": 6,
+			"tileset": "res://tilesets/combined/40_Climb_梯子藤蔓.tres",
 			"used_cells": 0
 		},
 		{
 			"name": "50_Liquids_液体",
-			"sources": 6,
-			"tileset": "res://tilesets/06_液体.tres",
+			"sources": 15,
+			"tileset": "res://tilesets/combined/50_Liquids_液体.tres",
 			"used_cells": 0
 		},
 		{
 			"name": "60_Hazards_危险物",
-			"sources": 3,
-			"tileset": "res://tilesets/07_危险物.tres",
+			"sources": 6,
+			"tileset": "res://tilesets/combined/60_Hazards_危险物.tres",
 			"used_cells": 0
 		},
 		{
 			"name": "70_Interactables_交互标记",
-			"sources": 14,
-			"tileset": "res://tilesets/08_交互标记.tres",
+			"sources": 30,
+			"tileset": "res://tilesets/combined/70_Interactables_交互标记.tres",
 			"used_cells": 0
 		},
 		{
 			"name": "80_Foreground_前景装饰",
-			"sources": 17,
-			"tileset": "res://tilesets/04_装饰.tres",
+			"sources": 34,
+			"tileset": "res://tilesets/combined/10_装饰_前后景共用.tres",
 			"used_cells": 0
 		}
 	],
@@ -71,6 +72,7 @@
 		2560,
 		528
 	],
+	"new_material_root": "res://assets/jam_scene/atlases/",
 	"room_count": 24,
 	"room_grid": [
 		8,
@@ -82,5 +84,5 @@
 	],
 	"scene": "res://scenes/levels/whitebox_test1.tscn",
 	"status": "passed",
-	"unique_textures_checked": 65
+	"unique_textures_checked": 144
 }
