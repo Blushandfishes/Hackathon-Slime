@@ -1,6 +1,6 @@
 # Hackathon Slime 白盒工作区
 
-双击 `打开白盒项目.cmd`，直接用本机 Godot 4.7.2 打开 `scenes/levels/whitebox_test1.tscn`。也可以在 Godot 项目管理器中导入 `project.godot`。打开白盒场景后按 **F6** 运行地编预览；**F5** 运行 `scenes/game.tscn`，从 14 号房间的一维史莱姆开场进入游戏，操作见 `README.md`。
+双击 `打开白盒项目.cmd`，直接用本机 Godot 4.7.2 打开 `scenes/levels/whitebox_test1.tscn`。也可以在 Godot 项目管理器中导入 `project.godot`。F5、F6 都可以运行这份白盒。
 
 ## 地图规格
 
