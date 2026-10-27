@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "cause": "Changing the source list alone retains the previously selected scene tile brush. The scene row on the right must also be selected.",
+  "source_icons": "Both scene collections use Godot's generic PackedScene icon, not an artwork thumbnail.",
+  "original_bubble_cells": [
+    {"cell": [128, 29], "source": 6000},
+    {"cell": [128, 26], "source": 6000},
+    {"cell": [131, 28], "source": 6000}
+  ],
+  "actual_mouse_test": {
+    "selected_scene_row": "slowdevelopment_bubble",
+    "painted_cell": [134, 28],
+    "source": 6001,
+    "editor_sprite_frames": "res://assets/bubbles/slowdevelopment/slowdevelopment_frames.tres",
+    "editor_sprite_scale": [0.571428596973419, 0.571428596973419],
+    "temporary_cell_removed": true
+  },
+  "corrected_existing_cell": {"cell": [131, 28], "before_source": 6000, "after_source": 6001},
+  "final_bubble_counts": {"6000": 2, "6001": 1},
+  "one_way_layer_cells": 34,
+  "all_frame_and_collision_bounds": "378 checks passed; every frame and collider remains within its 8x8 map cell",
+  "editor_visual_confirmation": "Two blue bubbles and one pearl bubble are visible in the user's actual whitebox scene."
+}
