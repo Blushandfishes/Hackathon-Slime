@@ -3,7 +3,7 @@ extends SceneTree
 
 const PLAYER_SCENE: String = "res://scenes/player/normal_slime.tscn"
 var _bubble_scene: String = "res://scenes/platforms/blue_water_bubble.tscn"
-var _tileset_path: String = "res://tilesets/library_all/bubbles/30_OneWay_单向平台.tres"
+var _tileset_path: String = ""
 var _report_path: String = "res://docs/bubble_behavior_validation.json"
 var _source_id: int = 6000
 var _world_frame_size: Vector2 = Vector2.ZERO
@@ -81,9 +81,11 @@ func _new_probe(position: Vector2, movement: Vector2, bubble: Node) -> PassagePr
 func _run() -> void:
 	if "--slowdevelopment" in OS.get_cmdline_user_args():
 		_bubble_scene = "res://scenes/platforms/slowdevelopment_bubble.tscn"
-		_tileset_path = "res://tilesets/library_all/bubbles_slowdevelopment/30_OneWay_单向平台.tres"
 		_report_path = "res://docs/slowdevelopment_bubble_behavior_validation.json"
 		_source_id = 6001
+	var whitebox: Node = (load("res://scenes/levels/whitebox_test1.tscn") as PackedScene).instantiate()
+	_tileset_path = (whitebox.get_node("30_OneWay_单向平台") as TileMapLayer).tile_set.resource_path
+	whitebox.free()
 	if not ResourceLoader.exists(_bubble_scene) or not ResourceLoader.exists(PLAYER_SCENE) or not ResourceLoader.exists(_tileset_path):
 		_check(false, "Bubble, player and active TileSet resources are available")
 		_finish()
@@ -114,7 +116,7 @@ func _run() -> void:
 	var texture: Texture2D = sprite.sprite_frames.get_frame_texture(sprite.animation, sprite.frame)
 	if texture != null:
 		_world_frame_size = texture.get_size() * sprite.global_scale.abs()
-	_check(_world_frame_size.is_equal_approx(Vector2(8, 8)), "Painted bubble's complete frame is 8x8 world pixels")
+	_check(_world_frame_size.x <= 8.00001 and _world_frame_size.y <= 8.00001, "Painted bubble's complete frame fits within 8x8 world pixels")
 	_track(primary, "primary")
 	var primary_player: CharacterBody2D = _new_player(primary.global_position + Vector2(0, -35))
 	var leaving: StaticBody2D = _new_bubble(Vector2(100, 0), "leaving")

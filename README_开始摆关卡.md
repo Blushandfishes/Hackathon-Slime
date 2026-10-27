@@ -64,15 +64,17 @@ Caves 原版与 V2 共用的三种藤蔓已从普通植物装饰中识别出来�
 
 泡泡可复用场景为 `scenes/platforms/blue_water_bubble.tscn`，其中的 `pop_delay` 默认 2 秒。现有普通史莱姆已接入落地平台通知；独立演示场景为 `scenes/tests/bubble_platform_test.tscn`，打开后 F6 可试玩。主白盒继续保留原有地编，不自动放置测试角色或示例泡泡。
 
-新增 **SlowDevelopment / Bubble / 泡泡平台（8×8·踩踏2秒爆裂）** 与原蓝色泡泡同时保留在 `30_OneWay_单向平台`。绘制方法相同：在底部 **TileMap** 面板选择该来源，点选 **slowdevelopment_bubble** 场景条目，再用绘制工具（D）放置。每颗泡泡的世界尺寸为 **8×8**，首次踩踏后 **2 秒**失去支撑并播放原生爆裂，约 0.5 秒后删除；离开不重置，底部和侧面接触不触发。
+新增 **SlowDevelopment / Bubble / 灰白泡泡（8×8格内·踩踏2秒爆裂）** 与原蓝色泡泡同时保留在 `30_OneWay_单向平台`。绘制方法相同：在底部 **TileMap** 面板选择该来源，点选 **slowdevelopment_bubble** 场景条目，再用绘制工具（D）放置。每颗泡泡的所有画面均限制在 **8×8 方格内**，首次踩踏后 **2 秒**失去支撑并播放原生爆裂，约 0.5 秒后删除；离开不重置，底部和侧面接触不触发。
 
-新素材图集为 20 帧，每帧 24×28，静态泡泡为 24×24；待机使用完整静态图，爆裂使用原图第 14—19 帧，原文件在 `assets/bubbles/slowdevelopment/` 中保留。新泡泡与蓝色泡泡共用平台逻辑与碰撞设置，爆裂画布按比例适配，保持原图比例。当前 30 层使用 `tilesets/library_all/bubbles_slowdevelopment/30_OneWay_单向平台.tres`，原蓝泡来源编号 6000 保留，新泡来源编号 6001。独立新泡试玩场景为 `scenes/tests/slowdevelopment_bubble_test.tscn`。
+新素材图集为 20 帧，每帧 24×28，静态泡泡为 24×24；待机使用完整静态图，爆裂使用原图第 14—19 帧，原文件在 `assets/bubbles/slowdevelopment/` 中保留。两套泡泡使用独立场景和动画资源，共用踩踏逻辑。每套按照全部动画的最大帧尺寸使用固定缩放：蓝色最大为 8×8，灰白最大约 6.86×8；生成、待机和爆裂都不会超出一格，切换动画也不再额外放大或缩小。顶面碰撞为 6×1，包含在各自方格内。当前 30 层使用 `tilesets/library_all/bubbles_grid8/30_OneWay_单向平台.tres`，原蓝泡来源编号 6000、灰白泡来源编号 6001 保留。独立新泡试玩场景为 `scenes/tests/slowdevelopment_bubble_test.tscn`。`docs/bubble_grid8_preview.png` 为实际引擎的并排截图，`docs/bubble_grid_bounds_validation.json` 记录全部 115 帧与碰撞范围的检查结果。
 
 ### 石鳞蛇素材与动画预览
 
 `70_Interactables_交互标记` 使用 `tilesets/library_all/stone_snake/` 中的素材集，在原有分类素材上增加 **石鳞蛇 / 青眼拼接模块** 和 **石鳞蛇 / 红眼四向蛇头**，共 22 格、2 个完整拼接图案。原有来源编号与已摆内容保留；独立素材集位于 `tilesets/stone_scale_snake/`。
 
 `assets/stone_scale_snake/` 保留原稿、16/32 像素素材、动画帧表和可直接使用的 SpriteFrames。打开 `scenes/tests/stone_scale_snake_preview.tscn` 按 F6 可观看盘绕、展开、青眼变红眼，R 重新播放。该场景展示美术与动画，没有添加敌人行为。`data/stone_snake_manifest.json` 与 `docs/stone_snake_import_validation.json` 记录导入及核验结果；素材准备脚本默认读取项目自带 `source/`，无需原电脑的桌面目录。
+
+可复用的整蛇预制体为 `scenes/creatures/stone_scale_snake.tscn`，保持固定左上原点；16 像素版在项目的 0.5 缩放下每节为 8 像素。展开动画按 10 FPS 播放 12 帧，红眼变化按 12.5 FPS 播放 8 帧，结束后保持对应姿态。完整蛇和四向蛇头分别提供 16/32 两档 SpriteFrames，合计 20 段动画资源。`docs/stone_snake_animation_validation.json` 记录帧数、帧率、画布和实际播放衔接检查。
 
 新素材按原图像素切成 16×16 TileSet，旧素材保留原有切割、完整物件、碰撞、地形连接和动画。九层继续统一缩放为 0.5，因此实际世界格为 8×8。房间仍为 320×176，8×3 房间范围不变；普通节点在世界坐标中使用 8 像素步长。
 

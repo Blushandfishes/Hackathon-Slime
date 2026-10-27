@@ -46,7 +46,7 @@
 	"uses_painted_scene_collection_tile": true,
 	"uses_real_normal_slime_landings": true,
 	"world_frame_size": [
-		8.0,
-		8.0
+		6.85714340209961,
+		6.85714340209961
 	]
 }

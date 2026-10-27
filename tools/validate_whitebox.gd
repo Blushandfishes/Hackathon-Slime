@@ -79,7 +79,9 @@ func _run() -> void:
 		_check(layer.scale == Vector2(0.5, 0.5), "%s uses half-scale tiles" % layer.name)
 		var cells_valid: bool = true
 		for cell: Vector2i in layer.get_used_cells():
-			if not Rect2i(0, 0, 320, 66).has_point(cell) or not _valid_layer_cell(layer, cell):
+			# Authored layers can be offset: test the cell in level coordinates.
+			var level_position: Vector2 = _scene.to_local(layer.to_global(layer.map_to_local(cell)))
+			if not Rect2(Vector2.ZERO, EXPECTED_EXTENT).has_point(level_position) or not _valid_layer_cell(layer, cell):
 				cells_valid = false
 		_check(cells_valid, "%s placed tiles fit the map and resolve to valid resources" % layer.name)
 		var tiles: TileSet = layer.tile_set

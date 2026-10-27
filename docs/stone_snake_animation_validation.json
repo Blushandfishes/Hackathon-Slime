@@ -1,0 +1,10 @@
+{
+	"animation_clips": 20,
+	"checks": 390,
+	"errors": [],
+	"eye_transition_seconds": 0.64,
+	"retained_sources_compared": 37,
+	"static_tiles": 22,
+	"status": "passed",
+	"uncoil_seconds": 1.2
+}

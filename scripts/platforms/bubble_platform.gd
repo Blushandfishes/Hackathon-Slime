@@ -1,3 +1,4 @@
+@tool
 extends StaticBody2D
 ## Each painted bubble owns its countdown; only a real floor landing starts it.
 
@@ -7,7 +8,9 @@ signal popped()
 enum Phase { IDLE, COUNTDOWN, POPPING }
 
 @export_range(0.0, 60.0, 0.05) var pop_delay: float = 2.0
-@export_range(0.01, 4.0, 0.01) var pop_visual_scale_multiplier: float = 1.0
+
+# TileMap cells are 16 local pixels, displayed at 0.5 scale in the whitebox.
+const VISUAL_BOX: Vector2 = Vector2(16, 16)
 
 var phase: Phase = Phase.IDLE
 var elapsed_since_step: float = 0.0
@@ -18,11 +21,32 @@ var elapsed_since_step: float = 0.0
 
 func _ready() -> void:
 	set_physics_process(false)
+	_fit_all_animation_frames()
+	if Engine.is_editor_hint():
+		return
 	animated_sprite.animation_finished.connect(_on_animation_finished)
 	animated_sprite.play(&"idle")
 
 
+func _fit_all_animation_frames() -> void:
+	var frames: SpriteFrames = animated_sprite.sprite_frames
+	if frames == null:
+		return
+	var largest: Vector2 = Vector2.ZERO
+	for animation_name: StringName in frames.get_animation_names():
+		for index: int in range(frames.get_frame_count(animation_name)):
+			var texture: Texture2D = frames.get_frame_texture(animation_name, index)
+			if texture != null:
+				largest = largest.max(texture.get_size())
+	if largest.x > 0.0 and largest.y > 0.0:
+		var fit: float = minf(VISUAL_BOX.x / largest.x, VISUAL_BOX.y / largest.y)
+		# One scale for the entire animation avoids resizing at the pop transition.
+		animated_sprite.scale = Vector2(fit, fit)
+
+
 func on_stepped_on(body: CharacterBody2D) -> bool:
+	if Engine.is_editor_hint():
+		return false
 	if phase != Phase.IDLE or not is_instance_valid(body) or not body.is_on_floor():
 		return false
 	var upward: Vector2 = body.up_direction.normalized()
@@ -59,7 +83,6 @@ func _begin_pop() -> void:
 	collision_shape.set_deferred("disabled", true)
 	popped.emit()
 	if animated_sprite.sprite_frames != null and animated_sprite.sprite_frames.has_animation(&"pop"):
-		animated_sprite.scale *= pop_visual_scale_multiplier
 		animated_sprite.play(&"pop")
 	else:
 		queue_free()
