@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "before_cell_count": 31,
+  "after_cell_count": 31,
+  "ui_placed_cell": [
+    105,
+    15
+  ],
+  "selected_source_id": 6000,
+  "placement_method": "Actual mouse click in TileMap paint mode after selecting the scene tile row",
+  "temporary_test_cell_removed": true,
+  "runtime_validation": "22 checks passed"
+}

@@ -1,0 +1,32 @@
+{
+	"added_patterns": 2,
+	"added_sources": 2,
+	"added_tiles": 22,
+	"animation_frame_counts": {
+		"16/coiled_idle": 1,
+		"16/coiled_red_idle": 1,
+		"16/eye_to_red": 8,
+		"16/head_down_eye_to_red": 8,
+		"16/head_left_eye_to_red": 8,
+		"16/head_right_eye_to_red": 8,
+		"16/head_up_eye_to_red": 8,
+		"16/red_idle": 1,
+		"16/straight_idle": 1,
+		"16/uncoil": 12,
+		"32/coiled_idle": 1,
+		"32/coiled_red_idle": 1,
+		"32/eye_to_red": 8,
+		"32/head_down_eye_to_red": 8,
+		"32/head_left_eye_to_red": 8,
+		"32/head_right_eye_to_red": 8,
+		"32/head_up_eye_to_red": 8,
+		"32/red_idle": 1,
+		"32/straight_idle": 1,
+		"32/uncoil": 12
+	},
+	"errors": [],
+	"existing_sources_preserved": 37,
+	"library": "res://tilesets/library_all/stone_snake/70_Interactables_交互标记.tres",
+	"standalone": "res://tilesets/stone_scale_snake/70_生物_石鳞蛇.tres",
+	"status": "passed"
+}

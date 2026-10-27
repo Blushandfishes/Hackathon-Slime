@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "baseline_scene_backup": "D:\\Hackathon Slime\\docs\\backups\\whitebox_test1.before-vines-foreground-20261027-154557.tscn.bak",
+  "climb_old_name_absent": true,
+  "climb_ladder_cells_exact": true,
+  "climb_remaining_cells": 6,
+  "foreground_original_25_cells_preserved": true,
+  "foreground_vine_cells_preserved_exactly": true,
+  "foreground_total_cells": 35,
+  "vine_count": 10,
+  "all_vine_alternative_values_preserved": true,
+  "climb_transform_and_properties_unchanged": true,
+  "foreground_transform_and_properties_unchanged": true,
+  "camera_all_properties_unchanged": true,
+  "camera_properties": {
+    "position": "Vector2(160, 88)",
+    "zoom": "Vector2(2, 2)"
+  },
+  "other_node_cell_differences": [],
+  "scene_or_resources_modified_by_auditor": false
+}

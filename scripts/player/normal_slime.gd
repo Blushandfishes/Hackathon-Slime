@@ -87,10 +87,25 @@ func _physics_process(delta: float) -> void:
 		set_collision_mask_value(2, false)
 		_coyote = 0.0
 	move_and_slide()
+	_notify_landed_platforms()
 	_align_sprite()
 	if is_on_floor() and not was_grounded:
 		_landing_timer = 0.11
 	_update_pose()
+
+
+func _notify_landed_platforms() -> void:
+	if not is_on_floor():
+		return
+	var upward: Vector2 = up_direction.normalized()
+	var floor_threshold: float = cos(floor_max_angle)
+	for index: int in range(get_slide_collision_count()):
+		var contact: KinematicCollision2D = get_slide_collision(index)
+		if contact.get_normal().dot(upward) < floor_threshold:
+			continue
+		var platform: Object = contact.get_collider()
+		if platform != null and platform.has_method("on_stepped_on"):
+			platform.call("on_stepped_on", self)
 
 
 func _prepare_native_sprite() -> void:

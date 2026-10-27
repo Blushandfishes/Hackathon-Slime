@@ -1,0 +1,98 @@
+{
+  "title": "石鳞蛇 · 头身平接与红眼动画",
+  "revision": 3,
+  "date": "2026-10-27",
+  "artworkGeneration": "Built-in image_gen",
+  "view": "top-down, both cyan eyes visible",
+  "palette": "Cyan heads use only original tiles_16 RGB colours; all 14 body/tail/corner files unchanged. Red transition adds colours only inside the two eye masks.",
+  "tileNames": [
+    "head_right",
+    "head_left",
+    "head_up",
+    "head_down",
+    "tail_left",
+    "tail_right",
+    "tail_up",
+    "tail_down",
+    "body_h_a",
+    "body_h_b",
+    "body_h_c",
+    "body_v_a",
+    "body_v_b",
+    "body_v_c",
+    "corner_nw",
+    "corner_ne",
+    "corner_sw",
+    "corner_se"
+  ],
+  "tileSizes": [
+    16,
+    32
+  ],
+  "logicalBodyWidth": 12,
+  "coiledFootprint": [
+    6,
+    3
+  ],
+  "animation": {
+    "frames": 12,
+    "fps": 10,
+    "totalCells": 12,
+    "bodyCells": 10,
+    "originalPathPreserved": true
+  },
+  "sourceArchive": "石鳞蛇_贴图与展开动画.zip (successfully read)",
+  "referenceRole": "Reference image used for view and two-eye arrangement only; green colour not used",
+  "exports": {
+    "atlas": [
+      6,
+      3
+    ],
+    "animationSheet": [
+      4,
+      3
+    ],
+    "frame16": [
+      256,
+      80
+    ],
+    "frame32": [
+      512,
+      160
+    ]
+  },
+  "pixelExport": "Nearest-neighbour sampling, original-palette mapping, binary alpha, original neck port alignment",
+  "newHeadCrop": {
+    "x0": 0,
+    "y0": 314,
+    "x1": 1251,
+    "y1": 948
+  },
+  "flatConnection": {
+    "width16": 12,
+    "rows": [
+      2,
+      13
+    ],
+    "rearColumns": [
+      0,
+      7
+    ],
+    "noseOnlyTaper": true
+  },
+  "eyeAnimation": {
+    "frames": 8,
+    "frameDurationMs": 80,
+    "durationMs": 640,
+    "holdLastFrame": true,
+    "bodyPixelsLocked": true,
+    "alphaLocked": true,
+    "directions": [
+      "right",
+      "left",
+      "up",
+      "down"
+    ],
+    "redEndpointSource": "source/head_red_generated.png"
+  }
+}

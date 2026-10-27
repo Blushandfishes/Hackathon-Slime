@@ -79,7 +79,7 @@ func _run() -> void:
 		_check(layer.scale == Vector2(0.5, 0.5), "%s uses half-scale tiles" % layer.name)
 		var cells_valid: bool = true
 		for cell: Vector2i in layer.get_used_cells():
-			if not Rect2i(0, 0, 320, 66).has_point(cell) or layer.get_cell_tile_data(cell) == null:
+			if not Rect2i(0, 0, 320, 66).has_point(cell) or not _valid_layer_cell(layer, cell):
 				cells_valid = false
 		_check(cells_valid, "%s placed tiles fit the map and resolve to valid resources" % layer.name)
 		var tiles: TileSet = layer.tile_set
@@ -93,6 +93,12 @@ func _run() -> void:
 			var source_id: int = tiles.get_source_id(index)
 			_check(source_id >= 0 and source_id <= 32767, "%s source ID survives TileMap storage" % layer.name)
 			var source: TileSetSource = tiles.get_source(source_id)
+			if source is TileSetScenesCollectionSource:
+				var scenes: TileSetScenesCollectionSource = source as TileSetScenesCollectionSource
+				_check(scenes.get_scene_tiles_count() > 0, "Interactive scene source is paintable")
+				for scene_index: int in range(scenes.get_scene_tiles_count()):
+					_check(scenes.get_scene_tile_scene(scenes.get_scene_tile_id(scene_index)) != null, "Interactive scene tile loads")
+				continue
 			if not source is TileSetAtlasSource:
 				continue
 			_atlas_sources += 1
@@ -103,13 +109,13 @@ func _run() -> void:
 				var tile_coords: Vector2i = atlas.get_tile_id(tile_index)
 				if atlas.get_tile_size_in_atlas(tile_coords) != Vector2i.ONE:
 					all_tiles_single_cell = false
-			if atlas.resource_name.begins_with("新素材 / ") or atlas.resource_name.begins_with("ADVE / ") or atlas.resource_name.begins_with("Caves of Gallet / "):
+			if atlas.resource_name.begins_with("新素材 / ") or atlas.resource_name.begins_with("ADVE / ") or atlas.resource_name.begins_with("Caves of Gallet / ") or atlas.resource_name.begins_with("石鳞蛇 / "):
 				_check(all_tiles_single_cell, "%s new atlas %d uses independent single-cell tiles" % [layer.name, index])
 			var texture: Texture2D = atlas.texture
 			_check(texture != null, "%s atlas %d has a texture" % [layer.name, index])
 			if texture == null:
 				continue
-			var texture_path_valid: bool = texture.resource_path.begins_with(NEW_TEXTURE_ROOT) or texture.resource_path.begins_with("res://assets/atlases/") or texture.resource_path.begins_with("res://assets/tiles/") or texture.resource_path.begins_with("res://assets/adve/") or texture.resource_path.begins_with("res://assets/cavesofgallet/")
+			var texture_path_valid: bool = texture.resource_path.begins_with(NEW_TEXTURE_ROOT) or texture.resource_path.begins_with("res://assets/atlases/") or texture.resource_path.begins_with("res://assets/tiles/") or texture.resource_path.begins_with("res://assets/adve/") or texture.resource_path.begins_with("res://assets/cavesofgallet/") or texture.resource_path.begins_with("res://assets/stone_scale_snake/")
 			_check(texture_path_valid, "%s atlas %d uses a retained old or new texture" % [layer.name, index])
 			_check(texture.get_width() > 0 and texture.get_height() > 0, "%s texture dimensions are valid" % texture.resource_path)
 			if not _textures.has(texture.resource_path):
@@ -163,6 +169,17 @@ func _run() -> void:
 	_scene.queue_free()
 	await process_frame
 	_finish()
+
+
+func _valid_layer_cell(layer: TileMapLayer, cell: Vector2i) -> bool:
+	if layer.get_cell_tile_data(cell) != null:
+		return true
+	var id: int = layer.get_cell_source_id(cell)
+	if layer.tile_set == null or not layer.tile_set.has_source(id):
+		return false
+	var scenes: TileSetScenesCollectionSource = layer.tile_set.get_source(id) as TileSetScenesCollectionSource
+	var scene_id: int = layer.get_cell_alternative_tile(cell)
+	return scenes != null and scenes.has_scene_tile_id(scene_id) and scenes.get_scene_tile_scene(scene_id) != null
 
 
 func _finish() -> void:

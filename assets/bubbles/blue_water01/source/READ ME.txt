@@ -1,0 +1,55 @@
+Thank you for downloading my free bubble animation pack. - Graksyn.
+
+
+--- My info ---
+
+Gain access to all of my art assets and more on my patreon:
+patreon.com/graksyn
+
+Come watch me create on my Youtube:
+youtube.com/graksyn
+
+Contact me at: contact.graksyn@gmail.com
+
+--- Want more? ---
+
+If you would like to get more bubble animations, you can gain access to all of my art assets and more on my patreon!
+OR please consider purchasing the complete pack from your preferred site.
+	The complete pack includes... 
+		-Multiple size bubbles, each with its own unique animations and unique spawn and pop animation.
+		-Different versions for each animation, (clear, clear with colored ring, colored bubble, bubble with strong ring colors, solid colors, etc.)
+		-14 Unique Containers + 52 Color Liquids. (can be used for Life / Mana / Potions / etc.)
+		-Dripping & splashing animations.
+		-All animations are available in both PNG sequences and Spritesheets.
+
+
+--- INFO ---
+
+FPS (Frames Per Second)
+	The recommended bubble animation frame rate is 10 FPS (100ms).
+	The recommended dripping animation frame rate is 20 FPS (50ms) / or 30 FPS (33.33ms). - (not included in free version)
+		*Feel free to change to your liking, these are just the recommended.
+
+Demo.
+The Demo folder has examples of the different sizes and colors bubbles, as well as container examples in .gif files.
+	PLEASE DO NOT USE THESE GIF FILES FOR YOUR OWN PROJECT. - These gif files are for example purposes ONLY. 
+	The Colors in the gif file examples are not accurate compared to the .png files, due to the way gif handles multiple colors.
+
+The Start-Up/Spawn frame(s) for each animation are different depending on which animation is used.
+	NOTE: 	The frame number is referring to the PNG file names. So frame "000" is referring to the first file ("").
+		Simply add +1 to the number used below to get the "real" frame number.
+	NOTE 2:	Spritesheets have been compacted, removing repeat frames, therefore the length of the animation is different based on the color palette.
+		This makes the spritesheet pop animations different per file. But they have the same length of spawn/pop frames as listed below.
+			(Please check the file used when using spritesheet files)
+
+
+24_Pixel 	Spawn frames = 000-004	(5 frames)
+
+The End ("Pop") frames are also different depending on the animation;
+
+24_Pixel	Pop frame = 089-093	(5 frames)
+
+
+Thank you!
+Best of luck, and good game dev!~
+- Graksyn

@@ -1,0 +1,5031 @@
+{
+  "output": "C:\\Users\\chenk\\Documents\\Codex\\2026-10-27\\zai\\outputs\\石鳞蛇_平接红眼版\\snake_pixel_pack",
+  "checkedAt": "2026-10-27T08:54:31.773Z",
+  "comparisonNotes": "Preservation checks, the eye-transition first frame versus its cyan source sprite, and every eye-transition frame versus its first frame compare decoded RGBA bytes exactly, including invisible RGB. Only atlas/frame composition comparisons ignore RGB where both pixels have alpha 0.",
+  "passed": true,
+  "checkCount": 828,
+  "failed": [],
+  "checks": [
+    {
+      "name": "original_palette_read",
+      "pass": true,
+      "colorCount": 468
+    },
+    {
+      "name": "unchanged_module_count",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_dimensions",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_names",
+      "pass": true
+    },
+    {
+      "name": "tile_16_head_right_dimensions",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_head_right_crop",
+      "pass": true
+    },
+    {
+      "name": "flat_connection_16_head_right",
+      "pass": true,
+      "flatRear": true,
+      "withinBodyWidth": true,
+      "noHoles": true,
+      "taperedFront": true,
+      "columns": [
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 3,
+          "max": 12,
+          "filled": 10
+        },
+        {
+          "min": 4,
+          "max": 12,
+          "filled": 9
+        },
+        {
+          "min": 5,
+          "max": 11,
+          "filled": 7
+        },
+        {
+          "min": 6,
+          "max": 10,
+          "filled": 5
+        },
+        {
+          "min": 7,
+          "max": 9,
+          "filled": 3
+        }
+      ]
+    },
+    {
+      "name": "two_eyes_16_head_right",
+      "pass": true,
+      "components": [
+        {
+          "pixels": 3,
+          "center": {
+            "x": 10,
+            "y": 4
+          }
+        },
+        {
+          "pixels": 2,
+          "center": {
+            "x": 10,
+            "y": 11.5
+          }
+        }
+      ]
+    },
+    {
+      "name": "head_palette_16_head_right",
+      "pass": true,
+      "foreignColorCount": 0,
+      "sample": []
+    },
+    {
+      "name": "tile_16_head_left_dimensions",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_head_left_crop",
+      "pass": true
+    },
+    {
+      "name": "flat_connection_16_head_left",
+      "pass": true,
+      "flatRear": true,
+      "withinBodyWidth": true,
+      "noHoles": true,
+      "taperedFront": true,
+      "columns": [
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 3,
+          "max": 12,
+          "filled": 10
+        },
+        {
+          "min": 4,
+          "max": 12,
+          "filled": 9
+        },
+        {
+          "min": 5,
+          "max": 11,
+          "filled": 7
+        },
+        {
+          "min": 6,
+          "max": 10,
+          "filled": 5
+        },
+        {
+          "min": 7,
+          "max": 9,
+          "filled": 3
+        }
+      ]
+    },
+    {
+      "name": "two_eyes_16_head_left",
+      "pass": true,
+      "components": [
+        {
+          "pixels": 3,
+          "center": {
+            "x": 5,
+            "y": 4
+          }
+        },
+        {
+          "pixels": 2,
+          "center": {
+            "x": 5,
+            "y": 11.5
+          }
+        }
+      ]
+    },
+    {
+      "name": "head_palette_16_head_left",
+      "pass": true,
+      "foreignColorCount": 0,
+      "sample": []
+    },
+    {
+      "name": "tile_16_head_up_dimensions",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_head_up_crop",
+      "pass": true
+    },
+    {
+      "name": "flat_connection_16_head_up",
+      "pass": true,
+      "flatRear": true,
+      "withinBodyWidth": true,
+      "noHoles": true,
+      "taperedFront": true,
+      "columns": [
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 3,
+          "max": 12,
+          "filled": 10
+        },
+        {
+          "min": 4,
+          "max": 12,
+          "filled": 9
+        },
+        {
+          "min": 5,
+          "max": 11,
+          "filled": 7
+        },
+        {
+          "min": 6,
+          "max": 10,
+          "filled": 5
+        },
+        {
+          "min": 7,
+          "max": 9,
+          "filled": 3
+        }
+      ]
+    },
+    {
+      "name": "two_eyes_16_head_up",
+      "pass": true,
+      "components": [
+        {
+          "pixels": 3,
+          "center": {
+            "x": 4,
+            "y": 5
+          }
+        },
+        {
+          "pixels": 2,
+          "center": {
+            "x": 11.5,
+            "y": 5
+          }
+        }
+      ]
+    },
+    {
+      "name": "head_palette_16_head_up",
+      "pass": true,
+      "foreignColorCount": 0,
+      "sample": []
+    },
+    {
+      "name": "tile_16_head_down_dimensions",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_head_down_crop",
+      "pass": true
+    },
+    {
+      "name": "flat_connection_16_head_down",
+      "pass": true,
+      "flatRear": true,
+      "withinBodyWidth": true,
+      "noHoles": true,
+      "taperedFront": true,
+      "columns": [
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 2,
+          "max": 13,
+          "filled": 12
+        },
+        {
+          "min": 3,
+          "max": 12,
+          "filled": 10
+        },
+        {
+          "min": 4,
+          "max": 12,
+          "filled": 9
+        },
+        {
+          "min": 5,
+          "max": 11,
+          "filled": 7
+        },
+        {
+          "min": 6,
+          "max": 10,
+          "filled": 5
+        },
+        {
+          "min": 7,
+          "max": 9,
+          "filled": 3
+        }
+      ]
+    },
+    {
+      "name": "two_eyes_16_head_down",
+      "pass": true,
+      "components": [
+        {
+          "pixels": 2,
+          "center": {
+            "x": 3.5,
+            "y": 10
+          }
+        },
+        {
+          "pixels": 3,
+          "center": {
+            "x": 11,
+            "y": 10
+          }
+        }
+      ]
+    },
+    {
+      "name": "head_palette_16_head_down",
+      "pass": true,
+      "foreignColorCount": 0,
+      "sample": []
+    },
+    {
+      "name": "tile_16_tail_left_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_tail_left",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_tail_left_crop",
+      "pass": true
+    },
+    {
+      "name": "tile_16_tail_right_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_tail_right",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_tail_right_crop",
+      "pass": true
+    },
+    {
+      "name": "tile_16_tail_up_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_tail_up",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_tail_up_crop",
+      "pass": true
+    },
+    {
+      "name": "tile_16_tail_down_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_tail_down",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_tail_down_crop",
+      "pass": true
+    },
+    {
+      "name": "tile_16_body_h_a_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_body_h_a",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_body_h_a_crop",
+      "pass": true
+    },
+    {
+      "name": "tile_16_body_h_b_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_body_h_b",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_body_h_b_crop",
+      "pass": true
+    },
+    {
+      "name": "tile_16_body_h_c_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_body_h_c",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_body_h_c_crop",
+      "pass": true
+    },
+    {
+      "name": "tile_16_body_v_a_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_body_v_a",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_body_v_a_crop",
+      "pass": true
+    },
+    {
+      "name": "tile_16_body_v_b_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_body_v_b",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_body_v_b_crop",
+      "pass": true
+    },
+    {
+      "name": "tile_16_body_v_c_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_body_v_c",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_body_v_c_crop",
+      "pass": true
+    },
+    {
+      "name": "tile_16_corner_nw_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_corner_nw",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_corner_nw_crop",
+      "pass": true
+    },
+    {
+      "name": "tile_16_corner_ne_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_corner_ne",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_corner_ne_crop",
+      "pass": true
+    },
+    {
+      "name": "tile_16_corner_sw_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_corner_sw",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_corner_sw_crop",
+      "pass": true
+    },
+    {
+      "name": "tile_16_corner_se_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_16_corner_se",
+      "pass": true
+    },
+    {
+      "name": "atlas_16_corner_se_crop",
+      "pass": true
+    },
+    {
+      "name": "animation_16_original_path_compatible",
+      "pass": true
+    },
+    {
+      "name": "animation_16_metadata",
+      "pass": true
+    },
+    {
+      "name": "animation_16_file_count",
+      "pass": true,
+      "count": 12
+    },
+    {
+      "name": "animation_16_sheet_dimensions",
+      "pass": true
+    },
+    {
+      "name": "frame_16_0_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_16_0_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_16_0_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_16_1_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_16_1_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_16_1_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_16_2_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_16_2_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_16_2_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_16_3_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_16_3_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_16_3_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_16_4_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_16_4_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_16_4_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_16_5_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_16_5_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_16_5_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_16_6_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_16_6_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_16_6_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_16_7_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_16_7_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_16_7_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_16_8_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_16_8_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_16_8_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_16_9_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_16_9_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_16_9_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_16_10_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_16_10_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_16_10_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_16_11_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_16_11_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_16_11_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_dimensions",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_names",
+      "pass": true
+    },
+    {
+      "name": "tile_32_head_right_dimensions",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_head_right_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_head_right",
+      "pass": true
+    },
+    {
+      "name": "flat_connection_32_head_right",
+      "pass": true,
+      "flatRear": true,
+      "withinBodyWidth": true,
+      "noHoles": true,
+      "taperedFront": true,
+      "columns": [
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 6,
+          "max": 25,
+          "filled": 20
+        },
+        {
+          "min": 6,
+          "max": 25,
+          "filled": 20
+        },
+        {
+          "min": 8,
+          "max": 25,
+          "filled": 18
+        },
+        {
+          "min": 8,
+          "max": 25,
+          "filled": 18
+        },
+        {
+          "min": 10,
+          "max": 23,
+          "filled": 14
+        },
+        {
+          "min": 10,
+          "max": 23,
+          "filled": 14
+        },
+        {
+          "min": 12,
+          "max": 21,
+          "filled": 10
+        },
+        {
+          "min": 12,
+          "max": 21,
+          "filled": 10
+        },
+        {
+          "min": 14,
+          "max": 19,
+          "filled": 6
+        },
+        {
+          "min": 14,
+          "max": 19,
+          "filled": 6
+        }
+      ]
+    },
+    {
+      "name": "two_eyes_32_head_right",
+      "pass": true,
+      "components": [
+        {
+          "pixels": 12,
+          "center": {
+            "x": 20.5,
+            "y": 8.5
+          }
+        },
+        {
+          "pixels": 8,
+          "center": {
+            "x": 20.5,
+            "y": 23.5
+          }
+        }
+      ]
+    },
+    {
+      "name": "head_palette_32_head_right",
+      "pass": true,
+      "foreignColorCount": 0,
+      "sample": []
+    },
+    {
+      "name": "tile_32_head_left_dimensions",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_head_left_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_head_left",
+      "pass": true
+    },
+    {
+      "name": "flat_connection_32_head_left",
+      "pass": true,
+      "flatRear": true,
+      "withinBodyWidth": true,
+      "noHoles": true,
+      "taperedFront": true,
+      "columns": [
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 6,
+          "max": 25,
+          "filled": 20
+        },
+        {
+          "min": 6,
+          "max": 25,
+          "filled": 20
+        },
+        {
+          "min": 8,
+          "max": 25,
+          "filled": 18
+        },
+        {
+          "min": 8,
+          "max": 25,
+          "filled": 18
+        },
+        {
+          "min": 10,
+          "max": 23,
+          "filled": 14
+        },
+        {
+          "min": 10,
+          "max": 23,
+          "filled": 14
+        },
+        {
+          "min": 12,
+          "max": 21,
+          "filled": 10
+        },
+        {
+          "min": 12,
+          "max": 21,
+          "filled": 10
+        },
+        {
+          "min": 14,
+          "max": 19,
+          "filled": 6
+        },
+        {
+          "min": 14,
+          "max": 19,
+          "filled": 6
+        }
+      ]
+    },
+    {
+      "name": "two_eyes_32_head_left",
+      "pass": true,
+      "components": [
+        {
+          "pixels": 12,
+          "center": {
+            "x": 10.5,
+            "y": 8.5
+          }
+        },
+        {
+          "pixels": 8,
+          "center": {
+            "x": 10.5,
+            "y": 23.5
+          }
+        }
+      ]
+    },
+    {
+      "name": "head_palette_32_head_left",
+      "pass": true,
+      "foreignColorCount": 0,
+      "sample": []
+    },
+    {
+      "name": "tile_32_head_up_dimensions",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_head_up_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_head_up",
+      "pass": true
+    },
+    {
+      "name": "flat_connection_32_head_up",
+      "pass": true,
+      "flatRear": true,
+      "withinBodyWidth": true,
+      "noHoles": true,
+      "taperedFront": true,
+      "columns": [
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 6,
+          "max": 25,
+          "filled": 20
+        },
+        {
+          "min": 6,
+          "max": 25,
+          "filled": 20
+        },
+        {
+          "min": 8,
+          "max": 25,
+          "filled": 18
+        },
+        {
+          "min": 8,
+          "max": 25,
+          "filled": 18
+        },
+        {
+          "min": 10,
+          "max": 23,
+          "filled": 14
+        },
+        {
+          "min": 10,
+          "max": 23,
+          "filled": 14
+        },
+        {
+          "min": 12,
+          "max": 21,
+          "filled": 10
+        },
+        {
+          "min": 12,
+          "max": 21,
+          "filled": 10
+        },
+        {
+          "min": 14,
+          "max": 19,
+          "filled": 6
+        },
+        {
+          "min": 14,
+          "max": 19,
+          "filled": 6
+        }
+      ]
+    },
+    {
+      "name": "two_eyes_32_head_up",
+      "pass": true,
+      "components": [
+        {
+          "pixels": 12,
+          "center": {
+            "x": 8.5,
+            "y": 10.5
+          }
+        },
+        {
+          "pixels": 8,
+          "center": {
+            "x": 23.5,
+            "y": 10.5
+          }
+        }
+      ]
+    },
+    {
+      "name": "head_palette_32_head_up",
+      "pass": true,
+      "foreignColorCount": 0,
+      "sample": []
+    },
+    {
+      "name": "tile_32_head_down_dimensions",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_head_down_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_head_down",
+      "pass": true
+    },
+    {
+      "name": "flat_connection_32_head_down",
+      "pass": true,
+      "flatRear": true,
+      "withinBodyWidth": true,
+      "noHoles": true,
+      "taperedFront": true,
+      "columns": [
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 4,
+          "max": 27,
+          "filled": 24
+        },
+        {
+          "min": 6,
+          "max": 25,
+          "filled": 20
+        },
+        {
+          "min": 6,
+          "max": 25,
+          "filled": 20
+        },
+        {
+          "min": 8,
+          "max": 25,
+          "filled": 18
+        },
+        {
+          "min": 8,
+          "max": 25,
+          "filled": 18
+        },
+        {
+          "min": 10,
+          "max": 23,
+          "filled": 14
+        },
+        {
+          "min": 10,
+          "max": 23,
+          "filled": 14
+        },
+        {
+          "min": 12,
+          "max": 21,
+          "filled": 10
+        },
+        {
+          "min": 12,
+          "max": 21,
+          "filled": 10
+        },
+        {
+          "min": 14,
+          "max": 19,
+          "filled": 6
+        },
+        {
+          "min": 14,
+          "max": 19,
+          "filled": 6
+        }
+      ]
+    },
+    {
+      "name": "two_eyes_32_head_down",
+      "pass": true,
+      "components": [
+        {
+          "pixels": 8,
+          "center": {
+            "x": 7.5,
+            "y": 20.5
+          }
+        },
+        {
+          "pixels": 12,
+          "center": {
+            "x": 22.5,
+            "y": 20.5
+          }
+        }
+      ]
+    },
+    {
+      "name": "head_palette_32_head_down",
+      "pass": true,
+      "foreignColorCount": 0,
+      "sample": []
+    },
+    {
+      "name": "tile_32_tail_left_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_tail_left",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_tail_left_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_tail_left",
+      "pass": true
+    },
+    {
+      "name": "tile_32_tail_right_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_tail_right",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_tail_right_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_tail_right",
+      "pass": true
+    },
+    {
+      "name": "tile_32_tail_up_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_tail_up",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_tail_up_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_tail_up",
+      "pass": true
+    },
+    {
+      "name": "tile_32_tail_down_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_tail_down",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_tail_down_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_tail_down",
+      "pass": true
+    },
+    {
+      "name": "tile_32_body_h_a_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_body_h_a",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_body_h_a_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_body_h_a",
+      "pass": true
+    },
+    {
+      "name": "tile_32_body_h_b_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_body_h_b",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_body_h_b_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_body_h_b",
+      "pass": true
+    },
+    {
+      "name": "tile_32_body_h_c_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_body_h_c",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_body_h_c_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_body_h_c",
+      "pass": true
+    },
+    {
+      "name": "tile_32_body_v_a_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_body_v_a",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_body_v_a_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_body_v_a",
+      "pass": true
+    },
+    {
+      "name": "tile_32_body_v_b_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_body_v_b",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_body_v_b_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_body_v_b",
+      "pass": true
+    },
+    {
+      "name": "tile_32_body_v_c_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_body_v_c",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_body_v_c_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_body_v_c",
+      "pass": true
+    },
+    {
+      "name": "tile_32_corner_nw_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_corner_nw",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_corner_nw_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_corner_nw",
+      "pass": true
+    },
+    {
+      "name": "tile_32_corner_ne_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_corner_ne",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_corner_ne_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_corner_ne",
+      "pass": true
+    },
+    {
+      "name": "tile_32_corner_sw_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_corner_sw",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_corner_sw_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_corner_sw",
+      "pass": true
+    },
+    {
+      "name": "tile_32_corner_se_dimensions",
+      "pass": true
+    },
+    {
+      "name": "preserve_32_corner_se",
+      "pass": true
+    },
+    {
+      "name": "atlas_32_corner_se_crop",
+      "pass": true
+    },
+    {
+      "name": "nearest_2x_corner_se",
+      "pass": true
+    },
+    {
+      "name": "animation_32_original_path_compatible",
+      "pass": true
+    },
+    {
+      "name": "animation_32_metadata",
+      "pass": true
+    },
+    {
+      "name": "animation_32_file_count",
+      "pass": true,
+      "count": 12
+    },
+    {
+      "name": "animation_32_sheet_dimensions",
+      "pass": true
+    },
+    {
+      "name": "frame_32_0_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_32_0_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_32_0_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "frame_32_0_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_32_1_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_32_1_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_32_1_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "frame_32_1_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_32_2_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_32_2_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_32_2_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "frame_32_2_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_32_3_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_32_3_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_32_3_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "frame_32_3_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_32_4_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_32_4_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_32_4_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "frame_32_4_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_32_5_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_32_5_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_32_5_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "frame_32_5_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_32_6_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_32_6_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_32_6_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "frame_32_6_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_32_7_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_32_7_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_32_7_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "frame_32_7_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_32_8_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_32_8_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_32_8_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "frame_32_8_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_32_9_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_32_9_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_32_9_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "frame_32_9_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_32_10_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_32_10_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_32_10_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "frame_32_10_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "frame_32_11_chain",
+      "pass": true
+    },
+    {
+      "name": "frame_32_11_composition",
+      "pass": true
+    },
+    {
+      "name": "frame_32_11_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "frame_32_11_sheet_crop",
+      "pass": true
+    },
+    {
+      "name": "sprite_current_coiled_idle_96x48.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_current_coiled_idle_192x96.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_current_coiled_illustration_96x48.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_current_coiled_illustration_192x96.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_current_coiled_idle_full_256x80.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_current_straight_192x16.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_current_straight_384x32.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_current_straight_idle_full_256x80.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_current_straight_red_192x16.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_current_straight_red_384x32.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_current_straight_red_idle_full_256x80.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_mirrored_straight_left_192x16.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_mirrored_straight_left_384x32.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_mirrored_straight_left_red_192x16.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_mirrored_straight_left_red_384x32.png",
+      "pass": true
+    },
+    {
+      "name": "sprite_current_coiled_red_idle_full_256x80.png",
+      "pass": true
+    },
+    {
+      "name": "no_unverified_legacy_sprite",
+      "pass": true,
+      "extraSprites": []
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_down\\frame_00.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_down\\frame_01.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_down\\frame_02.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_down\\frame_03.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_down\\frame_04.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_down\\frame_05.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_down\\frame_06.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_down\\frame_07.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_down_sheet.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_left\\frame_00.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_left\\frame_01.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_left\\frame_02.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_left\\frame_03.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_left\\frame_04.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_left\\frame_05.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_left\\frame_06.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_left\\frame_07.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_left_sheet.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_right\\frame_00.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_right\\frame_01.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_right\\frame_02.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_right\\frame_03.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_right\\frame_04.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_right\\frame_05.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_right\\frame_06.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_right\\frame_07.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_right_sheet.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_up\\frame_00.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_up\\frame_01.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_up\\frame_02.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_up\\frame_03.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_up\\frame_04.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_up\\frame_05.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_up\\frame_06.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_up\\frame_07.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_16\\head_up_sheet.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_down\\frame_00.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_down\\frame_01.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_down\\frame_02.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_down\\frame_03.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_down\\frame_04.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_down\\frame_05.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_down\\frame_06.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_down\\frame_07.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_down_sheet.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_left\\frame_00.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_left\\frame_01.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_left\\frame_02.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_left\\frame_03.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_left\\frame_04.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_left\\frame_05.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_left\\frame_06.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_left\\frame_07.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_left_sheet.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_right\\frame_00.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_right\\frame_01.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_right\\frame_02.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_right\\frame_03.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_right\\frame_04.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_right\\frame_05.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_right\\frame_06.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_right\\frame_07.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_right_sheet.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_up\\frame_00.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_up\\frame_01.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_up\\frame_02.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_up\\frame_03.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_up\\frame_04.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_up\\frame_05.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_up\\frame_06.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_up\\frame_07.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_heads_32\\head_up_sheet.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_16\\frame_00.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_16\\frame_01.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_16\\frame_02.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_16\\frame_03.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_16\\frame_04.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_16\\frame_05.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_16\\frame_06.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_16\\frame_07.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_32\\frame_00.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_32\\frame_01.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_32\\frame_02.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_32\\frame_03.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_32\\frame_04.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_32\\frame_05.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_32\\frame_06.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_frames_32\\frame_07.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_sheet_16.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\eye_to_red_sheet_32.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_16\\frame_00.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_16\\frame_01.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_16\\frame_02.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_16\\frame_03.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_16\\frame_04.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_16\\frame_05.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_16\\frame_06.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_16\\frame_07.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_16\\frame_08.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_16\\frame_09.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_16\\frame_10.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_16\\frame_11.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_32\\frame_00.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_32\\frame_01.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_32\\frame_02.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_32\\frame_03.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_32\\frame_04.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_32\\frame_05.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_32\\frame_06.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_32\\frame_07.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_32\\frame_08.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_32\\frame_09.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_32\\frame_10.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\frames_32\\frame_11.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\uncoil_sheet_16.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_animation\\uncoil_sheet_32.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_examples\\elbow_16.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_examples\\elbow_preview.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_examples\\straight_16.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_examples\\straight_preview.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_examples\\s_curve_16.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_examples\\s_curve_preview.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\coiled_idle_192x96.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\coiled_idle_96x48.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\coiled_idle_full_256x80.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\coiled_illustration_192x96.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\coiled_illustration_96x48.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\coiled_red_idle_full_256x80.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\straight_192x16.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\straight_384x32.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\straight_idle_full_256x80.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\straight_left_192x16.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\straight_left_384x32.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\straight_left_red_192x16.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\straight_left_red_384x32.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\straight_red_192x16.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\straight_red_384x32.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_sprites\\straight_red_idle_full_256x80.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\body_h_a.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\body_h_b.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\body_h_c.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\body_v_a.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\body_v_b.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\body_v_c.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\corner_ne.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\corner_nw.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\corner_se.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\corner_sw.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\head_down.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\head_left.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\head_right.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\head_up.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\tail_down.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\tail_left.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\tail_right.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_16\\tail_up.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\body_h_a.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\body_h_b.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\body_h_c.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\body_v_a.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\body_v_b.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\body_v_c.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\corner_ne.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\corner_nw.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\corner_se.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\corner_sw.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\head_down.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\head_left.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\head_right.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\head_up.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\tail_down.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\tail_left.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\tail_right.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_32\\tail_up.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_atlas_16.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_atlas_32.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_red_16\\head_down.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_red_16\\head_left.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_red_16\\head_right.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_red_16\\head_up.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_red_32\\head_down.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_red_32\\head_left.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_red_32\\head_right.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_tiles_red_32\\head_up.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_平接与红眼预览.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "binary_alpha_设计与贴图预览.png",
+      "pass": true,
+      "nonBinaryPixels": 0
+    },
+    {
+      "name": "gif_animation/uncoil_once.gif_frame_count",
+      "pass": true,
+      "frameCount": 12,
+      "delay": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "name": "gif_展开动画预览.gif_frame_count",
+      "pass": true,
+      "frameCount": 12,
+      "delay": [
+        650,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        1000
+      ]
+    },
+    {
+      "name": "gif_animation/eye_to_red_once.gif_frame_count",
+      "pass": true,
+      "frameCount": 8,
+      "delay": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ]
+    },
+    {
+      "name": "gif_animation/eye_to_red_once.gif_timing",
+      "pass": true,
+      "delay": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "loop": 1
+    },
+    {
+      "name": "gif_红眼变化预览.gif_frame_count",
+      "pass": true,
+      "frameCount": 8,
+      "delay": [
+        650,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        1100
+      ]
+    },
+    {
+      "name": "combined_gif_exists",
+      "pass": true,
+      "files": [
+        "展开与红眼演示.gif"
+      ]
+    },
+    {
+      "name": "gif_展开与红眼演示.gif_combined_frame_count",
+      "pass": true,
+      "frameCount": 19
+    },
+    {
+      "name": "eye_to_red_16_frame_count",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_declared_files",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_timing",
+      "pass": true,
+      "durationMs": 640,
+      "loop": false,
+      "holdLastFrame": true
+    },
+    {
+      "name": "eye_to_red_16_base_matches_cyan_sprite",
+      "pass": true,
+      "rawRgbaIdentical": true
+    },
+    {
+      "name": "eye_to_red_16_sheet_dimensions",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_layout",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_two_cyan_eyes",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_0_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 0
+    },
+    {
+      "name": "eye_to_red_16_frame_0_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_0_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_starts_cyan",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_1_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_to_red_16_frame_1_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_1_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_2_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_to_red_16_frame_2_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_2_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_3_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_to_red_16_frame_3_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_3_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_4_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_to_red_16_frame_4_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_4_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_5_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_to_red_16_frame_5_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_5_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_6_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_to_red_16_frame_6_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_6_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_7_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_to_red_16_frame_7_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_frame_7_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_16_ends_red",
+      "pass": true,
+      "redEyePixels": 5,
+      "eyePixels": 5
+    },
+    {
+      "name": "eye_16_head_right_frame_count",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_declared_files",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_timing",
+      "pass": true,
+      "durationMs": 640,
+      "loop": false,
+      "holdLastFrame": true
+    },
+    {
+      "name": "eye_16_head_right_base_matches_cyan_sprite",
+      "pass": true,
+      "rawRgbaIdentical": true
+    },
+    {
+      "name": "eye_16_head_right_sheet_dimensions",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_layout",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_two_cyan_eyes",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_0_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 0
+    },
+    {
+      "name": "eye_16_head_right_frame_0_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_0_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_starts_cyan",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_1_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_right_frame_1_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_1_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_2_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_right_frame_2_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_2_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_3_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_right_frame_3_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_3_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_4_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_right_frame_4_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_4_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_5_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_right_frame_5_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_5_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_6_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_right_frame_6_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_6_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_7_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_right_frame_7_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_frame_7_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_right_ends_red",
+      "pass": true,
+      "redEyePixels": 5,
+      "eyePixels": 5
+    },
+    {
+      "name": "eye_16_head_right_permanent_red_tile",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_count",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_declared_files",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_timing",
+      "pass": true,
+      "durationMs": 640,
+      "loop": false,
+      "holdLastFrame": true
+    },
+    {
+      "name": "eye_16_head_left_base_matches_cyan_sprite",
+      "pass": true,
+      "rawRgbaIdentical": true
+    },
+    {
+      "name": "eye_16_head_left_sheet_dimensions",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_layout",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_two_cyan_eyes",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_0_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 0
+    },
+    {
+      "name": "eye_16_head_left_frame_0_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_0_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_starts_cyan",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_1_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_left_frame_1_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_1_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_2_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_left_frame_2_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_2_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_3_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_left_frame_3_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_3_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_4_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_left_frame_4_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_4_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_5_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_left_frame_5_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_5_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_6_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_left_frame_6_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_6_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_7_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_left_frame_7_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_frame_7_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_left_ends_red",
+      "pass": true,
+      "redEyePixels": 5,
+      "eyePixels": 5
+    },
+    {
+      "name": "eye_16_head_left_permanent_red_tile",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_count",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_declared_files",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_timing",
+      "pass": true,
+      "durationMs": 640,
+      "loop": false,
+      "holdLastFrame": true
+    },
+    {
+      "name": "eye_16_head_up_base_matches_cyan_sprite",
+      "pass": true,
+      "rawRgbaIdentical": true
+    },
+    {
+      "name": "eye_16_head_up_sheet_dimensions",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_layout",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_two_cyan_eyes",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_0_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 0
+    },
+    {
+      "name": "eye_16_head_up_frame_0_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_0_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_starts_cyan",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_1_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_up_frame_1_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_1_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_2_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_up_frame_2_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_2_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_3_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_up_frame_3_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_3_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_4_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_up_frame_4_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_4_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_5_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_up_frame_5_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_5_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_6_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_up_frame_6_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_6_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_7_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_up_frame_7_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_frame_7_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_up_ends_red",
+      "pass": true,
+      "redEyePixels": 5,
+      "eyePixels": 5
+    },
+    {
+      "name": "eye_16_head_up_permanent_red_tile",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_count",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_declared_files",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_timing",
+      "pass": true,
+      "durationMs": 640,
+      "loop": false,
+      "holdLastFrame": true
+    },
+    {
+      "name": "eye_16_head_down_base_matches_cyan_sprite",
+      "pass": true,
+      "rawRgbaIdentical": true
+    },
+    {
+      "name": "eye_16_head_down_sheet_dimensions",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_layout",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_two_cyan_eyes",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_0_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 0
+    },
+    {
+      "name": "eye_16_head_down_frame_0_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_0_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_starts_cyan",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_1_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_down_frame_1_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_1_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_2_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_down_frame_2_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_2_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_3_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_down_frame_3_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_3_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_4_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_down_frame_4_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_4_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_5_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_down_frame_5_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_5_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_6_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_down_frame_6_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_6_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_7_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 5
+    },
+    {
+      "name": "eye_16_head_down_frame_7_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_frame_7_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_16_head_down_ends_red",
+      "pass": true,
+      "redEyePixels": 5,
+      "eyePixels": 5
+    },
+    {
+      "name": "eye_16_head_down_permanent_red_tile",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_count",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_declared_files",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_timing",
+      "pass": true,
+      "durationMs": 640,
+      "loop": false,
+      "holdLastFrame": true
+    },
+    {
+      "name": "eye_to_red_32_base_matches_cyan_sprite",
+      "pass": true,
+      "rawRgbaIdentical": true
+    },
+    {
+      "name": "eye_to_red_32_sheet_dimensions",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_layout",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_two_cyan_eyes",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_0_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 0
+    },
+    {
+      "name": "eye_to_red_32_frame_0_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_0_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_0_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_starts_cyan",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_1_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_to_red_32_frame_1_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_1_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_1_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_2_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_to_red_32_frame_2_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_2_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_2_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_3_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_to_red_32_frame_3_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_3_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_3_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_4_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_to_red_32_frame_4_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_4_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_4_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_5_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_to_red_32_frame_5_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_5_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_5_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_6_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_to_red_32_frame_6_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_6_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_6_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_7_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_to_red_32_frame_7_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_7_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_frame_7_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_to_red_32_ends_red",
+      "pass": true,
+      "redEyePixels": 20,
+      "eyePixels": 20
+    },
+    {
+      "name": "eye_32_head_right_frame_count",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_declared_files",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_timing",
+      "pass": true,
+      "durationMs": 640,
+      "loop": false,
+      "holdLastFrame": true
+    },
+    {
+      "name": "eye_32_head_right_base_matches_cyan_sprite",
+      "pass": true,
+      "rawRgbaIdentical": true
+    },
+    {
+      "name": "eye_32_head_right_sheet_dimensions",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_layout",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_two_cyan_eyes",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_0_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 0
+    },
+    {
+      "name": "eye_32_head_right_frame_0_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_0_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_0_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_starts_cyan",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_1_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_right_frame_1_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_1_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_1_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_2_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_right_frame_2_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_2_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_2_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_3_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_right_frame_3_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_3_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_3_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_4_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_right_frame_4_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_4_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_4_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_5_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_right_frame_5_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_5_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_5_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_6_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_right_frame_6_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_6_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_6_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_7_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_right_frame_7_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_7_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_frame_7_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_right_ends_red",
+      "pass": true,
+      "redEyePixels": 20,
+      "eyePixels": 20
+    },
+    {
+      "name": "eye_32_head_right_permanent_red_tile",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_count",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_declared_files",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_timing",
+      "pass": true,
+      "durationMs": 640,
+      "loop": false,
+      "holdLastFrame": true
+    },
+    {
+      "name": "eye_32_head_left_base_matches_cyan_sprite",
+      "pass": true,
+      "rawRgbaIdentical": true
+    },
+    {
+      "name": "eye_32_head_left_sheet_dimensions",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_layout",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_two_cyan_eyes",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_0_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 0
+    },
+    {
+      "name": "eye_32_head_left_frame_0_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_0_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_0_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_starts_cyan",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_1_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_left_frame_1_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_1_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_1_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_2_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_left_frame_2_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_2_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_2_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_3_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_left_frame_3_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_3_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_3_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_4_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_left_frame_4_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_4_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_4_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_5_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_left_frame_5_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_5_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_5_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_6_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_left_frame_6_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_6_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_6_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_7_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_left_frame_7_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_7_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_frame_7_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_left_ends_red",
+      "pass": true,
+      "redEyePixels": 20,
+      "eyePixels": 20
+    },
+    {
+      "name": "eye_32_head_left_permanent_red_tile",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_count",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_declared_files",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_timing",
+      "pass": true,
+      "durationMs": 640,
+      "loop": false,
+      "holdLastFrame": true
+    },
+    {
+      "name": "eye_32_head_up_base_matches_cyan_sprite",
+      "pass": true,
+      "rawRgbaIdentical": true
+    },
+    {
+      "name": "eye_32_head_up_sheet_dimensions",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_layout",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_two_cyan_eyes",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_0_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 0
+    },
+    {
+      "name": "eye_32_head_up_frame_0_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_0_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_0_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_starts_cyan",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_1_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_up_frame_1_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_1_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_1_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_2_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_up_frame_2_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_2_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_2_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_3_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_up_frame_3_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_3_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_3_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_4_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_up_frame_4_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_4_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_4_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_5_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_up_frame_5_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_5_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_5_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_6_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_up_frame_6_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_6_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_6_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_7_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_up_frame_7_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_7_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_frame_7_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_up_ends_red",
+      "pass": true,
+      "redEyePixels": 20,
+      "eyePixels": 20
+    },
+    {
+      "name": "eye_32_head_up_permanent_red_tile",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_count",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_declared_files",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_timing",
+      "pass": true,
+      "durationMs": 640,
+      "loop": false,
+      "holdLastFrame": true
+    },
+    {
+      "name": "eye_32_head_down_base_matches_cyan_sprite",
+      "pass": true,
+      "rawRgbaIdentical": true
+    },
+    {
+      "name": "eye_32_head_down_sheet_dimensions",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_layout",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_two_cyan_eyes",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_0_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 0
+    },
+    {
+      "name": "eye_32_head_down_frame_0_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_0_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_0_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_starts_cyan",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_1_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_down_frame_1_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_1_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_1_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_2_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_down_frame_2_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_2_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_2_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_3_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_down_frame_3_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_3_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_3_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_4_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_down_frame_4_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_4_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_4_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_5_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_down_frame_5_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_5_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_5_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_6_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_down_frame_6_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_6_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_6_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_7_only_eye_rgb_changes",
+      "pass": true,
+      "changedOutsideEyes": 0,
+      "changedAlpha": 0,
+      "changedEyePixels": 20
+    },
+    {
+      "name": "eye_32_head_down_frame_7_sheet",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_7_rect",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_frame_7_nearest_2x",
+      "pass": true
+    },
+    {
+      "name": "eye_32_head_down_ends_red",
+      "pass": true,
+      "redEyePixels": 20,
+      "eyePixels": 20
+    },
+    {
+      "name": "eye_32_head_down_permanent_red_tile",
+      "pass": true
+    }
+  ]
+}

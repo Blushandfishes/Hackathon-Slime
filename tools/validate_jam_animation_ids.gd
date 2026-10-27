@@ -36,6 +36,10 @@ func _check(condition: bool, message: String) -> void:
 func _valid_tile(tileset: TileSet, source_id: int, coords: Vector2i, alternative: int) -> bool:
 	if tileset == null or source_id < 0 or source_id > 32767 or alternative < 0 or not tileset.has_source(source_id):
 		return false
+	var source: TileSetSource = tileset.get_source(source_id)
+	if source is TileSetScenesCollectionSource:
+		var scenes: TileSetScenesCollectionSource = source as TileSetScenesCollectionSource
+		return scenes.has_scene_tile_id(alternative) and scenes.get_scene_tile_scene(alternative) != null
 	var atlas: TileSetAtlasSource = tileset.get_source(source_id) as TileSetAtlasSource
 	if atlas == null or not atlas.has_tile(coords):
 		return false

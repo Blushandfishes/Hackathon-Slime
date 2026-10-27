@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/creatures/stone_scale_snake_visual.gd" id="1_visual"]
+[ext_resource type="SpriteFrames" path="res://assets/stone_scale_snake/stone_snake_frames_16.tres" id="2_frames"]
+
+[node name="StoneScaleSnake" type="Node2D"]
+texture_filter = 1
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_visual")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("2_frames")
+animation = &"coiled_idle"
+centered = false

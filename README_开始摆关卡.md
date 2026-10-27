@@ -26,11 +26,11 @@ ADVE 地形更外一圈现已单独整理在 **ADVE / 前景装饰 / …** 来�
 
 Caves of Gallet 同样按原生 8×8 切片并最近邻放大为 16×16，已按八种用途整理，包含洞窟地形、背景、木桥、梯子与链条、静态液体、火焰、终端箱体和装饰。独立分类集在 `tilesets/cavesofgallet/`，图集与原文件在 `assets/cavesofgallet/`；水流和熔岩按原图的静态拼接段提供。
 
-Caves 原版与 V2 共用的三种藤蔓已从普通植物装饰中识别出来，并补入 `40_Climb_梯子藤蔓` 的 **Caves of Gallet / 藤蔓 / 分枝·直垂·弯曲** 来源。图案中可以单独选择分枝藤叶、直垂藤蔓和弯曲藤蔓；旧装饰来源继续兼容已有摆放。含藤蔓的原版独立分类集在 `tilesets/cavesofgallet/with_vines/`。
+Caves 原版与 V2 共用的三种藤蔓已从普通植物装饰中识别出来；现统一归入 `80_Foreground_前景装饰` 的 **Caves of Gallet / 藤蔓 / 分枝·直垂·弯曲** 来源。图案中可以单独选择分枝藤叶、直垂藤蔓和弯曲藤蔓；旧装饰来源继续兼容已有摆放。此前含藤蔓的原版独立分类集仍保留在 `tilesets/cavesofgallet/with_vines/`。
 
 补充的 `cog_tileset_version2.png` 已归入 **Caves of Gallet / V2 / …** 来源：六套扩展地形、内角和宽梯保持独立分类；拼接示例和黑白辅助模板放在装饰类的参考来源中。V2 原图为 8×8 网格，绘制版同样使用 16×16 切片；有效美术已去除半透明辅助底，参考模板另保留原样。原有 Caves 瓦片编号和已摆内容继续保留。
 
-当前场景的完整分类素材库位于 `tilesets/library_all/classified/`，包含上述藤蔓、前景补充和已确认用途的素材。`data/caves_vines_manifest.json`、`data/adve_foreground_manifest.json` 记录精确切割坐标；`docs/material_details_build.json` 记录此前的保存重载、透明底、无实体碰撞和既有资源保留检查。
+当前场景的大部分分类素材库位于 `tilesets/library_all/classified/`，包含前景补充和已确认用途的素材。40 和 80 两层使用 `tilesets/library_all/vines_foreground/` 的专用分类集：**40_Climb_梯子** 保留梯子、绳索和铁链；原先攀爬类的新旧森林藤蔓、悬挂藤蔓和 Caves 藤蔓共 9 格素材、3 个藤蔓图案统一移入 **80_Foreground_前景装饰**。已摆的 10 格藤蔓同步原位移到前景，其余地编保留。前景现在有独立素材集，后景继续使用原装饰集。`docs/vines_foreground_build.json` 和 `docs/vines_foreground_independent_audit.json` 记录迁移及核验结果。
 
 已确认的生物来源在 `70_Interactables_交互标记`：**ADVE / 生物 / 地面生物**、**Caves of Gallet / 生物 / 蓝色飞行生物·姿态** 和 **橙色飞行生物·姿态**。来源内的姿态可逐格选取，图案中也有单格预设。绿色卷曲物归入装饰类的 **ADVE / 植物装饰 / 绿色卷曲植物**；蓝绿方块归入背景类的 **Caves of Gallet / 背景装饰 / 蓝绿方块**。
 
@@ -48,11 +48,31 @@ Caves 原版与 V2 共用的三种藤蔓已从普通植物装饰中识别出来�
 | 10_BackDecor_后景装饰 | 树木、岩石等后景 |
 | 20_Solid_实体地形 | 实体地形和箱子 |
 | 30_OneWay_单向平台 | 单向穿越平台 |
-| 40_Climb_梯子藤蔓 | 攀爬物 |
+| 40_Climb_梯子 | 梯子、绳索和铁链 |
 | 50_Liquids_液体 | 液体及表面动画 |
 | 60_Hazards_危险物 | 尖刺等危险标记 |
 | 70_Interactables_交互标记 | 门、钥匙、开关等标记 |
-| 80_Foreground_前景装饰 | 前景遮挡装饰 |
+| 80_Foreground_前景装饰 | 前景遮挡装饰及藤蔓 |
+
+### 泡泡单向平台
+
+`30_OneWay_单向平台` 已加入 **Graksyn / 04-Blue_Water01 / 泡泡平台（踩踏2秒爆裂）**。它是带独立逻辑的场景瓦片，可从来源列表或图案中选择并绘制；每个泡泡各自计时。角色可以从下方穿过，只有落在泡泡顶面才开始倒计时，离开或重复踩踏不会重置；2 秒后失去支撑，播放约 0.5 秒爆裂动画后消失，重新加载关卡恢复。
+
+绘制泡泡时，先选中 `30_OneWay_单向平台`，点击底部 **TileMap** 面板（`TileSet` 用于配置素材）。在左侧来源列表选 **Graksyn / 04-Blue_Water01 / …**，再点击右侧的 **blue_water_bubble** 场景条目，点击上方铅笔图标 **绘制工具（D）**，即可在地图空白处左键绘制。场景来源显示一条场景名称，不显示普通图集的切片网格；也可在 **图案** 页选择完整泡泡盖章。
+
+原美术每帧为 24×24，完整保留作者的 84 帧待机循环与 5 帧爆裂动画，使用 10 FPS。地图仍使用 16×16 格和 0.5 图层缩放；泡泡显示缩放为原图的 2/3，因此关卡中的完整尺寸为 8×8 像素，占一格，顶面碰撞同步缩小。素材位于 `assets/bubbles/blue_water01/`，原始帧、作者说明和帧表随素材保留。
+
+泡泡可复用场景为 `scenes/platforms/blue_water_bubble.tscn`，其中的 `pop_delay` 默认 2 秒。现有普通史莱姆已接入落地平台通知；独立演示场景为 `scenes/tests/bubble_platform_test.tscn`，打开后 F6 可试玩。主白盒继续保留原有地编，不自动放置测试角色或示例泡泡。
+
+新增 **SlowDevelopment / Bubble / 泡泡平台（8×8·踩踏2秒爆裂）** 与原蓝色泡泡同时保留在 `30_OneWay_单向平台`。绘制方法相同：在底部 **TileMap** 面板选择该来源，点选 **slowdevelopment_bubble** 场景条目，再用绘制工具（D）放置。每颗泡泡的世界尺寸为 **8×8**，首次踩踏后 **2 秒**失去支撑并播放原生爆裂，约 0.5 秒后删除；离开不重置，底部和侧面接触不触发。
+
+新素材图集为 20 帧，每帧 24×28，静态泡泡为 24×24；待机使用完整静态图，爆裂使用原图第 14—19 帧，原文件在 `assets/bubbles/slowdevelopment/` 中保留。新泡泡与蓝色泡泡共用平台逻辑与碰撞设置，爆裂画布按比例适配，保持原图比例。当前 30 层使用 `tilesets/library_all/bubbles_slowdevelopment/30_OneWay_单向平台.tres`，原蓝泡来源编号 6000 保留，新泡来源编号 6001。独立新泡试玩场景为 `scenes/tests/slowdevelopment_bubble_test.tscn`。
+
+### 石鳞蛇素材与动画预览
+
+`70_Interactables_交互标记` 使用 `tilesets/library_all/stone_snake/` 中的素材集，在原有分类素材上增加 **石鳞蛇 / 青眼拼接模块** 和 **石鳞蛇 / 红眼四向蛇头**，共 22 格、2 个完整拼接图案。原有来源编号与已摆内容保留；独立素材集位于 `tilesets/stone_scale_snake/`。
+
+`assets/stone_scale_snake/` 保留原稿、16/32 像素素材、动画帧表和可直接使用的 SpriteFrames。打开 `scenes/tests/stone_scale_snake_preview.tscn` 按 F6 可观看盘绕、展开、青眼变红眼，R 重新播放。该场景展示美术与动画，没有添加敌人行为。`data/stone_snake_manifest.json` 与 `docs/stone_snake_import_validation.json` 记录导入及核验结果；素材准备脚本默认读取项目自带 `source/`，无需原电脑的桌面目录。
 
 新素材按原图像素切成 16×16 TileSet，旧素材保留原有切割、完整物件、碰撞、地形连接和动画。九层继续统一缩放为 0.5，因此实际世界格为 8×8。房间仍为 320×176，8×3 房间范围不变；普通节点在世界坐标中使用 8 像素步长。
 

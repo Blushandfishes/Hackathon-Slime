@@ -1,0 +1,148 @@
+{
+  "status": "migration_safe_for_current_saved_state",
+  "climb_cell_count": 16,
+  "foreground_cell_count": 25,
+  "vine_cell_count": 10,
+  "vine_cells": [
+    {
+      "map_x": 168,
+      "map_y": 41,
+      "source_id": 5000,
+      "atlas_x": 6,
+      "atlas_y": 10,
+      "alternative": 0
+    },
+    {
+      "map_x": 169,
+      "map_y": 41,
+      "source_id": 5000,
+      "atlas_x": 6,
+      "atlas_y": 10,
+      "alternative": 0
+    },
+    {
+      "map_x": 170,
+      "map_y": 41,
+      "source_id": 5000,
+      "atlas_x": 5,
+      "atlas_y": 10,
+      "alternative": 0
+    },
+    {
+      "map_x": 167,
+      "map_y": 41,
+      "source_id": 5000,
+      "atlas_x": 7,
+      "atlas_y": 10,
+      "alternative": 0
+    },
+    {
+      "map_x": 166,
+      "map_y": 41,
+      "source_id": 5000,
+      "atlas_x": 6,
+      "atlas_y": 10,
+      "alternative": 0
+    },
+    {
+      "map_x": 165,
+      "map_y": 41,
+      "source_id": 5000,
+      "atlas_x": 5,
+      "atlas_y": 10,
+      "alternative": 0
+    },
+    {
+      "map_x": 161,
+      "map_y": 41,
+      "source_id": 5000,
+      "atlas_x": 6,
+      "atlas_y": 10,
+      "alternative": 0
+    },
+    {
+      "map_x": 162,
+      "map_y": 41,
+      "source_id": 5000,
+      "atlas_x": 7,
+      "atlas_y": 10,
+      "alternative": 0
+    },
+    {
+      "map_x": 163,
+      "map_y": 41,
+      "source_id": 5000,
+      "atlas_x": 7,
+      "atlas_y": 10,
+      "alternative": 0
+    },
+    {
+      "map_x": 164,
+      "map_y": 41,
+      "source_id": 5000,
+      "atlas_x": 6,
+      "atlas_y": 10,
+      "alternative": 0
+    }
+  ],
+  "remaining_ladder_cells": [
+    [
+      122,
+      25,
+      2017,
+      0,
+      0,
+      0
+    ],
+    [
+      122,
+      24,
+      2009,
+      5,
+      0,
+      0
+    ],
+    [
+      122,
+      23,
+      2009,
+      5,
+      0,
+      0
+    ],
+    [
+      122,
+      22,
+      2009,
+      5,
+      0,
+      0
+    ],
+    [
+      122,
+      21,
+      2009,
+      5,
+      0,
+      0
+    ],
+    [
+      122,
+      20,
+      2017,
+      1,
+      0,
+      0
+    ]
+  ],
+  "foreground_destination_conflicts": [],
+  "matching_layer_transform": true,
+  "world_grid_px": 8,
+  "all_vine_alternatives_zero": true,
+  "safe_editor_mutation": "Add same source/atlas/map coords in foreground, erase matching climb cells with source_id -1, then rename layer; use batch rollback and save. Refresh live state before writes.",
+  "mcp_limitations": [
+    "node_set_property does not coerce JSON to PackedByteArray (node_handler.gd:1030).",
+    "tilemap_set_cell does not pass alternative; safe here because all 10 vine cells have alternative 0."
+  ],
+  "scene_resources_not_modified": true
+}

@@ -1,0 +1,71 @@
+{
+  "file_counts": {
+    ".json": 10,
+    ".png": 189,
+    ".txt": 3,
+    ".gif": 5
+  },
+  "png_dimensions": {
+    "tiles_atlas_16.png": [
+      96,
+      48
+    ],
+    "tiles_atlas_32.png": [
+      192,
+      96
+    ],
+    "animation/uncoil_sheet_16.png": [
+      1024,
+      240
+    ],
+    "animation/uncoil_sheet_32.png": [
+      2048,
+      480
+    ],
+    "animation/eye_to_red_sheet_16.png": [
+      1024,
+      160
+    ],
+    "animation/eye_to_red_sheet_32.png": [
+      2048,
+      320
+    ],
+    "sprites/coiled_idle_full_256x80.png": [
+      256,
+      80
+    ],
+    "sprites/straight_idle_full_256x80.png": [
+      256,
+      80
+    ]
+  },
+  "atlas_png_equality": {
+    "count": 36,
+    "all_passed": false
+  },
+  "animation_frame_equality": {
+    "count": 40,
+    "all_passed": true
+  },
+  "scale32_pixel_equal": {
+    "count": 18,
+    "all_passed": false
+  },
+  "body_width_16": 12,
+  "permission_files": [],
+  "atlas_visible_pixels_equality": {
+    "count": 36,
+    "all_passed": true
+  },
+  "scale32_visible_pixels_equality": {
+    "count": 18,
+    "all_passed": true
+  },
+  "hidden_rgb_note": "Raw RGBA differences in static atlas and nearest-neighbour 32px comparison occur only where alpha is zero. Visible RGB and alpha all match.",
+  "continuous_animation_endpoints": {
+    "uncoil_start_idle": true,
+    "uncoil_end_idle": true,
+    "uncoil_end_eye_start": true,
+    "red_end_idle": true
+  }
+}

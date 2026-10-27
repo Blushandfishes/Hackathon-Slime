@@ -1,0 +1,32 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/platforms/slowdevelopment_bubble.tscn" id="1_w0jms"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ib0h8"]
+resource_name = "SlowDevelopment / Bubble / 泡泡平台（8×8·踩踏2秒爆裂）"
+tile_data = PackedInt32Array(0, 6001, 0)
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_vr0le"]
+resource_name = "SlowDevelopment / Bubble / 泡泡平台（8×8·踩踏2秒爆裂）"
+scenes/0/scene = ExtResource("1_w0jms")
+
+[resource]
+resource_name = "SlowDevelopment / Bubble / 泡泡平台（8×8·踩踏2秒爆裂）"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/6001 = SubResource("TileSetScenesCollectionSource_vr0le")
+pattern_0 = SubResource("TileMapPattern_ib0h8")

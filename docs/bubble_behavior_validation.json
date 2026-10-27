@@ -1,0 +1,52 @@
+{
+	"bubble_scene": "res://scenes/platforms/blue_water_bubble.tscn",
+	"checks": 23,
+	"errors": [],
+	"events": {
+		"below": {
+			"pop_count": 0,
+			"pop_frame": -1,
+			"step_count": 0,
+			"step_frame": -1
+		},
+		"later": {
+			"pop_count": 1,
+			"pop_frame": 217,
+			"step_count": 1,
+			"step_frame": 97
+		},
+		"leaving": {
+			"pop_count": 1,
+			"pop_frame": 146,
+			"step_count": 1,
+			"step_frame": 26
+		},
+		"primary": {
+			"pop_count": 1,
+			"pop_frame": 146,
+			"step_count": 1,
+			"step_frame": 26
+		},
+		"side": {
+			"pop_count": 0,
+			"pop_frame": -1,
+			"step_count": 0,
+			"step_frame": -1
+		},
+		"untouched": {
+			"pop_count": 0,
+			"pop_frame": -1,
+			"step_count": 0,
+			"step_frame": -1
+		}
+	},
+	"physics_hz": 60,
+	"source_id": 6000,
+	"status": "passed",
+	"uses_painted_scene_collection_tile": true,
+	"uses_real_normal_slime_landings": true,
+	"world_frame_size": [
+		8.0,
+		8.0
+	]
+}

@@ -209,6 +209,20 @@ func _compare_sources(combined: TileSet, original: TileSet, source_offset: int, 
 		if not combined.has_source(new_id):
 			_errors.append("Source was lost: %s / %d" % [category, new_id])
 			continue
+		if original.get_source(old_id) is TileSetScenesCollectionSource:
+			var old_scenes: TileSetScenesCollectionSource = original.get_source(old_id) as TileSetScenesCollectionSource
+			var new_scenes: TileSetScenesCollectionSource = combined.get_source(new_id) as TileSetScenesCollectionSource
+			if new_scenes == null or old_scenes.get_scene_tiles_count() != new_scenes.get_scene_tiles_count():
+				_errors.append("Scene collection changed: %s / %d" % [category, new_id])
+				continue
+			for scene_index: int in range(old_scenes.get_scene_tiles_count()):
+				var scene_id: int = old_scenes.get_scene_tile_id(scene_index)
+				if not new_scenes.has_scene_tile_id(scene_id):
+					_errors.append("Scene tile was lost")
+					continue
+				if new_scenes.get_scene_tile_scene(scene_id).resource_path != old_scenes.get_scene_tile_scene(scene_id).resource_path or new_scenes.get_scene_tile_display_placeholder(scene_id) != old_scenes.get_scene_tile_display_placeholder(scene_id):
+					_errors.append("Scene tile resource identity changed")
+			continue
 		var before: TileSetAtlasSource = original.get_source(old_id) as TileSetAtlasSource
 		var after: TileSetAtlasSource = combined.get_source(new_id) as TileSetAtlasSource
 		if before == null or after == null:

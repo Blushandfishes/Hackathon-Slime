@@ -34,6 +34,8 @@ func _run() -> void:
 		var category: Dictionary = manifests[0]["categories"][category_index]
 		var key: String = str(category["key"])
 		var layer: TileMapLayer = scene.get_node_or_null(NodePath(str(category["scene_node"]))) as TileMapLayer
+		if layer == null and str(category["scene_node"]) == "40_Climb_梯子藤蔓":
+			layer = scene.get_node_or_null("40_Climb_梯子") as TileMapLayer
 		if layer == null or layer.tile_set == null:
 			_errors.append("Missing active layer: %s" % key)
 			continue
@@ -124,6 +126,12 @@ func _copy_external(original: TileSet) -> TileSet:
 		var new_atlas: TileSetAtlasSource = copied.get_source(id) as TileSetAtlasSource
 		if old_atlas != null and new_atlas != null:
 			new_atlas.texture = old_atlas.texture
+		var old_scenes: TileSetScenesCollectionSource = original.get_source(id) as TileSetScenesCollectionSource
+		var new_scenes: TileSetScenesCollectionSource = copied.get_source(id) as TileSetScenesCollectionSource
+		if old_scenes != null and new_scenes != null:
+			for scene_index: int in range(old_scenes.get_scene_tiles_count()):
+				var scene_id: int = old_scenes.get_scene_tile_id(scene_index)
+				new_scenes.set_scene_tile_scene(scene_id, old_scenes.get_scene_tile_scene(scene_id))
 	return copied
 
 

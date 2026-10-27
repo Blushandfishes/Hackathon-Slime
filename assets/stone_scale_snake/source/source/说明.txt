@@ -1,0 +1,4 @@
+head_topdown_generated.png：本次平接双眼头原稿。
+head_red_generated.png：红眼终点原稿。
+palette_reference_previous_head.png：旧版头，仅作配色与修改前参考。
+实际游戏贴图位于tiles_16/、tiles_32/。红眼图只将生成的红眼颜色通过青眼像素掩码合入，锁定眼睛之外每个像素。

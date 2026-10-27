@@ -4,6 +4,8 @@ extends SceneTree
 const SCENE_PATH: String = "res://scenes/levels/whitebox_test1.tscn"
 const SNAPSHOT_PATH: String = "res://docs/combined_scene_before.json"
 var _errors: Array[String] = []
+var _expected_vine_moves: int = 0
+var _expected_layer_rename: bool = false
 
 
 func _initialize() -> void:
@@ -45,6 +47,23 @@ func _run() -> void:
 		return
 	var before: Variant = JSON.parse_string(FileAccess.get_file_as_string(SNAPSHOT_PATH))
 	var normalized: Variant = JSON.parse_string(JSON.stringify(snapshot))
+	if before is Dictionary and normalized is Dictionary and before["layers"].has("40_Climb_梯子藤蔓") and normalized["layers"].has("40_Climb_梯子"):
+		# Account only for the user-requested rename and exact vine relocation.
+		var vine_coords: Dictionary = {58: [[1, 0]], 59: [[3, 0]], 60: [[3, 0]], 2009: [[9, 0]], 2017: [[3, 0]], 2037: [[3, 0]], 5000: [[5, 10], [6, 10], [7, 10]]}
+		var ladder: Dictionary = before["layers"]["40_Climb_梯子藤蔓"]
+		var front_cells: Dictionary = before["layers"]["80_Foreground_前景装饰"]["cells"]
+		for coord: String in ladder["cells"].keys():
+			var tile: Array = ladder["cells"][coord]
+			var id: int = int(tile[0])
+			if vine_coords.has(id) and [int(tile[1]), int(tile[2])] in vine_coords[id]:
+				if front_cells.has(coord):
+					_errors.append("Vine relocation collided with an existing foreground cell")
+				front_cells[coord] = tile
+				ladder["cells"].erase(coord)
+				_expected_vine_moves += 1
+		before["layers"].erase("40_Climb_梯子藤蔓")
+		before["layers"]["40_Climb_梯子"] = ladder
+		_expected_layer_rename = true
 	var exact_match: bool = before == normalized
 	var preserved: bool = before is Dictionary and normalized is Dictionary
 	var added_cells: int = 0
@@ -93,7 +112,7 @@ func _run() -> void:
 		if not tileset.resource_path.begins_with("res://tilesets/library_all/"):
 			_errors.append("Layer is not using the combined palette: %s" % layer.name)
 		for cell: Vector2i in layer.get_used_cells():
-			if layer.get_cell_tile_data(cell) == null:
+			if not _valid_layer_cell(layer, cell):
 				_errors.append("Placed tile is invalid: %s %s" % [layer.name, cell])
 		if unique_tilesets.has(tileset.resource_path):
 			continue
@@ -101,8 +120,20 @@ func _run() -> void:
 		var old_sources: int = 0
 		var adve_sources: int = 0
 		var caves_sources: int = 0
+		var snake_sources: int = 0
+		var scene_sources: int = 0
 		for index: int in range(tileset.get_source_count()):
 			var id: int = tileset.get_source_id(index)
+			var source: TileSetSource = tileset.get_source(id)
+			if source is TileSetScenesCollectionSource:
+				var scenes: TileSetScenesCollectionSource = source as TileSetScenesCollectionSource
+				if id < 0 or id > 32767 or not (source.resource_name.begins_with("Graksyn / ") or source.resource_name.begins_with("SlowDevelopment / ")) or scenes.get_scene_tiles_count() == 0:
+					_errors.append("Invalid interactive scene source")
+				for scene_index: int in range(scenes.get_scene_tiles_count()):
+					if scenes.get_scene_tile_scene(scenes.get_scene_tile_id(scene_index)) == null:
+						_errors.append("Interactive scene source has a missing scene")
+				scene_sources += 1
+				continue
 			var atlas: TileSetAtlasSource = tileset.get_source(id) as TileSetAtlasSource
 			if id < 0 or id > 32767 or atlas == null or atlas.texture == null:
 				_errors.append("Invalid combined source: %s %s" % [tileset.resource_path, id])
@@ -115,12 +146,14 @@ func _run() -> void:
 				adve_sources += 1
 			elif atlas.resource_name.begins_with("Caves of Gallet / "):
 				caves_sources += 1
+			elif atlas.resource_name.begins_with("石鳞蛇 / "):
+				snake_sources += 1
 			else:
 				_errors.append("Palette source is not labelled: %s" % atlas.resource_name)
 		if new_sources == 0 or old_sources == 0 or adve_sources == 0 or caves_sources == 0:
 			_errors.append("Palette is missing one material family: %s" % tileset.resource_path)
-		unique_tilesets[tileset.resource_path] = {"new_sources": new_sources, "old_sources": old_sources, "adve_sources": adve_sources, "cavesofgallet_sources": caves_sources}
-	var report: Dictionary = {"status": "passed" if _errors.is_empty() else "failed", "existing_layout_preserved": preserved, "exact_layout_match": exact_match, "additional_cells_since_snapshot": added_cells, "room_grid": snapshot["map_rooms"], "layer_cell_counts": layer_counts, "palettes": unique_tilesets, "layout_differences": differences, "errors": _errors}
+		unique_tilesets[tileset.resource_path] = {"new_sources": new_sources, "old_sources": old_sources, "adve_sources": adve_sources, "cavesofgallet_sources": caves_sources, "stone_snake_sources": snake_sources, "interactive_scene_sources": scene_sources}
+	var report: Dictionary = {"status": "passed" if _errors.is_empty() else "failed", "existing_layout_preserved": preserved, "exact_layout_match": exact_match, "expected_vine_moves": _expected_vine_moves, "expected_layer_rename": _expected_layer_rename, "additional_cells_since_snapshot": added_cells, "room_grid": snapshot["map_rooms"], "layer_cell_counts": layer_counts, "palettes": unique_tilesets, "layout_differences": differences, "errors": _errors}
 	var file: FileAccess = FileAccess.open("res://docs/combined_scene_validation.json", FileAccess.WRITE)
 	file.store_string(JSON.stringify(report, "\t") + "\n")
 	file.close()
@@ -129,3 +162,14 @@ func _run() -> void:
 	scene.free()
 	print("Combined scene validation: %s (%d palettes, layout preserved=%s)" % [report["status"], unique_tilesets.size(), preserved])
 	quit(0 if _errors.is_empty() else 1)
+
+
+func _valid_layer_cell(layer: TileMapLayer, cell: Vector2i) -> bool:
+	if layer.get_cell_tile_data(cell) != null:
+		return true
+	var id: int = layer.get_cell_source_id(cell)
+	if layer.tile_set == null or not layer.tile_set.has_source(id):
+		return false
+	var scenes: TileSetScenesCollectionSource = layer.tile_set.get_source(id) as TileSetScenesCollectionSource
+	var scene_id: int = layer.get_cell_alternative_tile(cell)
+	return scenes != null and scenes.has_scene_tile_id(scene_id) and scenes.get_scene_tile_scene(scene_id) != null

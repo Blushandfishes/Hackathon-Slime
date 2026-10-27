@@ -41,6 +41,8 @@ func _run() -> void:
 		var category: Dictionary = raw_category
 		var key: String = str(category["key"])
 		var node: TileMapLayer = scene.get_node_or_null(NodePath(str(category["scene_node"]))) as TileMapLayer
+		if node == null and str(category["scene_node"]) == "40_Climb_梯子藤蔓":
+			node = scene.get_node_or_null("40_Climb_梯子") as TileMapLayer
 		if node == null or node.tile_set == null:
 			_errors.append("Missing active material layer: %s" % key)
 			continue

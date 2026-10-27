@@ -1,0 +1,213 @@
+{
+  "status": "passed",
+  "climb_palette": "D:\\Hackathon Slime\\tilesets\\library_all\\classified\\40_Climb_梯子藤蔓.tres",
+  "foreground_palette": "D:\\Hackathon Slime\\tilesets\\library_all\\classified\\10_装饰_前后景共用.tres",
+  "moving_tile_count": 9,
+  "moving_source_count": 7,
+  "entries": [
+    {
+      "source_id": 58,
+      "source_name": "新素材 / forest / props",
+      "move_coords": [
+        [
+          1,
+          0
+        ]
+      ],
+      "stay_coords": [
+        [
+          0,
+          0
+        ]
+      ],
+      "target_source_exists": false,
+      "target_occupied_coords": [],
+      "target_coord_conflicts": []
+    },
+    {
+      "source_id": 59,
+      "source_name": "新素材 / vol2 / climb",
+      "move_coords": [
+        [
+          3,
+          0
+        ]
+      ],
+      "stay_coords": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "target_source_exists": false,
+      "target_occupied_coords": [],
+      "target_coord_conflicts": []
+    },
+    {
+      "source_id": 60,
+      "source_name": "新素材 / vol3 / climb",
+      "move_coords": [
+        [
+          3,
+          0
+        ]
+      ],
+      "stay_coords": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "target_source_exists": false,
+      "target_occupied_coords": [],
+      "target_coord_conflicts": []
+    },
+    {
+      "source_id": 2009,
+      "source_name": "旧素材 / 森林 · 场景道具 | Forest / Props",
+      "move_coords": [
+        [
+          9,
+          0
+        ]
+      ],
+      "stay_coords": [
+        [
+          5,
+          0
+        ]
+      ],
+      "target_source_exists": true,
+      "target_occupied_coords": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "target_coord_conflicts": []
+    },
+    {
+      "source_id": 2017,
+      "source_name": "旧素材 / 洞穴与遗迹 · 攀爬组件 | Vol. 2 / Climbing Parts",
+      "move_coords": [
+        [
+          3,
+          0
+        ]
+      ],
+      "stay_coords": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "target_source_exists": false,
+      "target_occupied_coords": [],
+      "target_coord_conflicts": []
+    },
+    {
+      "source_id": 2037,
+      "source_name": "旧素材 / 城堡与沼泽 · 攀爬组件 | Vol. 3 / Climbing Parts",
+      "move_coords": [
+        [
+          3,
+          0
+        ]
+      ],
+      "stay_coords": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "target_source_exists": false,
+      "target_occupied_coords": [],
+      "target_coord_conflicts": []
+    },
+    {
+      "source_id": 5000,
+      "source_name": "Caves of Gallet / 藤蔓 / 分枝·直垂·弯曲",
+      "move_coords": [
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "stay_coords": [],
+      "target_source_exists": false,
+      "target_occupied_coords": [],
+      "target_coord_conflicts": []
+    }
+  ],
+  "moving_patterns": [
+    "Caves of Gallet / 藤蔓 / 分枝藤叶",
+    "Caves of Gallet / 藤蔓 / 直垂藤蔓",
+    "Caves of Gallet / 藤蔓 / 弯曲藤蔓"
+  ],
+  "keep_in_climb": [
+    "all ladder variants",
+    "ADVE/Caves iron chains",
+    "vol2/vol3 ropes"
+  ],
+  "note": "Current 10_BackDecor and 80_Foreground share a single palette; exclusive foreground classification requires a dedicated foreground palette or an explicit documented shared decoration choice. No resources or scene were modified."
+}

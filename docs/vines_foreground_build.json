@@ -1,0 +1,80 @@
+{
+	"errors": [],
+	"foreground_path": "res://tilesets/library_all/vines_foreground/80_Foreground_前景装饰.tres",
+	"ladder_path": "res://tilesets/library_all/vines_foreground/40_Climb_梯子.tres",
+	"moved_palette_tiles": 9,
+	"moved_patterns": 3,
+	"placed_vines": [
+		{
+			"atlas_col": 6,
+			"atlas_row": 10,
+			"map_x": 168,
+			"map_y": 41,
+			"source_id": 5000
+		},
+		{
+			"atlas_col": 6,
+			"atlas_row": 10,
+			"map_x": 169,
+			"map_y": 41,
+			"source_id": 5000
+		},
+		{
+			"atlas_col": 5,
+			"atlas_row": 10,
+			"map_x": 170,
+			"map_y": 41,
+			"source_id": 5000
+		},
+		{
+			"atlas_col": 7,
+			"atlas_row": 10,
+			"map_x": 167,
+			"map_y": 41,
+			"source_id": 5000
+		},
+		{
+			"atlas_col": 6,
+			"atlas_row": 10,
+			"map_x": 166,
+			"map_y": 41,
+			"source_id": 5000
+		},
+		{
+			"atlas_col": 5,
+			"atlas_row": 10,
+			"map_x": 165,
+			"map_y": 41,
+			"source_id": 5000
+		},
+		{
+			"atlas_col": 6,
+			"atlas_row": 10,
+			"map_x": 161,
+			"map_y": 41,
+			"source_id": 5000
+		},
+		{
+			"atlas_col": 7,
+			"atlas_row": 10,
+			"map_x": 162,
+			"map_y": 41,
+			"source_id": 5000
+		},
+		{
+			"atlas_col": 7,
+			"atlas_row": 10,
+			"map_x": 163,
+			"map_y": 41,
+			"source_id": 5000
+		},
+		{
+			"atlas_col": 6,
+			"atlas_row": 10,
+			"map_x": 164,
+			"map_y": 41,
+			"source_id": 5000
+		}
+	],
+	"status": "passed"
+}

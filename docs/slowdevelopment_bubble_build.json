@@ -1,0 +1,24 @@
+{
+	"delay_seconds": 2.0,
+	"errors": [],
+	"idle_fps": 10.0,
+	"idle_frames": 1,
+	"library_path": "res://tilesets/library_all/bubbles_slowdevelopment/30_OneWay_单向平台.tres",
+	"native_frame_size": [
+		24.0,
+		24.0
+	],
+	"original_patterns_preserved": 15,
+	"original_sources_preserved": 24,
+	"platform_scene": "res://scenes/platforms/slowdevelopment_bubble.tscn",
+	"pop_fps": 12.0,
+	"pop_frames": 6,
+	"scene_tile_id": 0,
+	"source_id": 6001,
+	"spawn_frames": 14,
+	"status": "passed",
+	"world_display_size": [
+		8,
+		8
+	]
+}

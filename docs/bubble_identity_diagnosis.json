@@ -1,0 +1,116 @@
+{
+	"cells": [
+		{
+			"cell": [
+				0,
+				0
+			],
+			"map_to_local": [
+				8.0,
+				8.0
+			],
+			"world_cell_rect": [
+				0,
+				0,
+				8,
+				8
+			],
+			"world_center": [
+				4.0,
+				4.0
+			]
+		},
+		{
+			"cell": [
+				2,
+				0
+			],
+			"map_to_local": [
+				40.0,
+				8.0
+			],
+			"world_cell_rect": [
+				16,
+				0,
+				8,
+				8
+			],
+			"world_center": [
+				20.0,
+				4.0
+			]
+		}
+	],
+	"instances": [
+		{
+			"frame_size": [
+				24.0,
+				24.0
+			],
+			"frames_instance_id": -9223372001454848383,
+			"frames_path": "res://assets/bubbles/blue_water01/blue_water01_frames.tres",
+			"global_position": [
+				4.0,
+				4.0
+			],
+			"global_scale": [
+				0.333333343267441,
+				0.333333343267441
+			],
+			"position": [
+				8.0,
+				8.0
+			],
+			"root_name": "@StaticBody2D@2",
+			"scene": "res://scenes/platforms/blue_water_bubble.tscn",
+			"sprite_position": [
+				0.0,
+				0.0
+			],
+			"texture_atlas": "res://assets/bubbles/blue_water01/spritesheet.png",
+			"texture_hash": "83c460ac395e108bc9bfa0949ded2ddeb1fe00dcfb87a1ea85e6c6a505188836",
+			"visual_rect": [
+				0.0,
+				0.0,
+				8.0,
+				8.0
+			]
+		},
+		{
+			"frame_size": [
+				24.0,
+				24.0
+			],
+			"frames_instance_id": -9223372000397883745,
+			"frames_path": "res://assets/bubbles/slowdevelopment/slowdevelopment_frames.tres",
+			"global_position": [
+				20.0,
+				4.0
+			],
+			"global_scale": [
+				0.333333343267441,
+				0.333333343267441
+			],
+			"position": [
+				40.0,
+				8.0
+			],
+			"root_name": "@StaticBody2D@3",
+			"scene": "res://scenes/platforms/slowdevelopment_bubble.tscn",
+			"sprite_position": [
+				0.0,
+				0.0
+			],
+			"texture_atlas": "res://assets/bubbles/slowdevelopment/bubble.png",
+			"texture_hash": "ccca3d197954c56b6b2cc32fc07d1b5441ae0f2633703fb194e6e24836c6a68e",
+			"visual_rect": [
+				16.0,
+				0.0,
+				8.0,
+				8.0
+			]
+		}
+	],
+	"same_pixel_hash": false,
+	"shared_sprite_frames": false
+}
