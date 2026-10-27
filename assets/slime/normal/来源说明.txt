@@ -1,0 +1,16 @@
+普通史莱姆贴图来自本项目之前的 DimensionPrototype 原型中实际渲染的角色。
+导出源：DimensionPrototype/scripts/world.gd::_draw_slime。
+原导出目录：godot-123d/outputs/Slime-Assets/base。
+
+slime_base_sheet.png：192×32，透明背景，6 个 32×32 帧。
+顺序：普通、向左看、向右看、眨眼、腾空、落地压缩。
+每帧脚底锚点为 (16,26)，普通身体区域为 (6,8,20,18)。
+普通身体为 10×9 世界像素。角色脚本启动时按固定网格生成半尺寸的运行时贴图，并按原生像素显示，避免漏掉眼睛；原 PNG 不变，无需修改地图视口。
+运行时只使用正面的普通、眨眼、腾空、落地姿态；向左看和向右看帧保留在原图集中，但不再使用。
+slime_base_sheet.json 保留原始导出帧坐标和锚点记录。
+
+将 scenes/player/normal_slime.tscn 实例放入二维场景即可使用。节点原点为脚底，碰撞为 8×8。
+脚本会在运行时补充缺失的输入动作，不改写已有动作或 project.godot。
+A/D 左右移动，W/空格跳跃，S 穿过单向平台；方向键也可使用。
+场景可通过 in_water / on_climbable 设置水域、攀爬状态，此时 W/S 上下移动。
+controls_enabled 可冻结控制，respawn(Vector2) 可重新定位。
