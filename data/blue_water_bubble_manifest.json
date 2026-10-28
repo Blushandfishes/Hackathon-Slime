@@ -5,9 +5,9 @@
   "source_root": "C:\\Users\\24569\\Desktop\\黑客松Jam\\Pixel Bubbles by Graksyn - FREE VERSION\\FREE VERSION",
   "source_sequence_root": "C:\\Users\\24569\\Desktop\\黑客松Jam\\Pixel Bubbles by Graksyn - FREE VERSION\\FREE VERSION\\24_Pixels\\PNG\\Top_to_Bottom\\04-Blue_Water01",
   "source_spritesheet_root": "C:\\Users\\24569\\Desktop\\黑客松Jam\\Pixel Bubbles by Graksyn - FREE VERSION\\FREE VERSION\\24_Pixels\\Spritesheet\\Top_to_Bottom\\04-Blue_Water01",
-  "texture": "res://assets/bubbles/blue_water01/spritesheet.png",
-  "frames_metadata": "res://assets/bubbles/blue_water01/frames.json",
-  "original_source_copy": "res://assets/bubbles/blue_water01/source/",
+  "texture": "res://assets/platforms/bubbles/blue_water01/spritesheet.png",
+  "frames_metadata": "res://assets/platforms/bubbles/blue_water01/frames.json",
+  "original_source_copy": "res://assets/platforms/bubbles/blue_water01/source/",
   "native_frame_size": [
     24,
     24
@@ -2134,6 +2134,6 @@
   "all_png_frames_match_spritesheet_pixels": true,
   "native_pixels_resized": false,
   "demo_gifs_imported": false,
-  "author_instructions_preserved": "res://assets/bubbles/blue_water01/source/READ ME.txt",
+  "author_instructions_preserved": "res://assets/platforms/bubbles/blue_water01/source/READ ME.txt",
   "intended_category": "30_OneWay_单向平台"
 }

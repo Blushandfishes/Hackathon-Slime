@@ -20,14 +20,14 @@ def main():
     packs = {
         "adve": {
             "label": "ADVE",
-            "source": PROJECT / "assets/adve/source/tiles.png",
-            "objects": PROJECT / "assets/adve/adve_objects_16.png",
+            "source": PROJECT / "assets/tiles/adve/source/tiles.png",
+            "objects": PROJECT / "assets/tiles/adve/adve_objects_16.png",
             "manifest": PROJECT / "data/adve_manifest.json",
         },
         "cavesofgallet": {
             "label": "Caves of Gallet",
-            "source": PROJECT / "assets/cavesofgallet/source/cavesofgallet_tiles.png",
-            "objects": PROJECT / "assets/cavesofgallet/objects_16.png",
+            "source": PROJECT / "assets/tiles/cavesofgallet/source/cavesofgallet_tiles.png",
+            "objects": PROJECT / "assets/tiles/cavesofgallet/objects_16.png",
             "manifest": PROJECT / "data/cavesofgallet_manifest.json",
         },
     }

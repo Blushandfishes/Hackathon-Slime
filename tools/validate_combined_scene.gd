@@ -1,7 +1,7 @@
 extends SceneTree
 ## --capture-before snapshots the user's layout before switching palettes.
 
-const SCENE_PATH: String = "res://scenes/levels/whitebox_test1.tscn"
+const SCENE_PATH: String = "res://scenes/levels/main/main_levels.tscn"
 const SNAPSHOT_PATH: String = "res://docs/combined_scene_before.json"
 var _errors: Array[String] = []
 var _expected_vine_moves: int = 0
@@ -64,6 +64,17 @@ func _run() -> void:
 		before["layers"].erase("40_Climb_梯子藤蔓")
 		before["layers"]["40_Climb_梯子"] = ladder
 		_expected_layer_rename = true
+	if before is Dictionary and normalized is Dictionary and not before["layers"].has("35_Bubbles_泡泡") and normalized["layers"].has("35_Bubbles_泡泡"):
+		# Normalize only the requested relocation; keep checking every old cell.
+		var platform_before: Dictionary = before["layers"]["30_OneWay_单向平台"]
+		var bubble_before: Dictionary = platform_before.duplicate(true)
+		bubble_before["cells"] = {}
+		for coordinate: String in platform_before["cells"].keys():
+			var tile: Array = platform_before["cells"][coordinate]
+			if int(tile[0]) in [6000,6001]:
+				bubble_before["cells"][coordinate] = tile
+				platform_before["cells"].erase(coordinate)
+		before["layers"]["35_Bubbles_泡泡"] = bubble_before
 	var exact_match: bool = before == normalized
 	var preserved: bool = before is Dictionary and normalized is Dictionary
 	var added_cells: int = 0
@@ -109,7 +120,7 @@ func _run() -> void:
 		var layer: TileMapLayer = node as TileMapLayer
 		layer_counts[str(layer.name)] = layer.get_used_cells().size()
 		var tileset: TileSet = layer.tile_set
-		if not tileset.resource_path.begins_with("res://tilesets/library_all/"):
+		if not tileset.resource_path.begins_with("res://assets/tiles/tilesets/library_all/"):
 			_errors.append("Layer is not using the combined palette: %s" % layer.name)
 		for cell: Vector2i in layer.get_used_cells():
 			if not _valid_layer_cell(layer, cell):
@@ -127,7 +138,7 @@ func _run() -> void:
 			var source: TileSetSource = tileset.get_source(id)
 			if source is TileSetScenesCollectionSource:
 				var scenes: TileSetScenesCollectionSource = source as TileSetScenesCollectionSource
-				if id < 0 or id > 32767 or not (source.resource_name.begins_with("Graksyn / ") or source.resource_name.begins_with("SlowDevelopment / ")) or scenes.get_scene_tiles_count() == 0:
+				if id < 0 or id > 32767 or not (source.resource_name.begins_with("Graksyn / ") or source.resource_name.begins_with("SlowDevelopment / ") or source.resource_name.begins_with("泡泡 / ")) or scenes.get_scene_tiles_count() == 0:
 					_errors.append("Invalid interactive scene source")
 				for scene_index: int in range(scenes.get_scene_tiles_count()):
 					if scenes.get_scene_tile_scene(scenes.get_scene_tile_id(scene_index)) == null:
@@ -138,19 +149,22 @@ func _run() -> void:
 			if id < 0 or id > 32767 or atlas == null or atlas.texture == null:
 				_errors.append("Invalid combined source: %s %s" % [tileset.resource_path, id])
 				continue
-			if atlas.resource_name.begins_with("新素材 / "):
+			if atlas.resource_name.begins_with("低饱和素材 / ") or atlas.resource_name.begins_with("新素材 / "):
 				new_sources += 1
-			elif atlas.resource_name.begins_with("旧素材 / "):
+			elif atlas.resource_name.begins_with("阴影素材 / ") or atlas.resource_name.begins_with("旧素材 / "):
 				old_sources += 1
+				if atlas.resource_name.begins_with("阴影素材 / ") and not atlas.texture.resource_path.begins_with("res://assets/tiles/shadow_materials/"):
+					_errors.append("Shadow palette source is not using the imported shadow texture: %s / %d" % [tileset.resource_path, id])
 			elif atlas.resource_name.begins_with("ADVE / "):
 				adve_sources += 1
 			elif atlas.resource_name.begins_with("Caves of Gallet / "):
 				caves_sources += 1
-			elif atlas.resource_name.begins_with("石鳞蛇 / "):
+			elif atlas.resource_name.begins_with("Snake / "):
 				snake_sources += 1
 			else:
 				_errors.append("Palette source is not labelled: %s" % atlas.resource_name)
-		if new_sources == 0 or old_sources == 0 or adve_sources == 0 or caves_sources == 0:
+		var dedicated_bubbles: bool = str(layer.name) == "35_Bubbles_泡泡" and scene_sources == 2 and tileset.get_source_count() == 2
+		if not dedicated_bubbles and (new_sources == 0 or old_sources == 0 or adve_sources == 0 or caves_sources == 0):
 			_errors.append("Palette is missing one material family: %s" % tileset.resource_path)
 		unique_tilesets[tileset.resource_path] = {"new_sources": new_sources, "old_sources": old_sources, "adve_sources": adve_sources, "cavesofgallet_sources": caves_sources, "stone_snake_sources": snake_sources, "interactive_scene_sources": scene_sources}
 	var report: Dictionary = {"status": "passed" if _errors.is_empty() else "failed", "existing_layout_preserved": preserved, "exact_layout_match": exact_match, "expected_vine_moves": _expected_vine_moves, "expected_layer_rename": _expected_layer_rename, "additional_cells_since_snapshot": added_cells, "room_grid": snapshot["map_rooms"], "layer_cell_counts": layer_counts, "palettes": unique_tilesets, "layout_differences": differences, "errors": _errors}

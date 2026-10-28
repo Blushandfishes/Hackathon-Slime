@@ -1,10 +1,10 @@
 extends SceneTree
 ## Repair generated source IDs in place, retaining user tiles and resource edits.
 
-const SCENE_PATH: String = "res://scenes/levels/whitebox_test1.tscn"
+const SCENE_PATH: String = "res://scenes/levels/main/main_levels.tscn"
 const RESOURCE_PATHS: Array[String] = [
-	"res://tilesets/jam_scene/50_Liquids_液体.tres",
-	"res://tilesets/jam_scene/70_Interactables_交互标记.tres"
+	"res://assets/tiles/tilesets/jam_scene/50_Liquids_液体.tres",
+	"res://assets/tiles/tilesets/jam_scene/70_Interactables_交互标记.tres"
 ]
 var _errors: Array[String] = []
 

@@ -4,16 +4,22 @@ extends StaticBody2D
 
 signal stepped_on(body: CharacterBody2D)
 signal popped()
+signal disappeared()
+signal respawned()
 
-enum Phase { IDLE, COUNTDOWN, POPPING }
+enum Phase { IDLE, COUNTDOWN, POPPING, RESPAWNING }
 
-@export_range(0.0, 60.0, 0.05) var pop_delay: float = 2.0
+@export_range(0.0, 60.0, 0.05) var pop_delay: float = 1.0
+@export_range(0.0, 60.0, 0.05) var respawn_delay: float = 3.0
 
 # TileMap cells are 16 local pixels, displayed at 0.5 scale in the whitebox.
 const VISUAL_BOX: Vector2 = Vector2(16, 16)
 
 var phase: Phase = Phase.IDLE
 var elapsed_since_step: float = 0.0
+var elapsed_hidden: float = 0.0
+var _platform_layer: int
+var _platform_mask: int
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
@@ -24,6 +30,8 @@ func _ready() -> void:
 	_fit_all_animation_frames()
 	if Engine.is_editor_hint():
 		return
+	_platform_layer = collision_layer
+	_platform_mask = collision_mask
 	animated_sprite.animation_finished.connect(_on_animation_finished)
 	animated_sprite.play(&"idle")
 
@@ -67,6 +75,11 @@ func on_stepped_on(body: CharacterBody2D) -> bool:
 
 
 func _physics_process(delta: float) -> void:
+	if phase == Phase.RESPAWNING:
+		elapsed_hidden += delta
+		if elapsed_hidden + 0.000001 >= respawn_delay:
+			_respawn()
+		return
 	if phase != Phase.COUNTDOWN:
 		return
 	elapsed_since_step += delta
@@ -85,9 +98,30 @@ func _begin_pop() -> void:
 	if animated_sprite.sprite_frames != null and animated_sprite.sprite_frames.has_animation(&"pop"):
 		animated_sprite.play(&"pop")
 	else:
-		queue_free()
+		_disappear()
 
 
 func _on_animation_finished() -> void:
 	if phase == Phase.POPPING and animated_sprite.animation == &"pop":
-		queue_free()
+		_disappear()
+
+
+func _disappear() -> void:
+	phase = Phase.RESPAWNING
+	elapsed_hidden = 0.0
+	animated_sprite.hide()
+	set_physics_process(true)
+	disappeared.emit()
+
+
+func _respawn() -> void:
+	phase = Phase.IDLE
+	elapsed_since_step = 0.0
+	elapsed_hidden = 0.0
+	collision_layer = _platform_layer
+	collision_mask = _platform_mask
+	collision_shape.set_deferred("disabled", false)
+	animated_sprite.show()
+	animated_sprite.play(&"idle")
+	set_physics_process(false)
+	respawned.emit()

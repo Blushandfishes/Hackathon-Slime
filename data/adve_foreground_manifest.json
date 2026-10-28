@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "tile_size": 16,
-  "source_root": "D:\\Hackathon Slime\\assets\\adve\\source",
+  "source_root": "D:\\Hackathon Slime\\assets\\tiles\\adve\\source",
   "original_file_sha256": {
     "tiles.png": "eba1b0e695091919d6b4db11e0e91ba95f11e9a818589213185ffa1c78d32bb2"
   },
@@ -203,7 +203,7 @@
         {
           "id": 5100,
           "name": "ADVE / 前景装饰 / 泥土外圈",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -466,7 +466,7 @@
         {
           "id": 5101,
           "name": "ADVE / 前景装饰 / 石砖外圈",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -553,7 +553,7 @@
         {
           "id": 5102,
           "name": "ADVE / 前景装饰 / 苔藓外圈",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -860,7 +860,7 @@
         {
           "id": 5103,
           "name": "ADVE / 前景装饰 / 暗岩外圈",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -923,7 +923,7 @@
         {
           "id": 5104,
           "name": "ADVE / 前景装饰 / 雪地外圈",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -1084,7 +1084,7 @@
         {
           "id": 5105,
           "name": "ADVE / 前景装饰 / 泥土独立碎块",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -1195,7 +1195,7 @@
         {
           "id": 5106,
           "name": "ADVE / 前景装饰 / 石砖独立碎块",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -1306,7 +1306,7 @@
         {
           "id": 5107,
           "name": "ADVE / 前景装饰 / 苔藓独立碎块",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -1417,7 +1417,7 @@
         {
           "id": 5108,
           "name": "ADVE / 前景装饰 / 暗岩独立碎块",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -1528,7 +1528,7 @@
         {
           "id": 5109,
           "name": "ADVE / 前景装饰 / 雪地独立碎块",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -1639,7 +1639,7 @@
         {
           "id": 5110,
           "name": "ADVE / 前景装饰 / 砖土独立碎块",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {

@@ -13,8 +13,8 @@ def main():
     board = Image.new("RGB", (1120, 820), (28, 32, 39))
     draw = ImageDraw.Draw(board)
     draw.text((24, 14), "素材用途确认（仅待确认项）", font=heading, fill="white")
-    adve = Image.open(ROOT / "assets/adve/adve_objects_16.png").convert("RGBA")
-    caves = Image.open(ROOT / "assets/cavesofgallet/objects_16.png").convert("RGBA")
+    adve = Image.open(ROOT / "assets/tiles/adve/adve_objects_16.png").convert("RGBA")
+    caves = Image.open(ROOT / "assets/tiles/cavesofgallet/objects_16.png").convert("RGBA")
 
     def stamp(atlas, coord, left, top, size=128):
         tile = atlas.crop((coord[0]*16, coord[1]*16, coord[0]*16+16, coord[1]*16+16))

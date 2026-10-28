@@ -1,0 +1,48 @@
+{
+  "status": "failed",
+  "generated_at_utc": "2026-10-28T16:19:33.277501+00:00",
+  "project": "D:\\Hackathon Slime",
+  "counts": {
+    "data_manifests_checked": 12,
+    "import_sidecars": 812,
+    "literal_resource_references": 1923,
+    "map_grid_layers_checked": 11,
+    "map_grid_scenes_checked": 2,
+    "metadata_resource_paths_checked": 2538,
+    "metadata_source_or_atlas_hashes_checked": 1229,
+    "native_resources": 156,
+    "preserved_binary_or_uid_hashes_checked": 1880,
+    "resource_graph_edges": 1923,
+    "resource_graph_nodes": 419,
+    "runtime_text_files": 172,
+    "source_inventory_hashes_checked": 301,
+    "tilesets": 133,
+    "uid_sidecars": 15,
+    "unique_resource_uids": 914,
+    "working_inventory_hashes_checked": 189
+  },
+  "skipped_intentional_literals": {
+    "manifest_text_files_with_rewritten_paths": 615
+  },
+  "scope": "Runtime resource literals, TileSet placement, import sidecars, UID ownership, folder structure, metadata inventories, original binary hashes and ZIP-baseline map grids; history and tools excluded",
+  "grid_preservation": [
+    {
+      "scene": "scenes/levels/tests/slime_test.tscn",
+      "layers": 1,
+      "tile_map_data_and_room_grid_identical": true
+    },
+    {
+      "scene": "scenes/levels/main/main_levels.tscn",
+      "layers": 10,
+      "tile_map_data_and_room_grid_identical": false
+    }
+  ],
+  "errors": [
+    {
+      "kind": "map_grid_changed",
+      "path": "scenes/levels/main/main_levels.tscn",
+      "detail": "Serialized TileMap data or room grid differs from the pre-organization ZIP"
+    }
+  ],
+  "warnings": []
+}

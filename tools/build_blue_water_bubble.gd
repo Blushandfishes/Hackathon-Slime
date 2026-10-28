@@ -3,9 +3,9 @@ extends "res://tools/build_material_details.gd"
 
 const SOURCE_ID: int = 6000
 const MANIFEST_PATH: String = "res://data/blue_water_bubble_manifest.json"
-const FRAMES_PATH: String = "res://assets/bubbles/blue_water01/blue_water01_frames.tres"
+const FRAMES_PATH: String = "res://assets/platforms/bubbles/blue_water01/blue_water01_frames.tres"
 const PLATFORM_PATH: String = "res://scenes/platforms/blue_water_bubble.tscn"
-const OUTPUT_PATH: String = "res://tilesets/library_all/bubbles/30_OneWay_单向平台.tres"
+const OUTPUT_PATH: String = "res://assets/tiles/tilesets/library_all/bubbles/30_OneWay_单向平台.tres"
 const SOURCE_NAME: String = "Graksyn / 04-Blue_Water01 / 泡泡平台（踩踏2秒爆裂）"
 var _bubble_id: int = SOURCE_ID
 var _bubble_manifest: String = MANIFEST_PATH
@@ -14,19 +14,19 @@ var _bubble_scene: String = PLATFORM_PATH
 var _bubble_output: String = OUTPUT_PATH
 var _bubble_name: String = SOURCE_NAME
 var _bubble_report: String = "res://docs/blue_water_bubble_build.json"
-var _bubble_standalone: String = "res://tilesets/bubbles/30_OneWay_单向平台.tres"
+var _bubble_standalone: String = "res://assets/tiles/tilesets/bubbles/30_OneWay_单向平台.tres"
 
 
 func _run() -> void:
 	if "--slowdevelopment" in OS.get_cmdline_user_args():
 		_bubble_id = 6001
 		_bubble_manifest = "res://data/slowdevelopment_bubble_manifest.json"
-		_bubble_frames = "res://assets/bubbles/slowdevelopment/slowdevelopment_frames.tres"
+		_bubble_frames = "res://assets/platforms/bubbles/slowdevelopment/slowdevelopment_frames.tres"
 		_bubble_scene = "res://scenes/platforms/slowdevelopment_bubble.tscn"
-		_bubble_output = "res://tilesets/library_all/bubbles_slowdevelopment/30_OneWay_单向平台.tres"
+		_bubble_output = "res://assets/tiles/tilesets/library_all/bubbles_slowdevelopment/30_OneWay_单向平台.tres"
 		_bubble_name = "SlowDevelopment / Bubble / 泡泡平台（8×8·踩踏2秒爆裂）"
 		_bubble_report = "res://docs/slowdevelopment_bubble_build.json"
-		_bubble_standalone = "res://tilesets/bubbles/slowdevelopment/30_OneWay_单向平台.tres"
+		_bubble_standalone = "res://assets/tiles/tilesets/bubbles/slowdevelopment/30_OneWay_单向平台.tres"
 	var manifest: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(_bubble_manifest))
 	var sheet: Texture2D = load(str(manifest["texture"])) as Texture2D
 	if sheet == null:

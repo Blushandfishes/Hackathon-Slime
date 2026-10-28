@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/rooms/room_017/room_017_breakable.gd" id="1"]
+
+[node name="Room017" type="Node2D"]
+z_index = 22
+script = ExtResource("1")
+
+[node name="Spawn" type="Marker2D" parent="."]
+position = Vector2(112, 120)

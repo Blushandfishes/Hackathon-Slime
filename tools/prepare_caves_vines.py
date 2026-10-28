@@ -9,7 +9,7 @@ from PIL import Image
 
 PROJECT = Path(__file__).resolve().parents[1]
 SOURCE = Path(r"C:\Users\24569\Desktop\黑客松Jam\白盒素材\cavesofgallet")
-TEXTURE = PROJECT / "assets/cavesofgallet/objects_16.png"
+TEXTURE = PROJECT / "assets/tiles/cavesofgallet/objects_16.png"
 CATEGORIES = [
     ("00_Background_背景墙", "background", "00_Background_背景墙"),
     ("10_装饰_前后景共用", "decoration", "10_BackDecor_后景装饰"),
@@ -53,7 +53,7 @@ def main():
     climb = next(c for c in categories if c["behavior"] == "climb")
     climb["groups"].append({
         "id": 5000, "name": "Caves of Gallet / 藤蔓 / 分枝·直垂·弯曲",
-        "texture": "res://assets/cavesofgallet/objects_16.png",
+        "texture": "res://assets/tiles/cavesofgallet/objects_16.png",
         "terrain_rect": None, "cells": records, "patterns": patterns,
     })
     stats = {

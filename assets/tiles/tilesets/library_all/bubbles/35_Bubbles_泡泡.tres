@@ -1,0 +1,27 @@
+[gd_resource type="TileSet" format=3 uid="uid://ca2ng61c86hxs"]
+
+[ext_resource type="PackedScene" path="res://scenes/platforms/blue_water_bubble.tscn" id="1_7oal8"]
+[ext_resource type="PackedScene" path="res://scenes/platforms/slowdevelopment_bubble.tscn" id="2_rn4b2"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_38y2d"]
+resource_name = "灰白泡泡 / 原图 / 1秒爆裂·消失3秒重生"
+tile_data = PackedInt32Array(0, 6001, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_woyes"]
+resource_name = "蓝色泡泡 / 原图 / 1秒爆裂·消失3秒重生"
+tile_data = PackedInt32Array(0, 6000, 0)
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_cpl0v"]
+resource_name = "泡泡 / 蓝色原图 / 顶面留空·1秒爆裂·消失3秒重生"
+scenes/0/scene = ExtResource("1_7oal8")
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_7vtq1"]
+resource_name = "泡泡 / 灰白原图 / 顶面留空·1秒爆裂·消失3秒重生"
+scenes/0/scene = ExtResource("2_rn4b2")
+
+[resource]
+resource_name = "泡泡 / 蓝色与灰白 / 1秒爆裂·消失3秒重生"
+sources/6000 = SubResource("TileSetScenesCollectionSource_cpl0v")
+sources/6001 = SubResource("TileSetScenesCollectionSource_7vtq1")
+pattern_0 = SubResource("TileMapPattern_38y2d")
+pattern_1 = SubResource("TileMapPattern_woyes")

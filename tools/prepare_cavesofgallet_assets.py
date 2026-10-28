@@ -10,7 +10,7 @@ from PIL import Image
 
 PROJECT = Path(__file__).resolve().parents[1]
 SOURCE = Path(r"C:\Users\24569\Desktop\黑客松Jam\白盒素材\cavesofgallet")
-DEST = PROJECT / "assets/cavesofgallet"
+DEST = PROJECT / "assets/tiles/cavesofgallet"
 CATEGORIES = [
     ("00_Background_背景墙", "background", "00_Background_背景墙"),
     ("10_装饰_前后景共用", "decoration", "10_BackDecor_后景装饰"),
@@ -88,7 +88,7 @@ def main():
                 for x, y in pattern_coords]})
         indexed[category]["groups"].append({
             "id": next_id, "name": "Caves of Gallet / " + name,
-            "texture": "res://assets/cavesofgallet/" + ("tiles_16.png" if opaque else "objects_16.png"),
+            "texture": "res://assets/tiles/cavesofgallet/" + ("tiles_16.png" if opaque else "objects_16.png"),
             "terrain_rect": terrain, "cells": tile_records, "patterns": pattern_records})
         next_id += 1
         if primary:

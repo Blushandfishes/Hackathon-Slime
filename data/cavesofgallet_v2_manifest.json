@@ -21,7 +21,7 @@
         {
           "id": 4512,
           "name": "Caves of Gallet / V2 / 地形背景（含内角）",
-          "texture": "res://assets/cavesofgallet/v2/tiles_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -1882,7 +1882,7 @@
         {
           "id": 4515,
           "name": "Caves of Gallet / V2 / 彩色连接参考",
-          "texture": "res://assets/cavesofgallet/v2/objects_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -2545,7 +2545,7 @@
         {
           "id": 4516,
           "name": "Caves of Gallet / V2 / 黑白拼接模板（参考）",
-          "texture": "res://assets/cavesofgallet/v2/templates_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/templates_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -10775,7 +10775,7 @@
         {
           "id": 4500,
           "name": "Caves of Gallet / V2 / 苔藓地形扩展",
-          "texture": "res://assets/cavesofgallet/v2/tiles_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/tiles_16.png",
           "terrain_rect": [
             8,
             0,
@@ -11011,7 +11011,7 @@
         {
           "id": 4501,
           "name": "Caves of Gallet / V2 / 苔藓内角变体",
-          "texture": "res://assets/cavesofgallet/v2/tiles_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -11034,7 +11034,7 @@
         {
           "id": 4502,
           "name": "Caves of Gallet / V2 / 金属地形扩展",
-          "texture": "res://assets/cavesofgallet/v2/tiles_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/tiles_16.png",
           "terrain_rect": [
             8,
             3,
@@ -11270,7 +11270,7 @@
         {
           "id": 4503,
           "name": "Caves of Gallet / V2 / 金属内角变体",
-          "texture": "res://assets/cavesofgallet/v2/tiles_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -11349,7 +11349,7 @@
         {
           "id": 4504,
           "name": "Caves of Gallet / V2 / 泥土地形扩展",
-          "texture": "res://assets/cavesofgallet/v2/tiles_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/tiles_16.png",
           "terrain_rect": [
             8,
             6,
@@ -11585,7 +11585,7 @@
         {
           "id": 4505,
           "name": "Caves of Gallet / V2 / 泥土内角变体",
-          "texture": "res://assets/cavesofgallet/v2/tiles_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -11720,7 +11720,7 @@
         {
           "id": 4506,
           "name": "Caves of Gallet / V2 / 灰岩地形扩展",
-          "texture": "res://assets/cavesofgallet/v2/tiles_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/tiles_16.png",
           "terrain_rect": [
             8,
             9,
@@ -11956,7 +11956,7 @@
         {
           "id": 4507,
           "name": "Caves of Gallet / V2 / 灰岩内角变体",
-          "texture": "res://assets/cavesofgallet/v2/tiles_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -12091,7 +12091,7 @@
         {
           "id": 4508,
           "name": "Caves of Gallet / V2 / 雪地地形扩展",
-          "texture": "res://assets/cavesofgallet/v2/tiles_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/tiles_16.png",
           "terrain_rect": [
             8,
             12,
@@ -12327,7 +12327,7 @@
         {
           "id": 4509,
           "name": "Caves of Gallet / V2 / 雪地内角变体",
-          "texture": "res://assets/cavesofgallet/v2/tiles_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -12448,7 +12448,7 @@
         {
           "id": 4510,
           "name": "Caves of Gallet / V2 / 工业框架地形扩展",
-          "texture": "res://assets/cavesofgallet/v2/tiles_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/tiles_16.png",
           "terrain_rect": [
             8,
             15,
@@ -12684,7 +12684,7 @@
         {
           "id": 4511,
           "name": "Caves of Gallet / V2 / 工业框架内角变体",
-          "texture": "res://assets/cavesofgallet/v2/tiles_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -12776,7 +12776,7 @@
         {
           "id": 4513,
           "name": "Caves of Gallet / V2 / 宽金属梯",
-          "texture": "res://assets/cavesofgallet/v2/objects_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -12935,7 +12935,7 @@
         {
           "id": 4514,
           "name": "Caves of Gallet / V2 / 宽木梯",
-          "texture": "res://assets/cavesofgallet/v2/objects_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/v2/objects_16.png",
           "terrain_rect": null,
           "cells": [
             {

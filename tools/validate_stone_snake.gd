@@ -12,10 +12,10 @@ func _check_snake(condition: bool, message: String) -> void:
 
 
 func _run() -> void:
-	var manifest: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://data/stone_snake_manifest.json"))
+	var manifest: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://data/snake_manifest.json"))
 	for size: int in [16, 32]:
 		for heads: bool in [false, true]:
-			var path: String = "res://assets/stone_scale_snake/stone_snake_%sframes_%d.tres" % ["head_" if heads else "", size]
+			var path: String = "res://assets/animals/Snake/stone_snake_%sframes_%d.tres" % ["head_" if heads else "", size]
 			var frames: SpriteFrames = load(path) as SpriteFrames
 			_check_snake(frames != null, "Animation resource loads: " + path)
 			if frames == null:
@@ -34,7 +34,7 @@ func _run() -> void:
 	var packed: PackedScene = load(ACTIVE_SCENE) as PackedScene
 	var level: Node = packed.instantiate()
 	var current: TileSet = (level.get_node("70_Interactables_交互标记") as TileMapLayer).tile_set
-	var before: TileSet = load("res://tilesets/library_all/classified/70_Interactables_交互标记.tres") as TileSet
+	var before: TileSet = load("res://assets/tiles/tilesets/library_all/classified/70_Interactables_交互标记.tres") as TileSet
 	_compare_sources(current, before, 0, 0, "Retained creature sources")
 	_compare_patterns(current, before, 0, 0, "Retained creature patterns")
 	for id: int in [6100, 6101]:
@@ -47,7 +47,7 @@ func _run() -> void:
 			for physics: int in range(current.get_physics_layers_count()):
 				_check_snake(data.get_collision_polygons_count(physics) == 0, "Imported visual module does not add gameplay collision")
 	level.free()
-	var visual: PackedScene = load("res://scenes/creatures/stone_scale_snake.tscn") as PackedScene
+	var visual: PackedScene = load("res://scenes/animals/Snake/Snake.tscn") as PackedScene
 	_check_snake(visual != null, "Reusable visual scene loads")
 	var snake: Node2D = visual.instantiate() as Node2D
 	root.add_child(snake)

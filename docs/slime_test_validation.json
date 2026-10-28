@@ -1,0 +1,37 @@
+{
+	"checks": 77,
+	"engine": "4.7.2-stable (official)",
+	"errors": [
+		"Gameplay setup preserves every original normal solid tile",
+		"Lift and water gameplay never modify ordinary solid terrain"
+	],
+	"passed": false,
+	"scene": "res://scenes/levels/tests/slime_test.tscn",
+	"scope": "Selective 2D only; no intro, menu, 3D chapter or release executable is loaded.",
+	"sections": {
+		"lift_water": {
+			"checks": 16,
+			"failures": 1
+		},
+		"player_physics": {
+			"checks": 25,
+			"failures": 0
+		},
+		"start_camera_audio": {
+			"checks": 13,
+			"failures": 1
+		},
+		"tnt_targeted_terrain": {
+			"checks": 22,
+			"failures": 0
+		}
+	},
+	"unobstructed_blast_distance": 80,
+	"water_deaths_observed": 2,
+	"whitebox_sha256_after": "b85d712b077e60471565698f7c0238eca3dc699210f9edd7f923ad94ceadf839",
+	"whitebox_sha256_before": "b85d712b077e60471565698f7c0238eca3dc699210f9edd7f923ad94ceadf839",
+	"world_view_size": [
+		320,
+		180
+	]
+}

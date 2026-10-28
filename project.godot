@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Hackathon Slime"
-run/main_scene="res://scenes/levels/whitebox_test1.tscn"
+run/main_scene="res://scenes/levels/main/main_levels.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
 [autoload]

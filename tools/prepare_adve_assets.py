@@ -10,7 +10,7 @@ from PIL import Image
 
 PROJECT = Path(__file__).resolve().parents[1]
 SOURCE = Path(r"C:\Users\24569\Desktop\黑客松Jam\白盒素材\adve\adve")
-DEST = PROJECT / "assets/adve"
+DEST = PROJECT / "assets/tiles/adve"
 CATEGORIES = [
     ("00_Background_背景墙", "background", "00_Background_背景墙"),
     ("10_装饰_前后景共用", "decoration", "10_BackDecor_后景装饰"),
@@ -66,7 +66,7 @@ def main():
         coords = sorted(set(cells), key=lambda c: (c[1], c[0]))
         assert coords and all(0 <= x < 24 and 0 <= y < 21 for x, y in coords)
         assert not set(coords) & credit
-        texture = "res://assets/adve/adve_tiles_16.png" if opaque else "res://assets/adve/adve_objects_16.png"
+        texture = "res://assets/tiles/adve/adve_tiles_16.png" if opaque else "res://assets/tiles/adve/adve_objects_16.png"
         working = solid_sheet if opaque else objects.resize((384, 336), Image.Resampling.NEAREST)
         tile_records = []
         for x, y in coords:

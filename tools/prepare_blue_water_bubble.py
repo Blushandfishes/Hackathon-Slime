@@ -15,7 +15,7 @@ SOURCE = Path(r"C:\Users\24569\Desktop\黑客松Jam\Pixel Bubbles by Graksyn - F
 VARIANT = "04-Blue_Water01"
 SHEET_SOURCE = SOURCE / "24_Pixels/Spritesheet/Top_to_Bottom" / VARIANT
 PNG_SOURCE = SOURCE / "24_Pixels/PNG/Top_to_Bottom" / VARIANT
-DEST = PROJECT / "assets/bubbles/blue_water01"
+DEST = PROJECT / "assets/platforms/bubbles/blue_water01"
 MANIFEST = PROJECT / "data/blue_water_bubble_manifest.json"
 
 
@@ -86,9 +86,9 @@ def main() -> None:
         "source_root": str(SOURCE),
         "source_sequence_root": str(PNG_SOURCE),
         "source_spritesheet_root": str(SHEET_SOURCE),
-        "texture": "res://assets/bubbles/blue_water01/spritesheet.png",
-        "frames_metadata": "res://assets/bubbles/blue_water01/frames.json",
-        "original_source_copy": "res://assets/bubbles/blue_water01/source/",
+        "texture": "res://assets/platforms/bubbles/blue_water01/spritesheet.png",
+        "frames_metadata": "res://assets/platforms/bubbles/blue_water01/frames.json",
+        "original_source_copy": "res://assets/platforms/bubbles/blue_water01/source/",
         "native_frame_size": [24, 24],
         "spritesheet_size": [240, 240],
         "spritesheet_grid": [10, 10],
@@ -102,7 +102,7 @@ def main() -> None:
         "all_png_frames_match_spritesheet_pixels": True,
         "native_pixels_resized": False,
         "demo_gifs_imported": False,
-        "author_instructions_preserved": "res://assets/bubbles/blue_water01/source/READ ME.txt",
+        "author_instructions_preserved": "res://assets/platforms/bubbles/blue_water01/source/READ ME.txt",
         "intended_category": "30_OneWay_单向平台",
     }
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)

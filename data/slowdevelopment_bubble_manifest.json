@@ -3,9 +3,9 @@
   "pack": "SlowDevelopment Bubble",
   "variant": "Bubble",
   "source_root": "C:\\Users\\24569\\Desktop\\黑客松Jam\\01_SlowDevelopment_Bubble\\Bubble",
-  "texture": "res://assets/bubbles/slowdevelopment/bubble_sheet.png",
-  "idle_texture": "res://assets/bubbles/slowdevelopment/bubble.png",
-  "original_source_copy": "res://assets/bubbles/slowdevelopment/source/",
+  "texture": "res://assets/platforms/bubbles/slowdevelopment/bubble_sheet.png",
+  "idle_texture": "res://assets/platforms/bubbles/slowdevelopment/bubble.png",
+  "original_source_copy": "res://assets/platforms/bubbles/slowdevelopment/source/",
   "native_frame_size": [
     24,
     24
@@ -375,7 +375,7 @@
         24,
         24
       ],
-      "texture": "res://assets/bubbles/slowdevelopment/bubble.png",
+      "texture": "res://assets/platforms/bubbles/slowdevelopment/bubble.png",
       "duration_seconds": 0.1,
       "source_frame": "static_idle",
       "alpha_bounds": [

@@ -1,0 +1,2557 @@
+{
+  "schema_version": 1,
+  "tile_size": 16,
+  "pack_id": "stone_scale_snake",
+  "title": "Snake · 头身平接与红眼动画",
+  "source_root": "res://assets/animals/Snake/source",
+  "original_source_copy": "res://assets/animals/Snake/source",
+  "original_file_sha256": {
+    "animation/eye_heads_16/head_down/frame_00.png": "0d7fd4abdef15fbaa65e453fe42c615b2a236233777e9244231f370292271fa4",
+    "animation/eye_heads_16/head_down/frame_01.png": "a73172634143dcde6ef268b1d42adaa19bef3603e04a9b1881ca280298d1a53c",
+    "animation/eye_heads_16/head_down/frame_02.png": "c970e9476d84081186c128f8a875f301eb230a76c2be35c8f182742fffa499eb",
+    "animation/eye_heads_16/head_down/frame_03.png": "e11c00a9a531ce5d2fb4fc1e668653a2c4a131db2ed5daeaa06acdfb414079d9",
+    "animation/eye_heads_16/head_down/frame_04.png": "0f3ffb23969ab4954522451ee21ac7d42a86f433e912f8dddfc9d451a68690f0",
+    "animation/eye_heads_16/head_down/frame_05.png": "be0704110d4c16a75a84f5b6174df7d567885240792495f641f8788f2e975bcc",
+    "animation/eye_heads_16/head_down/frame_06.png": "85cd8277687ef3601036391c1aca45fcf30f2d0f8a57fc85ebe4a02b5c36d58f",
+    "animation/eye_heads_16/head_down/frame_07.png": "b580bb822b0ccb16b8c4e4273095df324b1329d86937eef26da5055fd107ddfc",
+    "animation/eye_heads_16/head_down_sheet.png": "99192db76e3d2aaca5cd421d2ccc26c349e8da78e8b201850654a4be1b709825",
+    "animation/eye_heads_16/head_left/frame_00.png": "cfbb8e5f4af1675ae7ee9cfdccd5f33cb68f47c9b9011cfccaa0c87f0e1a5e86",
+    "animation/eye_heads_16/head_left/frame_01.png": "49a3e57991026f94c153a36085575918898976c3434f1de22a74751db614e288",
+    "animation/eye_heads_16/head_left/frame_02.png": "3976dd4059f616651a3481279f4354a5c4e96687a3bdaeacef443528c1550483",
+    "animation/eye_heads_16/head_left/frame_03.png": "a891b6906aa34148beb7bdfd5d116ae35b58b27a440ce9b22d9327f94334bfff",
+    "animation/eye_heads_16/head_left/frame_04.png": "7d1b9400174745a3486f15489ae760ff451f0a0dda22b24a888021c4602e03fe",
+    "animation/eye_heads_16/head_left/frame_05.png": "a03fc1ee635e006edaa62bf27c99ea76ce4d5346beb2c96c000abb6f3cce205b",
+    "animation/eye_heads_16/head_left/frame_06.png": "d4292560db634cbb543ad1e39bce6f5034af651e4c3bb507eadbdb2e293e3887",
+    "animation/eye_heads_16/head_left/frame_07.png": "8201d6cf45230a48717e6b5fad07acf720b147cbd869b3dc46998735c9989fd6",
+    "animation/eye_heads_16/head_left_sheet.png": "b149284878278ba90325ae20b22a4f0b9d0e89dbb16bf0568ef008427c6d1b08",
+    "animation/eye_heads_16/head_right/frame_00.png": "646b2d8279ccc99c7443391b8d072666b6c913037e7e3fb82e5eaaaa2136b664",
+    "animation/eye_heads_16/head_right/frame_01.png": "2880dcc387cefea4500cc4e745fc4ad30d788f81f9abe352d1d0ac7932ca9a69",
+    "animation/eye_heads_16/head_right/frame_02.png": "a5ecd935b0797fb12ad848b0a11a8fb276d29332d8685c0cdc688984520173fe",
+    "animation/eye_heads_16/head_right/frame_03.png": "c58c301ac9a0c64dedc74615ef18eaee2ceb850f36809518aae4402b107cd4fc",
+    "animation/eye_heads_16/head_right/frame_04.png": "434ec1f5382e1905bbad72c2320f39f155c90647098bddeafa78d05aba2b1dc5",
+    "animation/eye_heads_16/head_right/frame_05.png": "8b52383de9b0714efb0ecf3c02cbce5af07d2c69a97882053898b50f6fb4a75d",
+    "animation/eye_heads_16/head_right/frame_06.png": "1b6b4a8ab6c2d8f4d93ecd416fbde923ba2efd5fe1c3ac48a5a17f3ca7a70505",
+    "animation/eye_heads_16/head_right/frame_07.png": "bc50e3cd39ae3b1d5a52851f704b999fd9d74994cc9cf74e1981dbb3348037fd",
+    "animation/eye_heads_16/head_right_sheet.png": "d98ce098997ed1c0fc8e0fa3e85486adfbd7bd6753d564b6f28916a20cecc429",
+    "animation/eye_heads_16/head_up/frame_00.png": "7c0e9db8cd5f4e298b337fc6a20a478b039e897dbac53ac6dfe28f5425cc9e94",
+    "animation/eye_heads_16/head_up/frame_01.png": "fa7d2ec8941376815534cd79fef5b8d1a775cf086e0f002e33d96632181ee328",
+    "animation/eye_heads_16/head_up/frame_02.png": "312ef2c7705de2626bf11b6edb1875f49a9d28fd9f88bad53e221c1efc91d459",
+    "animation/eye_heads_16/head_up/frame_03.png": "1f054df8b127ff699bbb20ad750a1fe9efd05847518db5bc42df770fb2faf552",
+    "animation/eye_heads_16/head_up/frame_04.png": "95d803350472aa0935a8318dff63b7facc6ee1acb6ceb2a87b607c5244c7c54e",
+    "animation/eye_heads_16/head_up/frame_05.png": "72e56d6fb991950d3fe49388168c294fde477b08a90a6540bb886412e638608f",
+    "animation/eye_heads_16/head_up/frame_06.png": "0c98fac7379f34c9d2b262dd065ac24c86b22fd4eb6d460e9ac7e9a863e1cce0",
+    "animation/eye_heads_16/head_up/frame_07.png": "2f8fea333b2a4688cdeecb6934a1a278851038ffb57f826e9f0023ce0535d15b",
+    "animation/eye_heads_16/head_up_sheet.png": "8d9b167d0b2f3862b30ee6879c8d7d3342c1ad8caf869d5c3866d9c822bf6010",
+    "animation/eye_heads_16.json": "8118cd51c91c5bccbd1367260a922146c7f2008d3f4700a0ce1280e96a2d8f5a",
+    "animation/eye_heads_32/head_down/frame_00.png": "cd45939b2120d83e27c4de5bd9776dc8c6759a013ee73af34b9c54f0a486f61b",
+    "animation/eye_heads_32/head_down/frame_01.png": "6a866b053b3fab0e094ccbb7dd379b5dfe2eade9200f3513c0adadbce7859f2d",
+    "animation/eye_heads_32/head_down/frame_02.png": "7b15822bfc6d54102af8691b473553df0770e4404b2545059d92d48a3da08076",
+    "animation/eye_heads_32/head_down/frame_03.png": "2f09024075fd38d935b26edbbaaa73d78c39a6dedae37121649da5d40384f5dd",
+    "animation/eye_heads_32/head_down/frame_04.png": "043a1af02ea92736c3d36f7ffcb719ea603349a7f556301999b510488181ea65",
+    "animation/eye_heads_32/head_down/frame_05.png": "f6df56a0c5635d2c3c1f921d9f0dc240eae22ce1106e00577bee0bad78a00a0d",
+    "animation/eye_heads_32/head_down/frame_06.png": "53446b4829c4cd177ed0b5ac09ba2204e975e85cd9aa29cabf05bb82ef7be753",
+    "animation/eye_heads_32/head_down/frame_07.png": "a4c5d94ceb88775e668ab6a6b1005deba27f941fabde483f4474ab73b839c3c1",
+    "animation/eye_heads_32/head_down_sheet.png": "a36aa1ea913b532f538eb8c29b697f225956a42e74545b2a689ae6960db93194",
+    "animation/eye_heads_32/head_left/frame_00.png": "38381c893b681166a59f021a11209e190a92bdae5ea6ed13d6b7ddd30473e4f3",
+    "animation/eye_heads_32/head_left/frame_01.png": "2d90060a45301d567a879b70212d9b1d169e8b3f05fa1d9bc601bd3667e435c7",
+    "animation/eye_heads_32/head_left/frame_02.png": "83aa82d3a3a6ecb489d60a033965bc42af3c8bdb37812f318fa898ace1022fbe",
+    "animation/eye_heads_32/head_left/frame_03.png": "6889d8ec0fa63f072d5c8d1053a28159a547223447e214f5e8499c06ff7e40b8",
+    "animation/eye_heads_32/head_left/frame_04.png": "022ca15067214604cc3c10d9bd0be89467eb77a7669cb5d136a51f64e035f25b",
+    "animation/eye_heads_32/head_left/frame_05.png": "6227271645ae875735b31ec67d58f2cceeecc8e2cc5c27f1eb523897b599f288",
+    "animation/eye_heads_32/head_left/frame_06.png": "2e102df39b8a4afbb444265e3d8116491d9912f5fa2f310344902c5ef332c4f8",
+    "animation/eye_heads_32/head_left/frame_07.png": "baab8ff3ccdaa210669cb6ed77c501550e3ba50a539f3dabc9422cd659ea9f82",
+    "animation/eye_heads_32/head_left_sheet.png": "2c702939a11288baf60071c704fb77ec40d75b097025cd8b466295089383bf59",
+    "animation/eye_heads_32/head_right/frame_00.png": "e2af964d8bcd062c47d3994c617505d09bdefbce7a8699adbe619d9bf58d932d",
+    "animation/eye_heads_32/head_right/frame_01.png": "98797099ce5c441657899439052d30095caff7a5d8d3c9ccea95c4c9d5de9f9a",
+    "animation/eye_heads_32/head_right/frame_02.png": "da394705c89f21b6d1024e9659a445371a1a6ce2b52fc58a33a034dbff6223d3",
+    "animation/eye_heads_32/head_right/frame_03.png": "d31c180c8620646f2486b83d94a5911277cfdee4670c1dbd250ebe5057bfb371",
+    "animation/eye_heads_32/head_right/frame_04.png": "544795a65a3886ade22349934d7752292231132898e0581c87cc75f85292a45c",
+    "animation/eye_heads_32/head_right/frame_05.png": "9521002a3b32b465ce93d72915d3c63203c5abb6131476f6b392172e14b580c3",
+    "animation/eye_heads_32/head_right/frame_06.png": "ba277a4b70f3115a4b65c5d819fbea15947542ef0358d7e07484603ab972fa1e",
+    "animation/eye_heads_32/head_right/frame_07.png": "0afb21fb541e7ff62f36470d2ca8642d59b8cd3fa128272b8d33574505eaf074",
+    "animation/eye_heads_32/head_right_sheet.png": "27a901f843c82286d1027a46713548412d174ddc27d8cdd73fb899cbde1edb8b",
+    "animation/eye_heads_32/head_up/frame_00.png": "1c906df94e4c13874af73a11197096be7164f53e27886b94352ab1cdda5befaa",
+    "animation/eye_heads_32/head_up/frame_01.png": "df9d33d3f112971e2035d0c73bc385e51a732f03a9d4c5b226c1ee8a0633a667",
+    "animation/eye_heads_32/head_up/frame_02.png": "d2590e8f4da12d2d504027fa55d4df2f988eb136da47f3c3875bdc1131f6719c",
+    "animation/eye_heads_32/head_up/frame_03.png": "a26ed06f5b92e5a4a32cb99aa5a5dc84f89e005e496e6533633d6b9f03d1bc85",
+    "animation/eye_heads_32/head_up/frame_04.png": "bea04e3e87c7aefd882c1e32db1065142b6e06bf1b73f479cb6a4aef02918fb7",
+    "animation/eye_heads_32/head_up/frame_05.png": "e44ca1690583ea0b3c712bd422722b8d8b2f8ab36993c55c08a2bef5a0f5881c",
+    "animation/eye_heads_32/head_up/frame_06.png": "0be9c872b90d91624cea86d6b27175b81eb834befbc7e64f2819e01955b712f1",
+    "animation/eye_heads_32/head_up/frame_07.png": "626eb66cb626b034a63f4f5421e1f1a86cdb7914e4bc8aedc69d5f4fe9075e11",
+    "animation/eye_heads_32/head_up_sheet.png": "8a0f9cc22b9dd863c96997aad9631d3581300c6789f48c22eb36f030cca919d7",
+    "animation/eye_heads_32.json": "91eb8e8afa7c5c8b851075791edaae927717bf7e655d8d2e29329c12f5d2eca6",
+    "animation/eye_to_red_16.json": "679ca4af65c8a2315ef74b56236b6726a9a5db421203bc8fc49c1d43ff54606f",
+    "animation/eye_to_red_32.json": "a57a1cab88c7f1dc5533d0cfcebaa7b3f01c50e0d1571df2b8626e9b56693ebf",
+    "animation/eye_to_red_frames_16/frame_00.png": "0c1fcba5c8576e4d7dadd9656a7e7c438d337cafb493261a78ad4bf49731d102",
+    "animation/eye_to_red_frames_16/frame_01.png": "1b3342864097ef5888c118f0841fe8b814b65b48651baf8b72d7121a446fda46",
+    "animation/eye_to_red_frames_16/frame_02.png": "ea0e0b0fdde92627bed6d5e56ac80cb8a26296b5b78b344aa7754585ca030820",
+    "animation/eye_to_red_frames_16/frame_03.png": "9231fa3a4e908a4e650c209c242e031b4146f3571fef9e9bfb122a3f7c7f39df",
+    "animation/eye_to_red_frames_16/frame_04.png": "a0301ca31135861d143a9c1d882b74515b943d82ea7bdea79a69046147a158c5",
+    "animation/eye_to_red_frames_16/frame_05.png": "e3f4ca452cdadcf5965242cd3ab4d0687e8c05343fcc78e3d9f7a2349359bc89",
+    "animation/eye_to_red_frames_16/frame_06.png": "bd3d101a56fd36ed7779abefec261fa6ef8d33669e194354560648e23dac1c86",
+    "animation/eye_to_red_frames_16/frame_07.png": "24bf37a31184538c8c5f3eb0d5f17374e9e29092f4074347e186924b1a74f3ab",
+    "animation/eye_to_red_frames_32/frame_00.png": "3fd9e01143ba4e70fcbabcbd1b85bb4cbe4cc1df4188154728e1b2b0d1d2ce63",
+    "animation/eye_to_red_frames_32/frame_01.png": "91ac36bd8e0fc0a6ea6fcf879e49aab8563eed9b492be4296b541f2312fbdfa1",
+    "animation/eye_to_red_frames_32/frame_02.png": "54816ccdad2bdcace74fbd6617b68bcb3457db18f3d6e9c770211ecbd19aa762",
+    "animation/eye_to_red_frames_32/frame_03.png": "d396d8b84ff26aba32b2664400e979998d8fe6b98e8706f955c82c3eb2127825",
+    "animation/eye_to_red_frames_32/frame_04.png": "637f343dba04d6946927108606197408b07c390f085bb81f0abcbd8b726a363a",
+    "animation/eye_to_red_frames_32/frame_05.png": "c8b377891235ecbda36497998bc0b5e24dd13e4aa25744f3b693ce4b5c4a5857",
+    "animation/eye_to_red_frames_32/frame_06.png": "d7030262fff148eba3a3f816e5026af7565cfe4ee6604ced6a0bb1c3893e40e2",
+    "animation/eye_to_red_frames_32/frame_07.png": "63ac275dfad49a68966484c466d0e72d212f87efaa3964895af995e2a7979dac",
+    "animation/eye_to_red_sheet_16.png": "80914f78e69c2fbf045d46e02ad807395aa58c2af465665b7863d98ca2dfd51d",
+    "animation/eye_to_red_sheet_32.png": "269a31ff2203a20dfe86a41b0734f1c896914be0168472870fa96890c18589ec",
+    "animation/frames_16/frame_00.png": "7bfdc0f8bfe88baa118c74d57b193acf460bd2c21e0201a6b37569a261efd962",
+    "animation/frames_16/frame_01.png": "67865b7ef63fe584ae1803ec957d838e54206840ab864668d9d33fab152a0ae3",
+    "animation/frames_16/frame_02.png": "fac796ae1038fb22db9195cd318e1e65c1375048562c38802f97fd743b8372df",
+    "animation/frames_16/frame_03.png": "4ca79a062ed33debe66e194807af1bbae1d3c6cc1d103f1f352e285036e8fd22",
+    "animation/frames_16/frame_04.png": "5cd85c854847895b1043fb296bcb7dadc05226d7c66fe7090b4e1075ed383eef",
+    "animation/frames_16/frame_05.png": "7733286f2a7b81f9751d71cff16e3e89547b814e9c32fb3b0db4516086c6789d",
+    "animation/frames_16/frame_06.png": "3ec6d169aad7af8a792c5c02a3db0e6f1ad5b21b37f99067b30e46d367634d64",
+    "animation/frames_16/frame_07.png": "28058f873e62633b95a23e555ef64fa8fb13d8183739f0aa1da7d3613f951f08",
+    "animation/frames_16/frame_08.png": "c085595d1f5011ad58db54e276cab483a698926ff0ea1274539194aac487ead7",
+    "animation/frames_16/frame_09.png": "6dc8e23b884a8dd9d5f7ad556f5bac4e7aa7d5ddc685334ed6c5d0619dc734d7",
+    "animation/frames_16/frame_10.png": "6e96513db468823663a731bc7906629a1912e7e7640ca1dd203e9b5d8cc57a64",
+    "animation/frames_16/frame_11.png": "0c1fcba5c8576e4d7dadd9656a7e7c438d337cafb493261a78ad4bf49731d102",
+    "animation/frames_32/frame_00.png": "83d301cbdee53cdff87bd375c8163c36f43a722d7b17796016ce7d2c0d00dca6",
+    "animation/frames_32/frame_01.png": "a74c2e4f8c07e8e16b78ef31caf532327a2172fa9474b07747d834673968a114",
+    "animation/frames_32/frame_02.png": "b8be61cce2bc78b98e9319f3d5b406bdc2955d97bbd82577a64b071a73f3bd1e",
+    "animation/frames_32/frame_03.png": "dcd049f145ec54019762bb3a71cb45b861ca65263064427040824bb99c9f0ced",
+    "animation/frames_32/frame_04.png": "0a659151b07b854aea6d6091f619a1fae6a982ee00f5588e8cc68d09c06abc7c",
+    "animation/frames_32/frame_05.png": "b59060aa5e158c01dc40284aa0e306ba3e9e6bfbcd11ae4167eb6783dbc2eec1",
+    "animation/frames_32/frame_06.png": "0c3b0ea7b13bb4c39c1867426b16ff7acaa6285da3a04e0207ddc012439bcd78",
+    "animation/frames_32/frame_07.png": "16bae4a26feb04134b12d6b9d132b39eb6249de760c580c73951145b30010a1c",
+    "animation/frames_32/frame_08.png": "2863525c3076e725c33fb2db44acc12272a64354c99688cb46582bdf8e29a505",
+    "animation/frames_32/frame_09.png": "efe7803d032d9a9b327078738f10c8546e1c2c5d3c36ecea2cf2656cc310bdc5",
+    "animation/frames_32/frame_10.png": "90b01480cb64c4c4a9036c6af287b5fe343bc97ca7be24f8494de3381f4962e1",
+    "animation/frames_32/frame_11.png": "3fd9e01143ba4e70fcbabcbd1b85bb4cbe4cc1df4188154728e1b2b0d1d2ce63",
+    "animation/uncoil_16.json": "2cc0a4297194814ce31d6bbf8392a9fa50880e323d617cca467e621a3400104e",
+    "animation/uncoil_32.json": "b567bcf9221badebe7d073de37c802b8d1161f104f836d0c5410b41022fbbdb2",
+    "animation/uncoil_sheet_16.png": "9bd36d1cd4143bf6c789ec05cf50aa5ff3cf69128b6b563fd4e85c2c986f38fe",
+    "animation/uncoil_sheet_32.png": "4eec7418df49df9f1ea9eb32f30f3cc92f6337eb4005f3b418ffbbf30ea1ceee",
+    "asset_manifest.json": "3c11d4ca857d08567285b91cd03c5a871c27462696154fbb1eae4559173b0b25",
+    "examples/elbow_16.png": "3b6fd7c0aa1788ba005d8002c4a1ef7e5bfdf796de3c62aea7013a2b3a72ee23",
+    "examples/s_curve_16.png": "374a37339bee3b898d570c1cef7595d9e56ae4f1f8510d20191f9b416800a7f8",
+    "examples/straight_16.png": "81ec2102e32fdc94e5470802685e91c280c9fe510ab1a3f649700ba1b593abb2",
+    "source/head_red_generated.png": "d55722fbf1266b3adbfee30b2f408a393f224f79e34c3f9304bdeb9c5f9c1843",
+    "source/head_topdown_generated.png": "fef80cf6e128908a04c2101e292d11d12aca42f5538e5ff7a615b4b686c4bf79",
+    "source/palette_reference_previous_head.png": "b05869f2e4d692d93667c28dc9df7c4eb84d98e1f0bd9c19c7b67facf17166ba",
+    "sprites/coiled_idle_192x96.png": "39c52359feb42ae993b5585dc367435ab9dd54dc34c5d90672a66a2fd4eb1b2c",
+    "sprites/coiled_idle_96x48.png": "77356602758e5d3ea28485fa39b904a1be0b71d3e598b4537a07113a6eee3688",
+    "sprites/coiled_idle_full_256x80.png": "7bfdc0f8bfe88baa118c74d57b193acf460bd2c21e0201a6b37569a261efd962",
+    "sprites/coiled_illustration_192x96.png": "39c52359feb42ae993b5585dc367435ab9dd54dc34c5d90672a66a2fd4eb1b2c",
+    "sprites/coiled_illustration_96x48.png": "77356602758e5d3ea28485fa39b904a1be0b71d3e598b4537a07113a6eee3688",
+    "sprites/coiled_red_idle_full_256x80.png": "daf5ede1e1f50e2884fe09b54f5aa820a87be72185e67b14c961da0aed824ea9",
+    "sprites/straight_192x16.png": "b680f1fcbda74a26933e8b6e693a9d9151d54f42926c81b74249968414e461a7",
+    "sprites/straight_384x32.png": "abddc98451f5848a2c1fe6692eb19a70c917b6c5b32d3dc304c4dc5f0081d0f0",
+    "sprites/straight_idle_full_256x80.png": "0c1fcba5c8576e4d7dadd9656a7e7c438d337cafb493261a78ad4bf49731d102",
+    "sprites/straight_left_192x16.png": "1595919b87cc09ccb118486df4ee57346195ef557b6fcfb1ad2ff107ec920cd3",
+    "sprites/straight_left_384x32.png": "7c7292bfc463dbd623a9d8f51c18c988a0effa62a17ef84298a8a6d8462b79af",
+    "sprites/straight_left_red_192x16.png": "d7ccd06b241d2be46d108c0d233d94e45fc571119b78c7f27c8d4512adafb87f",
+    "sprites/straight_left_red_384x32.png": "f907bfe77ce048cdd1d4b6723ca8207dbcf96908c2f614580096f77e54c15e0b",
+    "sprites/straight_red_192x16.png": "2513b9c623b43d6a7db4f9c6b08cd8a9eef4052ec170aed14e764bfb5e64faff",
+    "sprites/straight_red_384x32.png": "9b1d54ce29102143280be6c9e1f036a8642c0e5de74bed9681d1fe963dcccd0a",
+    "sprites/straight_red_idle_full_256x80.png": "24bf37a31184538c8c5f3eb0d5f17374e9e29092f4074347e186924b1a74f3ab",
+    "tiles_16/body_h_a.png": "e67beffa0c17691e5cc2752a18176e2e58b9232caf2555aa178e19274823be76",
+    "tiles_16/body_h_b.png": "c57294deb38c2d458edc1f8d6e91909e764ec2de9713d5618c5ac02185b6f34d",
+    "tiles_16/body_h_c.png": "084dc1e2cb54c25029dccbebe07fc3c0a4c7798aa508d0e2adfc2b4c2f79ea4b",
+    "tiles_16/body_v_a.png": "b543ae0c2298f17bbc9ac5a86c6c2c6bfe004fa384a29b18e24bf9e24c8f3d04",
+    "tiles_16/body_v_b.png": "de437ef0c8d7c38a6881e9ad823823d28faa3b926074760d54b33f4a5c1186c6",
+    "tiles_16/body_v_c.png": "e5543b51beeecce50ab6482a82c7faef7a7213e7eb59be2d5a4df1da6d67e3ec",
+    "tiles_16/corner_ne.png": "d1f28990710f00c10cee2d33dfe9310da09af8d6444c5d5f07128a2019a2d716",
+    "tiles_16/corner_nw.png": "8f1f3fd87e6332d1a3d22423061672b4ba1aa17f22248d556ad9f4f814bc5faa",
+    "tiles_16/corner_se.png": "533bbd4c5633c29db2062a2935f8fb4a0ba318b35d1084622cb53d4d69958cd8",
+    "tiles_16/corner_sw.png": "b1427c62e40f1e93fd6719bbb2d51ec185d15afacfbfc117071e7b69b67b227b",
+    "tiles_16/head_down.png": "0d7fd4abdef15fbaa65e453fe42c615b2a236233777e9244231f370292271fa4",
+    "tiles_16/head_left.png": "cfbb8e5f4af1675ae7ee9cfdccd5f33cb68f47c9b9011cfccaa0c87f0e1a5e86",
+    "tiles_16/head_right.png": "646b2d8279ccc99c7443391b8d072666b6c913037e7e3fb82e5eaaaa2136b664",
+    "tiles_16/head_up.png": "7c0e9db8cd5f4e298b337fc6a20a478b039e897dbac53ac6dfe28f5425cc9e94",
+    "tiles_16/tail_down.png": "4363ba81a83133644284cc8f066352b8c625a8366221751c570bd8990c3e67c4",
+    "tiles_16/tail_left.png": "389f650d957d5d79fe1f2821808290a7c60c2551f00493aff4cfcb66ec69d226",
+    "tiles_16/tail_right.png": "1ec9e2909ed120d65bff1b3d0338d0265063c50224adc5f65ac51d87537fca98",
+    "tiles_16/tail_up.png": "0df8378e50196d146e0d193401904bbfb430b73852a2fa612d7afdb18ab3f429",
+    "tiles_32/body_h_a.png": "46b65e7bb6e2fcc523926079b9da709e0b1015a1ba253e12a93f919e33e80705",
+    "tiles_32/body_h_b.png": "a84418dc1d90e927f406363862fd33ee7863fc368d29011557c3974a8eb61e61",
+    "tiles_32/body_h_c.png": "ec7d409ab21170b95069e1d93dc74711a08d754f9adecfda505c95e0d40322f6",
+    "tiles_32/body_v_a.png": "a7d36acef33bd55d75631fdbdc0a022ab8831084fdde4056cf2eecc383b3a48d",
+    "tiles_32/body_v_b.png": "bde911223b6bcddb8aae6e3ae32e78854d03166ecd50bd71dd7903f78d4b67a4",
+    "tiles_32/body_v_c.png": "fb52ed1aa3740edf26658017a91ead8b0809e2cfd94888a6c7ca1e70bb562e84",
+    "tiles_32/corner_ne.png": "96f4c235e508e7c2fbeaa71d567e3cd5160a712fd21d895694f97aa7f7b6539d",
+    "tiles_32/corner_nw.png": "7b04a997af98f820b9ecbc1496f76d8bfeec5794cf4b3e193f19c372696bfa9d",
+    "tiles_32/corner_se.png": "27563289e0cfd5556c5728068074c595747b09510a708bab6d1157319d1d84b0",
+    "tiles_32/corner_sw.png": "094b18ca787fdaa12c92c09fcb73899b9c124cbdcb8a445c45f9fa973794c78e",
+    "tiles_32/head_down.png": "cd45939b2120d83e27c4de5bd9776dc8c6759a013ee73af34b9c54f0a486f61b",
+    "tiles_32/head_left.png": "38381c893b681166a59f021a11209e190a92bdae5ea6ed13d6b7ddd30473e4f3",
+    "tiles_32/head_right.png": "e2af964d8bcd062c47d3994c617505d09bdefbce7a8699adbe619d9bf58d932d",
+    "tiles_32/head_up.png": "1c906df94e4c13874af73a11197096be7164f53e27886b94352ab1cdda5befaa",
+    "tiles_32/tail_down.png": "41f4f88e488e9b0639cefa003b902680aa78afbf24cfeb3e85c71802aacc56c9",
+    "tiles_32/tail_left.png": "b455df3a0ebf68829a00c5558a4211139af067e19a7ecdebecde343fd9010954",
+    "tiles_32/tail_right.png": "389cea91903b0f57fe3463ac3e6bd35efc985f8aed2f2f475c0d50fbfeac7268",
+    "tiles_32/tail_up.png": "5d9343e8da306b68fc63555940306e7f12fed4418afe4c67fe73333fec8e19b1",
+    "tiles_atlas_16.json": "843cca2228d46c500bcaa8787f2effbb049894585333623e08b45294c6a2b2e2",
+    "tiles_atlas_16.png": "3939093e866717ef09b1e233ac6a3a0fb117d4fab4d0c6d13b2a3207a502b6b1",
+    "tiles_atlas_32.json": "9ca5a6091418c4925f8c3ae53a7d17ac8cbe10c2e859bcf85326b066d21211f0",
+    "tiles_atlas_32.png": "575645165dc9e618b970fae25999a0eecfe94f63983c6542928af14a92847d32",
+    "tiles_red_16/head_down.png": "b580bb822b0ccb16b8c4e4273095df324b1329d86937eef26da5055fd107ddfc",
+    "tiles_red_16/head_left.png": "8201d6cf45230a48717e6b5fad07acf720b147cbd869b3dc46998735c9989fd6",
+    "tiles_red_16/head_right.png": "bc50e3cd39ae3b1d5a52851f704b999fd9d74994cc9cf74e1981dbb3348037fd",
+    "tiles_red_16/head_up.png": "2f8fea333b2a4688cdeecb6934a1a278851038ffb57f826e9f0023ce0535d15b",
+    "tiles_red_32/head_down.png": "a4c5d94ceb88775e668ab6a6b1005deba27f941fabde483f4474ab73b839c3c1",
+    "tiles_red_32/head_left.png": "baab8ff3ccdaa210669cb6ed77c501550e3ba50a539f3dabc9422cd659ea9f82",
+    "tiles_red_32/head_right.png": "0afb21fb541e7ff62f36470d2ca8642d59b8cd3fa128272b8d33574505eaf074",
+    "tiles_red_32/head_up.png": "626eb66cb626b034a63f4f5421e1f1a86cdb7914e4bc8aedc69d5f4fe9075e11",
+    "validation.json": "9d0c480b09afbd388608eb59035d02af43f4db36330b8d50b8fe14e441f9b73b"
+  },
+  "working_file_sha256": {
+    "animation/eye_heads_16/head_down/frame_00.png": "0d7fd4abdef15fbaa65e453fe42c615b2a236233777e9244231f370292271fa4",
+    "animation/eye_heads_16/head_down/frame_01.png": "a73172634143dcde6ef268b1d42adaa19bef3603e04a9b1881ca280298d1a53c",
+    "animation/eye_heads_16/head_down/frame_02.png": "c970e9476d84081186c128f8a875f301eb230a76c2be35c8f182742fffa499eb",
+    "animation/eye_heads_16/head_down/frame_03.png": "e11c00a9a531ce5d2fb4fc1e668653a2c4a131db2ed5daeaa06acdfb414079d9",
+    "animation/eye_heads_16/head_down/frame_04.png": "0f3ffb23969ab4954522451ee21ac7d42a86f433e912f8dddfc9d451a68690f0",
+    "animation/eye_heads_16/head_down/frame_05.png": "be0704110d4c16a75a84f5b6174df7d567885240792495f641f8788f2e975bcc",
+    "animation/eye_heads_16/head_down/frame_06.png": "85cd8277687ef3601036391c1aca45fcf30f2d0f8a57fc85ebe4a02b5c36d58f",
+    "animation/eye_heads_16/head_down/frame_07.png": "b580bb822b0ccb16b8c4e4273095df324b1329d86937eef26da5055fd107ddfc",
+    "animation/eye_heads_16/head_down_sheet.png": "99192db76e3d2aaca5cd421d2ccc26c349e8da78e8b201850654a4be1b709825",
+    "animation/eye_heads_16/head_left/frame_00.png": "cfbb8e5f4af1675ae7ee9cfdccd5f33cb68f47c9b9011cfccaa0c87f0e1a5e86",
+    "animation/eye_heads_16/head_left/frame_01.png": "49a3e57991026f94c153a36085575918898976c3434f1de22a74751db614e288",
+    "animation/eye_heads_16/head_left/frame_02.png": "3976dd4059f616651a3481279f4354a5c4e96687a3bdaeacef443528c1550483",
+    "animation/eye_heads_16/head_left/frame_03.png": "a891b6906aa34148beb7bdfd5d116ae35b58b27a440ce9b22d9327f94334bfff",
+    "animation/eye_heads_16/head_left/frame_04.png": "7d1b9400174745a3486f15489ae760ff451f0a0dda22b24a888021c4602e03fe",
+    "animation/eye_heads_16/head_left/frame_05.png": "a03fc1ee635e006edaa62bf27c99ea76ce4d5346beb2c96c000abb6f3cce205b",
+    "animation/eye_heads_16/head_left/frame_06.png": "d4292560db634cbb543ad1e39bce6f5034af651e4c3bb507eadbdb2e293e3887",
+    "animation/eye_heads_16/head_left/frame_07.png": "8201d6cf45230a48717e6b5fad07acf720b147cbd869b3dc46998735c9989fd6",
+    "animation/eye_heads_16/head_left_sheet.png": "b149284878278ba90325ae20b22a4f0b9d0e89dbb16bf0568ef008427c6d1b08",
+    "animation/eye_heads_16/head_right/frame_00.png": "646b2d8279ccc99c7443391b8d072666b6c913037e7e3fb82e5eaaaa2136b664",
+    "animation/eye_heads_16/head_right/frame_01.png": "2880dcc387cefea4500cc4e745fc4ad30d788f81f9abe352d1d0ac7932ca9a69",
+    "animation/eye_heads_16/head_right/frame_02.png": "a5ecd935b0797fb12ad848b0a11a8fb276d29332d8685c0cdc688984520173fe",
+    "animation/eye_heads_16/head_right/frame_03.png": "c58c301ac9a0c64dedc74615ef18eaee2ceb850f36809518aae4402b107cd4fc",
+    "animation/eye_heads_16/head_right/frame_04.png": "434ec1f5382e1905bbad72c2320f39f155c90647098bddeafa78d05aba2b1dc5",
+    "animation/eye_heads_16/head_right/frame_05.png": "8b52383de9b0714efb0ecf3c02cbce5af07d2c69a97882053898b50f6fb4a75d",
+    "animation/eye_heads_16/head_right/frame_06.png": "1b6b4a8ab6c2d8f4d93ecd416fbde923ba2efd5fe1c3ac48a5a17f3ca7a70505",
+    "animation/eye_heads_16/head_right/frame_07.png": "bc50e3cd39ae3b1d5a52851f704b999fd9d74994cc9cf74e1981dbb3348037fd",
+    "animation/eye_heads_16/head_right_sheet.png": "d98ce098997ed1c0fc8e0fa3e85486adfbd7bd6753d564b6f28916a20cecc429",
+    "animation/eye_heads_16/head_up/frame_00.png": "7c0e9db8cd5f4e298b337fc6a20a478b039e897dbac53ac6dfe28f5425cc9e94",
+    "animation/eye_heads_16/head_up/frame_01.png": "fa7d2ec8941376815534cd79fef5b8d1a775cf086e0f002e33d96632181ee328",
+    "animation/eye_heads_16/head_up/frame_02.png": "312ef2c7705de2626bf11b6edb1875f49a9d28fd9f88bad53e221c1efc91d459",
+    "animation/eye_heads_16/head_up/frame_03.png": "1f054df8b127ff699bbb20ad750a1fe9efd05847518db5bc42df770fb2faf552",
+    "animation/eye_heads_16/head_up/frame_04.png": "95d803350472aa0935a8318dff63b7facc6ee1acb6ceb2a87b607c5244c7c54e",
+    "animation/eye_heads_16/head_up/frame_05.png": "72e56d6fb991950d3fe49388168c294fde477b08a90a6540bb886412e638608f",
+    "animation/eye_heads_16/head_up/frame_06.png": "0c98fac7379f34c9d2b262dd065ac24c86b22fd4eb6d460e9ac7e9a863e1cce0",
+    "animation/eye_heads_16/head_up/frame_07.png": "2f8fea333b2a4688cdeecb6934a1a278851038ffb57f826e9f0023ce0535d15b",
+    "animation/eye_heads_16/head_up_sheet.png": "8d9b167d0b2f3862b30ee6879c8d7d3342c1ad8caf869d5c3866d9c822bf6010",
+    "animation/eye_heads_16.json": "8118cd51c91c5bccbd1367260a922146c7f2008d3f4700a0ce1280e96a2d8f5a",
+    "animation/eye_heads_32/head_down/frame_00.png": "cd45939b2120d83e27c4de5bd9776dc8c6759a013ee73af34b9c54f0a486f61b",
+    "animation/eye_heads_32/head_down/frame_01.png": "6a866b053b3fab0e094ccbb7dd379b5dfe2eade9200f3513c0adadbce7859f2d",
+    "animation/eye_heads_32/head_down/frame_02.png": "7b15822bfc6d54102af8691b473553df0770e4404b2545059d92d48a3da08076",
+    "animation/eye_heads_32/head_down/frame_03.png": "2f09024075fd38d935b26edbbaaa73d78c39a6dedae37121649da5d40384f5dd",
+    "animation/eye_heads_32/head_down/frame_04.png": "043a1af02ea92736c3d36f7ffcb719ea603349a7f556301999b510488181ea65",
+    "animation/eye_heads_32/head_down/frame_05.png": "f6df56a0c5635d2c3c1f921d9f0dc240eae22ce1106e00577bee0bad78a00a0d",
+    "animation/eye_heads_32/head_down/frame_06.png": "53446b4829c4cd177ed0b5ac09ba2204e975e85cd9aa29cabf05bb82ef7be753",
+    "animation/eye_heads_32/head_down/frame_07.png": "a4c5d94ceb88775e668ab6a6b1005deba27f941fabde483f4474ab73b839c3c1",
+    "animation/eye_heads_32/head_down_sheet.png": "a36aa1ea913b532f538eb8c29b697f225956a42e74545b2a689ae6960db93194",
+    "animation/eye_heads_32/head_left/frame_00.png": "38381c893b681166a59f021a11209e190a92bdae5ea6ed13d6b7ddd30473e4f3",
+    "animation/eye_heads_32/head_left/frame_01.png": "2d90060a45301d567a879b70212d9b1d169e8b3f05fa1d9bc601bd3667e435c7",
+    "animation/eye_heads_32/head_left/frame_02.png": "83aa82d3a3a6ecb489d60a033965bc42af3c8bdb37812f318fa898ace1022fbe",
+    "animation/eye_heads_32/head_left/frame_03.png": "6889d8ec0fa63f072d5c8d1053a28159a547223447e214f5e8499c06ff7e40b8",
+    "animation/eye_heads_32/head_left/frame_04.png": "022ca15067214604cc3c10d9bd0be89467eb77a7669cb5d136a51f64e035f25b",
+    "animation/eye_heads_32/head_left/frame_05.png": "6227271645ae875735b31ec67d58f2cceeecc8e2cc5c27f1eb523897b599f288",
+    "animation/eye_heads_32/head_left/frame_06.png": "2e102df39b8a4afbb444265e3d8116491d9912f5fa2f310344902c5ef332c4f8",
+    "animation/eye_heads_32/head_left/frame_07.png": "baab8ff3ccdaa210669cb6ed77c501550e3ba50a539f3dabc9422cd659ea9f82",
+    "animation/eye_heads_32/head_left_sheet.png": "2c702939a11288baf60071c704fb77ec40d75b097025cd8b466295089383bf59",
+    "animation/eye_heads_32/head_right/frame_00.png": "e2af964d8bcd062c47d3994c617505d09bdefbce7a8699adbe619d9bf58d932d",
+    "animation/eye_heads_32/head_right/frame_01.png": "98797099ce5c441657899439052d30095caff7a5d8d3c9ccea95c4c9d5de9f9a",
+    "animation/eye_heads_32/head_right/frame_02.png": "da394705c89f21b6d1024e9659a445371a1a6ce2b52fc58a33a034dbff6223d3",
+    "animation/eye_heads_32/head_right/frame_03.png": "d31c180c8620646f2486b83d94a5911277cfdee4670c1dbd250ebe5057bfb371",
+    "animation/eye_heads_32/head_right/frame_04.png": "544795a65a3886ade22349934d7752292231132898e0581c87cc75f85292a45c",
+    "animation/eye_heads_32/head_right/frame_05.png": "9521002a3b32b465ce93d72915d3c63203c5abb6131476f6b392172e14b580c3",
+    "animation/eye_heads_32/head_right/frame_06.png": "ba277a4b70f3115a4b65c5d819fbea15947542ef0358d7e07484603ab972fa1e",
+    "animation/eye_heads_32/head_right/frame_07.png": "0afb21fb541e7ff62f36470d2ca8642d59b8cd3fa128272b8d33574505eaf074",
+    "animation/eye_heads_32/head_right_sheet.png": "27a901f843c82286d1027a46713548412d174ddc27d8cdd73fb899cbde1edb8b",
+    "animation/eye_heads_32/head_up/frame_00.png": "1c906df94e4c13874af73a11197096be7164f53e27886b94352ab1cdda5befaa",
+    "animation/eye_heads_32/head_up/frame_01.png": "df9d33d3f112971e2035d0c73bc385e51a732f03a9d4c5b226c1ee8a0633a667",
+    "animation/eye_heads_32/head_up/frame_02.png": "d2590e8f4da12d2d504027fa55d4df2f988eb136da47f3c3875bdc1131f6719c",
+    "animation/eye_heads_32/head_up/frame_03.png": "a26ed06f5b92e5a4a32cb99aa5a5dc84f89e005e496e6533633d6b9f03d1bc85",
+    "animation/eye_heads_32/head_up/frame_04.png": "bea04e3e87c7aefd882c1e32db1065142b6e06bf1b73f479cb6a4aef02918fb7",
+    "animation/eye_heads_32/head_up/frame_05.png": "e44ca1690583ea0b3c712bd422722b8d8b2f8ab36993c55c08a2bef5a0f5881c",
+    "animation/eye_heads_32/head_up/frame_06.png": "0be9c872b90d91624cea86d6b27175b81eb834befbc7e64f2819e01955b712f1",
+    "animation/eye_heads_32/head_up/frame_07.png": "626eb66cb626b034a63f4f5421e1f1a86cdb7914e4bc8aedc69d5f4fe9075e11",
+    "animation/eye_heads_32/head_up_sheet.png": "8a0f9cc22b9dd863c96997aad9631d3581300c6789f48c22eb36f030cca919d7",
+    "animation/eye_heads_32.json": "91eb8e8afa7c5c8b851075791edaae927717bf7e655d8d2e29329c12f5d2eca6",
+    "animation/eye_to_red_16.json": "679ca4af65c8a2315ef74b56236b6726a9a5db421203bc8fc49c1d43ff54606f",
+    "animation/eye_to_red_32.json": "a57a1cab88c7f1dc5533d0cfcebaa7b3f01c50e0d1571df2b8626e9b56693ebf",
+    "animation/eye_to_red_frames_16/frame_00.png": "0c1fcba5c8576e4d7dadd9656a7e7c438d337cafb493261a78ad4bf49731d102",
+    "animation/eye_to_red_frames_16/frame_01.png": "1b3342864097ef5888c118f0841fe8b814b65b48651baf8b72d7121a446fda46",
+    "animation/eye_to_red_frames_16/frame_02.png": "ea0e0b0fdde92627bed6d5e56ac80cb8a26296b5b78b344aa7754585ca030820",
+    "animation/eye_to_red_frames_16/frame_03.png": "9231fa3a4e908a4e650c209c242e031b4146f3571fef9e9bfb122a3f7c7f39df",
+    "animation/eye_to_red_frames_16/frame_04.png": "a0301ca31135861d143a9c1d882b74515b943d82ea7bdea79a69046147a158c5",
+    "animation/eye_to_red_frames_16/frame_05.png": "e3f4ca452cdadcf5965242cd3ab4d0687e8c05343fcc78e3d9f7a2349359bc89",
+    "animation/eye_to_red_frames_16/frame_06.png": "bd3d101a56fd36ed7779abefec261fa6ef8d33669e194354560648e23dac1c86",
+    "animation/eye_to_red_frames_16/frame_07.png": "24bf37a31184538c8c5f3eb0d5f17374e9e29092f4074347e186924b1a74f3ab",
+    "animation/eye_to_red_frames_32/frame_00.png": "3fd9e01143ba4e70fcbabcbd1b85bb4cbe4cc1df4188154728e1b2b0d1d2ce63",
+    "animation/eye_to_red_frames_32/frame_01.png": "91ac36bd8e0fc0a6ea6fcf879e49aab8563eed9b492be4296b541f2312fbdfa1",
+    "animation/eye_to_red_frames_32/frame_02.png": "54816ccdad2bdcace74fbd6617b68bcb3457db18f3d6e9c770211ecbd19aa762",
+    "animation/eye_to_red_frames_32/frame_03.png": "d396d8b84ff26aba32b2664400e979998d8fe6b98e8706f955c82c3eb2127825",
+    "animation/eye_to_red_frames_32/frame_04.png": "637f343dba04d6946927108606197408b07c390f085bb81f0abcbd8b726a363a",
+    "animation/eye_to_red_frames_32/frame_05.png": "c8b377891235ecbda36497998bc0b5e24dd13e4aa25744f3b693ce4b5c4a5857",
+    "animation/eye_to_red_frames_32/frame_06.png": "d7030262fff148eba3a3f816e5026af7565cfe4ee6604ced6a0bb1c3893e40e2",
+    "animation/eye_to_red_frames_32/frame_07.png": "63ac275dfad49a68966484c466d0e72d212f87efaa3964895af995e2a7979dac",
+    "animation/eye_to_red_sheet_16.png": "80914f78e69c2fbf045d46e02ad807395aa58c2af465665b7863d98ca2dfd51d",
+    "animation/eye_to_red_sheet_32.png": "269a31ff2203a20dfe86a41b0734f1c896914be0168472870fa96890c18589ec",
+    "animation/frames_16/frame_00.png": "7bfdc0f8bfe88baa118c74d57b193acf460bd2c21e0201a6b37569a261efd962",
+    "animation/frames_16/frame_01.png": "67865b7ef63fe584ae1803ec957d838e54206840ab864668d9d33fab152a0ae3",
+    "animation/frames_16/frame_02.png": "fac796ae1038fb22db9195cd318e1e65c1375048562c38802f97fd743b8372df",
+    "animation/frames_16/frame_03.png": "4ca79a062ed33debe66e194807af1bbae1d3c6cc1d103f1f352e285036e8fd22",
+    "animation/frames_16/frame_04.png": "5cd85c854847895b1043fb296bcb7dadc05226d7c66fe7090b4e1075ed383eef",
+    "animation/frames_16/frame_05.png": "7733286f2a7b81f9751d71cff16e3e89547b814e9c32fb3b0db4516086c6789d",
+    "animation/frames_16/frame_06.png": "3ec6d169aad7af8a792c5c02a3db0e6f1ad5b21b37f99067b30e46d367634d64",
+    "animation/frames_16/frame_07.png": "28058f873e62633b95a23e555ef64fa8fb13d8183739f0aa1da7d3613f951f08",
+    "animation/frames_16/frame_08.png": "c085595d1f5011ad58db54e276cab483a698926ff0ea1274539194aac487ead7",
+    "animation/frames_16/frame_09.png": "6dc8e23b884a8dd9d5f7ad556f5bac4e7aa7d5ddc685334ed6c5d0619dc734d7",
+    "animation/frames_16/frame_10.png": "6e96513db468823663a731bc7906629a1912e7e7640ca1dd203e9b5d8cc57a64",
+    "animation/frames_16/frame_11.png": "0c1fcba5c8576e4d7dadd9656a7e7c438d337cafb493261a78ad4bf49731d102",
+    "animation/frames_32/frame_00.png": "83d301cbdee53cdff87bd375c8163c36f43a722d7b17796016ce7d2c0d00dca6",
+    "animation/frames_32/frame_01.png": "a74c2e4f8c07e8e16b78ef31caf532327a2172fa9474b07747d834673968a114",
+    "animation/frames_32/frame_02.png": "b8be61cce2bc78b98e9319f3d5b406bdc2955d97bbd82577a64b071a73f3bd1e",
+    "animation/frames_32/frame_03.png": "dcd049f145ec54019762bb3a71cb45b861ca65263064427040824bb99c9f0ced",
+    "animation/frames_32/frame_04.png": "0a659151b07b854aea6d6091f619a1fae6a982ee00f5588e8cc68d09c06abc7c",
+    "animation/frames_32/frame_05.png": "b59060aa5e158c01dc40284aa0e306ba3e9e6bfbcd11ae4167eb6783dbc2eec1",
+    "animation/frames_32/frame_06.png": "0c3b0ea7b13bb4c39c1867426b16ff7acaa6285da3a04e0207ddc012439bcd78",
+    "animation/frames_32/frame_07.png": "16bae4a26feb04134b12d6b9d132b39eb6249de760c580c73951145b30010a1c",
+    "animation/frames_32/frame_08.png": "2863525c3076e725c33fb2db44acc12272a64354c99688cb46582bdf8e29a505",
+    "animation/frames_32/frame_09.png": "efe7803d032d9a9b327078738f10c8546e1c2c5d3c36ecea2cf2656cc310bdc5",
+    "animation/frames_32/frame_10.png": "90b01480cb64c4c4a9036c6af287b5fe343bc97ca7be24f8494de3381f4962e1",
+    "animation/frames_32/frame_11.png": "3fd9e01143ba4e70fcbabcbd1b85bb4cbe4cc1df4188154728e1b2b0d1d2ce63",
+    "animation/uncoil_16.json": "2cc0a4297194814ce31d6bbf8392a9fa50880e323d617cca467e621a3400104e",
+    "animation/uncoil_32.json": "b567bcf9221badebe7d073de37c802b8d1161f104f836d0c5410b41022fbbdb2",
+    "animation/uncoil_sheet_16.png": "9bd36d1cd4143bf6c789ec05cf50aa5ff3cf69128b6b563fd4e85c2c986f38fe",
+    "animation/uncoil_sheet_32.png": "4eec7418df49df9f1ea9eb32f30f3cc92f6337eb4005f3b418ffbbf30ea1ceee",
+    "examples/elbow_16.png": "3b6fd7c0aa1788ba005d8002c4a1ef7e5bfdf796de3c62aea7013a2b3a72ee23",
+    "examples/s_curve_16.png": "374a37339bee3b898d570c1cef7595d9e56ae4f1f8510d20191f9b416800a7f8",
+    "examples/straight_16.png": "81ec2102e32fdc94e5470802685e91c280c9fe510ab1a3f649700ba1b593abb2",
+    "sprites/coiled_idle_192x96.png": "39c52359feb42ae993b5585dc367435ab9dd54dc34c5d90672a66a2fd4eb1b2c",
+    "sprites/coiled_idle_96x48.png": "77356602758e5d3ea28485fa39b904a1be0b71d3e598b4537a07113a6eee3688",
+    "sprites/coiled_idle_full_256x80.png": "7bfdc0f8bfe88baa118c74d57b193acf460bd2c21e0201a6b37569a261efd962",
+    "sprites/coiled_illustration_192x96.png": "39c52359feb42ae993b5585dc367435ab9dd54dc34c5d90672a66a2fd4eb1b2c",
+    "sprites/coiled_illustration_96x48.png": "77356602758e5d3ea28485fa39b904a1be0b71d3e598b4537a07113a6eee3688",
+    "sprites/coiled_red_idle_full_256x80.png": "daf5ede1e1f50e2884fe09b54f5aa820a87be72185e67b14c961da0aed824ea9",
+    "sprites/straight_192x16.png": "b680f1fcbda74a26933e8b6e693a9d9151d54f42926c81b74249968414e461a7",
+    "sprites/straight_384x32.png": "abddc98451f5848a2c1fe6692eb19a70c917b6c5b32d3dc304c4dc5f0081d0f0",
+    "sprites/straight_idle_full_256x80.png": "0c1fcba5c8576e4d7dadd9656a7e7c438d337cafb493261a78ad4bf49731d102",
+    "sprites/straight_left_192x16.png": "1595919b87cc09ccb118486df4ee57346195ef557b6fcfb1ad2ff107ec920cd3",
+    "sprites/straight_left_384x32.png": "7c7292bfc463dbd623a9d8f51c18c988a0effa62a17ef84298a8a6d8462b79af",
+    "sprites/straight_left_red_192x16.png": "d7ccd06b241d2be46d108c0d233d94e45fc571119b78c7f27c8d4512adafb87f",
+    "sprites/straight_left_red_384x32.png": "f907bfe77ce048cdd1d4b6723ca8207dbcf96908c2f614580096f77e54c15e0b",
+    "sprites/straight_red_192x16.png": "2513b9c623b43d6a7db4f9c6b08cd8a9eef4052ec170aed14e764bfb5e64faff",
+    "sprites/straight_red_384x32.png": "9b1d54ce29102143280be6c9e1f036a8642c0e5de74bed9681d1fe963dcccd0a",
+    "sprites/straight_red_idle_full_256x80.png": "24bf37a31184538c8c5f3eb0d5f17374e9e29092f4074347e186924b1a74f3ab",
+    "tiles_16/body_h_a.png": "e67beffa0c17691e5cc2752a18176e2e58b9232caf2555aa178e19274823be76",
+    "tiles_16/body_h_b.png": "c57294deb38c2d458edc1f8d6e91909e764ec2de9713d5618c5ac02185b6f34d",
+    "tiles_16/body_h_c.png": "084dc1e2cb54c25029dccbebe07fc3c0a4c7798aa508d0e2adfc2b4c2f79ea4b",
+    "tiles_16/body_v_a.png": "b543ae0c2298f17bbc9ac5a86c6c2c6bfe004fa384a29b18e24bf9e24c8f3d04",
+    "tiles_16/body_v_b.png": "de437ef0c8d7c38a6881e9ad823823d28faa3b926074760d54b33f4a5c1186c6",
+    "tiles_16/body_v_c.png": "e5543b51beeecce50ab6482a82c7faef7a7213e7eb59be2d5a4df1da6d67e3ec",
+    "tiles_16/corner_ne.png": "d1f28990710f00c10cee2d33dfe9310da09af8d6444c5d5f07128a2019a2d716",
+    "tiles_16/corner_nw.png": "8f1f3fd87e6332d1a3d22423061672b4ba1aa17f22248d556ad9f4f814bc5faa",
+    "tiles_16/corner_se.png": "533bbd4c5633c29db2062a2935f8fb4a0ba318b35d1084622cb53d4d69958cd8",
+    "tiles_16/corner_sw.png": "b1427c62e40f1e93fd6719bbb2d51ec185d15afacfbfc117071e7b69b67b227b",
+    "tiles_16/head_down.png": "0d7fd4abdef15fbaa65e453fe42c615b2a236233777e9244231f370292271fa4",
+    "tiles_16/head_left.png": "cfbb8e5f4af1675ae7ee9cfdccd5f33cb68f47c9b9011cfccaa0c87f0e1a5e86",
+    "tiles_16/head_right.png": "646b2d8279ccc99c7443391b8d072666b6c913037e7e3fb82e5eaaaa2136b664",
+    "tiles_16/head_up.png": "7c0e9db8cd5f4e298b337fc6a20a478b039e897dbac53ac6dfe28f5425cc9e94",
+    "tiles_16/tail_down.png": "4363ba81a83133644284cc8f066352b8c625a8366221751c570bd8990c3e67c4",
+    "tiles_16/tail_left.png": "389f650d957d5d79fe1f2821808290a7c60c2551f00493aff4cfcb66ec69d226",
+    "tiles_16/tail_right.png": "1ec9e2909ed120d65bff1b3d0338d0265063c50224adc5f65ac51d87537fca98",
+    "tiles_16/tail_up.png": "0df8378e50196d146e0d193401904bbfb430b73852a2fa612d7afdb18ab3f429",
+    "tiles_32/body_h_a.png": "46b65e7bb6e2fcc523926079b9da709e0b1015a1ba253e12a93f919e33e80705",
+    "tiles_32/body_h_b.png": "a84418dc1d90e927f406363862fd33ee7863fc368d29011557c3974a8eb61e61",
+    "tiles_32/body_h_c.png": "ec7d409ab21170b95069e1d93dc74711a08d754f9adecfda505c95e0d40322f6",
+    "tiles_32/body_v_a.png": "a7d36acef33bd55d75631fdbdc0a022ab8831084fdde4056cf2eecc383b3a48d",
+    "tiles_32/body_v_b.png": "bde911223b6bcddb8aae6e3ae32e78854d03166ecd50bd71dd7903f78d4b67a4",
+    "tiles_32/body_v_c.png": "fb52ed1aa3740edf26658017a91ead8b0809e2cfd94888a6c7ca1e70bb562e84",
+    "tiles_32/corner_ne.png": "96f4c235e508e7c2fbeaa71d567e3cd5160a712fd21d895694f97aa7f7b6539d",
+    "tiles_32/corner_nw.png": "7b04a997af98f820b9ecbc1496f76d8bfeec5794cf4b3e193f19c372696bfa9d",
+    "tiles_32/corner_se.png": "27563289e0cfd5556c5728068074c595747b09510a708bab6d1157319d1d84b0",
+    "tiles_32/corner_sw.png": "094b18ca787fdaa12c92c09fcb73899b9c124cbdcb8a445c45f9fa973794c78e",
+    "tiles_32/head_down.png": "cd45939b2120d83e27c4de5bd9776dc8c6759a013ee73af34b9c54f0a486f61b",
+    "tiles_32/head_left.png": "38381c893b681166a59f021a11209e190a92bdae5ea6ed13d6b7ddd30473e4f3",
+    "tiles_32/head_right.png": "e2af964d8bcd062c47d3994c617505d09bdefbce7a8699adbe619d9bf58d932d",
+    "tiles_32/head_up.png": "1c906df94e4c13874af73a11197096be7164f53e27886b94352ab1cdda5befaa",
+    "tiles_32/tail_down.png": "41f4f88e488e9b0639cefa003b902680aa78afbf24cfeb3e85c71802aacc56c9",
+    "tiles_32/tail_left.png": "b455df3a0ebf68829a00c5558a4211139af067e19a7ecdebecde343fd9010954",
+    "tiles_32/tail_right.png": "389cea91903b0f57fe3463ac3e6bd35efc985f8aed2f2f475c0d50fbfeac7268",
+    "tiles_32/tail_up.png": "5d9343e8da306b68fc63555940306e7f12fed4418afe4c67fe73333fec8e19b1",
+    "tiles_atlas_16.json": "843cca2228d46c500bcaa8787f2effbb049894585333623e08b45294c6a2b2e2",
+    "tiles_atlas_16.png": "3939093e866717ef09b1e233ac6a3a0fb117d4fab4d0c6d13b2a3207a502b6b1",
+    "tiles_atlas_32.json": "9ca5a6091418c4925f8c3ae53a7d17ac8cbe10c2e859bcf85326b066d21211f0",
+    "tiles_atlas_32.png": "575645165dc9e618b970fae25999a0eecfe94f63983c6542928af14a92847d32",
+    "tiles_red_16/head_down.png": "b580bb822b0ccb16b8c4e4273095df324b1329d86937eef26da5055fd107ddfc",
+    "tiles_red_16/head_left.png": "8201d6cf45230a48717e6b5fad07acf720b147cbd869b3dc46998735c9989fd6",
+    "tiles_red_16/head_right.png": "bc50e3cd39ae3b1d5a52851f704b999fd9d74994cc9cf74e1981dbb3348037fd",
+    "tiles_red_16/head_up.png": "2f8fea333b2a4688cdeecb6934a1a278851038ffb57f826e9f0023ce0535d15b",
+    "tiles_red_32/head_down.png": "a4c5d94ceb88775e668ab6a6b1005deba27f941fabde483f4474ab73b839c3c1",
+    "tiles_red_32/head_left.png": "baab8ff3ccdaa210669cb6ed77c501550e3ba50a539f3dabc9422cd659ea9f82",
+    "tiles_red_32/head_right.png": "0afb21fb541e7ff62f36470d2ca8642d59b8cd3fa128272b8d33574505eaf074",
+    "tiles_red_32/head_up.png": "626eb66cb626b034a63f4f5421e1f1a86cdb7914e4bc8aedc69d5f4fe9075e11"
+  },
+  "derived_files": [
+    {
+      "path": "res://assets/animals/Snake/sprites/coiled_red_idle_full_512x160.png",
+      "method": "nearest-neighbour 2x",
+      "source": "res://assets/animals/Snake/sprites/coiled_red_idle_full_256x80.png"
+    }
+  ],
+  "all_original_copies_byte_identical": true,
+  "visible_atlas_pixels_match_standalone": true,
+  "alpha_zero_hidden_rgb_ignored_for_visible_checks": true,
+  "animation_sheet_png_frames_byte_identical": false,
+  "animation_sheet_png_frames_visually_identical": true,
+  "animation_hidden_rgb_difference_frames": 32,
+  "categories": [
+    {
+      "key": "00_Background_背景墙",
+      "behavior": "background",
+      "scene_node": "00_Background_背景墙",
+      "groups": []
+    },
+    {
+      "key": "10_装饰_前后景共用",
+      "behavior": "decoration",
+      "scene_node": "10_BackDecor_后景装饰",
+      "groups": []
+    },
+    {
+      "key": "20_Solid_实体地形",
+      "behavior": "solid",
+      "scene_node": "20_Solid_实体地形",
+      "groups": []
+    },
+    {
+      "key": "30_OneWay_单向平台",
+      "behavior": "oneway",
+      "scene_node": "30_OneWay_单向平台",
+      "groups": []
+    },
+    {
+      "key": "40_Climb_梯子藤蔓",
+      "behavior": "climb",
+      "scene_node": "40_Climb_梯子藤蔓",
+      "groups": []
+    },
+    {
+      "key": "50_Liquids_液体",
+      "behavior": "liquid",
+      "scene_node": "50_Liquids_液体",
+      "groups": []
+    },
+    {
+      "key": "60_Hazards_危险物",
+      "behavior": "hazard",
+      "scene_node": "60_Hazards_危险物",
+      "groups": []
+    },
+    {
+      "key": "70_Interactables_交互标记",
+      "behavior": "marker",
+      "scene_node": "70_Interactables_交互标记",
+      "groups": [
+        {
+          "id": 6100,
+          "name": "Snake / 青眼拼接模块",
+          "pack_id": "stone_scale_snake",
+          "texture": "res://assets/animals/Snake/tiles_atlas_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                0,
+                0
+              ],
+              "display_name": "右向蛇头",
+              "asset_key": "stone_scale_snake/head_right",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                0,
+                2,
+                16,
+                12
+              ],
+              "ports": [
+                "W"
+              ]
+            },
+            {
+              "coords": [
+                1,
+                0
+              ],
+              "display_name": "左向蛇头",
+              "asset_key": "stone_scale_snake/head_left",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                0,
+                2,
+                16,
+                12
+              ],
+              "ports": [
+                "E"
+              ]
+            },
+            {
+              "coords": [
+                2,
+                0
+              ],
+              "display_name": "上向蛇头",
+              "asset_key": "stone_scale_snake/head_up",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                16
+              ],
+              "ports": [
+                "S"
+              ]
+            },
+            {
+              "coords": [
+                3,
+                0
+              ],
+              "display_name": "下向蛇头",
+              "asset_key": "stone_scale_snake/head_down",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                16
+              ],
+              "ports": [
+                "N"
+              ]
+            },
+            {
+              "coords": [
+                4,
+                0
+              ],
+              "display_name": "左向蛇尾",
+              "asset_key": "stone_scale_snake/tail_left",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                1,
+                2,
+                15,
+                12
+              ],
+              "ports": [
+                "E"
+              ]
+            },
+            {
+              "coords": [
+                5,
+                0
+              ],
+              "display_name": "右向蛇尾",
+              "asset_key": "stone_scale_snake/tail_right",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                0,
+                2,
+                15,
+                12
+              ],
+              "ports": [
+                "W"
+              ]
+            },
+            {
+              "coords": [
+                0,
+                1
+              ],
+              "display_name": "上向蛇尾",
+              "asset_key": "stone_scale_snake/tail_up",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                2,
+                1,
+                12,
+                15
+              ],
+              "ports": [
+                "S"
+              ]
+            },
+            {
+              "coords": [
+                1,
+                1
+              ],
+              "display_name": "下向蛇尾",
+              "asset_key": "stone_scale_snake/tail_down",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                15
+              ],
+              "ports": [
+                "N"
+              ]
+            },
+            {
+              "coords": [
+                2,
+                1
+              ],
+              "display_name": "横向身体A",
+              "asset_key": "stone_scale_snake/body_h_a",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                0,
+                2,
+                16,
+                12
+              ],
+              "ports": [
+                "E",
+                "W"
+              ]
+            },
+            {
+              "coords": [
+                3,
+                1
+              ],
+              "display_name": "横向身体B",
+              "asset_key": "stone_scale_snake/body_h_b",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                0,
+                2,
+                16,
+                12
+              ],
+              "ports": [
+                "E",
+                "W"
+              ]
+            },
+            {
+              "coords": [
+                4,
+                1
+              ],
+              "display_name": "横向身体C",
+              "asset_key": "stone_scale_snake/body_h_c",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                0,
+                2,
+                16,
+                12
+              ],
+              "ports": [
+                "E",
+                "W"
+              ]
+            },
+            {
+              "coords": [
+                5,
+                1
+              ],
+              "display_name": "竖向身体A",
+              "asset_key": "stone_scale_snake/body_v_a",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                16
+              ],
+              "ports": [
+                "N",
+                "S"
+              ]
+            },
+            {
+              "coords": [
+                0,
+                2
+              ],
+              "display_name": "竖向身体B",
+              "asset_key": "stone_scale_snake/body_v_b",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                16
+              ],
+              "ports": [
+                "N",
+                "S"
+              ]
+            },
+            {
+              "coords": [
+                1,
+                2
+              ],
+              "display_name": "竖向身体C",
+              "asset_key": "stone_scale_snake/body_v_c",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                16
+              ],
+              "ports": [
+                "N",
+                "S"
+              ]
+            },
+            {
+              "coords": [
+                2,
+                2
+              ],
+              "display_name": "西北转角",
+              "asset_key": "stone_scale_snake/corner_nw",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                0,
+                0,
+                14,
+                14
+              ],
+              "ports": [
+                "N",
+                "W"
+              ]
+            },
+            {
+              "coords": [
+                3,
+                2
+              ],
+              "display_name": "东北转角",
+              "asset_key": "stone_scale_snake/corner_ne",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                2,
+                0,
+                14,
+                14
+              ],
+              "ports": [
+                "N",
+                "E"
+              ]
+            },
+            {
+              "coords": [
+                4,
+                2
+              ],
+              "display_name": "西南转角",
+              "asset_key": "stone_scale_snake/corner_sw",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                0,
+                2,
+                14,
+                14
+              ],
+              "ports": [
+                "S",
+                "W"
+              ]
+            },
+            {
+              "coords": [
+                5,
+                2
+              ],
+              "display_name": "东南转角",
+              "asset_key": "stone_scale_snake/corner_se",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                2,
+                2,
+                14,
+                14
+              ],
+              "ports": [
+                "S",
+                "E"
+              ]
+            }
+          ],
+          "patterns": [
+            {
+              "name": "Snake / 盘绕拼接",
+              "cells": [
+                {
+                  "position": [
+                    3,
+                    0
+                  ],
+                  "coords": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    5,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    1
+                  ],
+                  "coords": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    3,
+                    1
+                  ],
+                  "coords": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    4,
+                    1
+                  ],
+                  "coords": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    5,
+                    1
+                  ],
+                  "coords": [
+                    4,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    5,
+                    2
+                  ],
+                  "coords": [
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "position": [
+                    4,
+                    2
+                  ],
+                  "coords": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    3,
+                    2
+                  ],
+                  "coords": [
+                    4,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    2
+                  ],
+                  "coords": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    2
+                  ],
+                  "coords": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    2
+                  ],
+                  "coords": [
+                    4,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Snake / 直线拼接",
+              "cells": [
+                {
+                  "position": [
+                    11,
+                    0
+                  ],
+                  "coords": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "position": [
+                    10,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    9,
+                    0
+                  ],
+                  "coords": [
+                    4,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    8,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    7,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    6,
+                    0
+                  ],
+                  "coords": [
+                    4,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    5,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    4,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    3,
+                    0
+                  ],
+                  "coords": [
+                    4,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    2,
+                    0
+                  ],
+                  "coords": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    1,
+                    0
+                  ],
+                  "coords": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "position": [
+                    0,
+                    0
+                  ],
+                  "coords": [
+                    4,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 6101,
+          "name": "Snake / 红眼四向蛇头",
+          "pack_id": "stone_scale_snake",
+          "texture": "res://assets/animals/Snake/red_heads_16.png",
+          "terrain_rect": null,
+          "cells": [
+            {
+              "coords": [
+                0,
+                0
+              ],
+              "display_name": "红眼右向蛇头",
+              "asset_key": "stone_scale_snake/red/head_right",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                0,
+                2,
+                16,
+                12
+              ],
+              "ports": [
+                "W"
+              ]
+            },
+            {
+              "coords": [
+                1,
+                0
+              ],
+              "display_name": "红眼左向蛇头",
+              "asset_key": "stone_scale_snake/red/head_left",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                0,
+                2,
+                16,
+                12
+              ],
+              "ports": [
+                "E"
+              ]
+            },
+            {
+              "coords": [
+                2,
+                0
+              ],
+              "display_name": "红眼上向蛇头",
+              "asset_key": "stone_scale_snake/red/head_up",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                16
+              ],
+              "ports": [
+                "S"
+              ]
+            },
+            {
+              "coords": [
+                3,
+                0
+              ],
+              "display_name": "红眼下向蛇头",
+              "asset_key": "stone_scale_snake/red/head_down",
+              "behavior": "ground_creature",
+              "alpha_bounds": [
+                2,
+                0,
+                12,
+                16
+              ],
+              "ports": [
+                "N"
+              ]
+            }
+          ],
+          "patterns": []
+        }
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "name": "uncoil",
+      "tile_size": 16,
+      "fps": 10.0,
+      "loop": false,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            0,
+            0,
+            256,
+            80
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            256,
+            0,
+            256,
+            80
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            512,
+            0,
+            256,
+            80
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            768,
+            0,
+            256,
+            80
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            0,
+            80,
+            256,
+            80
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            256,
+            80,
+            256,
+            80
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            512,
+            80,
+            256,
+            80
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            768,
+            80,
+            256,
+            80
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            0,
+            160,
+            256,
+            80
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            256,
+            160,
+            256,
+            80
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            512,
+            160,
+            256,
+            80
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            768,
+            160,
+            256,
+            80
+          ],
+          "duration_seconds": 0.1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "eye_to_red",
+      "tile_size": 16,
+      "fps": 12.5,
+      "loop": false,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_16.png",
+          "region": [
+            0,
+            0,
+            256,
+            80
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_16.png",
+          "region": [
+            256,
+            0,
+            256,
+            80
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_16.png",
+          "region": [
+            512,
+            0,
+            256,
+            80
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_16.png",
+          "region": [
+            768,
+            0,
+            256,
+            80
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_16.png",
+          "region": [
+            0,
+            80,
+            256,
+            80
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_16.png",
+          "region": [
+            256,
+            80,
+            256,
+            80
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_16.png",
+          "region": [
+            512,
+            80,
+            256,
+            80
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_16.png",
+          "region": [
+            768,
+            80,
+            256,
+            80
+          ],
+          "duration_seconds": 0.08
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "coiled_idle",
+      "tile_size": 16,
+      "fps": 1.0,
+      "loop": true,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            0,
+            0,
+            256,
+            80
+          ],
+          "duration_seconds": 1.0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "straight_idle",
+      "tile_size": 16,
+      "fps": 1.0,
+      "loop": true,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_16.png",
+          "region": [
+            768,
+            160,
+            256,
+            80
+          ],
+          "duration_seconds": 1.0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "red_idle",
+      "tile_size": 16,
+      "fps": 1.0,
+      "loop": true,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_16.png",
+          "region": [
+            768,
+            80,
+            256,
+            80
+          ],
+          "duration_seconds": 1.0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "coiled_red_idle",
+      "tile_size": 16,
+      "fps": 1.0,
+      "loop": true,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/sprites/coiled_red_idle_full_256x80.png",
+          "region": [
+            0,
+            0,
+            256,
+            80
+          ],
+          "duration_seconds": 1.0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "head_right_eye_to_red",
+      "tile_size": 16,
+      "fps": 12.5,
+      "loop": false,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_right_sheet.png",
+          "region": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_right_sheet.png",
+          "region": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_right_sheet.png",
+          "region": [
+            32,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_right_sheet.png",
+          "region": [
+            48,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_right_sheet.png",
+          "region": [
+            0,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_right_sheet.png",
+          "region": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_right_sheet.png",
+          "region": [
+            32,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_right_sheet.png",
+          "region": [
+            48,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "head_left_eye_to_red",
+      "tile_size": 16,
+      "fps": 12.5,
+      "loop": false,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_left_sheet.png",
+          "region": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_left_sheet.png",
+          "region": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_left_sheet.png",
+          "region": [
+            32,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_left_sheet.png",
+          "region": [
+            48,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_left_sheet.png",
+          "region": [
+            0,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_left_sheet.png",
+          "region": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_left_sheet.png",
+          "region": [
+            32,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_left_sheet.png",
+          "region": [
+            48,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "head_up_eye_to_red",
+      "tile_size": 16,
+      "fps": 12.5,
+      "loop": false,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_up_sheet.png",
+          "region": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_up_sheet.png",
+          "region": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_up_sheet.png",
+          "region": [
+            32,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_up_sheet.png",
+          "region": [
+            48,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_up_sheet.png",
+          "region": [
+            0,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_up_sheet.png",
+          "region": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_up_sheet.png",
+          "region": [
+            32,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_up_sheet.png",
+          "region": [
+            48,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "head_down_eye_to_red",
+      "tile_size": 16,
+      "fps": 12.5,
+      "loop": false,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_down_sheet.png",
+          "region": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_down_sheet.png",
+          "region": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_down_sheet.png",
+          "region": [
+            32,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_down_sheet.png",
+          "region": [
+            48,
+            0,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_down_sheet.png",
+          "region": [
+            0,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_down_sheet.png",
+          "region": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_down_sheet.png",
+          "region": [
+            32,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_16/head_down_sheet.png",
+          "region": [
+            48,
+            16,
+            16,
+            16
+          ],
+          "duration_seconds": 0.08
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "uncoil",
+      "tile_size": 32,
+      "fps": 10.0,
+      "loop": false,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            0,
+            0,
+            512,
+            160
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            512,
+            0,
+            512,
+            160
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            1024,
+            0,
+            512,
+            160
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            1536,
+            0,
+            512,
+            160
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            0,
+            160,
+            512,
+            160
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            512,
+            160,
+            512,
+            160
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            1024,
+            160,
+            512,
+            160
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            1536,
+            160,
+            512,
+            160
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            0,
+            320,
+            512,
+            160
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            512,
+            320,
+            512,
+            160
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            1024,
+            320,
+            512,
+            160
+          ],
+          "duration_seconds": 0.1
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            1536,
+            320,
+            512,
+            160
+          ],
+          "duration_seconds": 0.1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "eye_to_red",
+      "tile_size": 32,
+      "fps": 12.5,
+      "loop": false,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_32.png",
+          "region": [
+            0,
+            0,
+            512,
+            160
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_32.png",
+          "region": [
+            512,
+            0,
+            512,
+            160
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_32.png",
+          "region": [
+            1024,
+            0,
+            512,
+            160
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_32.png",
+          "region": [
+            1536,
+            0,
+            512,
+            160
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_32.png",
+          "region": [
+            0,
+            160,
+            512,
+            160
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_32.png",
+          "region": [
+            512,
+            160,
+            512,
+            160
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_32.png",
+          "region": [
+            1024,
+            160,
+            512,
+            160
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_32.png",
+          "region": [
+            1536,
+            160,
+            512,
+            160
+          ],
+          "duration_seconds": 0.08
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "coiled_idle",
+      "tile_size": 32,
+      "fps": 1.0,
+      "loop": true,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            0,
+            0,
+            512,
+            160
+          ],
+          "duration_seconds": 1.0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "straight_idle",
+      "tile_size": 32,
+      "fps": 1.0,
+      "loop": true,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/uncoil_sheet_32.png",
+          "region": [
+            1536,
+            320,
+            512,
+            160
+          ],
+          "duration_seconds": 1.0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "red_idle",
+      "tile_size": 32,
+      "fps": 1.0,
+      "loop": true,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_to_red_sheet_32.png",
+          "region": [
+            1536,
+            160,
+            512,
+            160
+          ],
+          "duration_seconds": 1.0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "coiled_red_idle",
+      "tile_size": 32,
+      "fps": 1.0,
+      "loop": true,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/sprites/coiled_red_idle_full_512x160.png",
+          "region": [
+            0,
+            0,
+            512,
+            160
+          ],
+          "duration_seconds": 1.0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "head_right_eye_to_red",
+      "tile_size": 32,
+      "fps": 12.5,
+      "loop": false,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_right_sheet.png",
+          "region": [
+            0,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_right_sheet.png",
+          "region": [
+            32,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_right_sheet.png",
+          "region": [
+            64,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_right_sheet.png",
+          "region": [
+            96,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_right_sheet.png",
+          "region": [
+            0,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_right_sheet.png",
+          "region": [
+            32,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_right_sheet.png",
+          "region": [
+            64,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_right_sheet.png",
+          "region": [
+            96,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "head_left_eye_to_red",
+      "tile_size": 32,
+      "fps": 12.5,
+      "loop": false,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_left_sheet.png",
+          "region": [
+            0,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_left_sheet.png",
+          "region": [
+            32,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_left_sheet.png",
+          "region": [
+            64,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_left_sheet.png",
+          "region": [
+            96,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_left_sheet.png",
+          "region": [
+            0,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_left_sheet.png",
+          "region": [
+            32,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_left_sheet.png",
+          "region": [
+            64,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_left_sheet.png",
+          "region": [
+            96,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "head_up_eye_to_red",
+      "tile_size": 32,
+      "fps": 12.5,
+      "loop": false,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_up_sheet.png",
+          "region": [
+            0,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_up_sheet.png",
+          "region": [
+            32,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_up_sheet.png",
+          "region": [
+            64,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_up_sheet.png",
+          "region": [
+            96,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_up_sheet.png",
+          "region": [
+            0,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_up_sheet.png",
+          "region": [
+            32,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_up_sheet.png",
+          "region": [
+            64,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_up_sheet.png",
+          "region": [
+            96,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "head_down_eye_to_red",
+      "tile_size": 32,
+      "fps": 12.5,
+      "loop": false,
+      "hold_last_frame": true,
+      "pivot": [
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_down_sheet.png",
+          "region": [
+            0,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_down_sheet.png",
+          "region": [
+            32,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_down_sheet.png",
+          "region": [
+            64,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_down_sheet.png",
+          "region": [
+            96,
+            0,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_down_sheet.png",
+          "region": [
+            0,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_down_sheet.png",
+          "region": [
+            32,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_down_sheet.png",
+          "region": [
+            64,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        },
+        {
+          "texture": "res://assets/animals/Snake/animation/eye_heads_32/head_down_sheet.png",
+          "region": [
+            96,
+            32,
+            32,
+            32
+          ],
+          "duration_seconds": 0.08
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "stats": {
+    "original_file_count": 194,
+    "original_png_count": 184,
+    "working_original_file_count": 189,
+    "static_source_count": 2,
+    "static_tiles": 22,
+    "patterns": 2,
+    "animations": 20,
+    "animation_frame_pixels_checked": 104,
+    "uncoil_frames": 12,
+    "uncoil_fps": 10,
+    "eye_frames": 8,
+    "eye_fps": 12.5,
+    "available_tile_sizes": [
+      16,
+      32
+    ],
+    "logical_body_width_16": 12
+  }
+}

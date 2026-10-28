@@ -1,0 +1,5 @@
+{
+  "whitebox_solid_data_unchanged_from_pre_bubble_backup": true,
+  "playtest_has_its_own_existing_solid_override": true,
+  "explanation": "The two gameplay equality checks compare the inherited playtest solid override with the base whitebox. Bubble separation does not change the solid layer."
+}

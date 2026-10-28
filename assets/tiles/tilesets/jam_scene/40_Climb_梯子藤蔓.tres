@@ -1,0 +1,99 @@
+[gd_resource type="TileSet" format=3 uid="uid://c4gcg3o4bxcej"]
+
+[ext_resource type="Texture2D" uid="uid://cmr81nf5vmdji" path="res://assets/tiles/jam_scene/atlases/40_forest_props_058.png" id="1_ljtsm"]
+[ext_resource type="Texture2D" uid="uid://basexeamuc3ol" path="res://assets/tiles/jam_scene/atlases/40_vol2_climb_059.png" id="2_3q530"]
+[ext_resource type="Texture2D" uid="uid://b2omm1rs1f57t" path="res://assets/tiles/jam_scene/atlases/40_vol3_climb_060.png" id="3_uefni"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jhrbg"]
+resource_name = "forest / props"
+texture = ExtResource("1_ljtsm")
+0:0/0 = 0
+0:0/0/custom_data_0 = "分类/40_Climb_梯子藤蔓/forest/props/ladder.png"
+0:0/0/custom_data_1 = "ladder"
+0:0/0/custom_data_2 = "40_Climb_梯子藤蔓"
+0:0/0/custom_data_3 = "climb"
+0:0/0/custom_data_4 = "forest"
+1:0/0 = 0
+1:0/0/custom_data_0 = "分类/40_Climb_梯子藤蔓/forest/props/vine.png"
+1:0/0/custom_data_1 = "vine"
+1:0/0/custom_data_2 = "40_Climb_梯子藤蔓"
+1:0/0/custom_data_3 = "climb"
+1:0/0/custom_data_4 = "forest"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gd2lh"]
+resource_name = "vol2 / climb"
+texture = ExtResource("2_3q530")
+0:0/0 = 0
+0:0/0/custom_data_0 = "分类/40_Climb_梯子藤蔓/vol2/climb/ladder_mid.png"
+0:0/0/custom_data_1 = "ladder_mid"
+0:0/0/custom_data_2 = "40_Climb_梯子藤蔓"
+0:0/0/custom_data_3 = "climb"
+0:0/0/custom_data_4 = "vol2"
+1:0/0 = 0
+1:0/0/custom_data_0 = "分类/40_Climb_梯子藤蔓/vol2/climb/ladder_top.png"
+1:0/0/custom_data_1 = "ladder_top"
+1:0/0/custom_data_2 = "40_Climb_梯子藤蔓"
+1:0/0/custom_data_3 = "climb"
+1:0/0/custom_data_4 = "vol2"
+2:0/0 = 0
+2:0/0/custom_data_0 = "分类/40_Climb_梯子藤蔓/vol2/climb/rope.png"
+2:0/0/custom_data_1 = "rope"
+2:0/0/custom_data_2 = "40_Climb_梯子藤蔓"
+2:0/0/custom_data_3 = "climb"
+2:0/0/custom_data_4 = "vol2"
+3:0/0 = 0
+3:0/0/custom_data_0 = "分类/40_Climb_梯子藤蔓/vol2/climb/vine_hanging.png"
+3:0/0/custom_data_1 = "vine_hanging"
+3:0/0/custom_data_2 = "40_Climb_梯子藤蔓"
+3:0/0/custom_data_3 = "climb"
+3:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6und1"]
+resource_name = "vol3 / climb"
+texture = ExtResource("3_uefni")
+0:0/0 = 0
+0:0/0/custom_data_0 = "分类/40_Climb_梯子藤蔓/vol3/climb/ladder_mid.png"
+0:0/0/custom_data_1 = "ladder_mid"
+0:0/0/custom_data_2 = "40_Climb_梯子藤蔓"
+0:0/0/custom_data_3 = "climb"
+0:0/0/custom_data_4 = "vol3"
+1:0/0 = 0
+1:0/0/custom_data_0 = "分类/40_Climb_梯子藤蔓/vol3/climb/ladder_top.png"
+1:0/0/custom_data_1 = "ladder_top"
+1:0/0/custom_data_2 = "40_Climb_梯子藤蔓"
+1:0/0/custom_data_3 = "climb"
+1:0/0/custom_data_4 = "vol3"
+2:0/0 = 0
+2:0/0/custom_data_0 = "分类/40_Climb_梯子藤蔓/vol3/climb/rope.png"
+2:0/0/custom_data_1 = "rope"
+2:0/0/custom_data_2 = "40_Climb_梯子藤蔓"
+2:0/0/custom_data_3 = "climb"
+2:0/0/custom_data_4 = "vol3"
+3:0/0 = 0
+3:0/0/custom_data_0 = "分类/40_Climb_梯子藤蔓/vol3/climb/vine_hanging.png"
+3:0/0/custom_data_1 = "vine_hanging"
+3:0/0/custom_data_2 = "40_Climb_梯子藤蔓"
+3:0/0/custom_data_3 = "climb"
+3:0/0/custom_data_4 = "vol3"
+
+[resource]
+resource_name = "Jam / 40_Climb_梯子藤蔓 / 16x16"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/58 = SubResource("TileSetAtlasSource_jhrbg")
+sources/59 = SubResource("TileSetAtlasSource_gd2lh")
+sources/60 = SubResource("TileSetAtlasSource_6und1")

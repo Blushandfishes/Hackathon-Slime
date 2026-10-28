@@ -4,7 +4,7 @@ extends "res://tools/build_material_details.gd"
 const OLD_CLIMB: String = "40_Climb_梯子藤蔓"
 const NEW_CLIMB: String = "40_Climb_梯子"
 const FOREGROUND: String = "80_Foreground_前景装饰"
-const VINE_ROOT: String = "res://tilesets/library_all/vines_foreground"
+const VINE_ROOT: String = "res://assets/tiles/tilesets/library_all/vines_foreground"
 const VINES: Dictionary = {58: [Vector2i(1, 0)], 59: [Vector2i(3, 0)], 60: [Vector2i(3, 0)], 2009: [Vector2i(9, 0)], 2017: [Vector2i(3, 0)], 2037: [Vector2i(3, 0)], 5000: [Vector2i(5, 10), Vector2i(6, 10), Vector2i(7, 10)]}
 
 

@@ -1,7 +1,7 @@
 extends "res://tools/build_material_details.gd"
 ## Refresh the active palette without remapping any painted tile IDs.
 
-const OUTPUT: String = "res://tilesets/library_all/bubbles_grid8/30_OneWay_单向平台.tres"
+const OUTPUT: String = "res://assets/tiles/tilesets/library_all/bubbles_grid8/30_OneWay_单向平台.tres"
 
 
 func _run() -> void:

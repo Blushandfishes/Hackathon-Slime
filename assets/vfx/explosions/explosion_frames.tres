@@ -1,0 +1,21 @@
+[gd_resource type="SpriteFrames" load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/vfx/explosions/textures/effect_03.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/vfx/explosions/textures/effect_04.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/vfx/explosions/textures/effect_05.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/vfx/explosions/textures/effect_06.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/vfx/explosions/textures/effect_07.png" id="7"]
+
+[resource]
+animations = [{
+"frames": [
+{"duration": 2.0, "texture": ExtResource("3")},
+{"duration": 2.0, "texture": ExtResource("4")},
+{"duration": 2.0, "texture": ExtResource("5")},
+{"duration": 2.0, "texture": ExtResource("6")},
+{"duration": 2.0, "texture": ExtResource("7")}
+],
+"loop": false,
+"name": &"explode",
+"speed": 20.0
+}]

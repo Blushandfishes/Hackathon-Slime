@@ -2,8 +2,8 @@ extends SceneTree
 ## Regression check for animation source IDs surviving Godot's signed 16-bit cells.
 ## Godot --headless --path <project> --script res://tools/validate_jam_animation_ids.gd
 
-const TILESET_ROOT: String = "res://tilesets/jam_scene/"
-const SCENE_PATH: String = "res://scenes/levels/whitebox_test1.tscn"
+const TILESET_ROOT: String = "res://assets/tiles/tilesets/jam_scene/"
+const SCENE_PATH: String = "res://scenes/levels/main/main_levels.tscn"
 const REPORT_PATH: String = "res://docs/jam_animation_validation.json"
 const EXPECTED_ANIMATION_IDS: Array[int] = [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009]
 const TRANSFORM_MASK: int = TileSetAtlasSource.TRANSFORM_FLIP_H | TileSetAtlasSource.TRANSFORM_FLIP_V | TileSetAtlasSource.TRANSFORM_TRANSPOSE

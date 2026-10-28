@@ -1,7 +1,7 @@
 extends SceneTree
 ## Exercise both actual scene-tile sources in the active whitebox palette.
 
-const MAIN_SCENE: String = "res://scenes/levels/whitebox_test1.tscn"
+const MAIN_SCENE: String = "res://scenes/levels/main/main_levels.tscn"
 const REPORT_PATH: String = "res://docs/bubble_grid_bounds_validation.json"
 const SOURCE_IDS: Array[int] = [6000, 6001]
 const CELLS: Array[Vector2i] = [Vector2i(0, 0), Vector2i(2, 0)]
@@ -71,17 +71,22 @@ func _describe(bubble: StaticBody2D, cell: Vector2i, layer: TileMapLayer, source
 	var collision_rect: Rect2 = Rect2()
 	if shape != null:
 		collision_rect = collision.global_transform * Rect2(-shape.size * 0.5, shape.size)
-		_check(_inside(collision_rect, cell_rect), "Source %d collision escapes its 8x8 cell" % source_id)
+		_check(collision_rect.size.is_equal_approx(Vector2(4,1)), "Source %d platform must be narrowed to 4x1 world pixels" % source_id)
+		_check(is_equal_approx(collision_rect.position.y,cell_rect.position.y-2.0),"Source %d platform top must sit two world pixels above the artwork cell" % source_id)
 	_check(collision.one_way_collision, "Source %d collision must remain one-way" % source_id)
-	_check(is_equal_approx(bubble.get("pop_delay"), 2.0), "Source %d must retain the two-second countdown" % source_id)
+	_check(is_equal_approx(bubble.get("pop_delay"), 1.0), "Source %d must use the one-second countdown" % source_id)
+	_check(is_equal_approx(bubble.get("respawn_delay"), 3.0), "Source %d must return after three hidden seconds" % source_id)
 	var idle_texture: Texture2D = frames.get_frame_texture(&"idle", 0)
+	var idle_art: Rect2 = _sprite_rect(sprite,idle_texture)
+	_check(collision_rect.end.y <= idle_art.position.y-1.0+EPSILON,"Source %d collider must leave at least one clear world pixel above the artwork" % source_id)
+	_check(frames.resource_path.begins_with("res://assets/platforms/bubbles/blue_water01/") or frames.resource_path.begins_with("res://assets/platforms/bubbles/slowdevelopment/"),"Source %d must retain the original artwork and animation frames" % source_id)
 	var atlas: AtlasTexture = idle_texture as AtlasTexture
 	return {"source_id": source_id, "cell": [cell.x, cell.y], "cell_rect": _rect_data(cell_rect), "scene": scene.resource_path, "instance_scene_path": bubble.scene_file_path, "independent_scene": scene.get_state().get_base_scene_state() == null, "sprite_frames": frames.resource_path, "sprite_frames_instance_id": frames.get_instance_id(), "idle_texture": atlas.atlas.resource_path if atlas != null else idle_texture.resource_path, "idle_pixel_hash": idle_texture.get_image().get_data().hex_encode().sha256_text(), "sprite_scale": [sprite.scale.x, sprite.scale.y], "collision_rect": _rect_data(collision_rect), "frames": frame_records}
 
 
 func _run() -> void:
 	var main: Node = (load(MAIN_SCENE) as PackedScene).instantiate()
-	var actual_layer: TileMapLayer = main.get_node("30_OneWay_单向平台") as TileMapLayer
+	var actual_layer: TileMapLayer = main.get_node("35_Bubbles_泡泡") as TileMapLayer
 	var palette: TileSet = actual_layer.tile_set
 	var palette_path: String = palette.resource_path
 	_check(actual_layer.scale.is_equal_approx(Vector2(0.5, 0.5)), "Whitebox one-way layer must retain its half scale")

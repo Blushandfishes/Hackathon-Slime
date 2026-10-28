@@ -1,52 +1,61 @@
 {
-	"bubble_scene": "res://scenes/platforms/slowdevelopment_bubble.tscn",
-	"checks": 23,
+	"checks": 22,
 	"errors": [],
 	"events": {
 		"below": {
-			"pop_count": 0,
-			"pop_frame": -1,
-			"step_count": 0,
-			"step_frame": -1
+			"hidden": [],
+			"pop": [],
+			"return": [],
+			"step": []
 		},
 		"later": {
-			"pop_count": 1,
-			"pop_frame": 217,
-			"step_count": 1,
-			"step_frame": 97
-		},
-		"leaving": {
-			"pop_count": 1,
-			"pop_frame": 146,
-			"step_count": 1,
-			"step_frame": 26
+			"hidden": [
+				172
+			],
+			"pop": [
+				143
+			],
+			"return": [
+				352
+			],
+			"step": [
+				83
+			]
 		},
 		"primary": {
-			"pop_count": 1,
-			"pop_frame": 146,
-			"step_count": 1,
-			"step_frame": 26
+			"hidden": [
+				114,
+				407
+			],
+			"pop": [
+				85,
+				378
+			],
+			"return": [
+				294
+			],
+			"step": [
+				25,
+				318
+			]
 		},
 		"side": {
-			"pop_count": 0,
-			"pop_frame": -1,
-			"step_count": 0,
-			"step_frame": -1
+			"hidden": [],
+			"pop": [],
+			"return": [],
+			"step": []
 		},
 		"untouched": {
-			"pop_count": 0,
-			"pop_frame": -1,
-			"step_count": 0,
-			"step_frame": -1
+			"hidden": [],
+			"pop": [],
+			"return": [],
+			"step": []
 		}
 	},
-	"physics_hz": 60,
+	"hidden_respawn_delay": 3.0,
+	"pop_delay": 1.0,
 	"source_id": 6001,
 	"status": "passed",
-	"uses_painted_scene_collection_tile": true,
-	"uses_real_normal_slime_landings": true,
-	"world_frame_size": [
-		6.85714340209961,
-		6.85714340209961
-	]
+	"uses_painted_scene_tile": true,
+	"uses_real_slime_landings": true
 }

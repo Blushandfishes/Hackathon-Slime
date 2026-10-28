@@ -13,12 +13,12 @@
 	],
 	"animated_sources_checked": 10,
 	"animated_tiles_checked": 24,
-	"checks": 7539,
+	"checks": 7593,
 	"errors": [],
 	"pattern_cells_checked": 695,
 	"patterns_checked": 49,
 	"round_trip_tiles_checked": 24,
-	"scene_cell_count": 6511,
+	"scene_cell_count": 6565,
 	"scene_layers": [
 		{
 			"cell_count": 1,
@@ -37,7 +37,7 @@
 			"name": "40_Climb_梯子"
 		},
 		{
-			"cell_count": 31,
+			"cell_count": 64,
 			"name": "30_OneWay_单向平台"
 		},
 		{
@@ -49,7 +49,7 @@
 			"name": "60_Hazards_危险物"
 		},
 		{
-			"cell_count": 22,
+			"cell_count": 43,
 			"name": "70_Interactables_交互标记"
 		},
 		{

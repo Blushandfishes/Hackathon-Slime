@@ -37,7 +37,7 @@ func _run() -> void:
 		var category: Dictionary = raw_category
 		var category_key: String = str(category.get("key", ""))
 		var path: String = str(category.get("tileset_path", ""))
-		if not path.begins_with("res://tilesets/jam_scene/") or not path.ends_with(".tres"):
+		if not path.begins_with("res://assets/tiles/tilesets/jam_scene/") or not path.ends_with(".tres"):
 			_errors.append("Unexpected TileSet path: %s" % path)
 			continue
 		var tileset: TileSet = _new_tileset(category_key)
@@ -80,7 +80,7 @@ func _new_tileset(category_key: String) -> TileSet:
 
 func _add_static_source(tileset: TileSet, category: Dictionary, spec: Dictionary, counts: Dictionary) -> void:
 	var texture_path: String = str(spec.get("texture", ""))
-	if not texture_path.begins_with("res://assets/jam_scene/"):
+	if not texture_path.begins_with("res://assets/tiles/jam_scene/"):
 		_errors.append("Texture is outside the new material directory: %s" % texture_path)
 		return
 	var texture: Texture2D = load(texture_path) as Texture2D
@@ -323,7 +323,7 @@ func _validate_saved(path: String, counts: Dictionary) -> void:
 		if atlas == null or atlas.texture == null:
 			_errors.append("Invalid generated source: %s" % path)
 			continue
-		if not atlas.texture.resource_path.begins_with("res://assets/jam_scene/") or atlas.texture_region_size != TILE_SIZE:
+		if not atlas.texture.resource_path.begins_with("res://assets/tiles/jam_scene/") or atlas.texture_region_size != TILE_SIZE:
 			_errors.append("Generated source uses old material or a wrong tile size: %s" % path)
 		count += atlas.get_tiles_count()
 	for index: int in range(saved.get_patterns_count()):

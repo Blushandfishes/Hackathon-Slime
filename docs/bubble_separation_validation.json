@@ -1,0 +1,19 @@
+{
+	"bubble_sources": 2,
+	"checks": 37,
+	"errors": [],
+	"migrated_bubbles": 33,
+	"original_artwork": true,
+	"original_other_layers_preserved": true,
+	"platform_size": [
+		4,
+		1
+	],
+	"platform_sources": 23,
+	"platform_top_above_art_cell": 2,
+	"status": "passed",
+	"world_frame_size": [
+		8,
+		8
+	]
+}

@@ -1,0 +1,114 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiles/cavesofgallet/v2/objects_16.png" id="1_8ppb7"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ymx04"]
+resource_name = "Caves of Gallet / V2 / 宽金属梯"
+tile_data = PackedInt32Array(0, 4513, 12, 1, 70049, 12, 65536, 4513, 13, 65537, 70049, 13, 131072, 4513, 14, 131073, 70049, 14)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_7bat6"]
+resource_name = "Caves of Gallet / V2 / 宽木梯"
+tile_data = PackedInt32Array(0, 135586, 12, 1, 201122, 12, 65536, 135586, 13, 65537, 201122, 13, 131072, 135586, 14, 131073, 201122, 14)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ww1b0"]
+resource_name = "Caves of Gallet / V2 / 宽金属梯"
+texture = ExtResource("1_8ppb7")
+0:12/0 = 0
+0:12/0/custom_data_0 = "cavesofgallet/v2/0_12"
+0:12/0/custom_data_1 = "宽金属梯 [0,12]"
+0:12/0/custom_data_2 = "40_Climb_梯子藤蔓"
+0:12/0/custom_data_3 = "climb"
+0:12/0/custom_data_4 = "cavesofgallet_v2"
+1:12/0 = 0
+1:12/0/custom_data_0 = "cavesofgallet/v2/1_12"
+1:12/0/custom_data_1 = "宽金属梯 [1,12]"
+1:12/0/custom_data_2 = "40_Climb_梯子藤蔓"
+1:12/0/custom_data_3 = "climb"
+1:12/0/custom_data_4 = "cavesofgallet_v2"
+0:13/0 = 0
+0:13/0/custom_data_0 = "cavesofgallet/v2/0_13"
+0:13/0/custom_data_1 = "宽金属梯 [0,13]"
+0:13/0/custom_data_2 = "40_Climb_梯子藤蔓"
+0:13/0/custom_data_3 = "climb"
+0:13/0/custom_data_4 = "cavesofgallet_v2"
+1:13/0 = 0
+1:13/0/custom_data_0 = "cavesofgallet/v2/1_13"
+1:13/0/custom_data_1 = "宽金属梯 [1,13]"
+1:13/0/custom_data_2 = "40_Climb_梯子藤蔓"
+1:13/0/custom_data_3 = "climb"
+1:13/0/custom_data_4 = "cavesofgallet_v2"
+0:14/0 = 0
+0:14/0/custom_data_0 = "cavesofgallet/v2/0_14"
+0:14/0/custom_data_1 = "宽金属梯 [0,14]"
+0:14/0/custom_data_2 = "40_Climb_梯子藤蔓"
+0:14/0/custom_data_3 = "climb"
+0:14/0/custom_data_4 = "cavesofgallet_v2"
+1:14/0 = 0
+1:14/0/custom_data_0 = "cavesofgallet/v2/1_14"
+1:14/0/custom_data_1 = "宽金属梯 [1,14]"
+1:14/0/custom_data_2 = "40_Climb_梯子藤蔓"
+1:14/0/custom_data_3 = "climb"
+1:14/0/custom_data_4 = "cavesofgallet_v2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bojri"]
+resource_name = "Caves of Gallet / V2 / 宽木梯"
+texture = ExtResource("1_8ppb7")
+2:12/0 = 0
+2:12/0/custom_data_0 = "cavesofgallet/v2/2_12"
+2:12/0/custom_data_1 = "宽木梯 [2,12]"
+2:12/0/custom_data_2 = "40_Climb_梯子藤蔓"
+2:12/0/custom_data_3 = "climb"
+2:12/0/custom_data_4 = "cavesofgallet_v2"
+3:12/0 = 0
+3:12/0/custom_data_0 = "cavesofgallet/v2/3_12"
+3:12/0/custom_data_1 = "宽木梯 [3,12]"
+3:12/0/custom_data_2 = "40_Climb_梯子藤蔓"
+3:12/0/custom_data_3 = "climb"
+3:12/0/custom_data_4 = "cavesofgallet_v2"
+2:13/0 = 0
+2:13/0/custom_data_0 = "cavesofgallet/v2/2_13"
+2:13/0/custom_data_1 = "宽木梯 [2,13]"
+2:13/0/custom_data_2 = "40_Climb_梯子藤蔓"
+2:13/0/custom_data_3 = "climb"
+2:13/0/custom_data_4 = "cavesofgallet_v2"
+3:13/0 = 0
+3:13/0/custom_data_0 = "cavesofgallet/v2/3_13"
+3:13/0/custom_data_1 = "宽木梯 [3,13]"
+3:13/0/custom_data_2 = "40_Climb_梯子藤蔓"
+3:13/0/custom_data_3 = "climb"
+3:13/0/custom_data_4 = "cavesofgallet_v2"
+2:14/0 = 0
+2:14/0/custom_data_0 = "cavesofgallet/v2/2_14"
+2:14/0/custom_data_1 = "宽木梯 [2,14]"
+2:14/0/custom_data_2 = "40_Climb_梯子藤蔓"
+2:14/0/custom_data_3 = "climb"
+2:14/0/custom_data_4 = "cavesofgallet_v2"
+3:14/0 = 0
+3:14/0/custom_data_0 = "cavesofgallet/v2/3_14"
+3:14/0/custom_data_1 = "宽木梯 [3,14]"
+3:14/0/custom_data_2 = "40_Climb_梯子藤蔓"
+3:14/0/custom_data_3 = "climb"
+3:14/0/custom_data_4 = "cavesofgallet_v2"
+
+[resource]
+resource_name = "Caves of Gallet V2 / 40_Climb_梯子藤蔓"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/4513 = SubResource("TileSetAtlasSource_ww1b0")
+sources/4514 = SubResource("TileSetAtlasSource_bojri")
+pattern_0 = SubResource("TileMapPattern_ymx04")
+pattern_1 = SubResource("TileMapPattern_7bat6")

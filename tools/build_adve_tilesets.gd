@@ -3,12 +3,12 @@ extends "res://tools/build_combined_tilesets.gd"
 
 const ADVE_MANIFEST: String = "res://data/adve_manifest.json"
 const ADVE_REPORT: String = "res://docs/adve_tilesets_build.json"
-const ACTIVE_SCENE: String = "res://scenes/levels/whitebox_test1.tscn"
+const ACTIVE_SCENE: String = "res://scenes/levels/main/main_levels.tscn"
 var _pack_id: String = "adve"
 var _pack_label: String = "ADVE"
 var _manifest_path: String = ADVE_MANIFEST
-var _standalone_root: String = "res://tilesets/adve"
-var _output_root: String = "res://tilesets/library"
+var _standalone_root: String = "res://assets/tiles/tilesets/adve"
+var _output_root: String = "res://assets/tiles/tilesets/library"
 var _active_report: String = ADVE_REPORT
 
 
@@ -17,15 +17,15 @@ func _run() -> void:
 		_pack_id = "cavesofgallet_v2"
 		_pack_label = "Caves of Gallet V2"
 		_manifest_path = "res://data/cavesofgallet_v2_manifest.json"
-		_standalone_root = "res://tilesets/cavesofgallet/v2"
-		_output_root = "res://tilesets/library_all/caves_v2"
+		_standalone_root = "res://assets/tiles/tilesets/cavesofgallet/v2"
+		_output_root = "res://assets/tiles/tilesets/library_all/caves_v2"
 		_active_report = "res://docs/cavesofgallet_v2_tilesets_build.json"
 	elif "--cavesofgallet" in OS.get_cmdline_user_args():
 		_pack_id = "cavesofgallet"
 		_pack_label = "Caves of Gallet"
 		_manifest_path = "res://data/cavesofgallet_manifest.json"
-		_standalone_root = "res://tilesets/cavesofgallet"
-		_output_root = "res://tilesets/library_all"
+		_standalone_root = "res://assets/tiles/tilesets/cavesofgallet"
+		_output_root = "res://assets/tiles/tilesets/library_all"
 		_active_report = "res://docs/cavesofgallet_tilesets_build.json"
 	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(_manifest_path))
 	var packed: PackedScene = load(ACTIVE_SCENE) as PackedScene

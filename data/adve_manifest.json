@@ -5,10 +5,8 @@
   "author_credit_in_source": "EGORDORICHEV",
   "original_file_sha256": {
     "map.tmx": "360421642a7b55c78de364cbfb3ee2c082c19fef6b4ea96157af737fdccaff8c",
-    "map_preview.png": "90ed759e6cd59f8a4049636b585a6e1c6d66cefd6a6ad0cf37bc62f7c131ce33",
     "tiles.png": "eba1b0e695091919d6b4db11e0e91ba95f11e9a818589213185ffa1c78d32bb2",
-    "tiles.tsx": "4d87c223121c5bfca742feac068199899820bbd0225cbf653b788cb59d270fc6",
-    "tiles_preview.png": "5c83ab35917ef1ef737c435dd138bcf86bc4a96f49be96b73c0de2d047591ee6"
+    "tiles.tsx": "4d87c223121c5bfca742feac068199899820bbd0225cbf653b788cb59d270fc6"
   },
   "original_tsx_outdated": true,
   "decor_background_key_rgba": [
@@ -26,7 +24,7 @@
         {
           "id": 3001,
           "name": "ADVE / 泥土背景",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -641,7 +639,7 @@
         {
           "id": 3003,
           "name": "ADVE / 石砖背景",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -1256,7 +1254,7 @@
         {
           "id": 3005,
           "name": "ADVE / 苔藓背景",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -1871,7 +1869,7 @@
         {
           "id": 3007,
           "name": "ADVE / 暗岩背景",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -2486,7 +2484,7 @@
         {
           "id": 3009,
           "name": "ADVE / 雪地背景",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -3101,7 +3099,7 @@
         {
           "id": 3011,
           "name": "ADVE / 砖土背景",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -3716,7 +3714,7 @@
         {
           "id": 3013,
           "name": "ADVE / 深色底墙",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -3739,7 +3737,7 @@
         {
           "id": 3014,
           "name": "ADVE / 背景框架",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -4042,7 +4040,7 @@
         {
           "id": 3015,
           "name": "ADVE / 暗砖背景",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -4208,7 +4206,7 @@
         {
           "id": 3026,
           "name": "ADVE / 泥土碎块",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -4319,7 +4317,7 @@
         {
           "id": 3027,
           "name": "ADVE / 石砖碎块",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -4430,7 +4428,7 @@
         {
           "id": 3028,
           "name": "ADVE / 苔藓碎块",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -4541,7 +4539,7 @@
         {
           "id": 3029,
           "name": "ADVE / 暗岩碎块",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -4652,7 +4650,7 @@
         {
           "id": 3030,
           "name": "ADVE / 雪地碎块",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -4763,7 +4761,7 @@
         {
           "id": 3031,
           "name": "ADVE / 砖土碎块",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -4874,7 +4872,7 @@
         {
           "id": 3032,
           "name": "ADVE / 草木和蘑菇",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -5009,7 +5007,7 @@
         {
           "id": 3033,
           "name": "ADVE / 木栅栏",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -5096,7 +5094,7 @@
         {
           "id": 3034,
           "name": "ADVE / 花草",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -5183,7 +5181,7 @@
         {
           "id": 3035,
           "name": "ADVE / 岩顶碎草",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -5246,7 +5244,7 @@
         {
           "id": 3036,
           "name": "ADVE / 雪地植物",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -5309,7 +5307,7 @@
         {
           "id": 3037,
           "name": "ADVE / 泥土垂挂",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -5372,7 +5370,7 @@
         {
           "id": 3038,
           "name": "ADVE / 苔藓垂挂",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -5459,7 +5457,7 @@
         {
           "id": 3039,
           "name": "ADVE / 冰柱垂挂",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -5522,7 +5520,7 @@
         {
           "id": 3040,
           "name": "ADVE / 火把植物与边角装饰",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -5650,7 +5648,7 @@
         {
           "id": 3000,
           "name": "ADVE / 泥土地形",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": [
             1,
             1,
@@ -6270,7 +6268,7 @@
         {
           "id": 3002,
           "name": "ADVE / 石砖地形",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": [
             9,
             1,
@@ -6890,7 +6888,7 @@
         {
           "id": 3004,
           "name": "ADVE / 苔藓地形",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": [
             1,
             8,
@@ -7510,7 +7508,7 @@
         {
           "id": 3006,
           "name": "ADVE / 暗岩地形",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": [
             9,
             8,
@@ -8130,7 +8128,7 @@
         {
           "id": 3008,
           "name": "ADVE / 雪地地形",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": [
             1,
             15,
@@ -8750,7 +8748,7 @@
         {
           "id": 3010,
           "name": "ADVE / 砖土地形",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": [
             9,
             15,
@@ -9370,7 +9368,7 @@
         {
           "id": 3012,
           "name": "ADVE / 石雕方块",
-          "texture": "res://assets/adve/adve_tiles_16.png",
+          "texture": "res://assets/tiles/adve/adve_tiles_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -9584,7 +9582,7 @@
         {
           "id": 3016,
           "name": "ADVE / 木桥平台",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -9726,7 +9724,7 @@
         {
           "id": 3017,
           "name": "ADVE / 木梯",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -9813,7 +9811,7 @@
         {
           "id": 3018,
           "name": "ADVE / 铁链",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -9843,7 +9841,7 @@
         {
           "id": 3019,
           "name": "ADVE / 静态水面",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -9906,7 +9904,7 @@
         {
           "id": 3020,
           "name": "ADVE / 静态熔岩面",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -9969,7 +9967,7 @@
         {
           "id": 3021,
           "name": "ADVE / 静态垂直水流",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -10056,7 +10054,7 @@
         {
           "id": 3022,
           "name": "ADVE / 静态熔岩管",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -10174,7 +10172,7 @@
         {
           "id": 3023,
           "name": "ADVE / 静态火焰",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -10204,7 +10202,7 @@
         {
           "id": 3024,
           "name": "ADVE / 金币与罐",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -10241,7 +10239,7 @@
         {
           "id": 3025,
           "name": "ADVE / 蓝色旗帜",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {

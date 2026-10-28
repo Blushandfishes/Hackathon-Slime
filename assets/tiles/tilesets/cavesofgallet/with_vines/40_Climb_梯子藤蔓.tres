@@ -1,0 +1,115 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiles/cavesofgallet/objects_16.png" id="1_3vv2d"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_3p21y"]
+resource_name = "Caves of Gallet / 木梯"
+tile_data = PackedInt32Array(0, 397227, 5, 65536, 397227, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_f27ao"]
+resource_name = "Caves of Gallet / 金属梯"
+tile_data = PackedInt32Array(0, 462764, 5, 65536, 462764, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_jexrc"]
+resource_name = "Caves of Gallet / 藤蔓 / 分枝藤叶"
+tile_data = PackedInt32Array(0, 332680, 10)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ygw0d"]
+resource_name = "Caves of Gallet / 藤蔓 / 直垂藤蔓"
+tile_data = PackedInt32Array(0, 398216, 10)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_jvet0"]
+resource_name = "Caves of Gallet / 藤蔓 / 弯曲藤蔓"
+tile_data = PackedInt32Array(0, 463752, 10)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_evfjp"]
+resource_name = "Caves of Gallet / 木梯"
+texture = ExtResource("1_3vv2d")
+6:5/0 = 0
+6:5/0/custom_data_0 = "cavesofgallet/6_5"
+6:5/0/custom_data_1 = "木梯 [6,5]"
+6:5/0/custom_data_2 = "40_Climb_梯子藤蔓"
+6:5/0/custom_data_3 = "climb"
+6:5/0/custom_data_4 = "cavesofgallet"
+6:6/0 = 0
+6:6/0/custom_data_0 = "cavesofgallet/6_6"
+6:6/0/custom_data_1 = "木梯 [6,6]"
+6:6/0/custom_data_2 = "40_Climb_梯子藤蔓"
+6:6/0/custom_data_3 = "climb"
+6:6/0/custom_data_4 = "cavesofgallet"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qruyu"]
+resource_name = "Caves of Gallet / 金属梯"
+texture = ExtResource("1_3vv2d")
+7:5/0 = 0
+7:5/0/custom_data_0 = "cavesofgallet/7_5"
+7:5/0/custom_data_1 = "金属梯 [7,5]"
+7:5/0/custom_data_2 = "40_Climb_梯子藤蔓"
+7:5/0/custom_data_3 = "climb"
+7:5/0/custom_data_4 = "cavesofgallet"
+7:6/0 = 0
+7:6/0/custom_data_0 = "cavesofgallet/7_6"
+7:6/0/custom_data_1 = "金属梯 [7,6]"
+7:6/0/custom_data_2 = "40_Climb_梯子藤蔓"
+7:6/0/custom_data_3 = "climb"
+7:6/0/custom_data_4 = "cavesofgallet"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jgb2a"]
+resource_name = "Caves of Gallet / 铁链"
+texture = ExtResource("1_3vv2d")
+7:0/0 = 0
+7:0/0/custom_data_0 = "cavesofgallet/7_0"
+7:0/0/custom_data_1 = "铁链 [7,0]"
+7:0/0/custom_data_2 = "40_Climb_梯子藤蔓"
+7:0/0/custom_data_3 = "climb"
+7:0/0/custom_data_4 = "cavesofgallet"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7ty1n"]
+resource_name = "Caves of Gallet / 藤蔓 / 分枝·直垂·弯曲"
+texture = ExtResource("1_3vv2d")
+5:10/0 = 0
+5:10/0/custom_data_0 = "cavesofgallet/vines/5_10"
+5:10/0/custom_data_1 = "分枝藤叶 [5,10]"
+5:10/0/custom_data_2 = "40_Climb_梯子藤蔓"
+5:10/0/custom_data_3 = "climb"
+5:10/0/custom_data_4 = "cavesofgallet"
+6:10/0 = 0
+6:10/0/custom_data_0 = "cavesofgallet/vines/6_10"
+6:10/0/custom_data_1 = "直垂藤蔓 [6,10]"
+6:10/0/custom_data_2 = "40_Climb_梯子藤蔓"
+6:10/0/custom_data_3 = "climb"
+6:10/0/custom_data_4 = "cavesofgallet"
+7:10/0 = 0
+7:10/0/custom_data_0 = "cavesofgallet/vines/7_10"
+7:10/0/custom_data_1 = "弯曲藤蔓 [7,10]"
+7:10/0/custom_data_2 = "40_Climb_梯子藤蔓"
+7:10/0/custom_data_3 = "climb"
+7:10/0/custom_data_4 = "cavesofgallet"
+
+[resource]
+resource_name = "Caves of Gallet / 40_Climb_梯子藤蔓"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/4011 = SubResource("TileSetAtlasSource_evfjp")
+sources/4012 = SubResource("TileSetAtlasSource_qruyu")
+sources/4013 = SubResource("TileSetAtlasSource_jgb2a")
+sources/5000 = SubResource("TileSetAtlasSource_7ty1n")
+pattern_0 = SubResource("TileMapPattern_3p21y")
+pattern_1 = SubResource("TileMapPattern_f27ao")
+pattern_2 = SubResource("TileMapPattern_jexrc")
+pattern_3 = SubResource("TileMapPattern_ygw0d")
+pattern_4 = SubResource("TileMapPattern_jvet0")

@@ -1,0 +1,436 @@
+{
+  "status": "applied",
+  "tile_size": 16,
+  "palette_count": 54,
+  "active_library": "res://assets/tiles/tilesets/library_all/shadow_low_saturation",
+  "palette_changes": [
+    {
+      "path": "res://assets/tiles/tilesets/combined/00_Background_背景墙.tres",
+      "texture_references_replaced": 19,
+      "labels_renamed": 89,
+      "before_sha256": "4dd2e10dd7bbd93ab04832ace715e266716c8c9ef16c6fcf21a07a8c312271d9",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/combined/10_装饰_前后景共用.tres",
+      "texture_references_replaced": 17,
+      "labels_renamed": 40,
+      "before_sha256": "00f91cd54ce8ccb641dbc24c2c8968187d4152a2f2074ce1739cae901b1ab0a4",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/combined/20_Solid_实体地形.tres",
+      "texture_references_replaced": 16,
+      "labels_renamed": 80,
+      "before_sha256": "1fda3025bd76ca6f9caaf1a404c472face4ddc11b4553c844429bc5120066085",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/combined/30_OneWay_单向平台.tres",
+      "texture_references_replaced": 15,
+      "labels_renamed": 33,
+      "before_sha256": "86499833d2c1d34a9ae48a85a74c1bdc58d12aebb408f9db49f5addd9af2dd0b",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/combined/40_Climb_梯子藤蔓.tres",
+      "texture_references_replaced": 3,
+      "labels_renamed": 6,
+      "before_sha256": "21ad45191a4fc210cd4185ea9195b14f5d605cf29440008bf5e995cd676b3544",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/combined/50_Liquids_液体.tres",
+      "texture_references_replaced": 6,
+      "labels_renamed": 25,
+      "before_sha256": "e83c78b224f390405becce11ec1066876854c2f37c21c7b1f910de7b72b13947",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/combined/60_Hazards_危险物.tres",
+      "texture_references_replaced": 3,
+      "labels_renamed": 6,
+      "before_sha256": "9b5b3d5822c3692d092189dfa41c2031e1ff87070c0f45feaa0f06f1ae42b283",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/combined/70_Interactables_交互标记.tres",
+      "texture_references_replaced": 14,
+      "labels_renamed": 42,
+      "before_sha256": "138a918bc1e3fb5468394604b937ed289f0228355db84bfdbf14fc43688c9726",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library/00_Background_背景墙.tres",
+      "texture_references_replaced": 19,
+      "labels_renamed": 89,
+      "before_sha256": "d45976e6aaa4ea6760ee2d3cc3888274b82a7f2dddcaacd6483271a98da8a085",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library/10_装饰_前后景共用.tres",
+      "texture_references_replaced": 17,
+      "labels_renamed": 40,
+      "before_sha256": "01ee3cc77c0c29e712469aeb22dc391b4087146ebb1ffa3c287695f8dc4f7945",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library/20_Solid_实体地形.tres",
+      "texture_references_replaced": 16,
+      "labels_renamed": 80,
+      "before_sha256": "cb1c6f70d832dc3ff48a96f78d85d96c47a61c151e9807cf2eb24dddf2e4de69",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library/30_OneWay_单向平台.tres",
+      "texture_references_replaced": 15,
+      "labels_renamed": 33,
+      "before_sha256": "bc16d5b0eaf1aad387f4b963fbc573a4306cca39b59f54c22f2db563ee81d92b",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library/40_Climb_梯子藤蔓.tres",
+      "texture_references_replaced": 3,
+      "labels_renamed": 6,
+      "before_sha256": "f5fbd43d7547d22ba795014473d63db83ec7303911855605eab1a5bcf07329ad",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library/50_Liquids_液体.tres",
+      "texture_references_replaced": 6,
+      "labels_renamed": 25,
+      "before_sha256": "ee574c604b42fbeb5ecb76f2dff7634c2ce7a16ca52498f10710f6f82f4e5dab",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library/60_Hazards_危险物.tres",
+      "texture_references_replaced": 3,
+      "labels_renamed": 6,
+      "before_sha256": "fc0fba1480b32518d74e41e34cdc134f089fdc57077978ec58ed11226acbc095",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library/70_Interactables_交互标记.tres",
+      "texture_references_replaced": 14,
+      "labels_renamed": 42,
+      "before_sha256": "4e114a35eeea33856003796b98bb73d943f08b54e66ab8ddd86dbff22bb0d019",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/00_Background_背景墙.tres",
+      "texture_references_replaced": 19,
+      "labels_renamed": 89,
+      "before_sha256": "9712b18be7c1f8da7424a7f0000b2c5b99d9f9c67e4b49146f2cfca05df1e7cd",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/10_装饰_前后景共用.tres",
+      "texture_references_replaced": 17,
+      "labels_renamed": 40,
+      "before_sha256": "08d6cca5359560e61a7ccfeb661fd931e16cffff1790b05a9cff092b59219d3f",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/20_Solid_实体地形.tres",
+      "texture_references_replaced": 16,
+      "labels_renamed": 80,
+      "before_sha256": "5d9343c2680fb3ce5162f01f1bfc04f996c66f92d722d31f70ea88258a6ec9f7",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/30_OneWay_单向平台.tres",
+      "texture_references_replaced": 15,
+      "labels_renamed": 33,
+      "before_sha256": "4be73a28f5f9a492fac290d9d21c4d26f736bd612a11205c28c1c3f719078c75",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/40_Climb_梯子藤蔓.tres",
+      "texture_references_replaced": 3,
+      "labels_renamed": 6,
+      "before_sha256": "5f18cd3ba9f2e61f4bcf9bce056927355a74b1addba4039ff4c788fca1ca9ddd",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/50_Liquids_液体.tres",
+      "texture_references_replaced": 6,
+      "labels_renamed": 25,
+      "before_sha256": "2e9c2d5e701957316eb708cfbc682c1b7d4146073e85b11167f8e3b22bf14a73",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/60_Hazards_危险物.tres",
+      "texture_references_replaced": 3,
+      "labels_renamed": 6,
+      "before_sha256": "ca603d2ef09273863d368d1c78a6bac4f016ec01bc5d85a1501ae38b58204dff",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/70_Interactables_交互标记.tres",
+      "texture_references_replaced": 14,
+      "labels_renamed": 42,
+      "before_sha256": "67fec02aadc4eb5e335fee895d6fb4184b285991dbaab9e03dd607285317cad2",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/bubbles/30_OneWay_单向平台.tres",
+      "texture_references_replaced": 15,
+      "labels_renamed": 33,
+      "before_sha256": "b19ec5006f999efe5d8de178004c69fb535b3ed54e022361ea35fa699feab784",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/bubbles_grid8/30_OneWay_单向平台.tres",
+      "texture_references_replaced": 15,
+      "labels_renamed": 33,
+      "before_sha256": "b11d9a2a08224df4c633f793a9bd04a0fc1ea4f8f8dcb339a736ebbbc54e4dc2",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/bubbles_slowdevelopment/30_OneWay_单向平台.tres",
+      "texture_references_replaced": 15,
+      "labels_renamed": 33,
+      "before_sha256": "a0f10c4c95d6cf9e777f14bb91386a18abd8fa335535b94e509b7bd32db193a4",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/caves_v2/00_Background_背景墙.tres",
+      "texture_references_replaced": 19,
+      "labels_renamed": 89,
+      "before_sha256": "e00364366271cf4a203d77330499572bcbf24c4b40f999dc7ab39028006bc259",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/caves_v2/10_装饰_前后景共用.tres",
+      "texture_references_replaced": 17,
+      "labels_renamed": 40,
+      "before_sha256": "65dfc01eba7e95a5c57c8ed98a4a4d46d808e9076073c0dbeadf8e1556c71961",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/caves_v2/20_Solid_实体地形.tres",
+      "texture_references_replaced": 16,
+      "labels_renamed": 80,
+      "before_sha256": "33935a6d2065e584294739b8fca594e3a9f805dc2dcae9cbb6c8e9c843148c3a",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/caves_v2/30_OneWay_单向平台.tres",
+      "texture_references_replaced": 15,
+      "labels_renamed": 33,
+      "before_sha256": "31c1baf1abc9085af144d3f8447536392376148ef8c7b76991e75e12a0532eb5",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/caves_v2/40_Climb_梯子藤蔓.tres",
+      "texture_references_replaced": 3,
+      "labels_renamed": 6,
+      "before_sha256": "9d28f9024632679a13680cc0c4f8f84b53b7fc2e046b135c3a89abd118a8340d",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/caves_v2/50_Liquids_液体.tres",
+      "texture_references_replaced": 6,
+      "labels_renamed": 25,
+      "before_sha256": "45da18fbb7f0504b81b478c4e72f2dbf44c7a927632f1f51a2944aef57a30ee9",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/caves_v2/60_Hazards_危险物.tres",
+      "texture_references_replaced": 3,
+      "labels_renamed": 6,
+      "before_sha256": "fd6e42fa463c962c85d90e1089cc1a013f32cbbad57f912d65eeb4392f5ec17a",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/caves_v2/70_Interactables_交互标记.tres",
+      "texture_references_replaced": 14,
+      "labels_renamed": 42,
+      "before_sha256": "e1ef9bb3f21b5ae1c894fc44d36bbb08bed4de76ee4e77f117b619d9487e8ac9",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/classified/00_Background_背景墙.tres",
+      "texture_references_replaced": 19,
+      "labels_renamed": 89,
+      "before_sha256": "b35c96a94f41ccf30676d20631d8b7e855bf586569caf8277f3d689617cc763a",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/classified/10_装饰_前后景共用.tres",
+      "texture_references_replaced": 17,
+      "labels_renamed": 40,
+      "before_sha256": "f02e351178c31a3b33173eed26721ad5da7df0d322834df430f04d4471c51a53",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/classified/20_Solid_实体地形.tres",
+      "texture_references_replaced": 16,
+      "labels_renamed": 80,
+      "before_sha256": "53be84cbbe65c9ca717f60775130fa87b2d6969d4115eb4a10f664378c4c1526",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/classified/30_OneWay_单向平台.tres",
+      "texture_references_replaced": 15,
+      "labels_renamed": 33,
+      "before_sha256": "4624ce9bfa774733d6747f253bf2e62956a72ca7ac3e95091b48481550465eeb",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/classified/40_Climb_梯子藤蔓.tres",
+      "texture_references_replaced": 3,
+      "labels_renamed": 6,
+      "before_sha256": "147c333fb2a0716891d90f5165dcdd044003bb350063140de8100669cfb617ee",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/classified/50_Liquids_液体.tres",
+      "texture_references_replaced": 6,
+      "labels_renamed": 25,
+      "before_sha256": "a6ba58b40451aa2bd8ef4171434dcd18f8cad56eeed0599d20a621761c239ab9",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/classified/60_Hazards_危险物.tres",
+      "texture_references_replaced": 3,
+      "labels_renamed": 6,
+      "before_sha256": "3efd3263f94aa9de7eaa9252965b543aa2f3e4ad1ff8a8b98fb8e9f18f7d0843",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/classified/70_Interactables_交互标记.tres",
+      "texture_references_replaced": 14,
+      "labels_renamed": 42,
+      "before_sha256": "f64de6d45737da73f204197c302e47aa9a7e8765f304e3ea3911bb92e5f8a429",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/material_details/00_Background_背景墙.tres",
+      "texture_references_replaced": 19,
+      "labels_renamed": 89,
+      "before_sha256": "f56cdbf5ae8c7e29f161f3ed0d015c8479b4d92770fb947935cf4fdb81b151c0",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/material_details/10_装饰_前后景共用.tres",
+      "texture_references_replaced": 17,
+      "labels_renamed": 40,
+      "before_sha256": "a472ef28d19ed140bf783c81ee76f275f3b720828c01efe5fe8d045bfc1e7b65",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/material_details/20_Solid_实体地形.tres",
+      "texture_references_replaced": 16,
+      "labels_renamed": 80,
+      "before_sha256": "f427e03b2756a36840e4702e90605a316e7b6b76964616675319f22a9c58123c",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/material_details/30_OneWay_单向平台.tres",
+      "texture_references_replaced": 15,
+      "labels_renamed": 33,
+      "before_sha256": "ba37fd5416a038ae893537a1045c2860e01388678162bf4c3a1132ac517c2785",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/material_details/40_Climb_梯子藤蔓.tres",
+      "texture_references_replaced": 3,
+      "labels_renamed": 6,
+      "before_sha256": "2d934631a4e8add5902478c3704872e70f1c698cdeaa18f9d476632ebc99119f",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/material_details/50_Liquids_液体.tres",
+      "texture_references_replaced": 6,
+      "labels_renamed": 25,
+      "before_sha256": "c76c5ae88855ccfbf5ffd8d9e8d555ab11a6451a8f5c226c3f43cb5a355b46c6",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/material_details/60_Hazards_危险物.tres",
+      "texture_references_replaced": 3,
+      "labels_renamed": 6,
+      "before_sha256": "29a6306069b8488e029d3be37774dfd9cda5b0a5d576bad4862575107ba3ec6c",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/material_details/70_Interactables_交互标记.tres",
+      "texture_references_replaced": 14,
+      "labels_renamed": 42,
+      "before_sha256": "aa50b7c335fc21425894dcf71e6eddc1e4c8735301744cbe621ee5036a4bdcc5",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/Snake/70_Interactables_交互标记.tres",
+      "texture_references_replaced": 14,
+      "labels_renamed": 42,
+      "before_sha256": "a13d3aaa10e33eeb1fd2755c20e1eff99a1779f2ca6e65b97f26ac1a389a213a",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/vines_foreground/40_Climb_梯子.tres",
+      "texture_references_replaced": 3,
+      "labels_renamed": 6,
+      "before_sha256": "45cea77068b7bb4fd8fd0da62b8513406d5351c7a76b60cfb579cb4983f73359",
+      "all_other_serialized_fields_unchanged": true
+    },
+    {
+      "path": "res://assets/tiles/tilesets/library_all/vines_foreground/80_Foreground_前景装饰.tres",
+      "texture_references_replaced": 19,
+      "labels_renamed": 45,
+      "before_sha256": "a47d1975ee783cd88b94af0f2ecb1859fc26a286f24c5268569bf3cbcead8adf",
+      "all_other_serialized_fields_unchanged": true
+    }
+  ],
+  "assignments": [
+    {
+      "old_path": "res://assets/tiles/tilesets/library_all/classified/00_Background_背景墙.tres",
+      "new_path": "res://assets/tiles/tilesets/library_all/shadow_low_saturation/00_Background_背景墙.tres"
+    },
+    {
+      "old_path": "res://assets/tiles/tilesets/library_all/classified/10_装饰_前后景共用.tres",
+      "new_path": "res://assets/tiles/tilesets/library_all/shadow_low_saturation/10_装饰_前后景共用.tres"
+    },
+    {
+      "old_path": "res://assets/tiles/tilesets/library_all/classified/20_Solid_实体地形.tres",
+      "new_path": "res://assets/tiles/tilesets/library_all/shadow_low_saturation/20_Solid_实体地形.tres"
+    },
+    {
+      "old_path": "res://assets/tiles/tilesets/library_all/vines_foreground/40_Climb_梯子.tres",
+      "new_path": "res://assets/tiles/tilesets/library_all/shadow_low_saturation/40_Climb_梯子.tres"
+    },
+    {
+      "old_path": "res://assets/tiles/tilesets/library_all/bubbles_grid8/30_OneWay_单向平台.tres",
+      "new_path": "res://assets/tiles/tilesets/library_all/shadow_low_saturation/30_OneWay_单向平台.tres"
+    },
+    {
+      "old_path": "res://assets/tiles/tilesets/library_all/classified/50_Liquids_液体.tres",
+      "new_path": "res://assets/tiles/tilesets/library_all/shadow_low_saturation/50_Liquids_液体.tres"
+    },
+    {
+      "old_path": "res://assets/tiles/tilesets/library_all/classified/60_Hazards_危险物.tres",
+      "new_path": "res://assets/tiles/tilesets/library_all/shadow_low_saturation/60_Hazards_危险物.tres"
+    },
+    {
+      "old_path": "res://assets/tiles/tilesets/library_all/Snake/70_Interactables_交互标记.tres",
+      "new_path": "res://assets/tiles/tilesets/library_all/shadow_low_saturation/70_Interactables_交互标记.tres"
+    },
+    {
+      "old_path": "res://assets/tiles/tilesets/library_all/vines_foreground/80_Foreground_前景装饰.tres",
+      "new_path": "res://assets/tiles/tilesets/library_all/shadow_low_saturation/80_Foreground_前景装饰.tres"
+    }
+  ],
+  "runtime_changes": [
+    {
+      "path": "res://scenes/levels/rooms/room_013/room_013_lift.tscn",
+      "textures_replaced": 4
+    },
+    {
+      "path": "res://scripts/levels/rooms/room_013/room_013_lift.gd",
+      "textures_replaced": 1
+    }
+  ],
+  "map_data_written": false,
+  "backup": "D:\\Hackathon Slime\\.godot\\shadow_material_migration_backup"
+}

@@ -2,7 +2,7 @@ extends SceneTree
 ## Explicitly copy the reference layout into this project's existing 8 x 4 scene.
 
 const SOURCE_SCENE: String = "D:/A_Level Greybox Test/scenes/levels/whitebox_test1.tscn"
-const TARGET_SCENE: String = "res://scenes/levels/whitebox_test1.tscn"
+const TARGET_SCENE: String = "res://scenes/levels/main/main_levels.tscn"
 const REPORT_PATH: String = "res://docs/reference_layout_copy.json"
 const OFFSET_CELLS: Vector2i = Vector2i(0, -198)
 const MAP_CELLS: Rect2i = Rect2i(0, 0, 320, 88)

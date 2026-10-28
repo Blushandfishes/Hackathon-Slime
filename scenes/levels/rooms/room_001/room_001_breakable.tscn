@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://by6fg0i24xpys"]
+
+[ext_resource type="Script" uid="uid://dttxvwjogv1g6" path="res://scripts/levels/rooms/room_001/room_001_breakable.gd" id="1"]
+
+[node name="Room001" type="Node2D" unique_id=1133240460]
+z_index = 22
+script = ExtResource("1")
+
+[node name="Spawn" type="Marker2D" parent="." unique_id=1984384274]
+position = Vector2(72, 128)

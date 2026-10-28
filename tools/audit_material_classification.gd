@@ -1,7 +1,7 @@
 extends SceneTree
 ## Read-only audit of manifest coverage in the scene's active palettes.
 
-const SCENE: String = "res://scenes/levels/whitebox_test1.tscn"
+const SCENE: String = "res://scenes/levels/main/main_levels.tscn"
 const REPORT: String = "res://docs/material_classification_audit.json"
 const MANIFESTS: Array[String] = [
 	"res://data/jam_scene_manifest.json",
@@ -11,7 +11,7 @@ const MANIFESTS: Array[String] = [
 	"res://data/caves_vines_manifest.json",
 	"res://data/adve_foreground_manifest.json",
 	"res://data/confirmed_classification_manifest.json",
-	"res://data/stone_snake_manifest.json",
+	"res://data/snake_manifest.json",
 ]
 var _errors: Array[String] = []
 var _sources_checked: int = 0

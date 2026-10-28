@@ -1,0 +1,61 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiles/adve/adve_objects_16.png" id="1_d8qjm"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_18vm7"]
+resource_name = "ADVE / 木梯"
+tile_data = PackedInt32Array(0, 1117129, 12, 65536, 1117129, 13, 131072, 1117129, 14)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p2m01"]
+resource_name = "ADVE / 木梯"
+texture = ExtResource("1_d8qjm")
+17:12/0 = 0
+17:12/0/custom_data_0 = "adve/17_12"
+17:12/0/custom_data_1 = "木梯 [17,12]"
+17:12/0/custom_data_2 = "40_Climb_梯子藤蔓"
+17:12/0/custom_data_3 = "climb"
+17:12/0/custom_data_4 = "adve"
+17:13/0 = 0
+17:13/0/custom_data_0 = "adve/17_13"
+17:13/0/custom_data_1 = "木梯 [17,13]"
+17:13/0/custom_data_2 = "40_Climb_梯子藤蔓"
+17:13/0/custom_data_3 = "climb"
+17:13/0/custom_data_4 = "adve"
+17:14/0 = 0
+17:14/0/custom_data_0 = "adve/17_14"
+17:14/0/custom_data_1 = "木梯 [17,14]"
+17:14/0/custom_data_2 = "40_Climb_梯子藤蔓"
+17:14/0/custom_data_3 = "climb"
+17:14/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v7i7t"]
+resource_name = "ADVE / 铁链"
+texture = ExtResource("1_d8qjm")
+18:12/0 = 0
+18:12/0/custom_data_0 = "adve/18_12"
+18:12/0/custom_data_1 = "铁链 [18,12]"
+18:12/0/custom_data_2 = "40_Climb_梯子藤蔓"
+18:12/0/custom_data_3 = "climb"
+18:12/0/custom_data_4 = "adve"
+
+[resource]
+resource_name = "ADVE / 40_Climb_梯子藤蔓"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/3017 = SubResource("TileSetAtlasSource_p2m01")
+sources/3018 = SubResource("TileSetAtlasSource_v7i7t")
+pattern_0 = SubResource("TileMapPattern_18vm7")

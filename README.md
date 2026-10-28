@@ -4,36 +4,62 @@ Godot 4.7.2 像素关卡工作区，包含 8×3 个房间、分类素材库、�
 
 ## 打开与预览
 
-在 Godot 项目管理器中导入 `project.godot`，按 **F5** 运行白盒关卡。打开 `scenes/levels/whitebox_test1.tscn` 后按 **F6** 也可预览当前地编。Windows 本机可使用 `打开白盒项目.cmd`。
+在 Godot 项目管理器中导入 `project.godot`，按 **F5** 运行白盒关卡。打开 `scenes/levels/main/main_levels.tscn` 后按 **F6** 也可预览当前地编。Windows 本机可使用 `打开白盒项目.cmd`。
 
-主场景保留房间预览和摆关卡用途。方向键切换房间，**M** 切换全图与单房间，**G** 切换网格，**H** 切换提示，**Home** 返回第一间。完整地编和素材使用说明见 [README_开始摆关卡.md](README_开始摆关卡.md)。
+主场景保留房间预览和摆关卡用途。方向键切换房间，**M** 切换全图与单房间，**G** 切换网格，**H** 切换提示，**Home** 返回第一间。完整地编和素材使用说明见 [README_开始摆关卡.md](README_开始摆关卡.md)；资源位置与新增文件规则见 [资源与关卡目录规范](docs/resource_organization.md)。
+
+## slime_test 二维玩法测试
+
+打开 `scenes/levels/tests/slime_test.tscn`，按 **F6** 运行。它继承正式关卡 `main_levels`，从 014 房间直接开始二维游玩，默认已获得并选中 TNT。房间专属机关分别位于 `scenes/levels/rooms/room_001/`、`room_013/` 和 `room_017/`。
+
+| 操作 | 按键 |
+| --- | --- |
+| 移动 / 二段跳 | A、D / W 或空格；兼容方向键 |
+| 攀爬 / 下穿单向平台 | W、S / S |
+| 选择 TNT 或普通形态 | Q 打开能力面板，点击选择；Q 或 Esc 关闭 |
+| 放置 TNT | 鼠标左键；2 秒后爆炸，4 格内向外弹飞最多 10 格，实体墙会阻挡 |
+| 回到 014 出生点 | R 或 F8 |
+| 测试拉杆 / 木堵 / 土堵 | F10 前往 013，F11 前往 017，F12 前往 001 |
+| 音乐 / 音效开关 | M / N |
+
+接触水面会死亡并回到当前测试房间的出生点，音乐持续播放；重生清除炸药，保留本次运行已启动的浮台和已炸开的通道。Q 面板暂停玩家、炸药、机关动画和重生淡出。013 拉杆使四格水下平台在 2 秒内升起；017 指定木塞和 001 的独立土塞可被 TNT 炸开，普通石墙、木地板及其他实体地形保留。
+
+本次仅移植 `codex/wei-world-20261028` 的指定二维玩法和两段音频，来源提交为 `c97dfc2`。项目默认入口、白盒地编和已有素材继续保留；一维开场、标题菜单、三维章节和 Windows 成品未移入。运行测试：
+
+```text
+godot --headless --fixed-fps 60 --path . --script res://tools/test_slime_test.gd
+godot --headless --fixed-fps 60 --path . --script res://tools/test_ported_room_mechanisms.gd
+```
+
+实际检查记录位于 `docs/slime_test_validation.json` 和 `docs/ported_room_mechanisms_validation.json`。
 
 ## 角色与独立演示
 
 | 内容 | 场景或目录 | 使用方式 |
 | --- | --- | --- |
 | 普通史莱姆 | `scenes/player/normal_slime.tscn` | 在二维场景中实例化；A/D 或方向键移动，W/空格跳跃，S 穿过单向平台 |
-| 蓝色泡泡平台 | `scenes/tests/bubble_platform_test.tscn` | 打开后 F6，用史莱姆测试落地触发、穿透和爆裂 |
-| SlowDevelopment 泡泡平台 | `scenes/tests/slowdevelopment_bubble_test.tscn` | 打开后 F6，使用同一套平台逻辑测试另一套美术 |
-| 石鳞蛇动画 | `scenes/tests/stone_scale_snake_preview.tscn` | 打开后 F6，播放盘绕、展开和变红眼；R 重新播放 |
-| 鼠鼠翻转素材 | `assets/characters/mouse/round_flip_16x16/` | 四帧 16×16 图集，每帧 250 毫秒，1 秒循环；附 GIF 预览和动画参数 |
+| 蓝色泡泡平台 | `scenes/levels/tests/bubble_platform_test.tscn` | 打开后 F6，用史莱姆测试落地触发、穿透和爆裂 |
+| SlowDevelopment 泡泡平台 | `scenes/levels/tests/slowdevelopment_bubble_test.tscn` | 打开后 F6，使用同一套平台逻辑测试另一套美术 |
+| Snake 动画 | `scenes/levels/tests/snake_preview.tscn` | 打开后 F6，播放盘绕、展开和变红眼；R 重新播放 |
+| 鼠鼠翻转素材 | `assets/animals/mouse/round_flip_16x16/` | 四张 16×16 关键帧与原尺寸 GIF 动画 |
 
 普通史莱姆保留正面姿态与像素对齐，支持跳跃缓冲、游泳和攀爬。宿主场景通过 `in_water`、`on_climbable` 设置环境状态；`controls_enabled` 可冻结控制，`respawn()` 可重置位置。主白盒没有自动加入测试角色。
 
-两种泡泡各占一格，只有从顶面踩上时才开始独立的 2 秒倒计时，离开或重复踩踏不会重置。到时关闭支撑碰撞，播放爆裂后删除；重新加载场景恢复。在 `30_OneWay_单向平台` 的场景来源或图案中选取泡泡即可绘制。
+两种泡泡保留原始圆形与动画，独立到 `35_Bubbles_泡泡`。顶面碰撞为 4×1，顶边位于 8×8 图像格上方 2 世界像素，留出空隙。只有顶面落地才触发 1 秒倒计时；爆裂动画结束后隐藏 3 秒，再原位恢复碰撞并可重复触发。切换画笔时选完左侧来源，还须点选右侧对应的场景条目。
 
-石鳞蛇提供拼接模块、16/32 像素动画资源和独立预览，目前用于美术展示。鼠鼠保留为独立素材包，尚未添加角色控制或场景播放逻辑。
+Snake 提供拼接模块、16/32 像素动画资源和独立预览，目前用于美术展示。鼠鼠保留为独立素材包，尚未添加角色控制或场景播放逻辑。`assets/characters/slime/` 仅放史莱姆资源，动物资源统一在 `assets/animals/`。
 
 ## 当前素材库
 
-旧素材、Jam、ADVE、Caves of Gallet 及确认后的分类素材共同保留。当前场景使用的 TileSet 以场景内引用为准：
+阴影素材、低饱和素材、ADVE、Caves of Gallet 及确认后的分类素材共同保留。原分类素材保留在 `assets/tiles/tilesets/library_all/shadow_low_saturation/`；当前普通单向平台和泡泡使用分离后的专用瓦片集：
 
-- `30_OneWay_单向平台`：`tilesets/library_all/bubbles_slowdevelopment/`，包含两种泡泡。
-- `40_Climb_梯子` 与 `80_Foreground_前景装饰`：`tilesets/library_all/vines_foreground/`；藤蔓统一作为前景装饰，梯子、绳索和铁链留在攀爬层。
-- `70_Interactables_交互标记`：`tilesets/library_all/stone_snake/`，在原分类素材上补入石鳞蛇模块。
-- 其余图层：`tilesets/library_all/classified/`。
+- `阴影素材 / …`：使用桌面 `黑客松Jam/分类` 的全部 582 张图片，替换原来的“旧素材”。65 张图集保留原坐标与尺寸，并保留碰撞、地形连接及动画。
+- `低饱和素材 / …`：原来的“新素材”，仅更改来源、地形与图案名称。
+- `30_OneWay_单向平台` 仅保留普通平台，泡泡独立在 `35_Bubbles_泡泡`（`assets/tiles/tilesets/library_all/bubbles/35_Bubbles_泡泡.tres`）；藤蔓仍在 `80_Foreground_前景装饰`，梯子、绳索和铁链仍在 `40_Climb_梯子`；`70_Interactables_交互标记` 保留 Snake。
 
-原始素材、作者说明、生成说明和导入清单随项目保留；历史场景及验收记录位于 `docs/`。日常摆关卡无需重新运行素材构建或迁移脚本。
+原始阴影图片在 `assets/tiles/shadow_materials/source/`，绘制图集在 `assets/tiles/shadow_materials/atlases/`。013 房间的拉杆和移动平台同步使用阴影贴图。`slime_test` 继承当前白盒，会同步使用这套瓦片集。导入与地编保留检查见 `docs/shadow_material_validation.json` 和 `docs/shadow_scene_preservation.json`。
+
+构建所需的原始素材、帧表、授权资料和导入清单继续保留；未被使用的生成提示词、说明和演示预览已清理，TNT 来源与动画参数移到 `docs/asset_sources/tnt.md`。所有瓦片图像与 TileSet 位于 `assets/tiles/`；历史场景及验收记录位于 `docs/`。日常摆关卡无需重新运行素材构建或迁移脚本。
 
 ## 检查
 

@@ -12,8 +12,8 @@ from PIL import Image
 
 PROJECT = Path(__file__).resolve().parents[1]
 SUPPLIED = Path(r"C:\Users\24569\Desktop\黑客松Jam\场景素材")
-SOURCE_ROOT = PROJECT / "assets/jam_scene/source"
-ATLAS_ROOT = PROJECT / "assets/jam_scene/atlases"
+SOURCE_ROOT = PROJECT / "assets/tiles/jam_scene/source"
+ATLAS_ROOT = PROJECT / "assets/tiles/jam_scene/atlases"
 MANIFEST = PROJECT / "data/jam_scene_manifest.json"
 BEHAVIORS = {
     "00": "background", "10": "decoration", "20": "solid", "30": "oneway",
@@ -56,7 +56,7 @@ def main() -> None:
     for category in sorted({key[0] for key in groups}):
         categories.append({
             "key": category,
-            "tileset_path": f"res://tilesets/jam_scene/{category}.tres",
+            "tileset_path": f"res://assets/tiles/tilesets/jam_scene/{category}.tres",
             "behavior": BEHAVIORS[category[:2]],
         })
     sources, pictures = [], []

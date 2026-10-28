@@ -12,7 +12,7 @@ from PIL import Image
 from prepare_adve_assets import CATEGORIES
 
 PROJECT = Path(__file__).resolve().parents[1]
-DEST = PROJECT / "assets/stone_scale_snake"
+DEST = PROJECT / "assets/animals/Snake"
 DEFAULT_SOURCE = DEST / "source"
 
 
@@ -127,13 +127,13 @@ def main(source: Path = DEFAULT_SOURCE):
         chain = uncoil16["frames"][frame_index]["chainHeadToTail"]
         assert len(chain) == 12 and len({(part["x"], part["y"]) for part in chain}) == 12
         left, top = min(part["x"] for part in chain), min(part["y"] for part in chain)
-        patterns.append({"name": "石鳞蛇 / " + title, "cells": [
+        patterns.append({"name": "Snake / " + title, "cells": [
             {"position": [part["x"] - left, part["y"] - top], "coords": name_to_coords[part["tile"]]} for part in chain]})
-    creature["groups"].append({"id": 6100, "name": "石鳞蛇 / 青眼拼接模块", "pack_id": "stone_scale_snake",
+    creature["groups"].append({"id": 6100, "name": "Snake / 青眼拼接模块", "pack_id": "stone_scale_snake",
                                 "texture": res(DEST / "tiles_atlas_16.png"), "terrain_rect": None,
                                 "cells": records(atlas, name_to_coords), "patterns": patterns})
     red_coords = {name: [index, 0] for index, name in enumerate(red_names)}
-    creature["groups"].append({"id": 6101, "name": "石鳞蛇 / 红眼四向蛇头", "pack_id": "stone_scale_snake",
+    creature["groups"].append({"id": 6101, "name": "Snake / 红眼四向蛇头", "pack_id": "stone_scale_snake",
                                 "texture": res(DEST / "red_heads_16.png"), "terrain_rect": None,
                                 "cells": records(red_atlas, red_coords, True), "patterns": []})
 
@@ -188,7 +188,7 @@ def main(source: Path = DEFAULT_SOURCE):
 
     assert len(animations) == 20 and frame_checks == 104
     source_manifest = read_json(source / "asset_manifest.json")
-    manifest = {"schema_version": 1, "tile_size": 16, "pack_id": "stone_scale_snake", "title": source_manifest["title"],
+    manifest = {"schema_version": 1, "tile_size": 16, "pack_id": "stone_scale_snake", "title": source_manifest["title"].replace("石鳞蛇", "Snake"),
                 "source_root": res(source) if source.is_relative_to(PROJECT) else source.as_posix(), "original_source_copy": res(originals), "original_file_sha256": original_hashes,
                 "working_file_sha256": working_hashes, "derived_files": derived,
                 "all_original_copies_byte_identical": True, "visible_atlas_pixels_match_standalone": True,
@@ -202,7 +202,7 @@ def main(source: Path = DEFAULT_SOURCE):
                           "patterns": 2, "animations": len(animations), "animation_frame_pixels_checked": frame_checks,
                           "uncoil_frames": 12, "uncoil_fps": 10, "eye_frames": 8, "eye_fps": 12.5,
                           "available_tile_sizes": [16, 32], "logical_body_width_16": 12}}
-    target = PROJECT / "data/stone_snake_manifest.json"
+    target = PROJECT / "data/snake_manifest.json"
     target.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(manifest["stats"], ensure_ascii=False))
 

@@ -28,7 +28,7 @@
           "id": 5207,
           "name": "Caves of Gallet / 背景装饰 / 蓝绿方块",
           "pack_id": "cavesofgallet",
-          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -120,7 +120,7 @@
           "id": 5201,
           "name": "ADVE / 植物装饰 / 绿色卷曲植物",
           "pack_id": "adve",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -168,7 +168,7 @@
           "id": 5203,
           "name": "ADVE / 装饰 / 火把",
           "pack_id": "adve",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -216,7 +216,7 @@
           "id": 5208,
           "name": "Caves of Gallet / 装饰 / 木支架与接头",
           "pack_id": "cavesofgallet",
-          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -373,7 +373,7 @@
           "id": 5209,
           "name": "Caves of Gallet / 装饰 / 墙面火把",
           "pack_id": "cavesofgallet",
-          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -421,7 +421,7 @@
           "id": 5210,
           "name": "Caves of Gallet / 装饰 / 工业壁灯与顶灯",
           "pack_id": "cavesofgallet",
-          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -531,7 +531,7 @@
           "id": 5202,
           "name": "ADVE / 液体 / 带土壁出水口",
           "pack_id": "adve",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -629,7 +629,7 @@
           "id": 5200,
           "name": "ADVE / 生物 / 地面生物",
           "pack_id": "adve",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -678,7 +678,7 @@
           "id": 5204,
           "name": "ADVE / 交互标记 / 木告示牌",
           "pack_id": "adve",
-          "texture": "res://assets/adve/adve_objects_16.png",
+          "texture": "res://assets/tiles/adve/adve_objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -726,7 +726,7 @@
           "id": 5205,
           "name": "Caves of Gallet / 生物 / 蓝色飞行生物·姿态",
           "pack_id": "cavesofgallet",
-          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/objects_16.png",
           "terrain_rect": null,
           "cells": [
             {
@@ -851,7 +851,7 @@
           "id": 5206,
           "name": "Caves of Gallet / 生物 / 橙色飞行生物·姿态",
           "pack_id": "cavesofgallet",
-          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/objects_16.png",
           "terrain_rect": null,
           "cells": [
             {

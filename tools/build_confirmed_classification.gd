@@ -3,9 +3,9 @@ extends "res://tools/build_material_details.gd"
 
 
 func _run() -> void:
-	_details_root = "res://tilesets/library_all/classified"
+	_details_root = "res://assets/tiles/tilesets/library_all/classified"
 	_details_report = "res://docs/confirmed_classification_build.json"
-	_detail_packs = [{"id": "confirmed_classification", "label": "已确认分类", "manifest": "res://data/confirmed_classification_manifest.json", "output": "res://tilesets/classification_additions"}]
+	_detail_packs = [{"id": "confirmed_classification", "label": "已确认分类", "manifest": "res://data/confirmed_classification_manifest.json", "output": "res://assets/tiles/tilesets/classification_additions"}]
 	super._run()
 
 

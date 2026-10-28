@@ -1,11 +1,11 @@
 extends "res://tools/build_adve_tilesets.gd"
 ## Append identified vines and ADVE foreground details; keep all painted IDs intact.
 
-const DETAILS_ROOT: String = "res://tilesets/library_all/material_details"
+const DETAILS_ROOT: String = "res://assets/tiles/tilesets/library_all/material_details"
 const DETAILS_REPORT: String = "res://docs/material_details_build.json"
 const DETAIL_PACKS: Array[Dictionary] = [
-	{"id": "cavesofgallet", "label": "Caves of Gallet", "manifest": "res://data/caves_vines_manifest.json", "base": "res://tilesets/cavesofgallet", "output": "res://tilesets/cavesofgallet/with_vines"},
-	{"id": "adve", "label": "ADVE", "manifest": "res://data/adve_foreground_manifest.json", "base": "res://tilesets/adve", "output": "res://tilesets/adve/with_foreground"},
+	{"id": "cavesofgallet", "label": "Caves of Gallet", "manifest": "res://data/caves_vines_manifest.json", "base": "res://assets/tiles/tilesets/cavesofgallet", "output": "res://assets/tiles/tilesets/cavesofgallet/with_vines"},
+	{"id": "adve", "label": "ADVE", "manifest": "res://data/adve_foreground_manifest.json", "base": "res://assets/tiles/tilesets/adve", "output": "res://assets/tiles/tilesets/adve/with_foreground"},
 ]
 var _details_root: String = DETAILS_ROOT
 var _details_report: String = DETAILS_REPORT

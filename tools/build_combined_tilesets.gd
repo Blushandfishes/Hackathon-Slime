@@ -25,11 +25,11 @@ func _initialize() -> void:
 
 
 func _run() -> void:
-	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path("res://tilesets/combined"))
+	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path("res://assets/tiles/tilesets/combined"))
 	for pair: Dictionary in PAIRS:
 		var category: String = str(pair["category"])
-		var new_path: String = "res://tilesets/jam_scene/%s.tres" % category
-		var old_path: String = "res://tilesets/%s" % str(pair["old"])
+		var new_path: String = "res://assets/tiles/tilesets/jam_scene/%s.tres" % category
+		var old_path: String = "res://assets/tiles/tilesets/%s" % str(pair["old"])
 		_original_hashes[new_path] = FileAccess.get_sha256(new_path)
 		_original_hashes[old_path] = FileAccess.get_sha256(old_path)
 		var newer: TileSet = load(new_path) as TileSet
@@ -51,7 +51,7 @@ func _run() -> void:
 		_append_old_terrains(combined, older)
 		_append_old_sources(combined, older, old_terrain_offset, category)
 		_append_old_patterns(combined, older)
-		var output_path: String = "res://tilesets/combined/%s.tres" % category
+		var output_path: String = "res://assets/tiles/tilesets/combined/%s.tres" % category
 		if _errors.size() != error_count:
 			continue
 		var save_result: Error = ResourceSaver.save(combined, output_path)

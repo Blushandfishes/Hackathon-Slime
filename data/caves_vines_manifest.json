@@ -46,7 +46,7 @@
         {
           "id": 5000,
           "name": "Caves of Gallet / 藤蔓 / 分枝·直垂·弯曲",
-          "texture": "res://assets/cavesofgallet/objects_16.png",
+          "texture": "res://assets/tiles/cavesofgallet/objects_16.png",
           "terrain_rect": null,
           "cells": [
             {

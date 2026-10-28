@@ -16,9 +16,9 @@ from prepare_adve_assets import CATEGORIES
 
 
 PROJECT = Path(__file__).resolve().parents[1]
-SOURCE = PROJECT / "assets/adve/source/tiles.png"
-OBJECTS = PROJECT / "assets/adve/adve_objects_16.png"
-TEXTURE = "res://assets/adve/adve_objects_16.png"
+SOURCE = PROJECT / "assets/tiles/adve/source/tiles.png"
+OBJECTS = PROJECT / "assets/tiles/adve/adve_objects_16.png"
+TEXTURE = "res://assets/tiles/adve/adve_objects_16.png"
 
 
 def rectangle(x, y, width, height):

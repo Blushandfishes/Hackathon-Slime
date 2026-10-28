@@ -11,7 +11,7 @@ from PIL import Image
 PROJECT = Path(__file__).resolve().parents[1]
 SOURCE = Path(r"C:\Users\24569\Desktop\黑客松Jam\白盒素材\cavesofgallet")
 INPUT = SOURCE / "cog_tileset_version2.png"
-DEST = PROJECT / "assets/cavesofgallet/v2"
+DEST = PROJECT / "assets/tiles/cavesofgallet/v2"
 BG = (33, 38, 63)
 CATEGORIES = [
     ("00_Background_背景墙", "background", "00_Background_背景墙"),
@@ -99,7 +99,7 @@ def main():
                 {"position": [x - left, y - top], "coords": [x, y]} for x, y in pattern_coords]})
         indexed[category]["groups"].append({
             "id": next_id, "name": f"Caves of Gallet / V2 / {title}",
-            "texture": "res://assets/cavesofgallet/v2/" + filenames[role],
+            "texture": "res://assets/tiles/cavesofgallet/v2/" + filenames[role],
             "terrain_rect": terrain, "cells": records, "patterns": stamps,
         })
         next_id += 1

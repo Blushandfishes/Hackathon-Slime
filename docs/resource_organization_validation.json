@@ -1,0 +1,252 @@
+{
+  "resource_organization": "completed",
+  "moved_files": 2495,
+  "deleted_files": 22,
+  "all_original_binary_or_uid_files_checked": 2310,
+  "unexpected_binary_changes": [],
+  "tile_map_layers": [
+    {
+      "scene": "scenes/levels/tests/slime_test.tscn",
+      "layers": 1,
+      "byte_identical": true
+    },
+    {
+      "scene": "scenes/levels/main/main_levels.tscn",
+      "layers": 10,
+      "byte_identical": true
+    }
+  ],
+  "godot_resource_loading": {
+    "counts": {
+      "resources": 142,
+      "scenes": 14,
+      "scripts": 41
+    },
+    "errors": [],
+    "status": "passed"
+  },
+  "regression_tests": {
+    "rooms": {
+      "checks": 29,
+      "errors": [],
+      "passed": true,
+      "room001_soil_cells": 66,
+      "room001_soil_groups": 29,
+      "room017_wood_cells": 10
+    },
+    "snake": {
+      "animation_clips": 20,
+      "checks": 390,
+      "errors": [],
+      "eye_transition_seconds": 0.64,
+      "retained_sources_compared": 37,
+      "static_tiles": 22,
+      "status": "passed",
+      "uncoil_seconds": 1.2
+    },
+    "bubble": {
+      "checks": 22,
+      "errors": [],
+      "events": {
+        "below": {
+          "hidden": [],
+          "pop": [],
+          "return": [],
+          "step": []
+        },
+        "later": {
+          "hidden": [
+            172
+          ],
+          "pop": [
+            143
+          ],
+          "return": [
+            352
+          ],
+          "step": [
+            83
+          ]
+        },
+        "primary": {
+          "hidden": [
+            114,
+            407
+          ],
+          "pop": [
+            85,
+            378
+          ],
+          "return": [
+            294
+          ],
+          "step": [
+            25,
+            318
+          ]
+        },
+        "side": {
+          "hidden": [],
+          "pop": [],
+          "return": [],
+          "step": []
+        },
+        "untouched": {
+          "hidden": [],
+          "pop": [],
+          "return": [],
+          "step": []
+        }
+      },
+      "hidden_respawn_delay": 3.0,
+      "pop_delay": 1.0,
+      "source_id": 6000,
+      "status": "passed",
+      "uses_painted_scene_tile": true,
+      "uses_real_slime_landings": true
+    },
+    "bubble_slowdevelopment": {
+      "checks": 22,
+      "errors": [],
+      "events": {
+        "below": {
+          "hidden": [],
+          "pop": [],
+          "return": [],
+          "step": []
+        },
+        "later": {
+          "hidden": [
+            172
+          ],
+          "pop": [
+            143
+          ],
+          "return": [
+            352
+          ],
+          "step": [
+            83
+          ]
+        },
+        "primary": {
+          "hidden": [
+            114,
+            407
+          ],
+          "pop": [
+            85,
+            378
+          ],
+          "return": [
+            294
+          ],
+          "step": [
+            25,
+            318
+          ]
+        },
+        "side": {
+          "hidden": [],
+          "pop": [],
+          "return": [],
+          "step": []
+        },
+        "untouched": {
+          "hidden": [],
+          "pop": [],
+          "return": [],
+          "step": []
+        }
+      },
+      "hidden_respawn_delay": 3.0,
+      "pop_delay": 1.0,
+      "source_id": 6001,
+      "status": "passed",
+      "uses_painted_scene_tile": true,
+      "uses_real_slime_landings": true
+    },
+    "shadow_materials": {
+      "animated_tiles_compared": 348,
+      "atlas_sources_compared": 2037,
+      "checks": 16417,
+      "current_cells_validated": 6565,
+      "errors": [],
+      "historical_layout_comparison": false,
+      "palette_count": 63,
+      "scene_sources_compared": 7,
+      "scene_written": false,
+      "shadow_textures_checked": 65,
+      "status": "passed",
+      "supplied_image_regions_checked": 397
+    }
+  },
+  "preexisting_slime_test_failures": {
+    "checks": 77,
+    "before_errors": [
+      "Gameplay setup preserves every original normal solid tile",
+      "Lift and water gameplay never modify ordinary solid terrain"
+    ],
+    "after_errors": [
+      "Gameplay setup preserves every original normal solid tile",
+      "Lift and water gameplay never modify ordinary solid terrain"
+    ],
+    "unchanged_failures": true,
+    "section_results_unchanged": true,
+    "gameplay_logic_changed": false
+  },
+  "notes": [
+    "Main scene is scenes/levels/main/main_levels.tscn",
+    "Only file paths and Snake display labels changed in existing gameplay resources; grids and image/audio data retained",
+    "Two existing slime_test terrain comparisons fail equally before and after organization"
+  ],
+  "python_tool_parse_errors": [],
+  "static_reference_and_inventory_validation": {
+    "status": "passed",
+    "generated_at_utc": "2026-10-28T15:57:17.971605+00:00",
+    "project": "D:\\Hackathon Slime",
+    "counts": {
+      "data_manifests_checked": 12,
+      "import_sidecars": 812,
+      "literal_resource_references": 1923,
+      "map_grid_layers_checked": 11,
+      "map_grid_scenes_checked": 2,
+      "metadata_resource_paths_checked": 2538,
+      "metadata_source_or_atlas_hashes_checked": 1229,
+      "native_resources": 156,
+      "preserved_binary_or_uid_hashes_checked": 1880,
+      "resource_graph_edges": 1923,
+      "resource_graph_nodes": 419,
+      "runtime_text_files": 172,
+      "source_inventory_hashes_checked": 301,
+      "tilesets": 133,
+      "uid_sidecars": 15,
+      "unique_resource_uids": 913,
+      "working_inventory_hashes_checked": 189
+    },
+    "skipped_intentional_literals": {
+      "manifest_text_files_with_rewritten_paths": 615
+    },
+    "scope": "Runtime resource literals, TileSet placement, import sidecars, UID ownership, folder structure, metadata inventories, original binary hashes and ZIP-baseline map grids; history and tools excluded",
+    "grid_preservation": [
+      {
+        "scene": "scenes/levels/tests/slime_test.tscn",
+        "layers": 1,
+        "tile_map_data_and_room_grid_identical": true
+      },
+      {
+        "scene": "scenes/levels/main/main_levels.tscn",
+        "layers": 10,
+        "tile_map_data_and_room_grid_identical": true
+      }
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "godot_editor": {
+    "reopened_scene": "res://scenes/levels/main/main_levels.tscn",
+    "restored_open_scene_tabs": 8,
+    "editor_errors": []
+  },
+  "historical_audit_tool_updated": true
+}

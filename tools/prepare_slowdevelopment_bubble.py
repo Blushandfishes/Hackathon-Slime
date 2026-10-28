@@ -10,7 +10,7 @@ from PIL import Image
 
 PROJECT = Path(__file__).resolve().parents[1]
 SOURCE = Path(r"C:\Users\24569\Desktop\黑客松Jam\01_SlowDevelopment_Bubble\Bubble")
-DEST = PROJECT / "assets/bubbles/slowdevelopment"
+DEST = PROJECT / "assets/platforms/bubbles/slowdevelopment"
 MANIFEST = PROJECT / "data/slowdevelopment_bubble_manifest.json"
 
 
@@ -54,7 +54,7 @@ def main():
                         "duration_seconds": 1 / 12 if index >= 14 else 0.1,
                         "source_frame": index, "alpha_bounds": list(bounds)})
     records.append({"index": 20, "region": [0, 0, 24, 24],
-                    "texture": "res://assets/bubbles/slowdevelopment/bubble.png",
+                    "texture": "res://assets/platforms/bubbles/slowdevelopment/bubble.png",
                     "duration_seconds": 0.1, "source_frame": "static_idle",
                     "alpha_bounds": list(static.getchannel("A").getbbox())})
     animations = [
@@ -68,9 +68,9 @@ def main():
     manifest = {
         "schema_version": 1, "pack": "SlowDevelopment Bubble", "variant": "Bubble",
         "source_root": str(SOURCE),
-        "texture": "res://assets/bubbles/slowdevelopment/bubble_sheet.png",
-        "idle_texture": "res://assets/bubbles/slowdevelopment/bubble.png",
-        "original_source_copy": "res://assets/bubbles/slowdevelopment/source/",
+        "texture": "res://assets/platforms/bubbles/slowdevelopment/bubble_sheet.png",
+        "idle_texture": "res://assets/platforms/bubbles/slowdevelopment/bubble.png",
+        "original_source_copy": "res://assets/platforms/bubbles/slowdevelopment/source/",
         "native_frame_size": [24, 24], "sheet_frame_size": [24, 28],
         "spritesheet_size": [480, 28], "spritesheet_grid": [20, 1],
         "frame_count": len(records), "sheet_frame_count": 20, "static_idle_frame_count": 1,

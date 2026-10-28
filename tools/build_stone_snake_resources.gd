@@ -1,13 +1,13 @@
 extends "res://tools/build_material_details.gd"
 ## Import the supplied visual assets and modules, without adding creature behavior.
 
-const SNAKE_ROOT: String = "res://assets/stone_scale_snake"
-const SNAKE_LIBRARY: String = "res://tilesets/library_all/stone_snake/70_Interactables_交互标记.tres"
-const SNAKE_STANDALONE: String = "res://tilesets/stone_scale_snake/70_生物_石鳞蛇.tres"
+const SNAKE_ROOT: String = "res://assets/animals/Snake"
+const SNAKE_LIBRARY: String = "res://assets/tiles/tilesets/library_all/Snake/70_Interactables_交互标记.tres"
+const SNAKE_STANDALONE: String = "res://assets/tiles/tilesets/animals/Snake/70_Animals_Snake.tres"
 
 
 func _run() -> void:
-	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://data/stone_snake_manifest.json"))
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://data/snake_manifest.json"))
 	if not parsed is Dictionary:
 		push_error("Stone snake manifest is missing")
 		quit(1)
@@ -69,12 +69,12 @@ func _run() -> void:
 		if str(spec["key"]) == "70_Interactables_交互标记":
 			category = spec
 	_pack_id = "stone_scale_snake"
-	_pack_label = "石鳞蛇"
+	_pack_label = "Snake"
 	var addition: TileSet = _make_adve(category, original)
 	var merged: TileSet = _copy_external(original)
 	var pattern_offset: int = merged.get_patterns_count()
-	_merge_adve(merged, addition, "石鳞蛇")
-	_validate_adve_library(merged, "石鳞蛇")
+	_merge_adve(merged, addition, "Snake")
+	_validate_adve_library(merged, "Snake")
 	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(SNAKE_LIBRARY.get_base_dir()))
 	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(SNAKE_STANDALONE.get_base_dir()))
 	var saved: TileSet = _save_reload(merged, SNAKE_LIBRARY)
@@ -82,8 +82,8 @@ func _run() -> void:
 	if saved != null:
 		_compare_sources(saved, original, 0, 0, "Existing creatures and markers")
 		_compare_patterns(saved, original, 0, 0, "Existing creature patterns")
-		_compare_sources(saved, addition, 0, original.get_terrain_sets_count(), "石鳞蛇")
-		_compare_patterns(saved, addition, pattern_offset, 0, "石鳞蛇")
+		_compare_sources(saved, addition, 0, original.get_terrain_sets_count(), "Snake")
+		_compare_patterns(saved, addition, pattern_offset, 0, "Snake")
 	if original_hash != FileAccess.get_sha256(original.resource_path):
 		_errors.append("Original marker palette file changed")
 	var report: Dictionary = {"status": "passed" if _errors.is_empty() else "failed", "library": SNAKE_LIBRARY, "standalone": SNAKE_STANDALONE, "added_sources": addition.get_source_count(), "added_tiles": _tile_count(addition), "added_patterns": addition.get_patterns_count(), "existing_sources_preserved": original.get_source_count(), "animation_frame_counts": animation_counts, "errors": _errors}

@@ -1,0 +1,59 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/animals/Snake/snake_preview.gd" id="1_preview"]
+[ext_resource type="PackedScene" path="res://scenes/animals/Snake/Snake.tscn" id="2_snake"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_title"]
+font_size = 24
+font_color = Color(0.78, 0.91, 0.98, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_body"]
+font_size = 16
+font_color = Color(0.76, 0.8, 0.87, 1)
+
+[node name="StoneScaleSnakePreview" type="Node2D"]
+script = ExtResource("1_preview")
+
+[node name="Background" type="Polygon2D" parent="."]
+color = Color(0.04, 0.055, 0.08, 1)
+polygon = PackedVector2Array(0, 0, 640, 0, 640, 360, 0, 360)
+
+[node name="PreviewPanel" type="Polygon2D" parent="."]
+color = Color(0.085, 0.1, 0.14, 1)
+polygon = PackedVector2Array(48, 146, 592, 146, 592, 322, 48, 322)
+
+[node name="Title" type="Label" parent="."]
+offset_left = 32.0
+offset_top = 20.0
+offset_right = 608.0
+offset_bottom = 56.0
+text = "Snake · 动画素材预览"
+label_settings = SubResource("LabelSettings_title")
+
+[node name="Description" type="Label" parent="."]
+offset_left = 32.0
+offset_top = 65.0
+offset_right = 608.0
+offset_bottom = 91.0
+text = "盘绕 → 展开 → 青眼变红眼，固定画布、原点不变"
+label_settings = SubResource("LabelSettings_body")
+
+[node name="Status" type="Label" parent="."]
+offset_left = 32.0
+offset_top = 105.0
+offset_right = 608.0
+offset_bottom = 132.0
+text = "盘绕待机"
+label_settings = SubResource("LabelSettings_body")
+
+[node name="StoneScaleSnake" parent="." instance=ExtResource("2_snake")]
+position = Vector2(64, 154)
+scale = Vector2(2, 2)
+
+[node name="Hint" type="Label" parent="."]
+offset_left = 32.0
+offset_top = 332.0
+offset_right = 608.0
+offset_bottom = 357.0
+text = "R：重新播放　　此场景仅展示素材与动画"
+label_settings = SubResource("LabelSettings_body")
