@@ -1,0 +1,3 @@
+Noto Sans SC variable font. Unmodified installed font with embedded SIL OFL 1.1 metadata.
+Copyright 2014-2021 Adobe.
+License source: https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/OFL.txt

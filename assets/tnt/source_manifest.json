@@ -1,0 +1,647 @@
+{
+  "original_archive": "史莱姆_TNT四向无翻滚动画.zip",
+  "archive_sha256": "2688cb0015780975cc9f3c67b5ad8f0db8fb63fb94c87b9febdad9176b290961",
+  "files": [
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/00_ready.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/01_notice_tnt.png",
+      "sha256": "9707de4fdede38dd486a6614bc91f562811dc10c52c7354f2e3cfad2f7b55edc",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/02_blink.png",
+      "sha256": "352d82275207bc6da37b6fc29351e447e9e60086dedef5388e048845afac78e2",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/03_ready.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/04_blast_compression.png",
+      "sha256": "d1e6d11d967cf43a5a18750c15948a6909101d34d405659e8a2e084d6b9ed32f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/05_straight_launch.png",
+      "sha256": "f7b3694f4866964402ce10a755c285969564a90cbc76076f3222591a0219fa09",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/06_straight_launch.png",
+      "sha256": "f09f391f82f56d618474a0a1d01f6c3a092fd7d1db11027533bf4e9473783a66",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/07_straight_launch.png",
+      "sha256": "6a10daa6b5fcea9c0db4b0464fbeaafb8d2622ce258641acaff5054fb97fe66b",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/08_straight_launch.png",
+      "sha256": "6a10daa6b5fcea9c0db4b0464fbeaafb8d2622ce258641acaff5054fb97fe66b",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/09_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/10_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/11_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/12_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/13_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/14_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/15_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/16_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/17_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/18_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/19_recover_squash.png",
+      "sha256": "b895e1e4feba736208c59c756028126a65a40ec16ed8543e7229aa0a6dcc4250",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/20_recover_rebound.png",
+      "sha256": "d5489a4eb331780610ce1b7b04858ffb95c08e47f5eda108f490cab4b39fa817",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/21_normal_idle.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/22_normal_blink.png",
+      "sha256": "352d82275207bc6da37b6fc29351e447e9e60086dedef5388e048845afac78e2",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/单帧PNG_16x16/23_fully_recovered.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/炸飞演示_384x384.gif",
+      "sha256": "168451e0f37ffc8838423342eb411ebfd4358788cffa202cf3e818aaf9471a8f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/炸飞演示_96x96.gif",
+      "sha256": "b8ec88661fbfa1a3abc24c63ff033ceb4d216fe7adc237ce3416c3dc89192251",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/角色动画_16x16.gif",
+      "sha256": "e39939207853cfaacb2c47f1a90527cf93fe45ff1badeee2eb75621cced90fb8",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/角色图集_每格16x16.png",
+      "sha256": "94fda2c68f5c1ca90904b80e1539edf63c04df29c99aa8acc37956bbae627702",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/01_向右/角色放大预览_256x256.gif",
+      "sha256": "5484a1b6ebb1786a5d49caec402ed1f9f6ec0e80d5003ca00c464fd48dce285d",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/00_ready.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/01_notice_tnt.png",
+      "sha256": "ddcc6b0a9d425378be39a6f7dc85f94f515eed814622c29a0e1f469521bdb3ad",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/02_blink.png",
+      "sha256": "352d82275207bc6da37b6fc29351e447e9e60086dedef5388e048845afac78e2",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/03_ready.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/04_blast_compression.png",
+      "sha256": "8d72a2edb25dc6368740463013f41cb97f43d200c1abccdff612963d12287e0d",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/05_straight_launch.png",
+      "sha256": "ebce0623949b0ec9bae9cf3f329cd0844301002613bada4fa062882625e0e321",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/06_straight_launch.png",
+      "sha256": "b2ed387100b8253c1b1c541206509ea3b1de2f48c36398e13498a927ca1b27ac",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/07_straight_launch.png",
+      "sha256": "d4136ab04eeecfeff414558cba365aaca78c2e7fbb1e9b7f1dec53c3554dbd86",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/08_straight_launch.png",
+      "sha256": "d4136ab04eeecfeff414558cba365aaca78c2e7fbb1e9b7f1dec53c3554dbd86",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/09_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/10_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/11_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/12_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/13_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/14_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/15_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/16_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/17_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/18_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/19_recover_squash.png",
+      "sha256": "b895e1e4feba736208c59c756028126a65a40ec16ed8543e7229aa0a6dcc4250",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/20_recover_rebound.png",
+      "sha256": "d5489a4eb331780610ce1b7b04858ffb95c08e47f5eda108f490cab4b39fa817",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/21_normal_idle.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/22_normal_blink.png",
+      "sha256": "352d82275207bc6da37b6fc29351e447e9e60086dedef5388e048845afac78e2",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/单帧PNG_16x16/23_fully_recovered.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/炸飞演示_384x384.gif",
+      "sha256": "e145f256fd9363e956a5480d6f26c50568d20fb147197e27d6e3ab79247b7d2f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/炸飞演示_96x96.gif",
+      "sha256": "166c1ecc0d4713dad467ee07bb21ac891aa9c255ef3d78f0ff0915debbf993c4",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/角色动画_16x16.gif",
+      "sha256": "07cb2fd3fe8e70350b27443dbbe88e142cf2f7011afdfc0cc68419556ecfea21",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/角色图集_每格16x16.png",
+      "sha256": "dd7e685d6465dd754b36a124fd2b8c4c216b0853414147d42decf41bfb5ae1df",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/02_向左/角色放大预览_256x256.gif",
+      "sha256": "d7d881a05a9fa6bbbfc892e23984177d2ee76c3bfae7542c43019901215206d1",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/00_ready.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/01_notice_tnt.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/02_blink.png",
+      "sha256": "352d82275207bc6da37b6fc29351e447e9e60086dedef5388e048845afac78e2",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/03_ready.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/04_blast_compression.png",
+      "sha256": "57a5395ea4ed841baa4b5c23fb54568f8ac4f6a44be785e6755bfb22566ea9c7",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/05_straight_launch.png",
+      "sha256": "25a05e65c82be1be77e9c834d721e60204628f0502deaac15b854f079924e8f7",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/06_straight_launch.png",
+      "sha256": "109d71a38a36d81cd0f3a772066f1440407b4044598fa5e17bb899ad1c272d75",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/07_straight_launch.png",
+      "sha256": "d3b201e318c13e50bbf1c4f80b788d9a4f349b81f20e65a9b50aba415691a90c",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/08_straight_launch.png",
+      "sha256": "4209fb6acd9d292c217fd2ff60bccd57e47acec46278a4637be9e572ae7747b4",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/09_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/10_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/11_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/12_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/13_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/14_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/15_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/16_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/17_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/18_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/19_recover_squash.png",
+      "sha256": "19f6819561231d28e397f834e80f41ad3bfbcdb9f65386bf2f1f12e7d7c7888a",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/20_recover_rebound.png",
+      "sha256": "d5489a4eb331780610ce1b7b04858ffb95c08e47f5eda108f490cab4b39fa817",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/21_normal_idle.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/22_normal_blink.png",
+      "sha256": "352d82275207bc6da37b6fc29351e447e9e60086dedef5388e048845afac78e2",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/单帧PNG_16x16/23_fully_recovered.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/炸飞演示_384x384.gif",
+      "sha256": "4dd5503ca89bf65325327d9ece166277df451224f3d903a9f45eaba0005e6317",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/炸飞演示_96x96.gif",
+      "sha256": "e5f37b0542a83f52d582be1796f31f4f33a34f965531f4f420d8bcb25e20a682",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/角色动画_16x16.gif",
+      "sha256": "a19fc83422e39a385e7ad316fdff8019db2e4586141b205dd8df1ba131df9632",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/角色图集_每格16x16.png",
+      "sha256": "880bb2d23197bebdba304530f9bd6acb021b6f7965d520a2b15eee8b4ddc7e2e",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/03_向上/角色放大预览_256x256.gif",
+      "sha256": "94efe689f5feb86087b16e191d91bd28b8ef935ab17b709e02f7da8eacfd2861",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/00_ready.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/01_notice_tnt.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/02_blink.png",
+      "sha256": "352d82275207bc6da37b6fc29351e447e9e60086dedef5388e048845afac78e2",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/03_ready.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/04_blast_compression.png",
+      "sha256": "04049389e85bfdde0136101c0adc7187f83928d96f229f1a2ff45202f2c06d0d",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/05_straight_launch.png",
+      "sha256": "616ad5a2dbe5ed4ee72e66406b254590810a4023ede497f39517c99ccff3d4b1",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/06_straight_launch.png",
+      "sha256": "4bf1de1b42991c2b0916d1088cfdaa0eb30dec2452ef04e7bd375b3c192c2215",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/07_straight_launch.png",
+      "sha256": "e1d88ab39f28d9ff48db252acb3b9727b6881d411a431dc1a7441e904812eac3",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/08_straight_launch.png",
+      "sha256": "55f745689fc61095e8f24efff2d2caadbc109f88cf59fc9ba23c1a26e0a5fc18",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/09_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/10_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/11_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/12_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/13_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/14_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/15_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/16_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/17_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/18_straight_coast.png",
+      "sha256": "0ffc29a545352f75d3bc03fa4841426368fd7a265b218b17bd271675df22f43f",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/19_recover_squash.png",
+      "sha256": "19f6819561231d28e397f834e80f41ad3bfbcdb9f65386bf2f1f12e7d7c7888a",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/20_recover_rebound.png",
+      "sha256": "d5489a4eb331780610ce1b7b04858ffb95c08e47f5eda108f490cab4b39fa817",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/21_normal_idle.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/22_normal_blink.png",
+      "sha256": "352d82275207bc6da37b6fc29351e447e9e60086dedef5388e048845afac78e2",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/单帧PNG_16x16/23_fully_recovered.png",
+      "sha256": "162573c2e3ad02fac7aa435c3fad6ff6054df3539749b28b5768b7ef39b87696",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/炸飞演示_384x384.gif",
+      "sha256": "48d9ab7fb30dc6460674623464968b1e99578b3966cfc14120ab19b31fb8a260",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/炸飞演示_96x96.gif",
+      "sha256": "949ca07403da934570f0c5b1c0e8893f9aac7d6bec65b733cb0b6bd72d8e5f08",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/角色动画_16x16.gif",
+      "sha256": "620b5a59b81a9945b679debcd8fdde35ed93eeeb4fde2e6eda04d37848445611",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/角色图集_每格16x16.png",
+      "sha256": "cd0281a3e04bf8efc3488405dd129a964bc7c2dcb4da6340f1386dc81c6f97d7",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/04_向下/角色放大预览_256x256.gif",
+      "sha256": "756f273a55fb88833d4ea50f5508a91373f289989ee9a7a0f7a649b182794189",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/共用爆炸特效_32x32/effect_00.png",
+      "sha256": "9ec38247af2383bc2934053eb39d7460defe45265defbafe7d0035c6892175cf",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/共用爆炸特效_32x32/effect_01.png",
+      "sha256": "26a447d17c6a99da75e0e924f50c35b570ae01c502f006cc1c801102197c2fc5",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/共用爆炸特效_32x32/effect_02.png",
+      "sha256": "9e9063bb2ea457c49d97100b394ef1e8250c85979fc0a051f534ebea306fd2b7",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/共用爆炸特效_32x32/effect_03.png",
+      "sha256": "508c9022cc7ed2112bdfa0521e37895096096bb9b7d7111b44be043e81c88f4e",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/共用爆炸特效_32x32/effect_04.png",
+      "sha256": "f2f5914c5b8bf1f708dbc1aec1bf42f68fa5e06a556157ede22976d6d32d82ba",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/共用爆炸特效_32x32/effect_05.png",
+      "sha256": "5cdab30e4f5ad2bdda14dad38a3358d8b6546ce27f236f36867d584535a26308",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/共用爆炸特效_32x32/effect_06.png",
+      "sha256": "2aa93517e192e496d5e7efa910a1fb935bd340836b6e0fa811f7ed9d45d788cd",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/共用爆炸特效_32x32/effect_07.png",
+      "sha256": "c574954979d7027f03da1284f24fc447269b1f9f5f5fce052e1a5066fa77dbd9",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/四方向动画数据.json",
+      "sha256": "138bb2794de4440ebbc4d23c13de7a1c2b920aaa3319437b85a23f84bf7ec5ac",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/四方向对照预览.gif",
+      "sha256": "b3b88c427a9871879571b612bc15703dc795ff460bf4afd77393d804bda78b6a",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/特效生成提示词.txt",
+      "sha256": "5f646996365ff3b612289442e5ff9652c371cb451fa5b4433e3272a623c4d509",
+      "matches_source": true
+    },
+    {
+      "file": "史莱姆_TNT四向无翻滚/说明.txt",
+      "sha256": "06e9112c01c19cd5d66842de8f8710ca3376a5e3d0a13af7eaf76ccf09d98e61",
+      "matches_source": true
+    }
+  ],
+  "all_match": true
+}

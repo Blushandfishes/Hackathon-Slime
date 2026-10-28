@@ -1,0 +1,139 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://chapters/world3d/scripts/block_tree.gd" id="1"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/tree_trunk.png" id="2"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/tree_leaves.png" id="3"]
+
+[ext_resource type="Script" path="res://chapters/world3d/scripts/world_art/solid_art.gd" id="99_world_art"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qvcxs"]
+size = Vector3(3, 5.4, 3)
+
+[node name="tree_block" type="StaticBody3D" unique_id=324534485]
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=598535516]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
+shape = SubResource("BoxShape3D_qvcxs")
+
+[node name="front" type="Sprite3D" parent="." unique_id=381906696]
+visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.374, 0.56)
+cast_shadow = 2
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("2")
+
+[node name="side" type="Sprite3D" parent="." unique_id=1830391134]
+visible = false
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.56, 0.374, 0)
+cast_shadow = 2
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("2")
+
+[node name="front_leaves" type="Sprite3D" parent="." unique_id=713766750]
+visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.04098493, 2.0716836, 1.1417489)
+cast_shadow = 2
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("3")
+
+[node name="leaves" type="Sprite3D" parent="front_leaves" unique_id=4343378]
+visible = false
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.938, 0, -0.938)
+cast_shadow = 2
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("3")
+
+[node name="leaves2" type="Sprite3D" parent="front_leaves" unique_id=1595643187]
+visible = false
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.938, -0.938)
+cast_shadow = 2
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("3")
+
+[node name="front_leaves2" type="Sprite3D" parent="." unique_id=856481710]
+visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5278125, 2.6371455, -0.11824942)
+cast_shadow = 2
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("3")
+
+[node name="leaves" type="Sprite3D" parent="front_leaves2" unique_id=1501798953]
+visible = false
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.938, 0, -0.938)
+cast_shadow = 2
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("3")
+
+[node name="leaves2" type="Sprite3D" parent="front_leaves2" unique_id=488688414]
+visible = false
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.938, -0.938)
+cast_shadow = 2
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("3")
+
+[node name="front_leaves3" type="Sprite3D" parent="." unique_id=1363539880]
+visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9596094, 2.396769, 0.43768412)
+cast_shadow = 2
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("3")
+
+[node name="leaves" type="Sprite3D" parent="front_leaves3" unique_id=2807192]
+visible = false
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.938, 0, -0.938)
+cast_shadow = 2
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("3")
+
+[node name="leaves2" type="Sprite3D" parent="front_leaves3" unique_id=23119744]
+visible = false
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0.938, -0.938)
+cast_shadow = 2
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("3")
+
+[node name="WorldArt" type="Node3D" parent="."]
+script = ExtResource("99_world_art")
+surface_style = "Pillar"

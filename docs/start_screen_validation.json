@@ -1,0 +1,640 @@
+{
+	"artwork_sha256": "c74937166c52e0dc2e5e0500f6c1264a9829757c9f6b29564b51d59e9660d7ac",
+	"checks": 37,
+	"errors": [],
+	"game_scene_entries": 1,
+	"opening_samples": [
+		{
+			"extent": 0.0,
+			"frame": 0,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.0,
+			"frame": 1,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.0,
+			"frame": 2,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.0,
+			"frame": 3,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.0,
+			"frame": 4,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.0,
+			"frame": 5,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.0,
+			"frame": 6,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.0,
+			"frame": 7,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.0,
+			"frame": 8,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.0,
+			"frame": 9,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.0,
+			"frame": 10,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.0,
+			"frame": 11,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.0,
+			"frame": 12,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.0110700726509094,
+			"frame": 13,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.06519615650177,
+			"frame": 14,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.117310404777527,
+			"frame": 15,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.167450845241547,
+			"frame": 16,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.215655744075775,
+			"frame": 17,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.261962950229645,
+			"frame": 18,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.306410670280457,
+			"frame": 19,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.349036991596222,
+			"frame": 20,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.389880239963531,
+			"frame": 21,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.428978145122528,
+			"frame": 22,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.466369032859802,
+			"frame": 23,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.502090930938721,
+			"frame": 24,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.536182045936584,
+			"frame": 25,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.56868040561676,
+			"frame": 26,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.599624037742615,
+			"frame": 27,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.629051327705383,
+			"frame": 28,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.657000005245209,
+			"frame": 29,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.683508396148682,
+			"frame": 30,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.708614647388458,
+			"frame": 31,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.732356607913971,
+			"frame": 32,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.7547727227211,
+			"frame": 33,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.775900781154633,
+			"frame": 34,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.795779168605804,
+			"frame": 35,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.814445734024048,
+			"frame": 36,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.831938743591309,
+			"frame": 37,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.848296284675598,
+			"frame": 38,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.863556444644928,
+			"frame": 39,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.877757251262665,
+			"frame": 40,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.89093691110611,
+			"frame": 41,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.903133511543274,
+			"frame": 42,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.914385080337524,
+			"frame": 43,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.924729764461517,
+			"frame": 44,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.934205710887909,
+			"frame": 45,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.942851006984711,
+			"frame": 46,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.950703680515289,
+			"frame": 47,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.957801938056946,
+			"frame": 48,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.964183866977692,
+			"frame": 49,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.969887495040894,
+			"frame": 50,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.974951028823853,
+			"frame": 51,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.979412496089935,
+			"frame": 52,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.983310043811798,
+			"frame": 53,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.986681699752808,
+			"frame": 54,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.989565670490265,
+			"frame": 55,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.991999983787537,
+			"frame": 56,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.994022846221924,
+			"frame": 57,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.995672225952148,
+			"frame": 58,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.996986269950867,
+			"frame": 59,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.998003125190735,
+			"frame": 60,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.998760938644409,
+			"frame": 61,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.999297678470612,
+			"frame": 62,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.999651551246643,
+			"frame": 63,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.99986058473587,
+			"frame": 64,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.999962985515594,
+			"frame": 65,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 0.999996721744537,
+			"frame": 66,
+			"line_y": 90.0,
+			"player_opacity": 0.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 67,
+			"line_y": 90.1411666870117,
+			"player_opacity": 0.0352908372879028,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 68,
+			"line_y": 90.7973785400391,
+			"player_opacity": 0.199343919754028,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 69,
+			"line_y": 91.374626159668,
+			"player_opacity": 0.343657195568085,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 70,
+			"line_y": 91.8779830932617,
+			"player_opacity": 0.469495713710785,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 71,
+			"line_y": 92.3125,
+			"player_opacity": 0.578125,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 72,
+			"line_y": 92.6832427978516,
+			"player_opacity": 0.670810401439667,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 73,
+			"line_y": 92.9952697753906,
+			"player_opacity": 0.748817324638367,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 74,
+			"line_y": 93.2536468505859,
+			"player_opacity": 0.813411056995392,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 75,
+			"line_y": 93.4634323120117,
+			"player_opacity": 0.865857183933258,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 76,
+			"line_y": 93.6296844482422,
+			"player_opacity": 0.907420873641968,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 77,
+			"line_y": 93.7574691772461,
+			"player_opacity": 0.939367711544037,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 78,
+			"line_y": 93.8518524169922,
+			"player_opacity": 0.962962985038757,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 79,
+			"line_y": 93.9178848266602,
+			"player_opacity": 0.979472041130066,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 80,
+			"line_y": 93.9606399536133,
+			"player_opacity": 0.990160346031189,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 81,
+			"line_y": 93.9851760864258,
+			"player_opacity": 0.996293246746063,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 82,
+			"line_y": 93.9965438842773,
+			"player_opacity": 0.99913614988327,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 83,
+			"line_y": 93.9998168945313,
+			"player_opacity": 0.999954462051392,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 84,
+			"line_y": 94.0,
+			"player_opacity": 1.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 85,
+			"line_y": 94.0,
+			"player_opacity": 1.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 86,
+			"line_y": 94.0,
+			"player_opacity": 1.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 87,
+			"line_y": 94.0,
+			"player_opacity": 1.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 88,
+			"line_y": 94.0,
+			"player_opacity": 1.0,
+			"player_x": 32.0
+		},
+		{
+			"extent": 1.0,
+			"frame": 89,
+			"line_y": 94.0,
+			"player_opacity": 1.0,
+			"player_x": 32.0
+		}
+	],
+	"passed": true,
+	"whitebox_sha256": "24d3c3f9c4691231606ec0f7f2f1b3bfb839fd13092c79bcdc22abbb848219c6"
+}

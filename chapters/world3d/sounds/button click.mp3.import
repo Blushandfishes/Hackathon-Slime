@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://t23qjx5xm4er"
+path="res://.godot/imported/button click.mp3-149a19579aa7f8d374a85ae856c203fd.mp3str"
+
+[deps]
+
+source_file="res://chapters/world3d/sounds/button click.mp3"
+dest_files=["res://.godot/imported/button click.mp3-149a19579aa7f8d374a85ae856c203fd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,89 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://chapters/world3d/scripts/block_fence.gd" id="1"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/fence_1.png" id="2"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/lantern_bulb.png" id="3"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/lantern_top.png" id="4"]
+
+[ext_resource type="Script" path="res://chapters/world3d/scripts/world_lamp_art.gd" id="world_lamp_art"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qvcxs"]
+size = Vector3(0.7, 3.949707, 0.7)
+
+[node name="lantern_block" type="StaticBody3D" unique_id=324534485]
+script = ExtResource("1")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=598535516]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.47485352, 0)
+shape = SubResource("BoxShape3D_qvcxs")
+
+[node name="front" type="Sprite3D" parent="." unique_id=381906696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.188)
+cast_shadow = 0
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("2")
+
+[node name="side" type="Sprite3D" parent="." unique_id=419037736]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.188, 0, 0)
+cast_shadow = 0
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("2")
+
+[node name="back" type="Sprite3D" parent="." unique_id=324838653]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -0.187)
+cast_shadow = 0
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("2")
+
+[node name="front_bulb" type="Sprite3D" parent="." unique_id=231134866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.969, 0.375)
+cast_shadow = 0
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("3")
+
+[node name="bulb2" type="Sprite3D" parent="." unique_id=651381894]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.375, 1.969, 0)
+cast_shadow = 0
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("3")
+
+[node name="top" type="Sprite3D" parent="." unique_id=1337751488]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 2.438, 0)
+cast_shadow = 0
+pixel_size = 0.09375
+shaded = true
+double_sided = false
+alpha_cut = 2
+texture_filter = 0
+texture = ExtResource("4")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=173806085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8223901, 0)
+light_color = Color(1, 0.77, 0.40, 1)
+light_energy = 0.75
+shadow_enabled = true
+omni_range = 5.5
+
+[node name="WorldLampArt" type="Node3D" parent="."]
+script = ExtResource("world_lamp_art")

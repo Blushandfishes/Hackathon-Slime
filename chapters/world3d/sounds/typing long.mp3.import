@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dfxf4wivh8iki"
+path="res://.godot/imported/typing long.mp3-f573acfeb7f2160c978a8211a9814b69.mp3str"
+
+[deps]
+
+source_file="res://chapters/world3d/sounds/typing long.mp3"
+dest_files=["res://.godot/imported/typing long.mp3-f573acfeb7f2160c978a8211a9814b69.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

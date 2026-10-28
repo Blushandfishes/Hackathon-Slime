@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="TileSet" path="res://tilesets/library_all/classified/20_Solid_实体地形.tres" id="1_rc1wn"]
+
+[node name="Room014SliceWall" type="TileMapLayer" unique_id=892217635]
+texture_filter = 1
+scale = Vector2(0.5, 0.5)
+tile_map_data = PackedByteArray(0, 0, 239, 0, 33, 0, 44, 0, 0, 0, 1, 0, 0, 0)
+tile_set = ExtResource("1_rc1wn")

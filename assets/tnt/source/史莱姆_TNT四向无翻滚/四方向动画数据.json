@@ -1,0 +1,2455 @@
+{
+  "character_canvas": [
+    16,
+    16
+  ],
+  "pivot": [
+    8,
+    8
+  ],
+  "damage": 0,
+  "rotation_degrees": 0,
+  "mirrored": false,
+  "source_palette_preserved": true,
+  "directions": {
+    "right": {
+      "folder": "01_向右",
+      "vector": [
+        1,
+        0
+      ],
+      "frame_count": 24,
+      "duration_ms": 2490,
+      "explosion_offset_from_start": [
+        -18,
+        0
+      ],
+      "root_offset_end": [
+        48,
+        0
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "phase": "ready",
+          "start_ms": 0,
+          "duration_ms": 400,
+          "rect": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 0
+        },
+        {
+          "index": 1,
+          "phase": "notice_tnt",
+          "start_ms": 400,
+          "duration_ms": 200,
+          "rect": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 1
+        },
+        {
+          "index": 2,
+          "phase": "blink",
+          "start_ms": 600,
+          "duration_ms": 80,
+          "rect": [
+            32,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 1
+        },
+        {
+          "index": 3,
+          "phase": "ready",
+          "start_ms": 680,
+          "duration_ms": 160,
+          "rect": [
+            48,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 1
+        },
+        {
+          "index": 4,
+          "phase": "blast_compression",
+          "start_ms": 840,
+          "duration_ms": 50,
+          "rect": [
+            64,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            1,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 2
+        },
+        {
+          "index": 5,
+          "phase": "straight_launch",
+          "start_ms": 890,
+          "duration_ms": 50,
+          "rect": [
+            80,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            7,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 3
+        },
+        {
+          "index": 6,
+          "phase": "straight_launch",
+          "start_ms": 940,
+          "duration_ms": 50,
+          "rect": [
+            96,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            13,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 3
+        },
+        {
+          "index": 7,
+          "phase": "straight_launch",
+          "start_ms": 990,
+          "duration_ms": 50,
+          "rect": [
+            112,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            19,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 4
+        },
+        {
+          "index": 8,
+          "phase": "straight_launch",
+          "start_ms": 1040,
+          "duration_ms": 50,
+          "rect": [
+            128,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            24,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 4
+        },
+        {
+          "index": 9,
+          "phase": "straight_coast",
+          "start_ms": 1090,
+          "duration_ms": 50,
+          "rect": [
+            144,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            29,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 5
+        },
+        {
+          "index": 10,
+          "phase": "straight_coast",
+          "start_ms": 1140,
+          "duration_ms": 50,
+          "rect": [
+            160,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            33,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 5
+        },
+        {
+          "index": 11,
+          "phase": "straight_coast",
+          "start_ms": 1190,
+          "duration_ms": 50,
+          "rect": [
+            176,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            36,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 6
+        },
+        {
+          "index": 12,
+          "phase": "straight_coast",
+          "start_ms": 1240,
+          "duration_ms": 50,
+          "rect": [
+            192,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            39,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 6
+        },
+        {
+          "index": 13,
+          "phase": "straight_coast",
+          "start_ms": 1290,
+          "duration_ms": 50,
+          "rect": [
+            208,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            42,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 7
+        },
+        {
+          "index": 14,
+          "phase": "straight_coast",
+          "start_ms": 1340,
+          "duration_ms": 50,
+          "rect": [
+            224,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            44,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 7
+        },
+        {
+          "index": 15,
+          "phase": "straight_coast",
+          "start_ms": 1390,
+          "duration_ms": 50,
+          "rect": [
+            240,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            46,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 16,
+          "phase": "straight_coast",
+          "start_ms": 1440,
+          "duration_ms": 50,
+          "rect": [
+            256,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            47,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 17,
+          "phase": "straight_coast",
+          "start_ms": 1490,
+          "duration_ms": 50,
+          "rect": [
+            272,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 18,
+          "phase": "straight_coast",
+          "start_ms": 1540,
+          "duration_ms": 50,
+          "rect": [
+            288,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 19,
+          "phase": "recover_squash",
+          "start_ms": 1590,
+          "duration_ms": 80,
+          "rect": [
+            304,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 20,
+          "phase": "recover_rebound",
+          "start_ms": 1670,
+          "duration_ms": 90,
+          "rect": [
+            320,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 21,
+          "phase": "normal_idle",
+          "start_ms": 1760,
+          "duration_ms": 100,
+          "rect": [
+            336,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 22,
+          "phase": "normal_blink",
+          "start_ms": 1860,
+          "duration_ms": 80,
+          "rect": [
+            352,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 23,
+          "phase": "fully_recovered",
+          "start_ms": 1940,
+          "duration_ms": 550,
+          "rect": [
+            368,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        }
+      ]
+    },
+    "left": {
+      "folder": "02_向左",
+      "vector": [
+        -1,
+        0
+      ],
+      "frame_count": 24,
+      "duration_ms": 2490,
+      "explosion_offset_from_start": [
+        18,
+        0
+      ],
+      "root_offset_end": [
+        -48,
+        0
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "phase": "ready",
+          "start_ms": 0,
+          "duration_ms": 400,
+          "rect": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 0
+        },
+        {
+          "index": 1,
+          "phase": "notice_tnt",
+          "start_ms": 400,
+          "duration_ms": 200,
+          "rect": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 1
+        },
+        {
+          "index": 2,
+          "phase": "blink",
+          "start_ms": 600,
+          "duration_ms": 80,
+          "rect": [
+            32,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 1
+        },
+        {
+          "index": 3,
+          "phase": "ready",
+          "start_ms": 680,
+          "duration_ms": 160,
+          "rect": [
+            48,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 1
+        },
+        {
+          "index": 4,
+          "phase": "blast_compression",
+          "start_ms": 840,
+          "duration_ms": 50,
+          "rect": [
+            64,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -1,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 2
+        },
+        {
+          "index": 5,
+          "phase": "straight_launch",
+          "start_ms": 890,
+          "duration_ms": 50,
+          "rect": [
+            80,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -7,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 3
+        },
+        {
+          "index": 6,
+          "phase": "straight_launch",
+          "start_ms": 940,
+          "duration_ms": 50,
+          "rect": [
+            96,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -13,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 3
+        },
+        {
+          "index": 7,
+          "phase": "straight_launch",
+          "start_ms": 990,
+          "duration_ms": 50,
+          "rect": [
+            112,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -19,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 4
+        },
+        {
+          "index": 8,
+          "phase": "straight_launch",
+          "start_ms": 1040,
+          "duration_ms": 50,
+          "rect": [
+            128,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -24,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 4
+        },
+        {
+          "index": 9,
+          "phase": "straight_coast",
+          "start_ms": 1090,
+          "duration_ms": 50,
+          "rect": [
+            144,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -29,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 5
+        },
+        {
+          "index": 10,
+          "phase": "straight_coast",
+          "start_ms": 1140,
+          "duration_ms": 50,
+          "rect": [
+            160,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -33,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 5
+        },
+        {
+          "index": 11,
+          "phase": "straight_coast",
+          "start_ms": 1190,
+          "duration_ms": 50,
+          "rect": [
+            176,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -36,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 6
+        },
+        {
+          "index": 12,
+          "phase": "straight_coast",
+          "start_ms": 1240,
+          "duration_ms": 50,
+          "rect": [
+            192,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -39,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 6
+        },
+        {
+          "index": 13,
+          "phase": "straight_coast",
+          "start_ms": 1290,
+          "duration_ms": 50,
+          "rect": [
+            208,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -42,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 7
+        },
+        {
+          "index": 14,
+          "phase": "straight_coast",
+          "start_ms": 1340,
+          "duration_ms": 50,
+          "rect": [
+            224,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -44,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 7
+        },
+        {
+          "index": 15,
+          "phase": "straight_coast",
+          "start_ms": 1390,
+          "duration_ms": 50,
+          "rect": [
+            240,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -46,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 16,
+          "phase": "straight_coast",
+          "start_ms": 1440,
+          "duration_ms": 50,
+          "rect": [
+            256,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -47,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 17,
+          "phase": "straight_coast",
+          "start_ms": 1490,
+          "duration_ms": 50,
+          "rect": [
+            272,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 18,
+          "phase": "straight_coast",
+          "start_ms": 1540,
+          "duration_ms": 50,
+          "rect": [
+            288,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 19,
+          "phase": "recover_squash",
+          "start_ms": 1590,
+          "duration_ms": 80,
+          "rect": [
+            304,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 20,
+          "phase": "recover_rebound",
+          "start_ms": 1670,
+          "duration_ms": 90,
+          "rect": [
+            320,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 21,
+          "phase": "normal_idle",
+          "start_ms": 1760,
+          "duration_ms": 100,
+          "rect": [
+            336,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 22,
+          "phase": "normal_blink",
+          "start_ms": 1860,
+          "duration_ms": 80,
+          "rect": [
+            352,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 23,
+          "phase": "fully_recovered",
+          "start_ms": 1940,
+          "duration_ms": 550,
+          "rect": [
+            368,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            -48,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        }
+      ]
+    },
+    "up": {
+      "folder": "03_向上",
+      "vector": [
+        0,
+        -1
+      ],
+      "frame_count": 24,
+      "duration_ms": 2490,
+      "explosion_offset_from_start": [
+        0,
+        18
+      ],
+      "root_offset_end": [
+        0,
+        -44
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "phase": "ready",
+          "start_ms": 0,
+          "duration_ms": 400,
+          "rect": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 0
+        },
+        {
+          "index": 1,
+          "phase": "notice_tnt",
+          "start_ms": 400,
+          "duration_ms": 200,
+          "rect": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 1
+        },
+        {
+          "index": 2,
+          "phase": "blink",
+          "start_ms": 600,
+          "duration_ms": 80,
+          "rect": [
+            32,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 1
+        },
+        {
+          "index": 3,
+          "phase": "ready",
+          "start_ms": 680,
+          "duration_ms": 160,
+          "rect": [
+            48,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 1
+        },
+        {
+          "index": 4,
+          "phase": "blast_compression",
+          "start_ms": 840,
+          "duration_ms": 50,
+          "rect": [
+            64,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -1
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 2
+        },
+        {
+          "index": 5,
+          "phase": "straight_launch",
+          "start_ms": 890,
+          "duration_ms": 50,
+          "rect": [
+            80,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -7
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 3
+        },
+        {
+          "index": 6,
+          "phase": "straight_launch",
+          "start_ms": 940,
+          "duration_ms": 50,
+          "rect": [
+            96,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -12
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 3
+        },
+        {
+          "index": 7,
+          "phase": "straight_launch",
+          "start_ms": 990,
+          "duration_ms": 50,
+          "rect": [
+            112,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -17
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 4
+        },
+        {
+          "index": 8,
+          "phase": "straight_launch",
+          "start_ms": 1040,
+          "duration_ms": 50,
+          "rect": [
+            128,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -22
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 4
+        },
+        {
+          "index": 9,
+          "phase": "straight_coast",
+          "start_ms": 1090,
+          "duration_ms": 50,
+          "rect": [
+            144,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -26
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 5
+        },
+        {
+          "index": 10,
+          "phase": "straight_coast",
+          "start_ms": 1140,
+          "duration_ms": 50,
+          "rect": [
+            160,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -30
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 5
+        },
+        {
+          "index": 11,
+          "phase": "straight_coast",
+          "start_ms": 1190,
+          "duration_ms": 50,
+          "rect": [
+            176,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -33
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 6
+        },
+        {
+          "index": 12,
+          "phase": "straight_coast",
+          "start_ms": 1240,
+          "duration_ms": 50,
+          "rect": [
+            192,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -36
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 6
+        },
+        {
+          "index": 13,
+          "phase": "straight_coast",
+          "start_ms": 1290,
+          "duration_ms": 50,
+          "rect": [
+            208,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -39
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 7
+        },
+        {
+          "index": 14,
+          "phase": "straight_coast",
+          "start_ms": 1340,
+          "duration_ms": 50,
+          "rect": [
+            224,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -40
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 7
+        },
+        {
+          "index": 15,
+          "phase": "straight_coast",
+          "start_ms": 1390,
+          "duration_ms": 50,
+          "rect": [
+            240,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -42
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 16,
+          "phase": "straight_coast",
+          "start_ms": 1440,
+          "duration_ms": 50,
+          "rect": [
+            256,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -43
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 17,
+          "phase": "straight_coast",
+          "start_ms": 1490,
+          "duration_ms": 50,
+          "rect": [
+            272,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 18,
+          "phase": "straight_coast",
+          "start_ms": 1540,
+          "duration_ms": 50,
+          "rect": [
+            288,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 19,
+          "phase": "recover_squash",
+          "start_ms": 1590,
+          "duration_ms": 80,
+          "rect": [
+            304,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 20,
+          "phase": "recover_rebound",
+          "start_ms": 1670,
+          "duration_ms": 90,
+          "rect": [
+            320,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 21,
+          "phase": "normal_idle",
+          "start_ms": 1760,
+          "duration_ms": 100,
+          "rect": [
+            336,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 22,
+          "phase": "normal_blink",
+          "start_ms": 1860,
+          "duration_ms": 80,
+          "rect": [
+            352,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 23,
+          "phase": "fully_recovered",
+          "start_ms": 1940,
+          "duration_ms": 550,
+          "rect": [
+            368,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            -44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        }
+      ]
+    },
+    "down": {
+      "folder": "04_向下",
+      "vector": [
+        0,
+        1
+      ],
+      "frame_count": 24,
+      "duration_ms": 2490,
+      "explosion_offset_from_start": [
+        0,
+        -18
+      ],
+      "root_offset_end": [
+        0,
+        44
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "phase": "ready",
+          "start_ms": 0,
+          "duration_ms": 400,
+          "rect": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 0
+        },
+        {
+          "index": 1,
+          "phase": "notice_tnt",
+          "start_ms": 400,
+          "duration_ms": 200,
+          "rect": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 1
+        },
+        {
+          "index": 2,
+          "phase": "blink",
+          "start_ms": 600,
+          "duration_ms": 80,
+          "rect": [
+            32,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 1
+        },
+        {
+          "index": 3,
+          "phase": "ready",
+          "start_ms": 680,
+          "duration_ms": 160,
+          "rect": [
+            48,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            0
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 1
+        },
+        {
+          "index": 4,
+          "phase": "blast_compression",
+          "start_ms": 840,
+          "duration_ms": 50,
+          "rect": [
+            64,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            1
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 2
+        },
+        {
+          "index": 5,
+          "phase": "straight_launch",
+          "start_ms": 890,
+          "duration_ms": 50,
+          "rect": [
+            80,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            7
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 3
+        },
+        {
+          "index": 6,
+          "phase": "straight_launch",
+          "start_ms": 940,
+          "duration_ms": 50,
+          "rect": [
+            96,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            12
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 3
+        },
+        {
+          "index": 7,
+          "phase": "straight_launch",
+          "start_ms": 990,
+          "duration_ms": 50,
+          "rect": [
+            112,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            17
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 4
+        },
+        {
+          "index": 8,
+          "phase": "straight_launch",
+          "start_ms": 1040,
+          "duration_ms": 50,
+          "rect": [
+            128,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            22
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 4
+        },
+        {
+          "index": 9,
+          "phase": "straight_coast",
+          "start_ms": 1090,
+          "duration_ms": 50,
+          "rect": [
+            144,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            26
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 5
+        },
+        {
+          "index": 10,
+          "phase": "straight_coast",
+          "start_ms": 1140,
+          "duration_ms": 50,
+          "rect": [
+            160,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            30
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 5
+        },
+        {
+          "index": 11,
+          "phase": "straight_coast",
+          "start_ms": 1190,
+          "duration_ms": 50,
+          "rect": [
+            176,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            33
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 6
+        },
+        {
+          "index": 12,
+          "phase": "straight_coast",
+          "start_ms": 1240,
+          "duration_ms": 50,
+          "rect": [
+            192,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            36
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 6
+        },
+        {
+          "index": 13,
+          "phase": "straight_coast",
+          "start_ms": 1290,
+          "duration_ms": 50,
+          "rect": [
+            208,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            39
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 7
+        },
+        {
+          "index": 14,
+          "phase": "straight_coast",
+          "start_ms": 1340,
+          "duration_ms": 50,
+          "rect": [
+            224,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            40
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": 7
+        },
+        {
+          "index": 15,
+          "phase": "straight_coast",
+          "start_ms": 1390,
+          "duration_ms": 50,
+          "rect": [
+            240,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            42
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 16,
+          "phase": "straight_coast",
+          "start_ms": 1440,
+          "duration_ms": 50,
+          "rect": [
+            256,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            43
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 17,
+          "phase": "straight_coast",
+          "start_ms": 1490,
+          "duration_ms": 50,
+          "rect": [
+            272,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 18,
+          "phase": "straight_coast",
+          "start_ms": 1540,
+          "duration_ms": 50,
+          "rect": [
+            288,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 19,
+          "phase": "recover_squash",
+          "start_ms": 1590,
+          "duration_ms": 80,
+          "rect": [
+            304,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 20,
+          "phase": "recover_rebound",
+          "start_ms": 1670,
+          "duration_ms": 90,
+          "rect": [
+            320,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 21,
+          "phase": "normal_idle",
+          "start_ms": 1760,
+          "duration_ms": 100,
+          "rect": [
+            336,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 22,
+          "phase": "normal_blink",
+          "start_ms": 1860,
+          "duration_ms": 80,
+          "rect": [
+            352,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        },
+        {
+          "index": 23,
+          "phase": "fully_recovered",
+          "start_ms": 1940,
+          "duration_ms": 550,
+          "rect": [
+            368,
+            0,
+            16,
+            16
+          ],
+          "pivot": [
+            8,
+            8
+          ],
+          "root_offset_px": [
+            0,
+            44
+          ],
+          "rotation_degrees": 0,
+          "mirrored": false,
+          "effect_index": null
+        }
+      ]
+    }
+  },
+  "gif_validation": {
+    "01_向右/角色动画_16x16.gif": {
+      "size": [
+        16,
+        16
+      ],
+      "encoded_frames": 14,
+      "duration_ms": 2490,
+      "status": "passed"
+    },
+    "01_向右/角色放大预览_256x256.gif": {
+      "size": [
+        256,
+        256
+      ],
+      "encoded_frames": 14,
+      "duration_ms": 2490,
+      "status": "passed"
+    },
+    "01_向右/炸飞演示_96x96.gif": {
+      "size": [
+        96,
+        96
+      ],
+      "encoded_frames": 28,
+      "duration_ms": 2940,
+      "status": "passed"
+    },
+    "01_向右/炸飞演示_384x384.gif": {
+      "size": [
+        384,
+        384
+      ],
+      "encoded_frames": 28,
+      "duration_ms": 2940,
+      "status": "passed"
+    },
+    "02_向左/角色动画_16x16.gif": {
+      "size": [
+        16,
+        16
+      ],
+      "encoded_frames": 14,
+      "duration_ms": 2490,
+      "status": "passed"
+    },
+    "02_向左/角色放大预览_256x256.gif": {
+      "size": [
+        256,
+        256
+      ],
+      "encoded_frames": 14,
+      "duration_ms": 2490,
+      "status": "passed"
+    },
+    "02_向左/炸飞演示_96x96.gif": {
+      "size": [
+        96,
+        96
+      ],
+      "encoded_frames": 28,
+      "duration_ms": 2940,
+      "status": "passed"
+    },
+    "02_向左/炸飞演示_384x384.gif": {
+      "size": [
+        384,
+        384
+      ],
+      "encoded_frames": 28,
+      "duration_ms": 2940,
+      "status": "passed"
+    },
+    "03_向上/角色动画_16x16.gif": {
+      "size": [
+        16,
+        16
+      ],
+      "encoded_frames": 14,
+      "duration_ms": 2490,
+      "status": "passed"
+    },
+    "03_向上/角色放大预览_256x256.gif": {
+      "size": [
+        256,
+        256
+      ],
+      "encoded_frames": 14,
+      "duration_ms": 2490,
+      "status": "passed"
+    },
+    "03_向上/炸飞演示_96x96.gif": {
+      "size": [
+        96,
+        96
+      ],
+      "encoded_frames": 28,
+      "duration_ms": 2940,
+      "status": "passed"
+    },
+    "03_向上/炸飞演示_384x384.gif": {
+      "size": [
+        384,
+        384
+      ],
+      "encoded_frames": 28,
+      "duration_ms": 2940,
+      "status": "passed"
+    },
+    "04_向下/角色动画_16x16.gif": {
+      "size": [
+        16,
+        16
+      ],
+      "encoded_frames": 14,
+      "duration_ms": 2490,
+      "status": "passed"
+    },
+    "04_向下/角色放大预览_256x256.gif": {
+      "size": [
+        256,
+        256
+      ],
+      "encoded_frames": 14,
+      "duration_ms": 2490,
+      "status": "passed"
+    },
+    "04_向下/炸飞演示_96x96.gif": {
+      "size": [
+        96,
+        96
+      ],
+      "encoded_frames": 28,
+      "duration_ms": 2940,
+      "status": "passed"
+    },
+    "04_向下/炸飞演示_384x384.gif": {
+      "size": [
+        384,
+        384
+      ],
+      "encoded_frames": 28,
+      "duration_ms": 2940,
+      "status": "passed"
+    },
+    "四方向对照预览.gif": {
+      "size": [
+        768,
+        768
+      ],
+      "encoded_frames": 28,
+      "duration_ms": 2940,
+      "status": "passed"
+    }
+  }
+}

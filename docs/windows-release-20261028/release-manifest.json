@@ -1,0 +1,54 @@
+{
+  "exe_bytes": 44205112,
+  "limit_bytes": 100000000,
+  "below_limit": true,
+  "previous_exe_bytes": 168918520,
+  "reduction_percent": 73.83,
+  "sha256": "9faa18714f494c5491dc3189105cb5580102d69706ce532aa2c45311d7a58759",
+  "zip_bytes": 21276102,
+  "source_changes": [
+    "chapters/world3d/scenes/cam_root_1.tscn"
+  ],
+  "checks": {
+    "smoke-result.json": {
+      "engine": "4.7.2-stable (official)",
+      "errors": [],
+      "passed": true,
+      "scene": "res://chapters/world3d/scenes/main.tscn"
+    },
+    "native/visual/smoke-result.json": {
+      "engine": "4.7.2-stable (custom_build)",
+      "errors": [],
+      "passed": true,
+      "scene": "res://chapters/world3d/scenes/main.tscn"
+    },
+    "native/global_audio_validation.json": {
+      "bgm_seconds": 185.620681762695,
+      "checks": 19,
+      "errors": [],
+      "jump_seconds": 0.09,
+      "passed": true
+    },
+    "native/world3d_chapter_validation.json": {
+      "checks": 39,
+      "errors": [],
+      "passed": true,
+      "scenes": [
+        "res://chapters/world3d/scenes/main.tscn",
+        "res://chapters/world3d/scenes/room_2.tscn",
+        "res://chapters/world3d/scenes/room_3.tscn",
+        "res://chapters/world3d/scenes/boss.tscn",
+        "res://chapters/world3d/scenes/end.tscn"
+      ]
+    },
+    "fonts/godot_font_validation.json": {
+      "errors": [],
+      "glyphs_checked": 1033,
+      "original_load_error": 0,
+      "passed": true,
+      "sample_layouts_checked": 28,
+      "subset_load_error": 0
+    }
+  },
+  "archive_integrity": "passed"
+}

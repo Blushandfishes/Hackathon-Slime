@@ -1,0 +1,155 @@
+[gd_scene load_steps=18 format=3]
+
+[ext_resource type="Script" path="res://chapters/world3d/scripts/world_art/gallery.gd" id="1_gallery"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/scenes/block.tscn" id="2_grass"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/scenes/block_under.tscn" id="3_stone"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/scenes/stair_block.tscn" id="4_stair"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/scenes/block_tree.tscn" id="5_pillar"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/scenes/block_fence.tscn" id="6_wall"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/assets/world_pack/10/forest/trees/tree_oak.png" id="7_oak"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/assets/world_pack/10/forest/nature/mushroom_red.png" id="8_mushroom"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/assets/world_pack/10/vol2/cave/lantern.png" id="9_lantern"]
+
+[sub_resource type="Environment" id="Environment_gallery"]
+background_mode = 1
+background_color = Color(0.077, 0.111, 0.131, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.78, 0.84, 0.83, 1)
+ambient_light_energy = 0.45
+tonemap_mode = 0
+
+[sub_resource type="StandardMaterial3D" id="Material_plinth"]
+albedo_color = Color(0.19, 0.25, 0.25, 1)
+roughness = 1.0
+
+[sub_resource type="BoxMesh" id="Mesh_plinth"]
+material = SubResource("Material_plinth")
+size = Vector3(24, 0.6, 18)
+
+[sub_resource type="BoxShape3D" id="Shape_plinth"]
+size = Vector3(24, 0.6, 18)
+
+[sub_resource type="StandardMaterial3D" id="Material_background"]
+albedo_color = Color(0.095, 0.135, 0.15, 1)
+roughness = 1.0
+
+[sub_resource type="PlaneMesh" id="Mesh_background"]
+material = SubResource("Material_background")
+size = Vector2(160, 160)
+
+[sub_resource type="StandardMaterial3D" id="Material_rear_strip"]
+albedo_color = Color(0.28, 0.32, 0.24, 1)
+roughness = 1.0
+
+[sub_resource type="BoxMesh" id="Mesh_rear_strip"]
+material = SubResource("Material_rear_strip")
+size = Vector3(24, 0.04, 3)
+
+[node name="parent" type="Node3D"]
+script = ExtResource("1_gallery")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_gallery")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-55, -35, 0)
+light_color = Color(1, 0.92, 0.79, 1)
+light_energy = 0.55
+shadow_enabled = true
+directional_shadow_max_distance = 70.0
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(14.365, 20.779, 31.765)
+rotation_degrees = Vector3(-28, 24, 0)
+projection = 1
+current = true
+size = 27.0
+near = 0.1
+far = 200.0
+
+[node name="player" type="CharacterBody3D" parent="."]
+position = Vector3(1000, 1000, 1000)
+visible = false
+collision_layer = 0
+collision_mask = 0
+metadata/gallery_placeholder = "Only supplies the legacy prefab path; no player physics is active."
+
+[node name="DisplayBase" type="StaticBody3D" parent="."]
+position = Vector3(0, -0.3, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="DisplayBase"]
+mesh = SubResource("Mesh_plinth")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DisplayBase"]
+shape = SubResource("Shape_plinth")
+
+[node name="BackdropFloor" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.62, 0)
+mesh = SubResource("Mesh_background")
+
+[node name="Modules" type="Node3D" parent="."]
+
+[node name="GrassStepLow" parent="Modules" instance=ExtResource("2_grass")]
+position = Vector3(-7.5, 1.5, 0)
+
+[node name="GrassStepMiddle" parent="Modules" instance=ExtResource("2_grass")]
+position = Vector3(-4.5, 1.5, 0)
+
+[node name="StoneSupport" parent="Modules" instance=ExtResource("3_stone")]
+position = Vector3(-1.5, 1.5, 0)
+
+[node name="GrassStepHigh" parent="Modules" instance=ExtResource("2_grass")]
+position = Vector3(-1.5, 4.5, 0)
+
+[node name="StoneBlock" parent="Modules" instance=ExtResource("3_stone")]
+position = Vector3(-6, 1.5, 4.5)
+
+[node name="ClimbBlock" parent="Modules" instance=ExtResource("4_stair")]
+position = Vector3(3, 1.5, 2)
+
+[node name="MossPillar" parent="Modules" instance=ExtResource("5_pillar")]
+position = Vector3(7.5, 1.5, -1.5)
+
+[node name="ThinStoneWall" parent="Modules" instance=ExtResource("6_wall")]
+position = Vector3(5.5, 1.5, -4.5)
+rotation_degrees = Vector3(0, 90, 0)
+
+[node name="BackgroundDecor_NoCollision" type="Node3D" parent="."]
+metadata/role = "Scenery only. No CollisionObject3D nodes; kept behind the solid module samples."
+
+[node name="RearStrip" type="MeshInstance3D" parent="BackgroundDecor_NoCollision"]
+position = Vector3(0, 0.02, -7.5)
+mesh = SubResource("Mesh_rear_strip")
+
+[node name="Oak" type="Sprite3D" parent="BackgroundDecor_NoCollision"]
+position = Vector3(-7.4, 3.408, -7.5)
+pixel_size = 0.035
+texture_filter = 0
+billboard = 2
+shaded = true
+alpha_cut = 1
+texture = ExtResource("7_oak")
+
+[node name="Mushroom" type="Sprite3D" parent="BackgroundDecor_NoCollision"]
+position = Vector3(-3.6, 0.688, -7)
+pixel_size = 0.02
+texture_filter = 0
+billboard = 2
+shaded = true
+alpha_cut = 1
+texture = ExtResource("8_mushroom")
+
+[node name="Lantern" type="Sprite3D" parent="BackgroundDecor_NoCollision"]
+position = Vector3(-1.5, 0.848, -7)
+pixel_size = 0.025
+texture_filter = 0
+billboard = 2
+shaded = true
+alpha_cut = 1
+texture = ExtResource("9_lantern")
+
+[node name="LanternGlow" type="OmniLight3D" parent="BackgroundDecor_NoCollision"]
+position = Vector3(-1.5, 0.9, -6.8)
+light_color = Color(1, 0.68, 0.3, 1)
+light_energy = 0.3
+omni_range = 2.5

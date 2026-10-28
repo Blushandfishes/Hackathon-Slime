@@ -1,0 +1,732 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://chapters/world3d/scripts/floor.gd" id="1"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/grid.png" id="2"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/2d_ground.png" id="3"]
+[ext_resource type="Script" path="res://chapters/world3d/scripts/world_backdrop.gd" id="4"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/2d_bg_1.png" id="5"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/2d_bg_2.png" id="6"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/scenes/player.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/scenes/cam_root_1.tscn" id="8"]
+[ext_resource type="Shader" path="res://chapters/world3d/scripts/hedgehog_sprite.gdshader" id="9"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/assets/characters/hedgehog_source.png" id="10"]
+[ext_resource type="Script" path="res://chapters/world3d/scripts/kitty_boss.gd" id="11"]
+[ext_resource type="Script" path="res://chapters/world3d/scripts/hazard.gd" id="12"]
+[ext_resource type="Script" path="res://chapters/world3d/scripts/boss_guard.gd" id="13"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/assets/characters/guards/bear.tres" id="14"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/assets/characters/guards/owl.tres" id="15"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/scenes/block_fence.tscn" id="16"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/scenes/block.tscn" id="17"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/scenes/block_under.tscn" id="18"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/scenes/block_lantern.tscn" id="19"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/scenes/block_tree.tscn" id="20"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/scenes/button_door.tscn" id="21"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/assets/world_pack/10/forest/nature/grass_tuft_small.png" id="22"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/assets/world_pack/10/forest/nature/grass_tuft_small.png" id="23"]
+[ext_resource type="Script" path="res://chapters/world3d/scripts/spinning_hazard.gd" id="24"]
+
+
+[ext_resource type="Shader" path="res://chapters/world3d/scripts/world_ground.gdshader" id="world_ground_shader"]
+[ext_resource type="Shader" path="res://chapters/world3d/scripts/world_strata.gdshader" id="world_strata_shader"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/assets/world_pack/20/forest/terrain/grass_fill_a.png" id="world_soil"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/assets/world_pack/20/forest/terrain/grass_top.png" id="world_edge"]
+
+[ext_resource type="Texture2D" path="res://chapters/world3d/assets/world_pack/10/forest/nature/flower_blue.png" id="world_blue_flower"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/assets/world_pack/10/forest/nature/mushroom_brown.png" id="world_mushroom"]
+
+[ext_resource type="Script" path="res://chapters/world3d/scripts/world_art/level_boundary.gd" id="world_level_boundary"]
+
+[sub_resource type="ShaderMaterial" id="StandardMaterial3D_0wfyh"]
+shader = ExtResource("world_ground_shader")
+shader_parameter/soil_texture = ExtResource("world_soil")
+shader_parameter/edge_texture = ExtResource("world_edge")
+
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_mautr"]
+material = SubResource("StandardMaterial3D_0wfyh")
+size = Vector2(300, 300)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_ho3mf"]
+
+[sub_resource type="ShaderMaterial" id="StandardMaterial3D_tefeu"]
+shader = ExtResource("world_strata_shader")
+shader_parameter/soil_texture = ExtResource("world_soil")
+shader_parameter/edge_texture = ExtResource("world_edge")
+
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_7apjh"]
+material = SubResource("StandardMaterial3D_tefeu")
+size = Vector2(300, 12)
+
+[sub_resource type="Environment" id="Environment_qh5fr"]
+background_mode = 1
+background_color = Color(0.1255, 0.1765, 0.2078, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.85, 0.90, 1.0, 1)
+ambient_light_energy = 0.45
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vn2fc"]
+render_priority = 0
+next_pass = null
+shader = ExtResource("9")
+shader_parameter/sprite_texture = ExtResource("10")
+shader_parameter/hue_shift = 0.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_gqd3i"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_0onds"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_feolm"]
+albedo_color = Color(1, 0, 0, 1)
+emission_enabled = true
+emission = Color(1, 0, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8eiau"]
+material = SubResource("StandardMaterial3D_feolm")
+size = Vector3(23.48, 0.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vn2fc"]
+size = Vector3(25, 0.4, 0.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4dlq0"]
+material = SubResource("StandardMaterial3D_feolm")
+size = Vector3(50, 0.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_25au8"]
+size = Vector3(50, 0.4, 0.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_25au8"]
+material = SubResource("StandardMaterial3D_feolm")
+size = Vector3(1.5, 0.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nk50o"]
+size = Vector3(1.4, 0.4, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_nk50o"]
+material = SubResource("StandardMaterial3D_feolm")
+size = Vector3(0.2, 0.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_325t2"]
+size = Vector3(0.1, 2, 1)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nk50o"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4kx28"]
+albedo_color = Color(1, 0, 0, 1)
+emission_enabled = true
+emission = Color(1, 0, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_p3gxo"]
+material = SubResource("StandardMaterial3D_4kx28")
+size = Vector3(12, 0.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0dd2w"]
+size = Vector3(11, 0.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bagrn"]
+size = Vector3(45, 1, 53)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_world_obstacle_000"]
+resource_local_to_scene = true
+size = Vector3(0.42, 4, 3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_world_obstacle_001"]
+resource_local_to_scene = true
+size = Vector3(0.42, 4, 3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_world_obstacle_002"]
+resource_local_to_scene = true
+size = Vector3(0.42, 4, 3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_world_obstacle_003"]
+resource_local_to_scene = true
+size = Vector3(0.42, 4, 3)
+
+[sub_resource type="SpriteFrames" id="world_blue_flower_frames"]
+animations = [{"frames": [{"duration": 1.0, "texture": ExtResource("world_blue_flower")}], "loop": true, "name": &"default", "speed": 1.0}]
+
+[sub_resource type="SpriteFrames" id="world_mushroom_frames"]
+animations = [{"frames": [{"duration": 1.0, "texture": ExtResource("world_mushroom")}], "loop": true, "name": &"default", "speed": 1.0}]
+
+[node name="parent" type="Node3D" unique_id=1081957822]
+
+[node name="floor" type="StaticBody3D" parent="." unique_id=1789450211]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -111.13633, -1.5, -136.5)
+script = ExtResource("1")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="floor" unique_id=1982815575]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10372162, -3.8146973e-06, 0.023468018)
+cast_shadow = 2
+mesh = SubResource("PlaneMesh_mautr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor" unique_id=1621209616]
+visible = false
+shape = SubResource("WorldBoundaryShape3D_ho3mf")
+
+[node name="2d_floor" type="MeshInstance3D" parent="floor" unique_id=230364015]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, -6, 136)
+mesh = SubResource("PlaneMesh_7apjh")
+
+[node name="2d_floor2" type="MeshInstance3D" parent="floor/2d_floor" unique_id=145595464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12.687632, -4.7683716e-07)
+mesh = SubResource("PlaneMesh_7apjh")
+
+[node name="parallax_bg" type="Node3D" parent="." unique_id=1167579282]
+script = ExtResource("4")
+
+[node name="1" type="Sprite3D" parent="parallax_bg" unique_id=1906931237]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.478, -120.65337)
+pixel_size = 0.09375
+texture_filter = 0
+texture = ExtResource("5")
+
+[node name="copy" type="Sprite3D" parent="parallax_bg/1" unique_id=763448751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -74.9, 0, 0)
+pixel_size = 0.09375
+texture_filter = 0
+texture = ExtResource("5")
+
+[node name="2" type="Sprite3D" parent="parallax_bg" unique_id=284429951]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.478, -119.30337)
+pixel_size = 0.09375
+texture_filter = 0
+texture = ExtResource("6")
+
+[node name="copy" type="Sprite3D" parent="parallax_bg/2" unique_id=365752009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -75.008, 0, 0)
+pixel_size = 0.09375
+texture_filter = 0
+texture = ExtResource("6")
+
+[node name="player" parent="." unique_id=1724675261 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.92955, -0.52, -11.328854)
+
+[node name="cam-root-1" parent="." unique_id=1069495632 instance=ExtResource("8")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -3.9295483, -0.52, -11.328854)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1244895766]
+environment = SubResource("Environment_qh5fr")
+
+[node name="sun" type="DirectionalLight3D" parent="." unique_id=748571504]
+transform = Transform3D(-0.7394567, -0.22231883, 0.63543534, 0.1358908, 0.875174, 0.464332, -0.6593463, 0.4297032, -0.6169421, 0, 0, 0)
+light_color = Color(1, 0.94, 0.80, 1)
+light_energy = 0.55
+shadow_enabled = true
+shadow_opacity = 0.45
+shadow_blur = 0.0
+
+[node name="kitty_boss" type="Sprite3D" parent="." unique_id=2096286948]
+transform = Transform3D(-0.28516647, 0, 1.3910714, 0, 1.4200001, 0, -1.3910714, 0, -0.28516647, -5.113, 10, -16.404)
+material_override = SubResource("ShaderMaterial_vn2fc")
+cast_shadow = 2
+pixel_size = 0.00101851852
+billboard = 2
+texture = ExtResource("10")
+region_enabled = true
+region_rect = Rect2(118, 284, 1080, 768)
+offset = Vector2(0, -156)
+script = ExtResource("11")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="kitty_boss" unique_id=81005198]
+visible = false
+cast_shadow = 3
+mesh = SubResource("QuadMesh_gqd3i")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="kitty_boss" unique_id=46147751]
+visible = false
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+cast_shadow = 3
+mesh = SubResource("QuadMesh_gqd3i")
+
+[node name="hitbox" type="Area3D" parent="kitty_boss" unique_id=619275160]
+collision_layer = 0
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="kitty_boss/hitbox" unique_id=1731866805]
+shape = SubResource("SphereShape3D_0onds")
+debug_color = Color(1, 0, 0, 1)
+
+[node name="bad_2d" type="Area3D" parent="." unique_id=1362476645]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -39.922417, -1.2297466, -15.385441)
+collision_layer = 0
+monitorable = false
+script = ExtResource("12")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="bad_2d" unique_id=1903804574]
+mesh = SubResource("BoxMesh_8eiau")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="bad_2d" unique_id=1049861645]
+shape = SubResource("BoxShape3D_vn2fc")
+
+[node name="bad_anti_2d" type="Area3D" parent="." unique_id=1362763070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.569853, -1.2297466, -26.254484)
+visible = false
+collision_layer = 0
+monitorable = false
+script = ExtResource("12")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="bad_anti_2d" unique_id=2016805941]
+mesh = SubResource("BoxMesh_4dlq0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="bad_anti_2d" unique_id=2046154254]
+shape = SubResource("BoxShape3D_25au8")
+
+[node name="bad_projectile" type="Area3D" parent="." unique_id=435973478]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41.319176, -0.7318053, -26.58617)
+visible = false
+collision_layer = 0
+monitorable = false
+script = ExtResource("12")
+
+[node name="m" type="MeshInstance3D" parent="bad_projectile" unique_id=1908277054]
+mesh = SubResource("BoxMesh_25au8")
+
+[node name="c" type="CollisionShape3D" parent="bad_projectile" unique_id=113483887]
+shape = SubResource("BoxShape3D_nk50o")
+
+[node name="CPUParticles3D" type="CPUParticles3D" parent="bad_projectile/c" unique_id=833242564]
+amount = 64
+mesh = SubResource("BoxMesh_nk50o")
+spread = 180.0
+initial_velocity_min = 1.0
+initial_velocity_max = 2.0
+
+[node name="bad_flatguard" type="Area3D" parent="." unique_id=860776100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2835083, -0.32205284, -22.723991)
+collision_layer = 0
+monitorable = false
+script = ExtResource("12")
+
+[node name="c" type="CollisionShape3D" parent="bad_flatguard" unique_id=1054744526]
+shape = SubResource("BoxShape3D_325t2")
+script = ExtResource("13")
+metadata/ignore_when = 2
+
+[node name="Sprite3D" type="Sprite3D" parent="bad_flatguard" unique_id=2040892484]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+cast_shadow = 2
+pixel_size = 0.001850797267
+modulate = Color(1, 0.72, 0.62, 1)
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("14")
+
+[node name="bad_45guard" type="Area3D" parent="." unique_id=1455914333]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2835083, -0.32205284, -19.723991)
+collision_layer = 0
+monitorable = false
+script = ExtResource("12")
+
+[node name="c" type="CollisionShape3D" parent="bad_45guard" unique_id=1970382210]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0, 0)
+shape = SubResource("BoxShape3D_325t2")
+script = ExtResource("13")
+metadata/ignore_when = 3
+
+[node name="Sprite3D" type="Sprite3D" parent="bad_45guard" unique_id=2077158844]
+transform = Transform3D(0.7071067, 0, -0.7071067, 0, 1, 0, 0.7071067, 0, 0.7071067, 0, 0, 0)
+cast_shadow = 2
+pixel_size = 0.001817673378
+modulate = Color(1, 0.72, 0.62, 1)
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("15")
+
+[node name="stuff" type="Node3D" parent="." unique_id=1964480138]
+
+[node name="fence_block" parent="stuff" unique_id=324534485 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -9.694449, 0, -27)
+
+[node name="fence_block2" parent="stuff" unique_id=733013867 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.6944494, 0, -27)
+
+[node name="fence_block3" parent="stuff" unique_id=435446630 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.6944494, 0, -27)
+
+[node name="fence_block4" parent="stuff" unique_id=25815125 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.6944494, 0, -27)
+
+[node name="fence_block5" parent="stuff" unique_id=1014906172 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -12.694449, 0, -27)
+
+[node name="fence_block6" parent="stuff" unique_id=900095363 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -15.694449, 0, -27)
+
+[node name="fence_block7" parent="stuff" unique_id=1101903997 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -18.69445, 0, -27)
+
+[node name="fence_block8" parent="stuff" unique_id=1507792301 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -21.69445, 0, -27)
+
+[node name="fence_block9" parent="stuff" unique_id=92780723 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -24.69445, 0, -27)
+
+[node name="fence_block10" parent="stuff" unique_id=589658792 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -27.69445, 0, -27)
+
+[node name="fence_block13" parent="stuff" unique_id=952585551 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -36.69445, 0, -27)
+
+[node name="fence_block11" parent="stuff" unique_id=1864262313 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -30.69445, 0, -27)
+
+[node name="fence_block12" parent="stuff" unique_id=174463898 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -33.69445, 0, -27)
+
+[node name="fence_block14" parent="stuff" unique_id=420655073 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -9.694449, 0, -4)
+
+[node name="fence_block15" parent="stuff" unique_id=1730530862 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.6944494, 0, -4)
+
+[node name="fence_block16" parent="stuff" unique_id=1147861804 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.6944494, 0, -4)
+
+[node name="fence_block17" parent="stuff" unique_id=1946083717 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.6944494, 0, -4)
+
+[node name="fence_block18" parent="stuff" unique_id=1371342267 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -12.694449, 0, -4)
+
+[node name="fence_block19" parent="stuff" unique_id=1766784454 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -15.694449, 0, -4)
+
+[node name="fence_block20" parent="stuff" unique_id=1508077626 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -18.69445, 0, -4)
+
+[node name="fence_block21" parent="stuff" unique_id=1667859167 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -21.69445, 0, -4)
+
+[node name="fence_block22" parent="stuff" unique_id=1402558358 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -24.69445, 0, -4)
+
+[node name="fence_block23" parent="stuff" unique_id=1346155796 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -27.69445, 0, -4)
+
+[node name="fence_block24" parent="stuff" unique_id=1214920926 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -36.69445, 0, -4)
+
+[node name="fence_block27" parent="stuff" unique_id=1611636439 instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -39.69445, 3, -4)
+
+[node name="fence_block28" parent="stuff" unique_id=1953639840 instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.3055496, 3, -4)
+
+[node name="fence_block25" parent="stuff" unique_id=1222081072 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -30.69445, 0, -4)
+
+[node name="fence_block26" parent="stuff" unique_id=747094901 groups=["2d_background"] instance=ExtResource("16")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -33.69445, 0, -4)
+
+[node name="block" parent="stuff" unique_id=619814022 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, -5)
+
+[node name="block13" parent="stuff" unique_id=2135841244 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -5)
+
+[node name="block14" parent="stuff" unique_id=1428243473 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -8)
+
+[node name="top_corner" parent="stuff/block14" index="3" unique_id=1814410751]
+visible = true
+
+[node name="block15" parent="stuff" unique_id=1234284936 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -14)
+
+[node name="block16" parent="stuff" unique_id=669368409 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -17)
+
+[node name="block17" parent="stuff" unique_id=513493578 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -20)
+
+[node name="block22" parent="stuff" unique_id=1355977307 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 3, -20)
+visible = false
+
+[node name="block18" parent="stuff" unique_id=1981628850 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -23)
+
+[node name="block19" parent="stuff" unique_id=1128318026 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -26)
+
+[node name="top_corner" parent="stuff/block19" index="3" unique_id=1814410751]
+visible = true
+
+[node name="block20" parent="stuff" unique_id=282446719 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -23)
+
+[node name="block21" parent="stuff" unique_id=891537602 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -20)
+
+[node name="block2" parent="stuff" unique_id=1377198032 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, -8)
+
+[node name="block3" parent="stuff" unique_id=883232471 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, -11)
+
+[node name="block4" parent="stuff" unique_id=271788685 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, -14)
+
+[node name="block5" parent="stuff" unique_id=1599366140 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, -17)
+
+[node name="block6" parent="stuff" unique_id=1568252620 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, -20)
+
+[node name="block12" parent="stuff" unique_id=1617079967 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43, 0, -20)
+
+[node name="block7" parent="stuff" unique_id=479341369 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, -23)
+
+[node name="block8" parent="stuff" unique_id=829418927 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, -26)
+
+[node name="top_corner" parent="stuff/block8" index="3" unique_id=1814410751]
+visible = true
+
+[node name="block11" parent="stuff" unique_id=861477475 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43, 0, -23)
+
+[node name="top_corner" parent="stuff/block11" index="3" unique_id=1814410751]
+visible = true
+
+[node name="block9" parent="stuff" unique_id=672980769 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43, 3, -26)
+
+[node name="block10" parent="stuff" unique_id=542305839 instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43, 3, -29)
+
+[node name="top_corner" parent="stuff/block10" index="3" unique_id=1814410751]
+visible = true
+
+[node name="block_under" parent="stuff" unique_id=1914002866 instance=ExtResource("18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43, 0, -26)
+
+[node name="block_under2" parent="stuff" unique_id=837696210 instance=ExtResource("18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43, 0, -29)
+
+[node name="lantern_block" parent="stuff" unique_id=393867118 instance=ExtResource("19")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -14)
+
+[node name="tree_block" parent="stuff" unique_id=532824071 instance=ExtResource("20")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.987972, 0.0010008812, -18.331625)
+
+[node name="tree_block2" parent="stuff" unique_id=544271499 instance=ExtResource("20")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4998631, 3.001001, -24.28032)
+
+[node name="tree_block3" parent="stuff" unique_id=586299649 instance=ExtResource("20")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.500137, 3.001001, -21.28032)
+
+[node name="tree_block4" parent="stuff" unique_id=536438656 groups=["2d_background"] instance=ExtResource("20")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.500137, 0.0010008812, -30.28032)
+
+[node name="tree_block5" parent="stuff" unique_id=1749270376 groups=["2d_background"] instance=ExtResource("20")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.500137, 0.0010008812, -34.28032)
+
+[node name="tree_block6" parent="stuff" unique_id=59398505 groups=["2d_background"] instance=ExtResource("20")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.500137, 0.0010008812, -31.28032)
+
+[node name="tree_block7" parent="stuff" unique_id=176366809 groups=["2d_background"] instance=ExtResource("20")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5001373, 0.0010008812, -32.28032)
+
+[node name="tree_block8" parent="stuff" unique_id=1128244467 groups=["2d_background"] instance=ExtResource("20")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.500137, 0.0010008812, -0.2803192)
+
+[node name="tree_block9" parent="stuff" unique_id=1395958248 groups=["2d_background"] instance=ExtResource("20")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.500137, 0.0010008812, -1.2803192)
+
+[node name="tree_block10" parent="stuff" unique_id=834137026 groups=["2d_background"] instance=ExtResource("20")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.500137, 0.0010008812, -0.2803192)
+
+[node name="tree_block11" parent="stuff" unique_id=1200650493 groups=["2d_background"] instance=ExtResource("20")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5001373, 0.0010008812, -1.2803192)
+
+[node name="button_door" parent="stuff" unique_id=137303738 instance=ExtResource("21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, -1.221486, -11)
+
+[node name="button" parent="stuff/button_door" index="0" unique_id=1315410731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1977258, 0, 2.8477306)
+
+[node name="fence_block" parent="stuff/button_door" index="1" unique_id=324534485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34181786, 1.215, -0.096214294)
+
+[node name="grass" type="AnimatedSprite3D" parent="stuff" unique_id=137207304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.1683235, -0.924, -21.640032)
+pixel_size = 0.018
+billboard = 2
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_nk50o")
+frame = 0
+
+[node name="grass2" type="AnimatedSprite3D" parent="stuff" unique_id=1364342698]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.168323, -0.924, -11.640032)
+pixel_size = 0.018
+billboard = 2
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_nk50o")
+frame = 0
+
+[node name="grass3" type="AnimatedSprite3D" parent="stuff" unique_id=541218885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.168324, -0.924, -16.640032)
+pixel_size = 0.018
+billboard = 2
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_nk50o")
+frame = 0
+
+[node name="grass4" type="AnimatedSprite3D" parent="stuff" unique_id=183801872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.168324, -0.924, -7.640032)
+pixel_size = 0.018
+billboard = 2
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_nk50o")
+frame = 0
+
+[node name="grass5" type="AnimatedSprite3D" parent="stuff" unique_id=862774811]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.168324, -0.924, -14.640032)
+pixel_size = 0.018
+billboard = 2
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_nk50o")
+frame = 0
+
+[node name="grass6" type="AnimatedSprite3D" parent="stuff" unique_id=794489257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.1683235, -0.924, -7.640032)
+pixel_size = 0.018
+billboard = 2
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_nk50o")
+frame = 0
+
+[node name="hazard" type="Node3D" parent="." unique_id=2077112460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.806554, 999, -20.613482)
+script = ExtResource("24")
+
+[node name="bad" type="Area3D" parent="hazard" unique_id=717274391]
+collision_layer = 0
+monitorable = false
+script = ExtResource("12")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="hazard/bad" unique_id=1564797186]
+mesh = SubResource("BoxMesh_p3gxo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="hazard/bad" unique_id=431290025]
+shape = SubResource("BoxShape3D_0dd2w")
+
+[node name="bad2" type="Area3D" parent="hazard" unique_id=1935702633]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+collision_layer = 0
+monitorable = false
+script = ExtResource("12")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="hazard/bad2" unique_id=1267131219]
+mesh = SubResource("BoxMesh_p3gxo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="hazard/bad2" unique_id=49171723]
+shape = SubResource("BoxShape3D_0dd2w")
+
+[node name="hazard2" type="Node3D" parent="." unique_id=1438194333]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.806553, 999, -10.6134815)
+script = ExtResource("24")
+
+[node name="bad" type="Area3D" parent="hazard2" unique_id=1310757102]
+collision_layer = 0
+monitorable = false
+script = ExtResource("12")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="hazard2/bad" unique_id=412311529]
+mesh = SubResource("BoxMesh_p3gxo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="hazard2/bad" unique_id=717783396]
+shape = SubResource("BoxShape3D_0dd2w")
+
+[node name="bad2" type="Area3D" parent="hazard2" unique_id=803606797]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+collision_layer = 0
+monitorable = false
+script = ExtResource("12")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="hazard2/bad2" unique_id=851012253]
+mesh = SubResource("BoxMesh_p3gxo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="hazard2/bad2" unique_id=1467264095]
+shape = SubResource("BoxShape3D_0dd2w")
+
+[node name="2d_block_area" type="Area3D" parent="." unique_id=798097575]
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="2d_block_area" unique_id=142826398]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.364727, -1, -19.052246)
+shape = SubResource("BoxShape3D_bagrn")
+debug_color = Color(0.9607843, 0.18039216, 0.2627451, 1)
+
+[node name="2d_block_area2" type="Area3D" parent="." unique_id=1824273859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.792774, 0, 0)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="2d_block_area2" unique_id=286457673]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.364727, -1, -19.052246)
+shape = SubResource("BoxShape3D_bagrn")
+debug_color = Color(0.9607843, 0.18039216, 0.2627451, 1)
+
+[node name="CollisionShape3D" parent="stuff/fence_block4" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_world_obstacle_000")
+
+[node name="CollisionShape3D" parent="stuff/fence_block13" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_world_obstacle_001")
+
+[node name="CollisionShape3D" parent="stuff/fence_block17" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_world_obstacle_002")
+
+[node name="CollisionShape3D" parent="stuff/fence_block24" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_world_obstacle_003")
+
+[node name="LevelBoundary" type="Node3D" parent="."]
+script = ExtResource("world_level_boundary")
+x_limits = Vector2(-48, 15)
+z_limits = Vector2(-42, 6)
+wall_height = 14.0
+
+[connection signal="body_entered" from="kitty_boss/hitbox" to="kitty_boss" method="_on_hitbox_body_entered"]
+[connection signal="body_entered" from="bad_2d" to="bad_2d" method="_on_body_entered"]
+[connection signal="body_entered" from="bad_anti_2d" to="bad_anti_2d" method="_on_body_entered"]
+[connection signal="body_entered" from="bad_projectile" to="bad_projectile" method="_on_body_entered"]
+[connection signal="body_entered" from="bad_flatguard" to="bad_flatguard" method="_on_body_entered"]
+[connection signal="body_entered" from="bad_45guard" to="bad_45guard" method="_on_body_entered"]
+[connection signal="body_entered" from="hazard/bad" to="hazard/bad" method="_on_body_entered"]
+[connection signal="body_entered" from="hazard/bad2" to="hazard/bad2" method="_on_body_entered"]
+[connection signal="body_entered" from="hazard2/bad" to="hazard2/bad" method="_on_body_entered"]
+[connection signal="body_entered" from="hazard2/bad2" to="hazard2/bad2" method="_on_body_entered"]
+
+[editable path="stuff/block14"]
+[editable path="stuff/block19"]
+[editable path="stuff/block8"]
+[editable path="stuff/block11"]
+[editable path="stuff/block10"]
+[editable path="stuff/button_door"]
+[editable path="stuff/fence_block4"]
+[editable path="stuff/fence_block13"]
+[editable path="stuff/fence_block17"]
+[editable path="stuff/fence_block24"]

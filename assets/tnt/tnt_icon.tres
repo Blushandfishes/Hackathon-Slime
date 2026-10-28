@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tnt/source/史莱姆_TNT四向无翻滚/共用爆炸特效_32x32/effect_00.png" id="1_bomb"]
+
+[resource]
+atlas = ExtResource("1_bomb")
+region = Rect2(10, 12, 12, 14)

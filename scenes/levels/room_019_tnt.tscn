@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[node name="Room019TNT" type="Node2D"]
+texture_filter = 1
+metadata/room_number = 19
+metadata/room_size = Vector2i(320, 176)
+metadata/existing_chest_cell = Vector2i(95, 60)
+
+[node name="Spawn" type="Marker2D" parent="."]
+position = Vector2(176, 136)
+
+[node name="ChestSpawn" type="Marker2D" parent="."]
+position = Vector2(124, 136)

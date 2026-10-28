@@ -1,0 +1,2912 @@
+[
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/clouds_sky/cloud_large.png",
+    "path": "00/forest/clouds_sky/cloud_large.png",
+    "sha256": "8bfdebc5b6d097519ba78af6ad3d3a33ff91f3e9f8578897a688921856beb253"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/clouds_sky/cloud_small.png",
+    "path": "00/forest/clouds_sky/cloud_small.png",
+    "sha256": "5344a0cba3598a89b7d0472659e8d1e19bfa2209e99d0a802d148224881c9457"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/clouds_sky/sun.png",
+    "path": "00/forest/clouds_sky/sun.png",
+    "sha256": "4b81708dab15b78f9075c5bc09280ab506c558544fbf769b5ad6f6cdb5c2cc17"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/grass_bl.png",
+    "path": "00/forest/terrain/grass_bl.png",
+    "sha256": "9344e1d37b60af1d88bd951681bc0993a63f3ba8d65b16242aadd36015f594dc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/grass_block.png",
+    "path": "00/forest/terrain/grass_block.png",
+    "sha256": "6af5ed5502ae53c6b209811d2680345bb31445dc237382438f0ccf2a7adbc695"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/grass_bottom.png",
+    "path": "00/forest/terrain/grass_bottom.png",
+    "sha256": "cd6c4f58e6d4ea9490c525686bb9cde28310cbbd14eb81ac598c1911191fc839"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/grass_br.png",
+    "path": "00/forest/terrain/grass_br.png",
+    "sha256": "adec5aa23873c950f7e314a42bb8007fe5f437c6c98adc56faca1989fb26e6c8"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/grass_center.png",
+    "path": "00/forest/terrain/grass_center.png",
+    "sha256": "e215ddea60f0178f22bb530701602d4275a0e2640ae7208c7cd5d5bc3c8dfd26"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/grass_fill_a.png",
+    "path": "00/forest/terrain/grass_fill_a.png",
+    "sha256": "e215ddea60f0178f22bb530701602d4275a0e2640ae7208c7cd5d5bc3c8dfd26"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/grass_fill_b.png",
+    "path": "00/forest/terrain/grass_fill_b.png",
+    "sha256": "9c289e5499957c60963d386ee0ab4aa64b6bfbb116090f561374edb4757e7a72"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/grass_left.png",
+    "path": "00/forest/terrain/grass_left.png",
+    "sha256": "049bb3605783c86c7d880a1539388b6458cf6ddf695e23c5f35e40586a9ec411"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/grass_right.png",
+    "path": "00/forest/terrain/grass_right.png",
+    "sha256": "5937b1c0620715685201af4bd2424a4c1dfff117bcc19df33c6db25bacd8c0d5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/grass_tl.png",
+    "path": "00/forest/terrain/grass_tl.png",
+    "sha256": "b0e85e1c23821c7f28eb3e1b6ca76ae9168f68673f984ecb9488ad404b673862"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/grass_top.png",
+    "path": "00/forest/terrain/grass_top.png",
+    "sha256": "e83a896fd287976605cfb2fb0db877a9a4e2ced37ef6388ce46a615f679885c2"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/grass_top_alt.png",
+    "path": "00/forest/terrain/grass_top_alt.png",
+    "sha256": "e83a896fd287976605cfb2fb0db877a9a4e2ced37ef6388ce46a615f679885c2"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/grass_tr.png",
+    "path": "00/forest/terrain/grass_tr.png",
+    "sha256": "785964c787833500b947132dbc284526b1e42df469a506908ecb211833d6f287"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/sand_bl.png",
+    "path": "00/forest/terrain/sand_bl.png",
+    "sha256": "afdb32234db02a87c41d9398dcb33b6a5a3e0e113659b8749d39b002a7223f43"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/sand_block.png",
+    "path": "00/forest/terrain/sand_block.png",
+    "sha256": "945d058f0f6c7d54888486613d3b4c46fe7f1094967fc66ab4f95814db167d95"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/sand_bottom.png",
+    "path": "00/forest/terrain/sand_bottom.png",
+    "sha256": "abb2958362e9506fac55d1387acbb773ccde4526ce64b5e40c8c4fb22417cdc6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/sand_br.png",
+    "path": "00/forest/terrain/sand_br.png",
+    "sha256": "72c6a62fb1253a6ecbfa65582a2a9cc2f98cd9c8436b52f99dd625e079cfd377"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/sand_center.png",
+    "path": "00/forest/terrain/sand_center.png",
+    "sha256": "2f196a7e4b6e09c6e9275662629b7bef7e1b4874dc26ba0118918e520af9d54e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/sand_fill_a.png",
+    "path": "00/forest/terrain/sand_fill_a.png",
+    "sha256": "2f196a7e4b6e09c6e9275662629b7bef7e1b4874dc26ba0118918e520af9d54e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/sand_fill_b.png",
+    "path": "00/forest/terrain/sand_fill_b.png",
+    "sha256": "643a6b5e02a287b512fe907ccfb3e4aa2bd98818a36930756e53f58c0296981a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/sand_left.png",
+    "path": "00/forest/terrain/sand_left.png",
+    "sha256": "b0b86b36900145dc98b485dd94db1fe54c79e7527b6d5a3e029290702800423f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/sand_right.png",
+    "path": "00/forest/terrain/sand_right.png",
+    "sha256": "0f5561f08bd56fa48c903d61e04694470696b0f1dd53a35b02bf691913fc0fd1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/sand_tl.png",
+    "path": "00/forest/terrain/sand_tl.png",
+    "sha256": "08786376dbd30afc8146e4ea4438e82504d9fe1e1d918bf5977c5d2cd0b77106"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/sand_top.png",
+    "path": "00/forest/terrain/sand_top.png",
+    "sha256": "38397f8286ac5f1107e2791a98e7deb1201ad707b263acf87d2729cedcf70f75"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/sand_top_alt.png",
+    "path": "00/forest/terrain/sand_top_alt.png",
+    "sha256": "38397f8286ac5f1107e2791a98e7deb1201ad707b263acf87d2729cedcf70f75"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/sand_tr.png",
+    "path": "00/forest/terrain/sand_tr.png",
+    "sha256": "307a7a7e86198738863ac6a5a233104082084ae087a578ff1af9555eb4b79de1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/snow_bl.png",
+    "path": "00/forest/terrain/snow_bl.png",
+    "sha256": "9c017a569a18a582be3c867f7b562d5914b64320e4bd80d74fd8a46bc1b40908"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/snow_block.png",
+    "path": "00/forest/terrain/snow_block.png",
+    "sha256": "3bc985ff9e0409821d9ee2e1909c3cacad5a22d00aa0f68a302fb786f8971c80"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/snow_bottom.png",
+    "path": "00/forest/terrain/snow_bottom.png",
+    "sha256": "e5912d0fefc69867ec317ea3a7caff5ba77757297691fa40317524b18aa0e0d6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/snow_br.png",
+    "path": "00/forest/terrain/snow_br.png",
+    "sha256": "5fbadcc98b74714d94d1f4670b1cfa8e7b4572bdd30869e8d7ece87c62ae76ac"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/snow_center.png",
+    "path": "00/forest/terrain/snow_center.png",
+    "sha256": "f5393ee3ad85b3029c8caf9cb32dcb412daaa7eb93692a74aa91f49227f73d66"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/snow_fill_a.png",
+    "path": "00/forest/terrain/snow_fill_a.png",
+    "sha256": "f5393ee3ad85b3029c8caf9cb32dcb412daaa7eb93692a74aa91f49227f73d66"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/snow_fill_b.png",
+    "path": "00/forest/terrain/snow_fill_b.png",
+    "sha256": "dbd53e87d48727b016a44fcb3a09d87b7486efb86f207d84860fd705aec54fdb"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/snow_left.png",
+    "path": "00/forest/terrain/snow_left.png",
+    "sha256": "0f039591be2d41cf6b33b5e01915dd790dff925b6a98159b1469da358ebaf66d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/snow_right.png",
+    "path": "00/forest/terrain/snow_right.png",
+    "sha256": "7300529e26d9323f045df021a0fa47122b44545a116d65615360e081966fccc8"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/snow_tl.png",
+    "path": "00/forest/terrain/snow_tl.png",
+    "sha256": "b46b12045fecc3a7f5dfed4148ca94a6b2b0111468ee08904f15893da9302fd3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/snow_top.png",
+    "path": "00/forest/terrain/snow_top.png",
+    "sha256": "4f01943e36a83099da10e7e2bc59fb25b95a25dc2b07f97d79d0d951ceebb004"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/snow_top_alt.png",
+    "path": "00/forest/terrain/snow_top_alt.png",
+    "sha256": "4f01943e36a83099da10e7e2bc59fb25b95a25dc2b07f97d79d0d951ceebb004"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/snow_tr.png",
+    "path": "00/forest/terrain/snow_tr.png",
+    "sha256": "dce1749b1b528aef0780d97b1aa7f4237ec11bd2fc9735c865080ef1381904d5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/stone_bl.png",
+    "path": "00/forest/terrain/stone_bl.png",
+    "sha256": "95a5c5a50a4d3f0ce8ba93cb0ec2d8a6b667c98ecf9dfd042a8155840ec74737"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/stone_block.png",
+    "path": "00/forest/terrain/stone_block.png",
+    "sha256": "542bda952ad74ba00979f2fc65ec345233c4920225d329dbec39367118d95512"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/stone_bottom.png",
+    "path": "00/forest/terrain/stone_bottom.png",
+    "sha256": "10995cd1dbc351afa44bb314c67a409e923dcf91db8412f5cc92eb7e793a110d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/stone_br.png",
+    "path": "00/forest/terrain/stone_br.png",
+    "sha256": "8ada84fd36260c2bdfc46d888f2b109a5134505d62794ad8e2bfaeb799f48e47"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/stone_center.png",
+    "path": "00/forest/terrain/stone_center.png",
+    "sha256": "bb8d1b1bfc08d4e0dba2bcf9d3901c61345a64eedd2cc7e381b71b1ee514d8ad"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/stone_fill_a.png",
+    "path": "00/forest/terrain/stone_fill_a.png",
+    "sha256": "bb8d1b1bfc08d4e0dba2bcf9d3901c61345a64eedd2cc7e381b71b1ee514d8ad"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/stone_fill_b.png",
+    "path": "00/forest/terrain/stone_fill_b.png",
+    "sha256": "aeb6d76624552198091889032504b8f2584f16ad2dcde345d2133ab2cca73549"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/stone_left.png",
+    "path": "00/forest/terrain/stone_left.png",
+    "sha256": "888e3a97069de8bbdb406d2ef7cdaa67ba0818153462328e65849304bd6f865a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/stone_right.png",
+    "path": "00/forest/terrain/stone_right.png",
+    "sha256": "cd4b4c8c4c408da922b69b178084fab7c7f5c9c54794f62550d919b07a98d3d6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/stone_tl.png",
+    "path": "00/forest/terrain/stone_tl.png",
+    "sha256": "c9b243f2ac2ee540746762e0bfbfed282d0ca7eb38952424743cede4fbdeea66"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/stone_top.png",
+    "path": "00/forest/terrain/stone_top.png",
+    "sha256": "a1c319eb1d2b339deaf619d9be1c923a448bd54d218f32d987fca43f15673596"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/stone_top_alt.png",
+    "path": "00/forest/terrain/stone_top_alt.png",
+    "sha256": "a1c319eb1d2b339deaf619d9be1c923a448bd54d218f32d987fca43f15673596"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/forest/terrain/stone_tr.png",
+    "path": "00/forest/terrain/stone_tr.png",
+    "sha256": "1204fe6613ff5d9e6ebb0b875f06c1c6c5fc94466a5a8ae4d6e7e8756e028c81"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/background/cave_wall_bg.png",
+    "path": "00/vol2/background/cave_wall_bg.png",
+    "sha256": "ca0d887a1769642add41c9a5f9c2e8caf539b26a4f11766141d35ecd37d9d0ac"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/background/ruins_wall_bg.png",
+    "path": "00/vol2/background/ruins_wall_bg.png",
+    "sha256": "b259e0ad7fb1d4e214a73170c3a5fb3a11a10823c9a5810abb1fdbdd83c30367"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/cave/crystal_blue.png",
+    "path": "00/vol2/cave/crystal_blue.png",
+    "sha256": "ea6e4eef4d346663d4a7f389a330312b9ed3981b98dacbd11889a835d3312398"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/cave/crystal_purple.png",
+    "path": "00/vol2/cave/crystal_purple.png",
+    "sha256": "8434253f4c1333f0c8729afac39ea00da477c9dd0fbcae380073c34d1d1e0d9e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/cave/glow_mushroom.png",
+    "path": "00/vol2/cave/glow_mushroom.png",
+    "sha256": "b71a105d673e20bf5cb697d9dcd7207f3438b778138bc6e75c735f1a58067703"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/cave/lantern.png",
+    "path": "00/vol2/cave/lantern.png",
+    "sha256": "d5e1cd09af2566573cf4cd11437dc829134a8185423b78873e02b2d79aefb822"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/cave/minecart.png",
+    "path": "00/vol2/cave/minecart.png",
+    "sha256": "1050b0d61cff998a98315d000b7cb36d76b4ca1bc9934ca94bdbeb8b78b0e41c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/cave/rail.png",
+    "path": "00/vol2/cave/rail.png",
+    "sha256": "b0e4bd32643ccbb9a9988a8fc5769f4260181e5a3cbc22958331c91f09d94dcc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/cave/stalactite.png",
+    "path": "00/vol2/cave/stalactite.png",
+    "sha256": "2850850a493e4f48b77757757eee3d8e4687a5fd1247499e317be35bea4432af"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/cave/stalagmite.png",
+    "path": "00/vol2/cave/stalagmite.png",
+    "sha256": "1fb0c5aa79b7269353a8bb30507a8fa32c1398d2808dc1c33576db08f54cb96c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/ruins/ancient_tablet.png",
+    "path": "00/vol2/ruins/ancient_tablet.png",
+    "sha256": "aba2c22ff52762a26888f53db681250fa4c3c82f7985f671946b1177df3e0ef5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/ruins/moss_hanging.png",
+    "path": "00/vol2/ruins/moss_hanging.png",
+    "sha256": "f12c1b189b0d3a9848f5d93af72b86be92f3da867238d05ce1046d42ffb050d9"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/ruins/pillar_base.png",
+    "path": "00/vol2/ruins/pillar_base.png",
+    "sha256": "5218ca2fafbe42ea10e9a2e0bd7a9a6300555b4cc45a0ee1d5826fc61588cd66"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/ruins/pillar_broken.png",
+    "path": "00/vol2/ruins/pillar_broken.png",
+    "sha256": "19f9aa2ce3ce4244cd0d427dd4176a422857f6962acea44294f0277b770382c1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/ruins/pillar_mid.png",
+    "path": "00/vol2/ruins/pillar_mid.png",
+    "sha256": "25cbf10ac74a0e39351b5bde7a7123cf5c4163169c4d8a3d8f35039fa0697852"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/ruins/pillar_top.png",
+    "path": "00/vol2/ruins/pillar_top.png",
+    "sha256": "88e54b9b2c581cc2a1dc13bb016065092f1c32a4463b36e018b39623d355b565"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/ruins/rubble.png",
+    "path": "00/vol2/ruins/rubble.png",
+    "sha256": "fa996db6e310942beb3aa01d7b2150b381559fcca50c1d6b9f9224d3640af73e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/ruins/statue_head.png",
+    "path": "00/vol2/ruins/statue_head.png",
+    "sha256": "6bd28f8c2d5f11eda9e2289f3725968bd2b14857acb7925062bc8e9a253cd665"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/ruins/urn.png",
+    "path": "00/vol2/ruins/urn.png",
+    "sha256": "7ecb5dce145c9af9fcf762192a1142cee8d9ae63d94bc44daa81facdc2138387"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/ruins/wall_torch.png",
+    "path": "00/vol2/ruins/wall_torch.png",
+    "sha256": "f2d64a17737e6cca2342ada03479f48fd59d6581492d1e76631c94639ed4f958"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/sky/balloon.png",
+    "path": "00/vol2/sky/balloon.png",
+    "sha256": "40a8091f5328267f0ad5254584979db7cd49fb6791bb896697c35ec09594e500"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/sky/cloud_puff.png",
+    "path": "00/vol2/sky/cloud_puff.png",
+    "sha256": "5344a0cba3598a89b7d0472659e8d1e19bfa2209e99d0a802d148224881c9457"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/sky/feather.png",
+    "path": "00/vol2/sky/feather.png",
+    "sha256": "5d9b877b907366c7cfffdc33bb64712280184aa180b218add0f95722ed1bee9b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/sky/floating_island.png",
+    "path": "00/vol2/sky/floating_island.png",
+    "sha256": "2379f100d189b36491f73f98d585571a396144f8b93b0f9dde8c8cb75cfcd59c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/sky/hanging_roots.png",
+    "path": "00/vol2/sky/hanging_roots.png",
+    "sha256": "2bb0811c373ede89d60bd194133864bef40c9355d2aa4d82d3236fb8cd87693f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/sky/wind_flower.png",
+    "path": "00/vol2/sky/wind_flower.png",
+    "sha256": "40340f73b36bd9e9f2dde9c4c12a7d19e84207a93a38ae307e0fb2d5e320bc1e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/cave_bl.png",
+    "path": "00/vol2/terrain/cave_bl.png",
+    "sha256": "8ad30a8fe5ee3871f5b04c84cbee8ea1e6ac77ca1fe95eba0812fa2d9f389a3e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/cave_block.png",
+    "path": "00/vol2/terrain/cave_block.png",
+    "sha256": "3613eca44b12abde05a40b4bccc755a95f6aeafdef9f7b81b3c990962fdbecdc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/cave_bottom.png",
+    "path": "00/vol2/terrain/cave_bottom.png",
+    "sha256": "67cdfef0d691c2b48847afe27d0e6dc358b2d34ffcaaec74ff24ec55fcc9845a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/cave_br.png",
+    "path": "00/vol2/terrain/cave_br.png",
+    "sha256": "e4d174687ade88e39adca47852cd1b1c7dc6f03ce7ebf75359235c69e9da0548"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/cave_center.png",
+    "path": "00/vol2/terrain/cave_center.png",
+    "sha256": "a553b03abd582dac6dadcc5da8c06343474ca23142b34dc39ed66bf58a3747fd"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/cave_fill_b.png",
+    "path": "00/vol2/terrain/cave_fill_b.png",
+    "sha256": "e791542acf9e7ded134c2720000356b90978b9b58b65903471251048d9ffb680"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/cave_left.png",
+    "path": "00/vol2/terrain/cave_left.png",
+    "sha256": "7fc5e6cf5fa9b4df22231d2c33fa5eef5e25cac026c62c7c55890bd3669206fc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/cave_right.png",
+    "path": "00/vol2/terrain/cave_right.png",
+    "sha256": "6f50dceda3559ab64a533785ed4f7e796f1d5e28aab56713664db3c6db11aee5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/cave_tl.png",
+    "path": "00/vol2/terrain/cave_tl.png",
+    "sha256": "42308112ab8b50aa75f27cf35b72e31825b00fe9f108c4b846198439e7d3f35b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/cave_top.png",
+    "path": "00/vol2/terrain/cave_top.png",
+    "sha256": "40e1d349e928eac7e680a702ed261cdc5da750fcca68efd8f2f3e91f6a3b8aeb"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/cave_tr.png",
+    "path": "00/vol2/terrain/cave_tr.png",
+    "sha256": "7080b28b0e3324d3f37df2c4cdd66879eb31c78992edd37ffa4c7fab1006892a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/lava_bl.png",
+    "path": "00/vol2/terrain/lava_bl.png",
+    "sha256": "00bc8b4796915711a372dc05119e846e3af704f973aa8c7dc3938c1eec46de47"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/lava_block.png",
+    "path": "00/vol2/terrain/lava_block.png",
+    "sha256": "f609116a564855cccf4a34ad3f517dc8357af52affa41ffd010c86e9b90341c4"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/lava_bottom.png",
+    "path": "00/vol2/terrain/lava_bottom.png",
+    "sha256": "94fbe8597f0747973aeba83533d789710e0a44d899de800141a7d1ee37fce917"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/lava_br.png",
+    "path": "00/vol2/terrain/lava_br.png",
+    "sha256": "4ead2855d77657b70ed15aad334a8391b57e776c2e02e4e5ec7ca5486d46d07f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/lava_center.png",
+    "path": "00/vol2/terrain/lava_center.png",
+    "sha256": "9002b2bb4801df2d3a9a798b5b57c4e91eb50d0be0be91b6ac6a649d73620c9d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/lava_fill_b.png",
+    "path": "00/vol2/terrain/lava_fill_b.png",
+    "sha256": "48ffcf12e12a9ccf526e2f8cfc8edf5822e7b2e04caa9e1f93ec6e036a28c100"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/lava_left.png",
+    "path": "00/vol2/terrain/lava_left.png",
+    "sha256": "d9b741074afb44a4c62ae31327b5ebf694b008613ae4eb488e897da507af4da6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/lava_right.png",
+    "path": "00/vol2/terrain/lava_right.png",
+    "sha256": "fc21a8d7b1589a40e93b7f953bf26045f8eea4bee491a4b894f1cbde43c5fb89"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/lava_tl.png",
+    "path": "00/vol2/terrain/lava_tl.png",
+    "sha256": "2cde4bb521d68f001b2e5ae690df930effae7892563142614a53ada689c049c3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/lava_top.png",
+    "path": "00/vol2/terrain/lava_top.png",
+    "sha256": "47131ee74630ee32ae42e02750267d6b26c964f1fe3cd4a8fbb9c78ee45ee6a4"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/lava_tr.png",
+    "path": "00/vol2/terrain/lava_tr.png",
+    "sha256": "323d33c43f7a7251e7251b341097b281fe48a3401313abda7cd1ed6f332a08df"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/ruins_bl.png",
+    "path": "00/vol2/terrain/ruins_bl.png",
+    "sha256": "2a6f6c2b54575fc9b1a700c9e0e262ae0dce022b610e0c1bfba9d415f6456b27"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/ruins_block.png",
+    "path": "00/vol2/terrain/ruins_block.png",
+    "sha256": "327f5b5f01aa09a33936913bbc5440f686a10e89d51785f076911fecaa5b96b0"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/ruins_bottom.png",
+    "path": "00/vol2/terrain/ruins_bottom.png",
+    "sha256": "3c2fff4b7a972e01134c90b308bb4f2422e107da4475a1388ad7e77662400400"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/ruins_br.png",
+    "path": "00/vol2/terrain/ruins_br.png",
+    "sha256": "68bb137ec48088f23c3c5908e9ace9dd2c49691b674410233fdb8da4ae074dde"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/ruins_center.png",
+    "path": "00/vol2/terrain/ruins_center.png",
+    "sha256": "7173184bdf38e0a25e1fb40e7c927af02235791fcba39b6caffa63847695e7aa"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/ruins_fill_b.png",
+    "path": "00/vol2/terrain/ruins_fill_b.png",
+    "sha256": "528ae82e34e7aaa3a682d01b17b58fb81421b9433afbdbb2f740917cc998a801"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/ruins_left.png",
+    "path": "00/vol2/terrain/ruins_left.png",
+    "sha256": "87724b4027fa41fb4d320b3c4eca21a0798f37e3b55dfac6f9b62de64c486c29"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/ruins_right.png",
+    "path": "00/vol2/terrain/ruins_right.png",
+    "sha256": "ed6ba2b51125219a7232a05ea80fcb27e83aa5a818f9bbcfce2230b04b1ffaf0"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/ruins_tl.png",
+    "path": "00/vol2/terrain/ruins_tl.png",
+    "sha256": "b145c021abf383d67fe2cd958a687de601f67e7027cc3a53a37172b938ec4bb9"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/ruins_top.png",
+    "path": "00/vol2/terrain/ruins_top.png",
+    "sha256": "318c18cc051ada14c2be5265f9aec99b2a71d2b406c8bf2be7ca6477d403322a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/ruins_tr.png",
+    "path": "00/vol2/terrain/ruins_tr.png",
+    "sha256": "e89eddc3117ee7d5bf33f9a67fe2b2b7782d6839227b15ce5a03880732b41cca"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/sky_bl.png",
+    "path": "00/vol2/terrain/sky_bl.png",
+    "sha256": "c77b7eeecbd4c7c5821dcafca35c7d981c2137376443aefb977903c08aa7e397"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/sky_block.png",
+    "path": "00/vol2/terrain/sky_block.png",
+    "sha256": "fce91a8c05e17985f7a5dba4af67a735fa180ca61fa7247c42648ebf23b2f6e2"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/sky_bottom.png",
+    "path": "00/vol2/terrain/sky_bottom.png",
+    "sha256": "83fbb57453e72c4821dc03231162d84734973c680e6ddbd14223dd39a60c998f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/sky_br.png",
+    "path": "00/vol2/terrain/sky_br.png",
+    "sha256": "946f49717c847f8a8034c894cac50eceb39078af5d19158e5fe152740d8b5f14"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/sky_center.png",
+    "path": "00/vol2/terrain/sky_center.png",
+    "sha256": "a5f2b3fb5ebf8f0fc3c9f9a7f6f2e49c7df29a93a4201482b40107317c5e5a6a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/sky_fill_b.png",
+    "path": "00/vol2/terrain/sky_fill_b.png",
+    "sha256": "3002f2b2e8763cfc81535bd3fa26a7f785f7c1b83e8149fe0e5beaacb9b829ed"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/sky_left.png",
+    "path": "00/vol2/terrain/sky_left.png",
+    "sha256": "8f40ebd174495837593dd547f75b0adaef19866bded017bdc77c31a00eb86e76"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/sky_right.png",
+    "path": "00/vol2/terrain/sky_right.png",
+    "sha256": "c93ef86243a484001b00df1583c1cfda286c3d3f1964e69d9b631f2a1113b148"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/sky_tl.png",
+    "path": "00/vol2/terrain/sky_tl.png",
+    "sha256": "aa4c18474ebd964e55ad3aa164aa89d9442c73740318e0fc2f6e7976167f6778"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/sky_top.png",
+    "path": "00/vol2/terrain/sky_top.png",
+    "sha256": "6f69093bea1949aa13b0dacf4bf40cbcb353957a8c00de5ea2ea53e68b55ea0f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol2/terrain/sky_tr.png",
+    "path": "00/vol2/terrain/sky_tr.png",
+    "sha256": "71991fb8bca22df49b29fae765ff1e3a26e95aaf7b0dccfc3c29188ea054e5bb"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/background/castle_wall_bg.png",
+    "path": "00/vol3/background/castle_wall_bg.png",
+    "sha256": "af2c87cd307d9af8cced2e4cba260128135a4466b1fcbe8a9dbe872cf7e5a05f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/background/swamp_bg.png",
+    "path": "00/vol3/background/swamp_bg.png",
+    "sha256": "42631c816b62b35f5a7ace19f8e6c759e97c860b5cfa5001f4d4fa8804de0b44"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/arrow_slit.png",
+    "path": "00/vol3/castle/arrow_slit.png",
+    "sha256": "e70b296e3e0709b19ac330882a795a5f6d001400e2644996461939a1f93fe37c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/banner_blue.png",
+    "path": "00/vol3/castle/banner_blue.png",
+    "sha256": "ff4aeca7e2667cf4595ab54d12b962923df0a0c0197285fa8ae8b36524e84e7d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/banner_red.png",
+    "path": "00/vol3/castle/banner_red.png",
+    "sha256": "74862e496f5d50d72a5032d0839e32df17bab1dd9dd30f0c18ae0764ad1b435f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/battlement.png",
+    "path": "00/vol3/castle/battlement.png",
+    "sha256": "6742071f2807fc8119893820b8106df6d9269bf505cf55c66e5e340f95bb94e6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/candle.png",
+    "path": "00/vol3/castle/candle.png",
+    "sha256": "ec34a4844ca0fd228e144762a18b549bf6050157aa78f2090445e46727470b08"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/cannon.png",
+    "path": "00/vol3/castle/cannon.png",
+    "sha256": "35b8e050889723bc5e365ee314a6bcbe7f88879999c16b54e3b2d3ff4f9b4e7e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/cannonball.png",
+    "path": "00/vol3/castle/cannonball.png",
+    "sha256": "014740124f5840ff9c81b5082e69853b787b160115839bca84ff3f885c7ec3e9"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/chandelier.png",
+    "path": "00/vol3/castle/chandelier.png",
+    "sha256": "22177ea6d05fefe392efcb6763d131d9f7fd07a56308e2661da44fe88f8ceacd"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/portcullis.png",
+    "path": "00/vol3/castle/portcullis.png",
+    "sha256": "2b441693f142ff59d8f7223eebb7ded1feea7fdf757258c822559e3afa01bc53"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/skeleton_guard.png",
+    "path": "00/vol3/castle/skeleton_guard.png",
+    "sha256": "20af2976fd6bf269c719e66f6495123890f92f6a705d8c3ba18cb528bd1c72aa"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/suit_of_armor.png",
+    "path": "00/vol3/castle/suit_of_armor.png",
+    "sha256": "a5eb03fbbc5b0f00854a1fb734ec839b22fde8f8c1f3a49f8c0f54e8ac196b2c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/throne.png",
+    "path": "00/vol3/castle/throne.png",
+    "sha256": "0982fefaa65b113fb0c632b4a27385bbedc400a26ddfa1f39d0570d1bb70bf3d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/torch_stand.png",
+    "path": "00/vol3/castle/torch_stand.png",
+    "sha256": "9a0e2fef7e8b72e636ad96784ac1fadd7a26bb5710d561cb9e296e818b25fab3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/castle/treasure_chest.png",
+    "path": "00/vol3/castle/treasure_chest.png",
+    "sha256": "2b83bfb9a3f05b611d9955e95cea3b587825ec276339962a757423c444a0b628"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/castle_bl.png",
+    "path": "00/vol3/terrain/castle_bl.png",
+    "sha256": "066f742296b87d950149896bd0fd898546b3d24af7aed47f4154fc48086c1f53"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/castle_block.png",
+    "path": "00/vol3/terrain/castle_block.png",
+    "sha256": "3c8989142acc79ea3ac34e1b10fb29e2c893c5254c8d05a157660e384ccea4dd"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/castle_bottom.png",
+    "path": "00/vol3/terrain/castle_bottom.png",
+    "sha256": "d7613e2f5a9f0c066907699731eef954237561200f4e3d4c3ae3a61ff3f23c83"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/castle_br.png",
+    "path": "00/vol3/terrain/castle_br.png",
+    "sha256": "2ebbd28ba24888bfc7d62e4731eb32da8047a4284e5fc99e1c199bdeb6e882e3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/castle_center.png",
+    "path": "00/vol3/terrain/castle_center.png",
+    "sha256": "1828ae9958a9e3df3fe1a51468f0b1c039cef8998cfd18605d253c948e4473ee"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/castle_fill_b.png",
+    "path": "00/vol3/terrain/castle_fill_b.png",
+    "sha256": "e749e40d52a8f64692d123e1ae53562865e04b23ac9ddd89ea262053157ac880"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/castle_left.png",
+    "path": "00/vol3/terrain/castle_left.png",
+    "sha256": "973f4f7b28ab6b83cddb621d9758e5fa5325dba3b5677a7680df07698a1c5fa3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/castle_right.png",
+    "path": "00/vol3/terrain/castle_right.png",
+    "sha256": "1d0f78ccbdd21e416404471fe16be2d347c497e333775ae1a9903090141b23ce"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/castle_tl.png",
+    "path": "00/vol3/terrain/castle_tl.png",
+    "sha256": "b348d8a918aa8e6750c4998789dbf0ed94cd0a7b690bd2628a1307eefd3706be"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/castle_top.png",
+    "path": "00/vol3/terrain/castle_top.png",
+    "sha256": "6b14c6b7005a5d66632b347f9ac04ce24b18496e0324dce8c92c0d24680b3820"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/castle_tr.png",
+    "path": "00/vol3/terrain/castle_tr.png",
+    "sha256": "17f0263d8d5b058524506f37032f03da103fdf3469ae650b5fed4c89ea4a37f4"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/desert_bl.png",
+    "path": "00/vol3/terrain/desert_bl.png",
+    "sha256": "9778e33bf5a1363a575535b1e6a32cff973e06c14e5369f81c448e55a87c68cc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/desert_block.png",
+    "path": "00/vol3/terrain/desert_block.png",
+    "sha256": "7f391154cae89ca07737435aedfe5ad438255915c332c169e802773514351957"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/desert_bottom.png",
+    "path": "00/vol3/terrain/desert_bottom.png",
+    "sha256": "7f30d895fcae3fd465512d85e31aa99cf6416a8c847e6b4bd137cb93a900de31"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/desert_br.png",
+    "path": "00/vol3/terrain/desert_br.png",
+    "sha256": "502681248f589299c9c88e2b85fd2cac786c6f44b792318b49ed7b423b764eb1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/desert_center.png",
+    "path": "00/vol3/terrain/desert_center.png",
+    "sha256": "160d5263b94747f261592918e062d6e7c6b3b48c7909ca8331c8f129746fcd04"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/desert_fill_b.png",
+    "path": "00/vol3/terrain/desert_fill_b.png",
+    "sha256": "3ffadedf1f232e470d1793710bd8024fe0207016348a2c9b5be5fc3d3401c26e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/desert_left.png",
+    "path": "00/vol3/terrain/desert_left.png",
+    "sha256": "b9c8c8d618538a3f1ae7c9ececf9ae4455eecf9020b754f7f5cd82cdf0e4c2a7"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/desert_right.png",
+    "path": "00/vol3/terrain/desert_right.png",
+    "sha256": "4994afdfa07059cd8061f31b761d02cb20ed3ec349b3d937ad30448c0254ac25"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/desert_tl.png",
+    "path": "00/vol3/terrain/desert_tl.png",
+    "sha256": "7e3ab943b14e56abf353bb4fe133165089bcb743a23545f927935d974c2fc737"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/desert_top.png",
+    "path": "00/vol3/terrain/desert_top.png",
+    "sha256": "963fb18a5cb3b75154caf7bd7c0364d1602682164aa2b50ae5480a140f30fe64"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/desert_tr.png",
+    "path": "00/vol3/terrain/desert_tr.png",
+    "sha256": "7623e5a72dbac2e8be7748755a536a6c28135013ef09659e05abca887c7edea8"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/ice_bl.png",
+    "path": "00/vol3/terrain/ice_bl.png",
+    "sha256": "12f340b4f91e7741832a560acbe7c3a66e34e4ba5b33103f672974e29f9e2901"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/ice_block.png",
+    "path": "00/vol3/terrain/ice_block.png",
+    "sha256": "59525d730166717b6fa295756464e0b360158d50c257993968af530805bb055f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/ice_bottom.png",
+    "path": "00/vol3/terrain/ice_bottom.png",
+    "sha256": "41c1017b8f76fbeb9f359d2cdbda8c060152e42b960d84e34b09c6b2d56145b8"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/ice_br.png",
+    "path": "00/vol3/terrain/ice_br.png",
+    "sha256": "be78c39f8fe79931eea1f0e09a1d8646ee7af4216158ad19ba0b6e474d3fa15e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/ice_center.png",
+    "path": "00/vol3/terrain/ice_center.png",
+    "sha256": "d75ae63d7056b5fbb0bbe6a78cafbe313a598cc4e24abe29c4e615e077b1cf0d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/ice_fill_b.png",
+    "path": "00/vol3/terrain/ice_fill_b.png",
+    "sha256": "a551c260013ad594fa575365c0b32192cdd4a240667d83eac72b38d92a138dc1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/ice_left.png",
+    "path": "00/vol3/terrain/ice_left.png",
+    "sha256": "dea49283475bb6064f64af40287a1cf38cc15ae1d1a8b87489184a01eed5e824"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/ice_right.png",
+    "path": "00/vol3/terrain/ice_right.png",
+    "sha256": "5a0c79da1b1282d44003f7d45226da30b34bfb7be54a43f6362c3fa4eff7eddc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/ice_tl.png",
+    "path": "00/vol3/terrain/ice_tl.png",
+    "sha256": "f1c133919474c44dac23db09d2a20af40cb1871e7aca4ef43691ec8292c45bdf"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/ice_top.png",
+    "path": "00/vol3/terrain/ice_top.png",
+    "sha256": "2f7c8d2005dd08d0479b2cb11bdf8d05f02a6491ec1b3cdbfe42756e61c2759a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/ice_tr.png",
+    "path": "00/vol3/terrain/ice_tr.png",
+    "sha256": "2689e08f25c947fa9873450cfaa58b0ccc4ea57ae1dbf31ae2789290154bffe5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/swamp_bl.png",
+    "path": "00/vol3/terrain/swamp_bl.png",
+    "sha256": "eb7376da64baa1a0ab568adb7e7220d1551ebd0113fb2c3e20ffc58c558885b4"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/swamp_block.png",
+    "path": "00/vol3/terrain/swamp_block.png",
+    "sha256": "a3b3998ad10f418c52766126c53d75d6457be2877ec131dd528549cf467209ff"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/swamp_bottom.png",
+    "path": "00/vol3/terrain/swamp_bottom.png",
+    "sha256": "686fbc7e18ca18b135b2443ab0535aca9705c91ff6b0fa1ac09d8481ee89223b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/swamp_br.png",
+    "path": "00/vol3/terrain/swamp_br.png",
+    "sha256": "d2ceaa5e84b978ed56398b10cdaf123152781380e70f534fd51a52ccd0b23a99"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/swamp_center.png",
+    "path": "00/vol3/terrain/swamp_center.png",
+    "sha256": "8707265f54f15ce2ffa3158129cdecc525ccb3026498d8329d4b4ec1908eb925"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/swamp_fill_b.png",
+    "path": "00/vol3/terrain/swamp_fill_b.png",
+    "sha256": "f60e77c46b14a4a1a1fba24ee5f0391d48eef20b67a6c0bbc17e9b481bb5af57"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/swamp_left.png",
+    "path": "00/vol3/terrain/swamp_left.png",
+    "sha256": "85140c879810106fd1773c9d8bf04b38ed8c86a3d7c09cdd28600cfcd382910b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/swamp_right.png",
+    "path": "00/vol3/terrain/swamp_right.png",
+    "sha256": "1ab921091c99244ce843f4ae66d650222a854ee065d8095b0683895e657c9069"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/swamp_tl.png",
+    "path": "00/vol3/terrain/swamp_tl.png",
+    "sha256": "bc18fc6304c91fd67d2953437e780e385c152ab3ce2e9390291e4af6e1ffc430"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/swamp_top.png",
+    "path": "00/vol3/terrain/swamp_top.png",
+    "sha256": "f19fdcfef3a5f33774e9e798b656288ae600f6438aed095e945aba51d6730c80"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/00_Background_背景墙/vol3/terrain/swamp_tr.png",
+    "path": "00/vol3/terrain/swamp_tr.png",
+    "sha256": "cef8699887d258c324f71850962d84b8d7a50a2a5f38705d99ed1c888ac70afe"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/bushes/bush_dark.png",
+    "path": "10/forest/bushes/bush_dark.png",
+    "sha256": "ac03d0eddc14374ee07696981386846db43907be7d982c0aabf4e1382423761e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/bushes/bush_green.png",
+    "path": "10/forest/bushes/bush_green.png",
+    "sha256": "166f8b0fa421897b951fb46bf78619e63bd31dabebad957f4f31277e2f9b77e1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/bushes/bush_large.png",
+    "path": "10/forest/bushes/bush_large.png",
+    "sha256": "99b4b64aa58dfcd70d98d4bc1d234125514be8d71f7a874f36f214d1b11553fd"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/clouds_sky/cloud_large.png",
+    "path": "10/forest/clouds_sky/cloud_large.png",
+    "sha256": "8bfdebc5b6d097519ba78af6ad3d3a33ff91f3e9f8578897a688921856beb253"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/clouds_sky/cloud_small.png",
+    "path": "10/forest/clouds_sky/cloud_small.png",
+    "sha256": "5344a0cba3598a89b7d0472659e8d1e19bfa2209e99d0a802d148224881c9457"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/clouds_sky/sun.png",
+    "path": "10/forest/clouds_sky/sun.png",
+    "sha256": "4b81708dab15b78f9075c5bc09280ab506c558544fbf769b5ad6f6cdb5c2cc17"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/nature/flower_blue.png",
+    "path": "10/forest/nature/flower_blue.png",
+    "sha256": "ef8a127ef6b96a6ece8b1963435a46c02e2495a3dae600fd56ad038df224c15d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/nature/flower_pink.png",
+    "path": "10/forest/nature/flower_pink.png",
+    "sha256": "073ea2a0c553641d4e89a3dcc83ba9fca97f3e2bb4d3ca5cebe95c4138c02f5d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/nature/flower_red.png",
+    "path": "10/forest/nature/flower_red.png",
+    "sha256": "31c063624ad084f903cb23b529067b7e540a765d8e29bbd96475f8d6995e254c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/nature/flower_white.png",
+    "path": "10/forest/nature/flower_white.png",
+    "sha256": "24cea0761f17d77f9d2d4144b588e39bf09a2a6dd5a07c91aebd5cec824ede63"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/nature/flower_yellow.png",
+    "path": "10/forest/nature/flower_yellow.png",
+    "sha256": "6184d5b2cae47bb74bee278a296a8bdd9faf594f953ea881b2a94f987b7fd9ce"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/nature/grass_tuft_small.png",
+    "path": "10/forest/nature/grass_tuft_small.png",
+    "sha256": "3828298f48426ff4f066cf4fa965d5946953a0e43eded8bd0cf7290ea21c61a9"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/nature/grass_tuft_tall.png",
+    "path": "10/forest/nature/grass_tuft_tall.png",
+    "sha256": "35376318745850c4df5801e35bda252f917fe4fce9a908205a264282a6c85e28"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/nature/mushroom_brown.png",
+    "path": "10/forest/nature/mushroom_brown.png",
+    "sha256": "df23d95a3ccea2f666170a3cb13075e5e6a1f1ebec9b4a60d7e122585359f8b0"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/nature/mushroom_red.png",
+    "path": "10/forest/nature/mushroom_red.png",
+    "sha256": "78ff024f590442c67755296a4bd0d6a873bd57f2fbf345628800c74f4f19af52"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/nature/rock_mossy.png",
+    "path": "10/forest/nature/rock_mossy.png",
+    "sha256": "6cbed94581f243d8cc4b745718fd50cc896b85598655aa7e1cbed042722b7d71"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/nature/rock_small.png",
+    "path": "10/forest/nature/rock_small.png",
+    "sha256": "e12fe46513822027546b72e0e0520552d41f150ca01b4ccfa56465f4b73e4cc7"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/props/fence_left.png",
+    "path": "10/forest/props/fence_left.png",
+    "sha256": "6fd1cf28cd3294c4ed41c4cabca11f76981821e4a8f47a3e756b0d444002db62"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/props/fence_mid.png",
+    "path": "10/forest/props/fence_mid.png",
+    "sha256": "9d07d8e3fd149b9e2d4ffb3c381b9729dbb27b07b5e919616b175101c7f35668"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/props/fence_right.png",
+    "path": "10/forest/props/fence_right.png",
+    "sha256": "d4e7b7f939b565c024a4add11ad1966414e9276c00e502e803e35d91e45a1814"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/props/log.png",
+    "path": "10/forest/props/log.png",
+    "sha256": "8d1c128d05a9b73525fc2fa74335985141202b9d200de9488343899719b3efa6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/props/signpost.png",
+    "path": "10/forest/props/signpost.png",
+    "sha256": "cd3d196967aa584c87741f3897d0318cc535d4ef477e4978672c93e250477177"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/props/torch.png",
+    "path": "10/forest/props/torch.png",
+    "sha256": "8cefedf54941405c8ab9020a2e4d6ebb5990b2d07816ea6b1138b8993ac6e84b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/trees/tree_oak.png",
+    "path": "10/forest/trees/tree_oak.png",
+    "sha256": "8016756e693754b91866cb50422e226e456757da404fb22feab6343ffaae57e0"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/trees/tree_pine.png",
+    "path": "10/forest/trees/tree_pine.png",
+    "sha256": "1ab7a39249871110eecfdca34c6fa77e912e05084c0d8de3066f001cbf213b07"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/forest/trees/tree_stump.png",
+    "path": "10/forest/trees/tree_stump.png",
+    "sha256": "c98f0e352172489749bc8e2a94c7e90be0ec966646e9a9eb59eb4a0669be701c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/background/cave_wall_bg.png",
+    "path": "10/vol2/background/cave_wall_bg.png",
+    "sha256": "ca0d887a1769642add41c9a5f9c2e8caf539b26a4f11766141d35ecd37d9d0ac"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/background/ruins_wall_bg.png",
+    "path": "10/vol2/background/ruins_wall_bg.png",
+    "sha256": "b259e0ad7fb1d4e214a73170c3a5fb3a11a10823c9a5810abb1fdbdd83c30367"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/cave/crystal_blue.png",
+    "path": "10/vol2/cave/crystal_blue.png",
+    "sha256": "ea6e4eef4d346663d4a7f389a330312b9ed3981b98dacbd11889a835d3312398"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/cave/crystal_purple.png",
+    "path": "10/vol2/cave/crystal_purple.png",
+    "sha256": "8434253f4c1333f0c8729afac39ea00da477c9dd0fbcae380073c34d1d1e0d9e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/cave/glow_mushroom.png",
+    "path": "10/vol2/cave/glow_mushroom.png",
+    "sha256": "b71a105d673e20bf5cb697d9dcd7207f3438b778138bc6e75c735f1a58067703"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/cave/lantern.png",
+    "path": "10/vol2/cave/lantern.png",
+    "sha256": "d5e1cd09af2566573cf4cd11437dc829134a8185423b78873e02b2d79aefb822"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/cave/minecart.png",
+    "path": "10/vol2/cave/minecart.png",
+    "sha256": "1050b0d61cff998a98315d000b7cb36d76b4ca1bc9934ca94bdbeb8b78b0e41c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/cave/rail.png",
+    "path": "10/vol2/cave/rail.png",
+    "sha256": "b0e4bd32643ccbb9a9988a8fc5769f4260181e5a3cbc22958331c91f09d94dcc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/cave/stalactite.png",
+    "path": "10/vol2/cave/stalactite.png",
+    "sha256": "2850850a493e4f48b77757757eee3d8e4687a5fd1247499e317be35bea4432af"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/cave/stalagmite.png",
+    "path": "10/vol2/cave/stalagmite.png",
+    "sha256": "1fb0c5aa79b7269353a8bb30507a8fa32c1398d2808dc1c33576db08f54cb96c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/lava/charred_tree.png",
+    "path": "10/vol2/lava/charred_tree.png",
+    "sha256": "bdad40b7dfdc9984bedc6f261efea8d36238a2c5640313bb8ef81edef79b2087"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/lava/ember_vent.png",
+    "path": "10/vol2/lava/ember_vent.png",
+    "sha256": "0f424d72d5131f87b7079daf69ba73bf6b1cf48a224b97e4b07c8a1c3b0a1508"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/lava/lava_bubble.png",
+    "path": "10/vol2/lava/lava_bubble.png",
+    "sha256": "c9cbbff1726135443a3ad041ab7ecc09ac0f662f1f9b0f4cf8d685aa6080dd0f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/lava/obsidian_rock.png",
+    "path": "10/vol2/lava/obsidian_rock.png",
+    "sha256": "3a68251ded9fae029ad943f116108d3bf6efbfa2657bedf24dcacc67fc512ecc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/lava/skull_bones.png",
+    "path": "10/vol2/lava/skull_bones.png",
+    "sha256": "2ef4f6fb99e553f372cbc9575da5399396a98fac44a92c1dc0ba66e12e7d2051"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/moving_platform/chain.png",
+    "path": "10/vol2/moving_platform/chain.png",
+    "sha256": "7054d42e20176565c95fed8400d75e44d04381f7f57a345477a163ebd3e81d03"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/ruins/ancient_tablet.png",
+    "path": "10/vol2/ruins/ancient_tablet.png",
+    "sha256": "aba2c22ff52762a26888f53db681250fa4c3c82f7985f671946b1177df3e0ef5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/ruins/moss_hanging.png",
+    "path": "10/vol2/ruins/moss_hanging.png",
+    "sha256": "f12c1b189b0d3a9848f5d93af72b86be92f3da867238d05ce1046d42ffb050d9"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/ruins/pillar_base.png",
+    "path": "10/vol2/ruins/pillar_base.png",
+    "sha256": "5218ca2fafbe42ea10e9a2e0bd7a9a6300555b4cc45a0ee1d5826fc61588cd66"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/ruins/pillar_broken.png",
+    "path": "10/vol2/ruins/pillar_broken.png",
+    "sha256": "19f9aa2ce3ce4244cd0d427dd4176a422857f6962acea44294f0277b770382c1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/ruins/pillar_mid.png",
+    "path": "10/vol2/ruins/pillar_mid.png",
+    "sha256": "25cbf10ac74a0e39351b5bde7a7123cf5c4163169c4d8a3d8f35039fa0697852"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/ruins/pillar_top.png",
+    "path": "10/vol2/ruins/pillar_top.png",
+    "sha256": "88e54b9b2c581cc2a1dc13bb016065092f1c32a4463b36e018b39623d355b565"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/ruins/rubble.png",
+    "path": "10/vol2/ruins/rubble.png",
+    "sha256": "fa996db6e310942beb3aa01d7b2150b381559fcca50c1d6b9f9224d3640af73e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/ruins/statue_head.png",
+    "path": "10/vol2/ruins/statue_head.png",
+    "sha256": "6bd28f8c2d5f11eda9e2289f3725968bd2b14857acb7925062bc8e9a253cd665"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/ruins/urn.png",
+    "path": "10/vol2/ruins/urn.png",
+    "sha256": "7ecb5dce145c9af9fcf762192a1142cee8d9ae63d94bc44daa81facdc2138387"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/ruins/wall_torch.png",
+    "path": "10/vol2/ruins/wall_torch.png",
+    "sha256": "f2d64a17737e6cca2342ada03479f48fd59d6581492d1e76631c94639ed4f958"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/sky/balloon.png",
+    "path": "10/vol2/sky/balloon.png",
+    "sha256": "40a8091f5328267f0ad5254584979db7cd49fb6791bb896697c35ec09594e500"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/sky/cloud_puff.png",
+    "path": "10/vol2/sky/cloud_puff.png",
+    "sha256": "5344a0cba3598a89b7d0472659e8d1e19bfa2209e99d0a802d148224881c9457"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/sky/feather.png",
+    "path": "10/vol2/sky/feather.png",
+    "sha256": "5d9b877b907366c7cfffdc33bb64712280184aa180b218add0f95722ed1bee9b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/sky/floating_island.png",
+    "path": "10/vol2/sky/floating_island.png",
+    "sha256": "2379f100d189b36491f73f98d585571a396144f8b93b0f9dde8c8cb75cfcd59c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/sky/hanging_roots.png",
+    "path": "10/vol2/sky/hanging_roots.png",
+    "sha256": "2bb0811c373ede89d60bd194133864bef40c9355d2aa4d82d3236fb8cd87693f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol2/sky/wind_flower.png",
+    "path": "10/vol2/sky/wind_flower.png",
+    "sha256": "40340f73b36bd9e9f2dde9c4c12a7d19e84207a93a38ae307e0fb2d5e320bc1e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/background/castle_wall_bg.png",
+    "path": "10/vol3/background/castle_wall_bg.png",
+    "sha256": "af2c87cd307d9af8cced2e4cba260128135a4466b1fcbe8a9dbe872cf7e5a05f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/background/swamp_bg.png",
+    "path": "10/vol3/background/swamp_bg.png",
+    "sha256": "42631c816b62b35f5a7ace19f8e6c759e97c860b5cfa5001f4d4fa8804de0b44"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/arrow_slit.png",
+    "path": "10/vol3/castle/arrow_slit.png",
+    "sha256": "e70b296e3e0709b19ac330882a795a5f6d001400e2644996461939a1f93fe37c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/banner_blue.png",
+    "path": "10/vol3/castle/banner_blue.png",
+    "sha256": "ff4aeca7e2667cf4595ab54d12b962923df0a0c0197285fa8ae8b36524e84e7d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/banner_red.png",
+    "path": "10/vol3/castle/banner_red.png",
+    "sha256": "74862e496f5d50d72a5032d0839e32df17bab1dd9dd30f0c18ae0764ad1b435f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/battlement.png",
+    "path": "10/vol3/castle/battlement.png",
+    "sha256": "6742071f2807fc8119893820b8106df6d9269bf505cf55c66e5e340f95bb94e6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/candle.png",
+    "path": "10/vol3/castle/candle.png",
+    "sha256": "ec34a4844ca0fd228e144762a18b549bf6050157aa78f2090445e46727470b08"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/cannon.png",
+    "path": "10/vol3/castle/cannon.png",
+    "sha256": "35b8e050889723bc5e365ee314a6bcbe7f88879999c16b54e3b2d3ff4f9b4e7e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/cannonball.png",
+    "path": "10/vol3/castle/cannonball.png",
+    "sha256": "014740124f5840ff9c81b5082e69853b787b160115839bca84ff3f885c7ec3e9"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/chandelier.png",
+    "path": "10/vol3/castle/chandelier.png",
+    "sha256": "22177ea6d05fefe392efcb6763d131d9f7fd07a56308e2661da44fe88f8ceacd"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/portcullis.png",
+    "path": "10/vol3/castle/portcullis.png",
+    "sha256": "2b441693f142ff59d8f7223eebb7ded1feea7fdf757258c822559e3afa01bc53"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/skeleton_guard.png",
+    "path": "10/vol3/castle/skeleton_guard.png",
+    "sha256": "20af2976fd6bf269c719e66f6495123890f92f6a705d8c3ba18cb528bd1c72aa"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/suit_of_armor.png",
+    "path": "10/vol3/castle/suit_of_armor.png",
+    "sha256": "a5eb03fbbc5b0f00854a1fb734ec839b22fde8f8c1f3a49f8c0f54e8ac196b2c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/throne.png",
+    "path": "10/vol3/castle/throne.png",
+    "sha256": "0982fefaa65b113fb0c632b4a27385bbedc400a26ddfa1f39d0570d1bb70bf3d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/torch_stand.png",
+    "path": "10/vol3/castle/torch_stand.png",
+    "sha256": "9a0e2fef7e8b72e636ad96784ac1fadd7a26bb5710d561cb9e296e818b25fab3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/castle/treasure_chest.png",
+    "path": "10/vol3/castle/treasure_chest.png",
+    "sha256": "2b83bfb9a3f05b611d9955e95cea3b587825ec276339962a757423c444a0b628"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/desert/cactus.png",
+    "path": "10/vol3/desert/cactus.png",
+    "sha256": "a59bb264ce38e768fca3ed2a19b32f68a8b3fc3968153cef407f451385a240a1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/desert/cactus_small.png",
+    "path": "10/vol3/desert/cactus_small.png",
+    "sha256": "202b40ae853ecae79ee0c4348ba9d987a9d9e86df1c30e4ba429f9b4dfe063ab"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/desert/clay_pot.png",
+    "path": "10/vol3/desert/clay_pot.png",
+    "sha256": "81d3aa4bc5faaabee1b110f93f4099fcdcdd8cbebcf42ef2e9ea5d5dd729197e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/desert/oasis_pool.png",
+    "path": "10/vol3/desert/oasis_pool.png",
+    "sha256": "7e0f5b1474c7c464ec2b904ed56d134af3857e4bbeaf90a3bb12b8cd92389528"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/desert/palm_tree.png",
+    "path": "10/vol3/desert/palm_tree.png",
+    "sha256": "586c56dd3e0134e046ea0d897d4ee76a8d8a5560f89c6b030bc1f177bb577f44"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/desert/pyramid_small.png",
+    "path": "10/vol3/desert/pyramid_small.png",
+    "sha256": "d7fe1617b0dcbf9b8c12712632177ccfe1083c9050c90cb76b3943ac1384fb17"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/desert/sand_dune.png",
+    "path": "10/vol3/desert/sand_dune.png",
+    "sha256": "de5703ffa028477eb3b97d8d5b0a360171bbdc6420651717155e9e30d98bae20"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/desert/sandstone_arch.png",
+    "path": "10/vol3/desert/sandstone_arch.png",
+    "sha256": "079de7fdeb17975903a45ab5582a26e3bb6ec075e763f732ab7fc8996be20a7d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/desert/scarab.png",
+    "path": "10/vol3/desert/scarab.png",
+    "sha256": "eb99cb5a456300f1ffac2b6d2fb1ec82a78951b6fe1f22c88684adebb9212740"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/desert/skull_cow.png",
+    "path": "10/vol3/desert/skull_cow.png",
+    "sha256": "0aa3f0019a9c22f0ad45f15d5f46c5a06437b3a3de8900a8494c37eebac29d7f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/desert/tumbleweed.png",
+    "path": "10/vol3/desert/tumbleweed.png",
+    "sha256": "080484270101592f913cac5dbef69df58b7996a69c50fdc8d8d7abd7f7ca6dd4"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/ice/frozen_chest.png",
+    "path": "10/vol3/ice/frozen_chest.png",
+    "sha256": "b007a09fb4c65119152c2ac8fa66af6d134e2d5a2dcc5cf6b9cdcd55dc00ac86"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/ice/ice_crystal.png",
+    "path": "10/vol3/ice/ice_crystal.png",
+    "sha256": "0f2a04417c63664838c48753ff4e49ab69e41430e462c8c6c630e5dad5b63511"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/ice/icicle.png",
+    "path": "10/vol3/ice/icicle.png",
+    "sha256": "32ea89bdd9519d148b1a2bfb67ac889eb84e08851cfa62cdd71ce451d5484443"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/ice/igloo.png",
+    "path": "10/vol3/ice/igloo.png",
+    "sha256": "bff4aa78c8dc0ef111f68db6141cbf8904ee88b743e547b99da91d2589915ef0"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/ice/penguin.png",
+    "path": "10/vol3/ice/penguin.png",
+    "sha256": "52f41e319b363202b79d9c615821fcc6dd5cba5be4d9312ed530118c3a0760ee"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/ice/pine_snowy.png",
+    "path": "10/vol3/ice/pine_snowy.png",
+    "sha256": "54e625bf09140fedf4429d17f1070ec4fd938d22cbb1cac69303fd0d7a44eb67"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/ice/scarf_post.png",
+    "path": "10/vol3/ice/scarf_post.png",
+    "sha256": "beab71070f4fcb8ee04739c7b6b46f7bf25c2c4484cc955aec80a6386822bdbe"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/ice/snow_pile.png",
+    "path": "10/vol3/ice/snow_pile.png",
+    "sha256": "b4fa55c7ce00e778e2184febdbccee1319d73d114e070aa79ccf8eb20a55af54"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/ice/snowflake.png",
+    "path": "10/vol3/ice/snowflake.png",
+    "sha256": "4301bfb4a98797adc7c7c3fe09f48f86aea67b990cfda829a5059684e9fa5c04"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/ice/snowman.png",
+    "path": "10/vol3/ice/snowman.png",
+    "sha256": "d592540f7a34a826a1646fb006924f2876cf3575fb3f846b1251789d19d1689a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/moving_platform/chain.png",
+    "path": "10/vol3/moving_platform/chain.png",
+    "sha256": "7054d42e20176565c95fed8400d75e44d04381f7f57a345477a163ebd3e81d03"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/swamp/cattail.png",
+    "path": "10/vol3/swamp/cattail.png",
+    "sha256": "428a1314d3c91c790531480298ca93f3fd2c99177654c3db13a0e07e2d1ccf30"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/swamp/dead_tree.png",
+    "path": "10/vol3/swamp/dead_tree.png",
+    "sha256": "8f3e89dd9a40397124dc9b5fefd55a4fde3e3e66dd704e3dd09c7a7df24a4df9"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/swamp/firefly.png",
+    "path": "10/vol3/swamp/firefly.png",
+    "sha256": "a5da24c1e7d98a986fd7b9e0f4a668067922c528a1d8614966c23ef0785e2778"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/swamp/frog.png",
+    "path": "10/vol3/swamp/frog.png",
+    "sha256": "b9f194dbf9a7d9631b93672f46255d39f50c88629151baff894e571ed1e1e3a3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/swamp/lily_pad.png",
+    "path": "10/vol3/swamp/lily_pad.png",
+    "sha256": "2c7e3d40dd525648560220a735a74914a5be732fe0eb8e8eba368edd71ee137f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/swamp/log.png",
+    "path": "10/vol3/swamp/log.png",
+    "sha256": "099c0402600dee45574d4a809c28577d1c91508e52bc6e3a9431d2f656f70ac9"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/swamp/mossy_rock.png",
+    "path": "10/vol3/swamp/mossy_rock.png",
+    "sha256": "32dd203c91a3586e6666d57f684d8d8c044786b1d90d110d3f40584a355b6365"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/swamp/poison_bubble.png",
+    "path": "10/vol3/swamp/poison_bubble.png",
+    "sha256": "dffc313bca5e9c824c1749d2b4c6027842d49cca0fb756917d4149715ca0d90a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/swamp/skull_post.png",
+    "path": "10/vol3/swamp/skull_post.png",
+    "sha256": "bd2ece815c88bc2ee82da32a3027abb7e2cdd753bf18bfe8e5fe72d4e27c8978"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/swamp/toadstool_red.png",
+    "path": "10/vol3/swamp/toadstool_red.png",
+    "sha256": "3cb41de5c459d8fc5fd8e2f67d0379f188f43dd08ee76db73a3e80c9c2331ee1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/10_装饰_前后景共用/vol3/swamp/vine_thick.png",
+    "path": "10/vol3/swamp/vine_thick.png",
+    "sha256": "3b7393b10b0bfc25b8720e2e74f5a7975c8962a168240c440c367717de14926b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/props/barrel.png",
+    "path": "20/forest/props/barrel.png",
+    "sha256": "d7ebe98e7ef463ec642528f54012d15bb823c078589a44a098150863430b21e0"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/props/crate.png",
+    "path": "20/forest/props/crate.png",
+    "sha256": "8ba51818ca784651db3611a5f0b5ece382bccda4bb6dedd03bf3da175fd18e9d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/grass_bl.png",
+    "path": "20/forest/terrain/grass_bl.png",
+    "sha256": "9344e1d37b60af1d88bd951681bc0993a63f3ba8d65b16242aadd36015f594dc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/grass_block.png",
+    "path": "20/forest/terrain/grass_block.png",
+    "sha256": "6af5ed5502ae53c6b209811d2680345bb31445dc237382438f0ccf2a7adbc695"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/grass_bottom.png",
+    "path": "20/forest/terrain/grass_bottom.png",
+    "sha256": "cd6c4f58e6d4ea9490c525686bb9cde28310cbbd14eb81ac598c1911191fc839"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/grass_br.png",
+    "path": "20/forest/terrain/grass_br.png",
+    "sha256": "adec5aa23873c950f7e314a42bb8007fe5f437c6c98adc56faca1989fb26e6c8"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/grass_center.png",
+    "path": "20/forest/terrain/grass_center.png",
+    "sha256": "e215ddea60f0178f22bb530701602d4275a0e2640ae7208c7cd5d5bc3c8dfd26"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/grass_fill_a.png",
+    "path": "20/forest/terrain/grass_fill_a.png",
+    "sha256": "e215ddea60f0178f22bb530701602d4275a0e2640ae7208c7cd5d5bc3c8dfd26"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/grass_fill_b.png",
+    "path": "20/forest/terrain/grass_fill_b.png",
+    "sha256": "9c289e5499957c60963d386ee0ab4aa64b6bfbb116090f561374edb4757e7a72"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/grass_left.png",
+    "path": "20/forest/terrain/grass_left.png",
+    "sha256": "049bb3605783c86c7d880a1539388b6458cf6ddf695e23c5f35e40586a9ec411"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/grass_right.png",
+    "path": "20/forest/terrain/grass_right.png",
+    "sha256": "5937b1c0620715685201af4bd2424a4c1dfff117bcc19df33c6db25bacd8c0d5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/grass_tl.png",
+    "path": "20/forest/terrain/grass_tl.png",
+    "sha256": "b0e85e1c23821c7f28eb3e1b6ca76ae9168f68673f984ecb9488ad404b673862"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/grass_top.png",
+    "path": "20/forest/terrain/grass_top.png",
+    "sha256": "e83a896fd287976605cfb2fb0db877a9a4e2ced37ef6388ce46a615f679885c2"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/grass_top_alt.png",
+    "path": "20/forest/terrain/grass_top_alt.png",
+    "sha256": "e83a896fd287976605cfb2fb0db877a9a4e2ced37ef6388ce46a615f679885c2"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/grass_tr.png",
+    "path": "20/forest/terrain/grass_tr.png",
+    "sha256": "785964c787833500b947132dbc284526b1e42df469a506908ecb211833d6f287"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/sand_bl.png",
+    "path": "20/forest/terrain/sand_bl.png",
+    "sha256": "afdb32234db02a87c41d9398dcb33b6a5a3e0e113659b8749d39b002a7223f43"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/sand_block.png",
+    "path": "20/forest/terrain/sand_block.png",
+    "sha256": "945d058f0f6c7d54888486613d3b4c46fe7f1094967fc66ab4f95814db167d95"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/sand_bottom.png",
+    "path": "20/forest/terrain/sand_bottom.png",
+    "sha256": "abb2958362e9506fac55d1387acbb773ccde4526ce64b5e40c8c4fb22417cdc6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/sand_br.png",
+    "path": "20/forest/terrain/sand_br.png",
+    "sha256": "72c6a62fb1253a6ecbfa65582a2a9cc2f98cd9c8436b52f99dd625e079cfd377"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/sand_center.png",
+    "path": "20/forest/terrain/sand_center.png",
+    "sha256": "2f196a7e4b6e09c6e9275662629b7bef7e1b4874dc26ba0118918e520af9d54e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/sand_fill_a.png",
+    "path": "20/forest/terrain/sand_fill_a.png",
+    "sha256": "2f196a7e4b6e09c6e9275662629b7bef7e1b4874dc26ba0118918e520af9d54e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/sand_fill_b.png",
+    "path": "20/forest/terrain/sand_fill_b.png",
+    "sha256": "643a6b5e02a287b512fe907ccfb3e4aa2bd98818a36930756e53f58c0296981a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/sand_left.png",
+    "path": "20/forest/terrain/sand_left.png",
+    "sha256": "b0b86b36900145dc98b485dd94db1fe54c79e7527b6d5a3e029290702800423f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/sand_right.png",
+    "path": "20/forest/terrain/sand_right.png",
+    "sha256": "0f5561f08bd56fa48c903d61e04694470696b0f1dd53a35b02bf691913fc0fd1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/sand_tl.png",
+    "path": "20/forest/terrain/sand_tl.png",
+    "sha256": "08786376dbd30afc8146e4ea4438e82504d9fe1e1d918bf5977c5d2cd0b77106"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/sand_top.png",
+    "path": "20/forest/terrain/sand_top.png",
+    "sha256": "38397f8286ac5f1107e2791a98e7deb1201ad707b263acf87d2729cedcf70f75"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/sand_top_alt.png",
+    "path": "20/forest/terrain/sand_top_alt.png",
+    "sha256": "38397f8286ac5f1107e2791a98e7deb1201ad707b263acf87d2729cedcf70f75"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/sand_tr.png",
+    "path": "20/forest/terrain/sand_tr.png",
+    "sha256": "307a7a7e86198738863ac6a5a233104082084ae087a578ff1af9555eb4b79de1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/snow_bl.png",
+    "path": "20/forest/terrain/snow_bl.png",
+    "sha256": "9c017a569a18a582be3c867f7b562d5914b64320e4bd80d74fd8a46bc1b40908"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/snow_block.png",
+    "path": "20/forest/terrain/snow_block.png",
+    "sha256": "3bc985ff9e0409821d9ee2e1909c3cacad5a22d00aa0f68a302fb786f8971c80"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/snow_bottom.png",
+    "path": "20/forest/terrain/snow_bottom.png",
+    "sha256": "e5912d0fefc69867ec317ea3a7caff5ba77757297691fa40317524b18aa0e0d6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/snow_br.png",
+    "path": "20/forest/terrain/snow_br.png",
+    "sha256": "5fbadcc98b74714d94d1f4670b1cfa8e7b4572bdd30869e8d7ece87c62ae76ac"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/snow_center.png",
+    "path": "20/forest/terrain/snow_center.png",
+    "sha256": "f5393ee3ad85b3029c8caf9cb32dcb412daaa7eb93692a74aa91f49227f73d66"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/snow_fill_a.png",
+    "path": "20/forest/terrain/snow_fill_a.png",
+    "sha256": "f5393ee3ad85b3029c8caf9cb32dcb412daaa7eb93692a74aa91f49227f73d66"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/snow_fill_b.png",
+    "path": "20/forest/terrain/snow_fill_b.png",
+    "sha256": "dbd53e87d48727b016a44fcb3a09d87b7486efb86f207d84860fd705aec54fdb"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/snow_left.png",
+    "path": "20/forest/terrain/snow_left.png",
+    "sha256": "0f039591be2d41cf6b33b5e01915dd790dff925b6a98159b1469da358ebaf66d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/snow_right.png",
+    "path": "20/forest/terrain/snow_right.png",
+    "sha256": "7300529e26d9323f045df021a0fa47122b44545a116d65615360e081966fccc8"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/snow_tl.png",
+    "path": "20/forest/terrain/snow_tl.png",
+    "sha256": "b46b12045fecc3a7f5dfed4148ca94a6b2b0111468ee08904f15893da9302fd3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/snow_top.png",
+    "path": "20/forest/terrain/snow_top.png",
+    "sha256": "4f01943e36a83099da10e7e2bc59fb25b95a25dc2b07f97d79d0d951ceebb004"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/snow_top_alt.png",
+    "path": "20/forest/terrain/snow_top_alt.png",
+    "sha256": "4f01943e36a83099da10e7e2bc59fb25b95a25dc2b07f97d79d0d951ceebb004"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/snow_tr.png",
+    "path": "20/forest/terrain/snow_tr.png",
+    "sha256": "dce1749b1b528aef0780d97b1aa7f4237ec11bd2fc9735c865080ef1381904d5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/stone_bl.png",
+    "path": "20/forest/terrain/stone_bl.png",
+    "sha256": "95a5c5a50a4d3f0ce8ba93cb0ec2d8a6b667c98ecf9dfd042a8155840ec74737"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/stone_block.png",
+    "path": "20/forest/terrain/stone_block.png",
+    "sha256": "542bda952ad74ba00979f2fc65ec345233c4920225d329dbec39367118d95512"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/stone_bottom.png",
+    "path": "20/forest/terrain/stone_bottom.png",
+    "sha256": "10995cd1dbc351afa44bb314c67a409e923dcf91db8412f5cc92eb7e793a110d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/stone_br.png",
+    "path": "20/forest/terrain/stone_br.png",
+    "sha256": "8ada84fd36260c2bdfc46d888f2b109a5134505d62794ad8e2bfaeb799f48e47"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/stone_center.png",
+    "path": "20/forest/terrain/stone_center.png",
+    "sha256": "bb8d1b1bfc08d4e0dba2bcf9d3901c61345a64eedd2cc7e381b71b1ee514d8ad"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/stone_fill_a.png",
+    "path": "20/forest/terrain/stone_fill_a.png",
+    "sha256": "bb8d1b1bfc08d4e0dba2bcf9d3901c61345a64eedd2cc7e381b71b1ee514d8ad"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/stone_fill_b.png",
+    "path": "20/forest/terrain/stone_fill_b.png",
+    "sha256": "aeb6d76624552198091889032504b8f2584f16ad2dcde345d2133ab2cca73549"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/stone_left.png",
+    "path": "20/forest/terrain/stone_left.png",
+    "sha256": "888e3a97069de8bbdb406d2ef7cdaa67ba0818153462328e65849304bd6f865a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/stone_right.png",
+    "path": "20/forest/terrain/stone_right.png",
+    "sha256": "cd4b4c8c4c408da922b69b178084fab7c7f5c9c54794f62550d919b07a98d3d6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/stone_tl.png",
+    "path": "20/forest/terrain/stone_tl.png",
+    "sha256": "c9b243f2ac2ee540746762e0bfbfed282d0ca7eb38952424743cede4fbdeea66"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/stone_top.png",
+    "path": "20/forest/terrain/stone_top.png",
+    "sha256": "a1c319eb1d2b339deaf619d9be1c923a448bd54d218f32d987fca43f15673596"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/stone_top_alt.png",
+    "path": "20/forest/terrain/stone_top_alt.png",
+    "sha256": "a1c319eb1d2b339deaf619d9be1c923a448bd54d218f32d987fca43f15673596"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/forest/terrain/stone_tr.png",
+    "path": "20/forest/terrain/stone_tr.png",
+    "sha256": "1204fe6613ff5d9e6ebb0b875f06c1c6c5fc94466a5a8ae4d6e7e8756e028c81"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/gadgets/crumbling_block.png",
+    "path": "20/vol2/gadgets/crumbling_block.png",
+    "sha256": "45e0500af54051f59e7678fb6ac2d204d7d78289aff8c60a7dc79321fb938645"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/gadgets/metal_crate.png",
+    "path": "20/vol2/gadgets/metal_crate.png",
+    "sha256": "c10c70445f0fe489df6fa821a9d1ae153a64fcf02f1ef7a73528a94fba7abcd5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/gadgets/question_block.png",
+    "path": "20/vol2/gadgets/question_block.png",
+    "sha256": "f1cc2ee6f9fef28f00ca3a74e2629fdf617056ffd3d209f5bb8a79f571f35914"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/gadgets/used_block.png",
+    "path": "20/vol2/gadgets/used_block.png",
+    "sha256": "6759418aa878af0b19c159763d825c9c969673f7c2541a94e1df5b3dab7ba35d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/cave_bl.png",
+    "path": "20/vol2/terrain/cave_bl.png",
+    "sha256": "8ad30a8fe5ee3871f5b04c84cbee8ea1e6ac77ca1fe95eba0812fa2d9f389a3e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/cave_block.png",
+    "path": "20/vol2/terrain/cave_block.png",
+    "sha256": "3613eca44b12abde05a40b4bccc755a95f6aeafdef9f7b81b3c990962fdbecdc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/cave_bottom.png",
+    "path": "20/vol2/terrain/cave_bottom.png",
+    "sha256": "67cdfef0d691c2b48847afe27d0e6dc358b2d34ffcaaec74ff24ec55fcc9845a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/cave_br.png",
+    "path": "20/vol2/terrain/cave_br.png",
+    "sha256": "e4d174687ade88e39adca47852cd1b1c7dc6f03ce7ebf75359235c69e9da0548"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/cave_center.png",
+    "path": "20/vol2/terrain/cave_center.png",
+    "sha256": "a553b03abd582dac6dadcc5da8c06343474ca23142b34dc39ed66bf58a3747fd"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/cave_fill_b.png",
+    "path": "20/vol2/terrain/cave_fill_b.png",
+    "sha256": "e791542acf9e7ded134c2720000356b90978b9b58b65903471251048d9ffb680"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/cave_left.png",
+    "path": "20/vol2/terrain/cave_left.png",
+    "sha256": "7fc5e6cf5fa9b4df22231d2c33fa5eef5e25cac026c62c7c55890bd3669206fc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/cave_right.png",
+    "path": "20/vol2/terrain/cave_right.png",
+    "sha256": "6f50dceda3559ab64a533785ed4f7e796f1d5e28aab56713664db3c6db11aee5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/cave_tl.png",
+    "path": "20/vol2/terrain/cave_tl.png",
+    "sha256": "42308112ab8b50aa75f27cf35b72e31825b00fe9f108c4b846198439e7d3f35b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/cave_top.png",
+    "path": "20/vol2/terrain/cave_top.png",
+    "sha256": "40e1d349e928eac7e680a702ed261cdc5da750fcca68efd8f2f3e91f6a3b8aeb"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/cave_tr.png",
+    "path": "20/vol2/terrain/cave_tr.png",
+    "sha256": "7080b28b0e3324d3f37df2c4cdd66879eb31c78992edd37ffa4c7fab1006892a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/lava_bl.png",
+    "path": "20/vol2/terrain/lava_bl.png",
+    "sha256": "00bc8b4796915711a372dc05119e846e3af704f973aa8c7dc3938c1eec46de47"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/lava_block.png",
+    "path": "20/vol2/terrain/lava_block.png",
+    "sha256": "f609116a564855cccf4a34ad3f517dc8357af52affa41ffd010c86e9b90341c4"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/lava_bottom.png",
+    "path": "20/vol2/terrain/lava_bottom.png",
+    "sha256": "94fbe8597f0747973aeba83533d789710e0a44d899de800141a7d1ee37fce917"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/lava_br.png",
+    "path": "20/vol2/terrain/lava_br.png",
+    "sha256": "4ead2855d77657b70ed15aad334a8391b57e776c2e02e4e5ec7ca5486d46d07f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/lava_center.png",
+    "path": "20/vol2/terrain/lava_center.png",
+    "sha256": "9002b2bb4801df2d3a9a798b5b57c4e91eb50d0be0be91b6ac6a649d73620c9d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/lava_fill_b.png",
+    "path": "20/vol2/terrain/lava_fill_b.png",
+    "sha256": "48ffcf12e12a9ccf526e2f8cfc8edf5822e7b2e04caa9e1f93ec6e036a28c100"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/lava_left.png",
+    "path": "20/vol2/terrain/lava_left.png",
+    "sha256": "d9b741074afb44a4c62ae31327b5ebf694b008613ae4eb488e897da507af4da6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/lava_right.png",
+    "path": "20/vol2/terrain/lava_right.png",
+    "sha256": "fc21a8d7b1589a40e93b7f953bf26045f8eea4bee491a4b894f1cbde43c5fb89"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/lava_tl.png",
+    "path": "20/vol2/terrain/lava_tl.png",
+    "sha256": "2cde4bb521d68f001b2e5ae690df930effae7892563142614a53ada689c049c3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/lava_top.png",
+    "path": "20/vol2/terrain/lava_top.png",
+    "sha256": "47131ee74630ee32ae42e02750267d6b26c964f1fe3cd4a8fbb9c78ee45ee6a4"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/lava_tr.png",
+    "path": "20/vol2/terrain/lava_tr.png",
+    "sha256": "323d33c43f7a7251e7251b341097b281fe48a3401313abda7cd1ed6f332a08df"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/ruins_bl.png",
+    "path": "20/vol2/terrain/ruins_bl.png",
+    "sha256": "2a6f6c2b54575fc9b1a700c9e0e262ae0dce022b610e0c1bfba9d415f6456b27"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/ruins_block.png",
+    "path": "20/vol2/terrain/ruins_block.png",
+    "sha256": "327f5b5f01aa09a33936913bbc5440f686a10e89d51785f076911fecaa5b96b0"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/ruins_bottom.png",
+    "path": "20/vol2/terrain/ruins_bottom.png",
+    "sha256": "3c2fff4b7a972e01134c90b308bb4f2422e107da4475a1388ad7e77662400400"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/ruins_br.png",
+    "path": "20/vol2/terrain/ruins_br.png",
+    "sha256": "68bb137ec48088f23c3c5908e9ace9dd2c49691b674410233fdb8da4ae074dde"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/ruins_center.png",
+    "path": "20/vol2/terrain/ruins_center.png",
+    "sha256": "7173184bdf38e0a25e1fb40e7c927af02235791fcba39b6caffa63847695e7aa"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/ruins_fill_b.png",
+    "path": "20/vol2/terrain/ruins_fill_b.png",
+    "sha256": "528ae82e34e7aaa3a682d01b17b58fb81421b9433afbdbb2f740917cc998a801"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/ruins_left.png",
+    "path": "20/vol2/terrain/ruins_left.png",
+    "sha256": "87724b4027fa41fb4d320b3c4eca21a0798f37e3b55dfac6f9b62de64c486c29"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/ruins_right.png",
+    "path": "20/vol2/terrain/ruins_right.png",
+    "sha256": "ed6ba2b51125219a7232a05ea80fcb27e83aa5a818f9bbcfce2230b04b1ffaf0"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/ruins_tl.png",
+    "path": "20/vol2/terrain/ruins_tl.png",
+    "sha256": "b145c021abf383d67fe2cd958a687de601f67e7027cc3a53a37172b938ec4bb9"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/ruins_top.png",
+    "path": "20/vol2/terrain/ruins_top.png",
+    "sha256": "318c18cc051ada14c2be5265f9aec99b2a71d2b406c8bf2be7ca6477d403322a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/ruins_tr.png",
+    "path": "20/vol2/terrain/ruins_tr.png",
+    "sha256": "e89eddc3117ee7d5bf33f9a67fe2b2b7782d6839227b15ce5a03880732b41cca"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/sky_bl.png",
+    "path": "20/vol2/terrain/sky_bl.png",
+    "sha256": "c77b7eeecbd4c7c5821dcafca35c7d981c2137376443aefb977903c08aa7e397"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/sky_block.png",
+    "path": "20/vol2/terrain/sky_block.png",
+    "sha256": "fce91a8c05e17985f7a5dba4af67a735fa180ca61fa7247c42648ebf23b2f6e2"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/sky_bottom.png",
+    "path": "20/vol2/terrain/sky_bottom.png",
+    "sha256": "83fbb57453e72c4821dc03231162d84734973c680e6ddbd14223dd39a60c998f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/sky_br.png",
+    "path": "20/vol2/terrain/sky_br.png",
+    "sha256": "946f49717c847f8a8034c894cac50eceb39078af5d19158e5fe152740d8b5f14"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/sky_center.png",
+    "path": "20/vol2/terrain/sky_center.png",
+    "sha256": "a5f2b3fb5ebf8f0fc3c9f9a7f6f2e49c7df29a93a4201482b40107317c5e5a6a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/sky_fill_b.png",
+    "path": "20/vol2/terrain/sky_fill_b.png",
+    "sha256": "3002f2b2e8763cfc81535bd3fa26a7f785f7c1b83e8149fe0e5beaacb9b829ed"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/sky_left.png",
+    "path": "20/vol2/terrain/sky_left.png",
+    "sha256": "8f40ebd174495837593dd547f75b0adaef19866bded017bdc77c31a00eb86e76"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/sky_right.png",
+    "path": "20/vol2/terrain/sky_right.png",
+    "sha256": "c93ef86243a484001b00df1583c1cfda286c3d3f1964e69d9b631f2a1113b148"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/sky_tl.png",
+    "path": "20/vol2/terrain/sky_tl.png",
+    "sha256": "aa4c18474ebd964e55ad3aa164aa89d9442c73740318e0fc2f6e7976167f6778"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/sky_top.png",
+    "path": "20/vol2/terrain/sky_top.png",
+    "sha256": "6f69093bea1949aa13b0dacf4bf40cbcb353957a8c00de5ea2ea53e68b55ea0f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol2/terrain/sky_tr.png",
+    "path": "20/vol2/terrain/sky_tr.png",
+    "sha256": "71991fb8bca22df49b29fae765ff1e3a26e95aaf7b0dccfc3c29188ea054e5bb"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/gadgets/crumbling_block.png",
+    "path": "20/vol3/gadgets/crumbling_block.png",
+    "sha256": "45e0500af54051f59e7678fb6ac2d204d7d78289aff8c60a7dc79321fb938645"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/gadgets/metal_crate.png",
+    "path": "20/vol3/gadgets/metal_crate.png",
+    "sha256": "c10c70445f0fe489df6fa821a9d1ae153a64fcf02f1ef7a73528a94fba7abcd5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/gadgets/question_block.png",
+    "path": "20/vol3/gadgets/question_block.png",
+    "sha256": "f1cc2ee6f9fef28f00ca3a74e2629fdf617056ffd3d209f5bb8a79f571f35914"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/gadgets/used_block.png",
+    "path": "20/vol3/gadgets/used_block.png",
+    "sha256": "6759418aa878af0b19c159763d825c9c969673f7c2541a94e1df5b3dab7ba35d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/ice/ice_block.png",
+    "path": "20/vol3/ice/ice_block.png",
+    "sha256": "92887f38a8a095c0562d739871da7f67735943ec39109ff797a3d8006d75a5ac"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/castle_bl.png",
+    "path": "20/vol3/terrain/castle_bl.png",
+    "sha256": "066f742296b87d950149896bd0fd898546b3d24af7aed47f4154fc48086c1f53"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/castle_block.png",
+    "path": "20/vol3/terrain/castle_block.png",
+    "sha256": "3c8989142acc79ea3ac34e1b10fb29e2c893c5254c8d05a157660e384ccea4dd"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/castle_bottom.png",
+    "path": "20/vol3/terrain/castle_bottom.png",
+    "sha256": "d7613e2f5a9f0c066907699731eef954237561200f4e3d4c3ae3a61ff3f23c83"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/castle_br.png",
+    "path": "20/vol3/terrain/castle_br.png",
+    "sha256": "2ebbd28ba24888bfc7d62e4731eb32da8047a4284e5fc99e1c199bdeb6e882e3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/castle_center.png",
+    "path": "20/vol3/terrain/castle_center.png",
+    "sha256": "1828ae9958a9e3df3fe1a51468f0b1c039cef8998cfd18605d253c948e4473ee"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/castle_fill_b.png",
+    "path": "20/vol3/terrain/castle_fill_b.png",
+    "sha256": "e749e40d52a8f64692d123e1ae53562865e04b23ac9ddd89ea262053157ac880"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/castle_left.png",
+    "path": "20/vol3/terrain/castle_left.png",
+    "sha256": "973f4f7b28ab6b83cddb621d9758e5fa5325dba3b5677a7680df07698a1c5fa3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/castle_right.png",
+    "path": "20/vol3/terrain/castle_right.png",
+    "sha256": "1d0f78ccbdd21e416404471fe16be2d347c497e333775ae1a9903090141b23ce"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/castle_tl.png",
+    "path": "20/vol3/terrain/castle_tl.png",
+    "sha256": "b348d8a918aa8e6750c4998789dbf0ed94cd0a7b690bd2628a1307eefd3706be"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/castle_top.png",
+    "path": "20/vol3/terrain/castle_top.png",
+    "sha256": "6b14c6b7005a5d66632b347f9ac04ce24b18496e0324dce8c92c0d24680b3820"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/castle_tr.png",
+    "path": "20/vol3/terrain/castle_tr.png",
+    "sha256": "17f0263d8d5b058524506f37032f03da103fdf3469ae650b5fed4c89ea4a37f4"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/desert_bl.png",
+    "path": "20/vol3/terrain/desert_bl.png",
+    "sha256": "9778e33bf5a1363a575535b1e6a32cff973e06c14e5369f81c448e55a87c68cc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/desert_block.png",
+    "path": "20/vol3/terrain/desert_block.png",
+    "sha256": "7f391154cae89ca07737435aedfe5ad438255915c332c169e802773514351957"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/desert_bottom.png",
+    "path": "20/vol3/terrain/desert_bottom.png",
+    "sha256": "7f30d895fcae3fd465512d85e31aa99cf6416a8c847e6b4bd137cb93a900de31"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/desert_br.png",
+    "path": "20/vol3/terrain/desert_br.png",
+    "sha256": "502681248f589299c9c88e2b85fd2cac786c6f44b792318b49ed7b423b764eb1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/desert_center.png",
+    "path": "20/vol3/terrain/desert_center.png",
+    "sha256": "160d5263b94747f261592918e062d6e7c6b3b48c7909ca8331c8f129746fcd04"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/desert_fill_b.png",
+    "path": "20/vol3/terrain/desert_fill_b.png",
+    "sha256": "3ffadedf1f232e470d1793710bd8024fe0207016348a2c9b5be5fc3d3401c26e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/desert_left.png",
+    "path": "20/vol3/terrain/desert_left.png",
+    "sha256": "b9c8c8d618538a3f1ae7c9ececf9ae4455eecf9020b754f7f5cd82cdf0e4c2a7"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/desert_right.png",
+    "path": "20/vol3/terrain/desert_right.png",
+    "sha256": "4994afdfa07059cd8061f31b761d02cb20ed3ec349b3d937ad30448c0254ac25"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/desert_tl.png",
+    "path": "20/vol3/terrain/desert_tl.png",
+    "sha256": "7e3ab943b14e56abf353bb4fe133165089bcb743a23545f927935d974c2fc737"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/desert_top.png",
+    "path": "20/vol3/terrain/desert_top.png",
+    "sha256": "963fb18a5cb3b75154caf7bd7c0364d1602682164aa2b50ae5480a140f30fe64"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/desert_tr.png",
+    "path": "20/vol3/terrain/desert_tr.png",
+    "sha256": "7623e5a72dbac2e8be7748755a536a6c28135013ef09659e05abca887c7edea8"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/ice_bl.png",
+    "path": "20/vol3/terrain/ice_bl.png",
+    "sha256": "12f340b4f91e7741832a560acbe7c3a66e34e4ba5b33103f672974e29f9e2901"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/ice_block.png",
+    "path": "20/vol3/terrain/ice_block.png",
+    "sha256": "59525d730166717b6fa295756464e0b360158d50c257993968af530805bb055f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/ice_bottom.png",
+    "path": "20/vol3/terrain/ice_bottom.png",
+    "sha256": "41c1017b8f76fbeb9f359d2cdbda8c060152e42b960d84e34b09c6b2d56145b8"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/ice_br.png",
+    "path": "20/vol3/terrain/ice_br.png",
+    "sha256": "be78c39f8fe79931eea1f0e09a1d8646ee7af4216158ad19ba0b6e474d3fa15e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/ice_center.png",
+    "path": "20/vol3/terrain/ice_center.png",
+    "sha256": "d75ae63d7056b5fbb0bbe6a78cafbe313a598cc4e24abe29c4e615e077b1cf0d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/ice_fill_b.png",
+    "path": "20/vol3/terrain/ice_fill_b.png",
+    "sha256": "a551c260013ad594fa575365c0b32192cdd4a240667d83eac72b38d92a138dc1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/ice_left.png",
+    "path": "20/vol3/terrain/ice_left.png",
+    "sha256": "dea49283475bb6064f64af40287a1cf38cc15ae1d1a8b87489184a01eed5e824"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/ice_right.png",
+    "path": "20/vol3/terrain/ice_right.png",
+    "sha256": "5a0c79da1b1282d44003f7d45226da30b34bfb7be54a43f6362c3fa4eff7eddc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/ice_tl.png",
+    "path": "20/vol3/terrain/ice_tl.png",
+    "sha256": "f1c133919474c44dac23db09d2a20af40cb1871e7aca4ef43691ec8292c45bdf"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/ice_top.png",
+    "path": "20/vol3/terrain/ice_top.png",
+    "sha256": "2f7c8d2005dd08d0479b2cb11bdf8d05f02a6491ec1b3cdbfe42756e61c2759a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/ice_tr.png",
+    "path": "20/vol3/terrain/ice_tr.png",
+    "sha256": "2689e08f25c947fa9873450cfaa58b0ccc4ea57ae1dbf31ae2789290154bffe5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/swamp_bl.png",
+    "path": "20/vol3/terrain/swamp_bl.png",
+    "sha256": "eb7376da64baa1a0ab568adb7e7220d1551ebd0113fb2c3e20ffc58c558885b4"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/swamp_block.png",
+    "path": "20/vol3/terrain/swamp_block.png",
+    "sha256": "a3b3998ad10f418c52766126c53d75d6457be2877ec131dd528549cf467209ff"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/swamp_bottom.png",
+    "path": "20/vol3/terrain/swamp_bottom.png",
+    "sha256": "686fbc7e18ca18b135b2443ab0535aca9705c91ff6b0fa1ac09d8481ee89223b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/swamp_br.png",
+    "path": "20/vol3/terrain/swamp_br.png",
+    "sha256": "d2ceaa5e84b978ed56398b10cdaf123152781380e70f534fd51a52ccd0b23a99"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/swamp_center.png",
+    "path": "20/vol3/terrain/swamp_center.png",
+    "sha256": "8707265f54f15ce2ffa3158129cdecc525ccb3026498d8329d4b4ec1908eb925"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/swamp_fill_b.png",
+    "path": "20/vol3/terrain/swamp_fill_b.png",
+    "sha256": "f60e77c46b14a4a1a1fba24ee5f0391d48eef20b67a6c0bbc17e9b481bb5af57"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/swamp_left.png",
+    "path": "20/vol3/terrain/swamp_left.png",
+    "sha256": "85140c879810106fd1773c9d8bf04b38ed8c86a3d7c09cdd28600cfcd382910b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/swamp_right.png",
+    "path": "20/vol3/terrain/swamp_right.png",
+    "sha256": "1ab921091c99244ce843f4ae66d650222a854ee065d8095b0683895e657c9069"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/swamp_tl.png",
+    "path": "20/vol3/terrain/swamp_tl.png",
+    "sha256": "bc18fc6304c91fd67d2953437e780e385c152ab3ce2e9390291e4af6e1ffc430"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/swamp_top.png",
+    "path": "20/vol3/terrain/swamp_top.png",
+    "sha256": "f19fdcfef3a5f33774e9e798b656288ae600f6438aed095e945aba51d6730c80"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/20_Solid_实体地形/vol3/terrain/swamp_tr.png",
+    "path": "20/vol3/terrain/swamp_tr.png",
+    "sha256": "cef8699887d258c324f71850962d84b8d7a50a2a5f38705d99ed1c888ac70afe"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/forest/platforms/grass_plat_left.png",
+    "path": "30/forest/platforms/grass_plat_left.png",
+    "sha256": "bd74fd6dfed6ccd8f9e3fe31f19f3125959128161796e7e2d80240d504d419b2"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/forest/platforms/grass_plat_mid.png",
+    "path": "30/forest/platforms/grass_plat_mid.png",
+    "sha256": "99f3ffd45469add9cf960e61e14d5ac4dc95aa638c6b5a6e7e358a3f6692c527"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/forest/platforms/grass_plat_right.png",
+    "path": "30/forest/platforms/grass_plat_right.png",
+    "sha256": "0eb62022d2b096d8b07b08495f7da8d99a89c5dbd3bc82974fd73c6a6364a63d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/forest/platforms/sand_plat_left.png",
+    "path": "30/forest/platforms/sand_plat_left.png",
+    "sha256": "9620b39160020a528ebd5962665b7b36c350e8580ebd68d17ac8d997746217f0"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/forest/platforms/sand_plat_mid.png",
+    "path": "30/forest/platforms/sand_plat_mid.png",
+    "sha256": "ae18ae4b4cb6a793589f4e48fc3e77f948b2d631c5908d3be9b88942324adbac"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/forest/platforms/sand_plat_right.png",
+    "path": "30/forest/platforms/sand_plat_right.png",
+    "sha256": "d0ae58f37c9e4f34bf68894e9b67056ef18c73ac35e30bc14fdb9af53f08ea95"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/forest/platforms/snow_plat_left.png",
+    "path": "30/forest/platforms/snow_plat_left.png",
+    "sha256": "f5dff3db2e256b3bad194212daa998c84cfcebd0c066961ac27485c9dbec1dba"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/forest/platforms/snow_plat_mid.png",
+    "path": "30/forest/platforms/snow_plat_mid.png",
+    "sha256": "03c535e2d7c269edd3e88ad6d06857d24e9a6bc3f1855707ee1d68f3345f0c53"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/forest/platforms/snow_plat_right.png",
+    "path": "30/forest/platforms/snow_plat_right.png",
+    "sha256": "22224b5523eeba61a88dca5dd6bc3fdd613af4fcaba74b6cb43904d0a4260013"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/forest/platforms/stone_plat_left.png",
+    "path": "30/forest/platforms/stone_plat_left.png",
+    "sha256": "21f57859aeaf67ae7f15afeee9bf0a4e37c0913c061d3a2c1a397ed18758f047"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/forest/platforms/stone_plat_mid.png",
+    "path": "30/forest/platforms/stone_plat_mid.png",
+    "sha256": "5939c503f47f0f0132d3aaafdfeb2c7333693409985320f35ff01c28e0130072"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/forest/platforms/stone_plat_right.png",
+    "path": "30/forest/platforms/stone_plat_right.png",
+    "sha256": "c9f7f366c56ca9dee4d37aed0a9d2d0d4777e499683013fe2f618d812ccd51eb"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/forest/props/wood_bridge.png",
+    "path": "30/forest/props/wood_bridge.png",
+    "sha256": "4304d503afab6b51df93e78e0de1f954cc3f3817db32065ab0ebe10b84772241"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/moving_platform/cloud_left.png",
+    "path": "30/vol2/moving_platform/cloud_left.png",
+    "sha256": "f683edaf50e1f79703571cf64e33fad097f812ab2ade554e569e78eb08a86e96"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/moving_platform/cloud_mid.png",
+    "path": "30/vol2/moving_platform/cloud_mid.png",
+    "sha256": "7a5b77c5c35aa08238d7dd01a697181e4ac4152ee539fb92b22569e6b1ea0e7b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/moving_platform/cloud_right.png",
+    "path": "30/vol2/moving_platform/cloud_right.png",
+    "sha256": "4e6039c4c40a9cf39d2ccbc4e7f8164ad6f5cb219d3b970bc10935a2e60032d3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/moving_platform/metal_left.png",
+    "path": "30/vol2/moving_platform/metal_left.png",
+    "sha256": "d31ac711513dbb3497b352413ae2b4c986a8a1a01332c2036a32bb38402dc34b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/moving_platform/metal_mid.png",
+    "path": "30/vol2/moving_platform/metal_mid.png",
+    "sha256": "2f961a184e1fa46173a1e506cfa76859e6909f287b87c1c1123fc41762b4ab73"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/moving_platform/metal_right.png",
+    "path": "30/vol2/moving_platform/metal_right.png",
+    "sha256": "bdd3c81a258c6f4f9c6cdd5166c4256683b9c73bea6bfd2a4dd134767fb51c90"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/platforms/cave_plat_left.png",
+    "path": "30/vol2/platforms/cave_plat_left.png",
+    "sha256": "7a9f7d2b52bdb14bc0b3d8c0e992fb192a5e5743d3e8c995ec2b8dadc1c57219"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/platforms/cave_plat_mid.png",
+    "path": "30/vol2/platforms/cave_plat_mid.png",
+    "sha256": "16e418cbd51fac07040f66f95f628c6fbf95364f64c0474acd00803406bc3390"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/platforms/cave_plat_right.png",
+    "path": "30/vol2/platforms/cave_plat_right.png",
+    "sha256": "edb01a8c142a2bd47434e2fcb4249a9660b79439edd55c17d1e1c454093afccb"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/platforms/lava_plat_left.png",
+    "path": "30/vol2/platforms/lava_plat_left.png",
+    "sha256": "ffe0f108285a16a3d2c6959cee6ee64e1f1e64a25df185143896f2ebfb44a26c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/platforms/lava_plat_mid.png",
+    "path": "30/vol2/platforms/lava_plat_mid.png",
+    "sha256": "b9b1028877aece8713a0f1ef4eb4be081e0963439821a419a73770bea6c68851"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/platforms/lava_plat_right.png",
+    "path": "30/vol2/platforms/lava_plat_right.png",
+    "sha256": "bd828c0a18031749183acb03f317413f4f19ec7a65ad1887198642f4edfd4ac0"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/platforms/ruins_plat_left.png",
+    "path": "30/vol2/platforms/ruins_plat_left.png",
+    "sha256": "05fbfd9638f065971cde1cefd67643d27fc0eb8dfff1382463b61cf6471f590c"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/platforms/ruins_plat_mid.png",
+    "path": "30/vol2/platforms/ruins_plat_mid.png",
+    "sha256": "be4af02e3e110258a1a8af181caa965ef1158553c42ea851d42d1ddbd84be3ca"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/platforms/ruins_plat_right.png",
+    "path": "30/vol2/platforms/ruins_plat_right.png",
+    "sha256": "2f8638577471fa740628e211d3a6a38d7c02b15c03f3436ea8433a9ac44381ca"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/platforms/sky_plat_left.png",
+    "path": "30/vol2/platforms/sky_plat_left.png",
+    "sha256": "e7d420cf08dccfdefdc34de9f55eba4fb163e4787b784deeb5edbf489799ef7d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/platforms/sky_plat_mid.png",
+    "path": "30/vol2/platforms/sky_plat_mid.png",
+    "sha256": "e09c43ce7666aaeb8153ce87fb0bd2dc8f83f409c30d4889ad3bdebc15e4afae"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol2/platforms/sky_plat_right.png",
+    "path": "30/vol2/platforms/sky_plat_right.png",
+    "sha256": "3a1cb7a50d17af9161788a0a45008ca13b23ecf9b909ddf1dd2736f1b1de4094"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/moving_platform/cloud_left.png",
+    "path": "30/vol3/moving_platform/cloud_left.png",
+    "sha256": "f683edaf50e1f79703571cf64e33fad097f812ab2ade554e569e78eb08a86e96"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/moving_platform/cloud_mid.png",
+    "path": "30/vol3/moving_platform/cloud_mid.png",
+    "sha256": "7a5b77c5c35aa08238d7dd01a697181e4ac4152ee539fb92b22569e6b1ea0e7b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/moving_platform/cloud_right.png",
+    "path": "30/vol3/moving_platform/cloud_right.png",
+    "sha256": "4e6039c4c40a9cf39d2ccbc4e7f8164ad6f5cb219d3b970bc10935a2e60032d3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/moving_platform/metal_left.png",
+    "path": "30/vol3/moving_platform/metal_left.png",
+    "sha256": "d31ac711513dbb3497b352413ae2b4c986a8a1a01332c2036a32bb38402dc34b"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/moving_platform/metal_mid.png",
+    "path": "30/vol3/moving_platform/metal_mid.png",
+    "sha256": "2f961a184e1fa46173a1e506cfa76859e6909f287b87c1c1123fc41762b4ab73"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/moving_platform/metal_right.png",
+    "path": "30/vol3/moving_platform/metal_right.png",
+    "sha256": "bdd3c81a258c6f4f9c6cdd5166c4256683b9c73bea6bfd2a4dd134767fb51c90"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/platforms/castle_plat_left.png",
+    "path": "30/vol3/platforms/castle_plat_left.png",
+    "sha256": "112a6d1632ccd5e0eeede00c47d0201516be0375884b4f3f9d67437de51ca0be"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/platforms/castle_plat_mid.png",
+    "path": "30/vol3/platforms/castle_plat_mid.png",
+    "sha256": "a5e98edd30d6211ed6d5a5eb4b2390fc0aa44d5773d8e36e66955900084ef407"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/platforms/castle_plat_right.png",
+    "path": "30/vol3/platforms/castle_plat_right.png",
+    "sha256": "3fbcfeae1c41752fb24b1c61b666f25022db1335f6080144e74bef0a68e10705"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/platforms/desert_plat_left.png",
+    "path": "30/vol3/platforms/desert_plat_left.png",
+    "sha256": "1bb7fb5413163f27c99ebe10c4c8cb9a54e60755f0997e81cc6875192845d5b3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/platforms/desert_plat_mid.png",
+    "path": "30/vol3/platforms/desert_plat_mid.png",
+    "sha256": "15f028c26cc1f755d392826fd0e5433309b7f84ed75f5bbdf2148926b64ae9fc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/platforms/desert_plat_right.png",
+    "path": "30/vol3/platforms/desert_plat_right.png",
+    "sha256": "ff8a0c450344a435684a5da293864f17bfbe60043ba95ef4c76bf29d400373be"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/platforms/ice_plat_left.png",
+    "path": "30/vol3/platforms/ice_plat_left.png",
+    "sha256": "de40d5957e8bed44a784d6256e577998b0127dfb90b792d8229c35e87af2a047"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/platforms/ice_plat_mid.png",
+    "path": "30/vol3/platforms/ice_plat_mid.png",
+    "sha256": "44ae2d979f3a7b4cfe1d89901af228ad6b08963ece079f352df6d42fbc827a9a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/platforms/ice_plat_right.png",
+    "path": "30/vol3/platforms/ice_plat_right.png",
+    "sha256": "f24aa7a89523d4a91652877e5a8df4efce78ceef1e4feeaed13de0cf953cd694"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/platforms/swamp_plat_left.png",
+    "path": "30/vol3/platforms/swamp_plat_left.png",
+    "sha256": "9530b4a3bc862d4d99880dfe5d15e1da11a9265b08bc44e45963ddb5585a91ee"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/platforms/swamp_plat_mid.png",
+    "path": "30/vol3/platforms/swamp_plat_mid.png",
+    "sha256": "8d505782a6313a3993f53ee0ee4bb015cdfe8d9fd2fad8f3e8eabed33e1fd79e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/30_OneWay_单向平台/vol3/platforms/swamp_plat_right.png",
+    "path": "30/vol3/platforms/swamp_plat_right.png",
+    "sha256": "e86641bcc56645aa340947a6cabaf90f5afda8a386ae67938cafd5e1d79b736f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/40_Climb_梯子藤蔓/forest/props/ladder.png",
+    "path": "40/forest/props/ladder.png",
+    "sha256": "921db48b77a205546a3ead3629bd183a1439c8793ed711d8ca69953f849339f8"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/40_Climb_梯子藤蔓/forest/props/vine.png",
+    "path": "40/forest/props/vine.png",
+    "sha256": "5030cc8602f5c25fd4bb78ac5c3da53f7241b84bb3885b5b6e40c7d7b6a8a3c3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/40_Climb_梯子藤蔓/vol2/climb/ladder_mid.png",
+    "path": "40/vol2/climb/ladder_mid.png",
+    "sha256": "921db48b77a205546a3ead3629bd183a1439c8793ed711d8ca69953f849339f8"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/40_Climb_梯子藤蔓/vol2/climb/ladder_top.png",
+    "path": "40/vol2/climb/ladder_top.png",
+    "sha256": "8c241cd8fbdccac378fed68b5f844974858374b3ab0eb7dd64dee36f5e3a7550"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/40_Climb_梯子藤蔓/vol2/climb/rope.png",
+    "path": "40/vol2/climb/rope.png",
+    "sha256": "d9b5db710d0db6f1bd02e8b993347f321ff5e985df078d69fb5003b71602f9ef"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/40_Climb_梯子藤蔓/vol2/climb/vine_hanging.png",
+    "path": "40/vol2/climb/vine_hanging.png",
+    "sha256": "5030cc8602f5c25fd4bb78ac5c3da53f7241b84bb3885b5b6e40c7d7b6a8a3c3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/40_Climb_梯子藤蔓/vol3/climb/ladder_mid.png",
+    "path": "40/vol3/climb/ladder_mid.png",
+    "sha256": "921db48b77a205546a3ead3629bd183a1439c8793ed711d8ca69953f849339f8"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/40_Climb_梯子藤蔓/vol3/climb/ladder_top.png",
+    "path": "40/vol3/climb/ladder_top.png",
+    "sha256": "8c241cd8fbdccac378fed68b5f844974858374b3ab0eb7dd64dee36f5e3a7550"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/40_Climb_梯子藤蔓/vol3/climb/rope.png",
+    "path": "40/vol3/climb/rope.png",
+    "sha256": "d9b5db710d0db6f1bd02e8b993347f321ff5e985df078d69fb5003b71602f9ef"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/40_Climb_梯子藤蔓/vol3/climb/vine_hanging.png",
+    "path": "40/vol3/climb/vine_hanging.png",
+    "sha256": "5030cc8602f5c25fd4bb78ac5c3da53f7241b84bb3885b5b6e40c7d7b6a8a3c3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/50_Liquids_液体/custom_liquids/整张动画图/blue.png",
+    "path": "50/custom_liquids/整张动画图/blue.png",
+    "sha256": "844af08c6cac55298b0910003e98c1129f3b545326c8269f7c486556dc8d3831"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/50_Liquids_液体/custom_liquids/整张动画图/crimson.png",
+    "path": "50/custom_liquids/整张动画图/crimson.png",
+    "sha256": "358f163ed20219b82a0611306171c40b8d1c102e42ce8b0453068b45c0fb2164"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/50_Liquids_液体/vol2/liquid/lava_fill.png",
+    "path": "50/vol2/liquid/lava_fill.png",
+    "sha256": "a025827da44ddf72deeff82d432e1ee823bcd0f75aa3a4039c220929a815a945"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/50_Liquids_液体/vol2/liquid/lava_top_a.png",
+    "path": "50/vol2/liquid/lava_top_a.png",
+    "sha256": "317c6d454fff0407067e9f652bacf8de46736e2b72cd2529dc1414f003277c23"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/50_Liquids_液体/vol2/liquid/lava_top_b.png",
+    "path": "50/vol2/liquid/lava_top_b.png",
+    "sha256": "4dcb4b1e44bdca1926ec3176a6f9cd3cdfa2abe278989542b2093bce9760bac8"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/50_Liquids_液体/vol2/liquid/lavafall.png",
+    "path": "50/vol2/liquid/lavafall.png",
+    "sha256": "69fb23658951d0cc4d5e16345d1aa69afde7c5cbbf1da1082a5d3523125ac2d5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/50_Liquids_液体/vol2/动画条带/animated_vol2_lava_surface.png",
+    "path": "50/vol2/动画条带/animated_vol2_lava_surface.png",
+    "sha256": "bc5c219a9681d23727292eed083992bf2fdea4c83c0200b1b959efa3d7b2796e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/50_Liquids_液体/vol3/liquid/swamp_fill.png",
+    "path": "50/vol3/liquid/swamp_fill.png",
+    "sha256": "18b487fed2b11a2aacc8d98197aa1e9d2754a8ee1fe7b8f44133fd9d957fb9d2"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/50_Liquids_液体/vol3/liquid/swamp_top_a.png",
+    "path": "50/vol3/liquid/swamp_top_a.png",
+    "sha256": "1506dd546826f4efbf9cc458a81b9bcb9fca1681567cbda529f8da1a98150720"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/50_Liquids_液体/vol3/liquid/swamp_top_b.png",
+    "path": "50/vol3/liquid/swamp_top_b.png",
+    "sha256": "721e0eb753e6f6bbbd50c50236798201a293f298c2a17a9532b3d34de1bc2476"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/50_Liquids_液体/vol3/动画条带/animated_vol3_swamp_surface.png",
+    "path": "50/vol3/动画条带/animated_vol3_swamp_surface.png",
+    "sha256": "c768990dd5c9c3babbbe698aa1af93325ccc42b9d59a2c70db16504dba3891b1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/forest/hazards_gadgets/spikes.png",
+    "path": "60/forest/hazards_gadgets/spikes.png",
+    "sha256": "2b4bc4f8c939dbc432fac586c7754de11ff7dcb04879f3f189d972c633e9776a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol2/hazards/falling_stalactite.png",
+    "path": "60/vol2/hazards/falling_stalactite.png",
+    "sha256": "17aae0aa0e168467ada17e15ce17a9da9a1e5d3afed22a7a4ca4dc59aa9ff4ab"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol2/hazards/fireball.png",
+    "path": "60/vol2/hazards/fireball.png",
+    "sha256": "6576b66d5e092c1635155ad17d5aefda7fee14dbc03260f54b88fb2aaae42a0d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol2/hazards/saw_blade.png",
+    "path": "60/vol2/hazards/saw_blade.png",
+    "sha256": "0c4c25ae4719313a12280c420b4fd8f011e11750ff4f6e8712d17390c32d2726"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol2/hazards/spikes_down.png",
+    "path": "60/vol2/hazards/spikes_down.png",
+    "sha256": "a2c360729b4199f852da3f3e84149db19c969412d9e648e7274b7e3d15734d8a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol2/hazards/spikes_left.png",
+    "path": "60/vol2/hazards/spikes_left.png",
+    "sha256": "0f028cd304f42f2209614f9bbb9a340513bd9019a49efa9373c89ab87f418ca5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol2/hazards/spikes_right.png",
+    "path": "60/vol2/hazards/spikes_right.png",
+    "sha256": "7ef0c69ba8e9c7b51a89483bd6a5c72ba7d9dda2ca3009971a85cb3e827cbb92"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol2/hazards/spikes_up.png",
+    "path": "60/vol2/hazards/spikes_up.png",
+    "sha256": "6b06168f5e5515461e48c28a90f9b1ec76da6de566e58260ca4c23b49f52b725"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol3/hazards/falling_stalactite.png",
+    "path": "60/vol3/hazards/falling_stalactite.png",
+    "sha256": "17aae0aa0e168467ada17e15ce17a9da9a1e5d3afed22a7a4ca4dc59aa9ff4ab"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol3/hazards/fireball.png",
+    "path": "60/vol3/hazards/fireball.png",
+    "sha256": "6576b66d5e092c1635155ad17d5aefda7fee14dbc03260f54b88fb2aaae42a0d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol3/hazards/saw_blade.png",
+    "path": "60/vol3/hazards/saw_blade.png",
+    "sha256": "0c4c25ae4719313a12280c420b4fd8f011e11750ff4f6e8712d17390c32d2726"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol3/hazards/spikes_down.png",
+    "path": "60/vol3/hazards/spikes_down.png",
+    "sha256": "a2c360729b4199f852da3f3e84149db19c969412d9e648e7274b7e3d15734d8a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol3/hazards/spikes_left.png",
+    "path": "60/vol3/hazards/spikes_left.png",
+    "sha256": "0f028cd304f42f2209614f9bbb9a340513bd9019a49efa9373c89ab87f418ca5"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol3/hazards/spikes_right.png",
+    "path": "60/vol3/hazards/spikes_right.png",
+    "sha256": "7ef0c69ba8e9c7b51a89483bd6a5c72ba7d9dda2ca3009971a85cb3e827cbb92"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/60_Hazards_危险物/vol3/hazards/spikes_up.png",
+    "path": "60/vol3/hazards/spikes_up.png",
+    "sha256": "6b06168f5e5515461e48c28a90f9b1ec76da6de566e58260ca4c23b49f52b725"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/forest/hazards_gadgets/flag.png",
+    "path": "70/forest/hazards_gadgets/flag.png",
+    "sha256": "540bcab641398e1023eff41b43866736f002d24c65cf6c02faeebe4dd540f4c8"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/forest/hazards_gadgets/spring.png",
+    "path": "70/forest/hazards_gadgets/spring.png",
+    "sha256": "75a3fe79c2c3792c1969f0170770fc669d9cbd1a2d2e9dcf95cac461c2598d65"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/forest/pickups/chest.png",
+    "path": "70/forest/pickups/chest.png",
+    "sha256": "232e85bb3f47d55256995d92dcd0a91d81b5401ac10c4bc2bb1dd35ed04c8186"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/forest/pickups/coin.png",
+    "path": "70/forest/pickups/coin.png",
+    "sha256": "3a6d0d6eadef097a57ab299077890a218fa2a551c2d96a6192fbf37fedb30775"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/forest/pickups/gem_blue.png",
+    "path": "70/forest/pickups/gem_blue.png",
+    "sha256": "5f6416615de12a32804404755f6ee39760c731288567f5ee59f54abe7b560b7f"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/forest/pickups/heart.png",
+    "path": "70/forest/pickups/heart.png",
+    "sha256": "e614cf23bc4e04289c0e1087aba759eb9dec4b07d38fc4e4f9af1c616e8ab1bc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/collectibles/coin_spin_0.png",
+    "path": "70/vol2/collectibles/coin_spin_0.png",
+    "sha256": "733cd6cadcc05449f4d6c2bbdf4044931c49f6f02f3f127af212a4591d84a73a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/collectibles/coin_spin_1.png",
+    "path": "70/vol2/collectibles/coin_spin_1.png",
+    "sha256": "cb4bc575ba2a95daf78aebe7be4f2da5925503d07970f048ceb489df3dc2d626"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/collectibles/coin_spin_2.png",
+    "path": "70/vol2/collectibles/coin_spin_2.png",
+    "sha256": "75d31faebc8d18eb9d20d83d23c13997b941212cfc58534ca149848943e2eaad"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/collectibles/coin_spin_3.png",
+    "path": "70/vol2/collectibles/coin_spin_3.png",
+    "sha256": "cb4bc575ba2a95daf78aebe7be4f2da5925503d07970f048ceb489df3dc2d626"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/collectibles/gem_green.png",
+    "path": "70/vol2/collectibles/gem_green.png",
+    "sha256": "17bf26ae0b6765632cec99c99c00a4fc50edc3c6908eb80a1a788573a7c3d691"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/collectibles/gem_red.png",
+    "path": "70/vol2/collectibles/gem_red.png",
+    "sha256": "30df96dc282bfeeaa037a8bbab08e66a9b3001b8d2ece461291ab3e3068e838a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/collectibles/heart.png",
+    "path": "70/vol2/collectibles/heart.png",
+    "sha256": "e614cf23bc4e04289c0e1087aba759eb9dec4b07d38fc4e4f9af1c616e8ab1bc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/collectibles/key_gold.png",
+    "path": "70/vol2/collectibles/key_gold.png",
+    "sha256": "9abb45623743d20b94ec7e3d31f7182692de038a739e947e3e7619b8b49320f1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/collectibles/star.png",
+    "path": "70/vol2/collectibles/star.png",
+    "sha256": "b1883d918ab7705db4996663670ccec487cedf995d8d741cde9a0c8b7d134fbe"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/doors/door_closed.png",
+    "path": "70/vol2/doors/door_closed.png",
+    "sha256": "5985aa3e2078a938ee16efa5c8a3dca86bbac825b2d9e70ffb66ea63fa3cd4c0"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/doors/door_locked.png",
+    "path": "70/vol2/doors/door_locked.png",
+    "sha256": "832fcb314ffa19b53cbb87450007ab7dc12865dceab9ba648ec67acd4c5d3f53"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/doors/door_open.png",
+    "path": "70/vol2/doors/door_open.png",
+    "sha256": "b08a2e48221de8d6d4bae9af04cb2c2092c610051e733be0f2aa61be62d24f40"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/doors/exit_sign.png",
+    "path": "70/vol2/doors/exit_sign.png",
+    "sha256": "46663d5d9559246610c15f5c210b87318a151d01c7f9c3ffe1c7f4022fa4ced6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/gadgets/button_pressed.png",
+    "path": "70/vol2/gadgets/button_pressed.png",
+    "sha256": "6967f73ff687e5cab21d3683c362881108a78a61ab8899b9a913b3b966586637"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/gadgets/button_up.png",
+    "path": "70/vol2/gadgets/button_up.png",
+    "sha256": "7c32b25b92f46e06766ead497e11c42ccaf37909393dc8c14436c6cf6db7e3d6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/gadgets/checkpoint_off.png",
+    "path": "70/vol2/gadgets/checkpoint_off.png",
+    "sha256": "4a3b3d8b90bf4cf2156788dcf567832314b353177d087549feb907dc22ae4c8d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/gadgets/checkpoint_on.png",
+    "path": "70/vol2/gadgets/checkpoint_on.png",
+    "sha256": "3aeb20828c7942947bd9c1478d60813aaa731020b42e75d161728ed4dc028d3e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/gadgets/lever_off.png",
+    "path": "70/vol2/gadgets/lever_off.png",
+    "sha256": "a8e8557c3c7a70924ff387aab4f2062ae12a9401fea6834d40dbe79741999864"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/gadgets/lever_on.png",
+    "path": "70/vol2/gadgets/lever_on.png",
+    "sha256": "0e3cbc9c299b41d3ec44f9e9a0b234d9bb05a529688513a4b81e2e59b1cf2d1e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/gadgets/spring_extended.png",
+    "path": "70/vol2/gadgets/spring_extended.png",
+    "sha256": "74fc510ec52ede1ced28f095276bdd78087f62413d0db84b33d6df9d5af221d4"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/gadgets/spring_idle.png",
+    "path": "70/vol2/gadgets/spring_idle.png",
+    "sha256": "9bb783c3798a12c60560272bd643f345c79302ae369ea15744168c95762280f3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/动画条带/animated_vol2_checkpoint_preview.png",
+    "path": "70/vol2/动画条带/animated_vol2_checkpoint_preview.png",
+    "sha256": "e72dd325001f5884bc1fa5479d78ca7d3bc0db57e7f5ca487ee650335aaf8081"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/动画条带/animated_vol2_coin_spin.png",
+    "path": "70/vol2/动画条带/animated_vol2_coin_spin.png",
+    "sha256": "1dd5227dc2bf7a11f1df450e70e187e219718ebb28454f9920059debebce8e37"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol2/动画条带/animated_vol2_spring_preview.png",
+    "path": "70/vol2/动画条带/animated_vol2_spring_preview.png",
+    "sha256": "c1732f127f0804e6a85a81d1810811940b772d0c0672f44b114932c3d2276a07"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/collectibles/coin_spin_0.png",
+    "path": "70/vol3/collectibles/coin_spin_0.png",
+    "sha256": "733cd6cadcc05449f4d6c2bbdf4044931c49f6f02f3f127af212a4591d84a73a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/collectibles/coin_spin_1.png",
+    "path": "70/vol3/collectibles/coin_spin_1.png",
+    "sha256": "cb4bc575ba2a95daf78aebe7be4f2da5925503d07970f048ceb489df3dc2d626"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/collectibles/coin_spin_2.png",
+    "path": "70/vol3/collectibles/coin_spin_2.png",
+    "sha256": "75d31faebc8d18eb9d20d83d23c13997b941212cfc58534ca149848943e2eaad"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/collectibles/coin_spin_3.png",
+    "path": "70/vol3/collectibles/coin_spin_3.png",
+    "sha256": "cb4bc575ba2a95daf78aebe7be4f2da5925503d07970f048ceb489df3dc2d626"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/collectibles/gem_green.png",
+    "path": "70/vol3/collectibles/gem_green.png",
+    "sha256": "17bf26ae0b6765632cec99c99c00a4fc50edc3c6908eb80a1a788573a7c3d691"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/collectibles/gem_red.png",
+    "path": "70/vol3/collectibles/gem_red.png",
+    "sha256": "30df96dc282bfeeaa037a8bbab08e66a9b3001b8d2ece461291ab3e3068e838a"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/collectibles/heart.png",
+    "path": "70/vol3/collectibles/heart.png",
+    "sha256": "e614cf23bc4e04289c0e1087aba759eb9dec4b07d38fc4e4f9af1c616e8ab1bc"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/collectibles/key_gold.png",
+    "path": "70/vol3/collectibles/key_gold.png",
+    "sha256": "9abb45623743d20b94ec7e3d31f7182692de038a739e947e3e7619b8b49320f1"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/collectibles/star.png",
+    "path": "70/vol3/collectibles/star.png",
+    "sha256": "b1883d918ab7705db4996663670ccec487cedf995d8d741cde9a0c8b7d134fbe"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/doors/door_closed.png",
+    "path": "70/vol3/doors/door_closed.png",
+    "sha256": "5985aa3e2078a938ee16efa5c8a3dca86bbac825b2d9e70ffb66ea63fa3cd4c0"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/doors/door_locked.png",
+    "path": "70/vol3/doors/door_locked.png",
+    "sha256": "832fcb314ffa19b53cbb87450007ab7dc12865dceab9ba648ec67acd4c5d3f53"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/doors/door_open.png",
+    "path": "70/vol3/doors/door_open.png",
+    "sha256": "b08a2e48221de8d6d4bae9af04cb2c2092c610051e733be0f2aa61be62d24f40"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/doors/exit_sign.png",
+    "path": "70/vol3/doors/exit_sign.png",
+    "sha256": "46663d5d9559246610c15f5c210b87318a151d01c7f9c3ffe1c7f4022fa4ced6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/gadgets/button_pressed.png",
+    "path": "70/vol3/gadgets/button_pressed.png",
+    "sha256": "6967f73ff687e5cab21d3683c362881108a78a61ab8899b9a913b3b966586637"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/gadgets/button_up.png",
+    "path": "70/vol3/gadgets/button_up.png",
+    "sha256": "7c32b25b92f46e06766ead497e11c42ccaf37909393dc8c14436c6cf6db7e3d6"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/gadgets/checkpoint_off.png",
+    "path": "70/vol3/gadgets/checkpoint_off.png",
+    "sha256": "4a3b3d8b90bf4cf2156788dcf567832314b353177d087549feb907dc22ae4c8d"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/gadgets/checkpoint_on.png",
+    "path": "70/vol3/gadgets/checkpoint_on.png",
+    "sha256": "3aeb20828c7942947bd9c1478d60813aaa731020b42e75d161728ed4dc028d3e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/gadgets/lever_off.png",
+    "path": "70/vol3/gadgets/lever_off.png",
+    "sha256": "a8e8557c3c7a70924ff387aab4f2062ae12a9401fea6834d40dbe79741999864"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/gadgets/lever_on.png",
+    "path": "70/vol3/gadgets/lever_on.png",
+    "sha256": "0e3cbc9c299b41d3ec44f9e9a0b234d9bb05a529688513a4b81e2e59b1cf2d1e"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/gadgets/spring_extended.png",
+    "path": "70/vol3/gadgets/spring_extended.png",
+    "sha256": "74fc510ec52ede1ced28f095276bdd78087f62413d0db84b33d6df9d5af221d4"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/gadgets/spring_idle.png",
+    "path": "70/vol3/gadgets/spring_idle.png",
+    "sha256": "9bb783c3798a12c60560272bd643f345c79302ae369ea15744168c95762280f3"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/动画条带/animated_vol3_checkpoint_preview.png",
+    "path": "70/vol3/动画条带/animated_vol3_checkpoint_preview.png",
+    "sha256": "e72dd325001f5884bc1fa5479d78ca7d3bc0db57e7f5ca487ee650335aaf8081"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/动画条带/animated_vol3_coin_spin.png",
+    "path": "70/vol3/动画条带/animated_vol3_coin_spin.png",
+    "sha256": "1dd5227dc2bf7a11f1df450e70e187e219718ebb28454f9920059debebce8e37"
+  },
+  {
+    "original": "游戏贴图_完整修正版/4倍尺寸/修改素材/按用途分类/70_Interactables_交互标记/vol3/动画条带/animated_vol3_spring_preview.png",
+    "path": "70/vol3/动画条带/animated_vol3_spring_preview.png",
+    "sha256": "c1732f127f0804e6a85a81d1810811940b772d0c0672f44b114932c3d2276a07"
+  }
+]

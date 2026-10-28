@@ -6,3 +6,11 @@ addons/.godot_ai_update/
 export_credentials.cfg
 __pycache__/
 *.py[cod]
+
+# Local-only editor installations and export credentials
+addons/godot-git-plugin/
+addons/local_dev_tools/
+addons/godot_ai/123D_Godot/
+*.log
+.env
+.env.*

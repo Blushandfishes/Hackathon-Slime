@@ -1,0 +1,45 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/tnt_chest.gd" id="1_chest"]
+[ext_resource type="Texture2D" path="res://assets/tiles/forest/native/pickups/chest.png" id="2_art"]
+
+[sub_resource type="RectangleShape2D" id="Shape_pickup"]
+size = Vector2(10, 9)
+
+[sub_resource type="AtlasTexture" id="Atlas_lid"]
+atlas = ExtResource("2_art")
+region = Rect2(0, 0, 16, 8)
+
+[sub_resource type="AtlasTexture" id="Atlas_base"]
+atlas = ExtResource("2_art")
+region = Rect2(0, 8, 16, 8)
+
+[node name="TNTChest" type="Area2D"]
+texture_filter = 1
+z_index = 6
+collision_layer = 0
+collision_mask = 4
+script = ExtResource("1_chest")
+
+[node name="PickupShape" type="CollisionShape2D" parent="."]
+position = Vector2(0, -4.5)
+shape = SubResource("Shape_pickup")
+
+[node name="Closed" type="Sprite2D" parent="."]
+position = Vector2(0, -4)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_art")
+
+[node name="Open" type="Node2D" parent="."]
+visible = false
+
+[node name="Base" type="Sprite2D" parent="Open"]
+position = Vector2(0, -2)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("Atlas_base")
+
+[node name="Lid" type="Sprite2D" parent="Open"]
+position = Vector2(-1, -8)
+rotation = -0.2
+scale = Vector2(0.5, 0.5)
+texture = SubResource("Atlas_lid")

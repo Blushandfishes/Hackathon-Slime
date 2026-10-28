@@ -1,0 +1,138 @@
+{
+	"cell_size": [
+		32,
+		32
+	],
+	"columns": 6,
+	"filter": "nearest",
+	"frames": [
+		{
+			"body_rect": [
+				6,
+				8,
+				20,
+				18
+			],
+			"feet_pivot": [
+				16,
+				26
+			],
+			"file": "slime_idle_32.png",
+			"name": "idle",
+			"sheet_rect": [
+				0,
+				0,
+				32,
+				32
+			]
+		},
+		{
+			"body_rect": [
+				6,
+				8,
+				20,
+				18
+			],
+			"feet_pivot": [
+				16,
+				26
+			],
+			"file": "slime_look_left_32.png",
+			"name": "look_left",
+			"sheet_rect": [
+				32,
+				0,
+				32,
+				32
+			]
+		},
+		{
+			"body_rect": [
+				6,
+				8,
+				20,
+				18
+			],
+			"feet_pivot": [
+				16,
+				26
+			],
+			"file": "slime_look_right_32.png",
+			"name": "look_right",
+			"sheet_rect": [
+				64,
+				0,
+				32,
+				32
+			]
+		},
+		{
+			"body_rect": [
+				6,
+				8,
+				20,
+				18
+			],
+			"feet_pivot": [
+				16,
+				26
+			],
+			"file": "slime_blink_32.png",
+			"name": "blink",
+			"sheet_rect": [
+				96,
+				0,
+				32,
+				32
+			]
+		},
+		{
+			"body_rect": [
+				7,
+				6,
+				18,
+				20
+			],
+			"feet_pivot": [
+				16,
+				26
+			],
+			"file": "slime_airborne_32.png",
+			"name": "airborne",
+			"sheet_rect": [
+				128,
+				0,
+				32,
+				32
+			]
+		},
+		{
+			"body_rect": [
+				5,
+				10,
+				23,
+				16
+			],
+			"feet_pivot": [
+				16,
+				26
+			],
+			"file": "slime_landing_32.png",
+			"name": "landing",
+			"sheet_rect": [
+				160,
+				0,
+				32,
+				32
+			]
+		}
+	],
+	"image_size": [
+		192,
+		32
+	],
+	"note": "Exact renderer snapshots; these are available poses, not a timed animation loop.",
+	"rows": 1,
+	"source": "DimensionPrototype/scripts/world.gd::_draw_slime",
+	"texture": "slime_base_sheet.png"
+}

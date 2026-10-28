@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/tnt_charge.gd" id="1_charge"]
+[ext_resource type="Texture2D" path="res://assets/tnt/source/史莱姆_TNT四向无翻滚/共用爆炸特效_32x32/effect_00.png" id="2_bomb"]
+[ext_resource type="SpriteFrames" path="res://assets/tnt/explosion_frames.tres" id="3_explosion"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(8, 6.6666667)
+
+[node name="TNTCharge" type="CharacterBody2D" groups=["tnt_charges"]]
+texture_filter = 1
+z_index = 21
+collision_layer = 0
+collision_mask = 3
+floor_snap_length = 1.0
+safe_margin = 0.02
+script = ExtResource("1_charge")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_body")
+
+[node name="Bomb" type="Sprite2D" parent="."]
+texture = ExtResource("2_bomb")
+scale = Vector2(0.6666667, 0.6666667)
+offset = Vector2(0, -5)
+
+[node name="Explosion" type="AnimatedSprite2D" parent="."]
+visible = false
+z_index = 12
+scale = Vector2(2, 2)
+sprite_frames = ExtResource("3_explosion")
+animation = &"explode"

@@ -1,0 +1,15 @@
+生成方式：内置 imagegen。以下为 TNT 与爆炸特效图集的实际提示词。角色沿用用户原有蓝色像素素材。
+
+Use case: stylized-concept.
+Asset type: ONE pixel-art sprite sheet for a harmless cartoon explosion animation in a 2D low-resolution game.
+Create a tightly structured sheet with EXACTLY 8 separate sprites on a regular 4-column by 2-row grid, read left to right top to bottom. Every cell is identically square with ample transparent margins, no overlaps across cell boundaries. Entire sheet aspect ratio exactly 2:1.
+Render as genuine low-resolution pixel art on a virtual 128x64 grid: each cell is 32x32 logical pixels. Enlarge only using hard square nearest-neighbor pixels. Minimal shading, limited warm red/orange/yellow and cool gray palette, no antialiasing, no gradients, no soft painted detail.
+Cell 1: a small squat red cartoon TNT crate, front view, black outline, white central band with tiny simple dark "TNT" pixel lettering, a very short dark unlit fuse on top. Crate body about 16 logical pixels square within the 32x32 cell.
+Cell 2: identical red TNT crate with a lit fuse and two tiny yellow-orange pixel sparks, unchanged body proportions and position.
+Cell 3: the crate has vanished; a small white-yellow four-point impact flash, about 12 pixels across.
+Cell 4: a chunky round orange-yellow-white cartoon explosion burst, about 25 pixels across, several short blocky radial rays, no objects or debris.
+Cell 5: the burst has expanded into a broken orange rim and muted warm-gray smoke tufts, center beginning to clear, about 27 pixels across.
+Cell 6: three loosely clustered chunky gray smoke puffs, orange gone, about 24 pixels across.
+Cell 7: smaller fading light gray smoke puffs, about 17 pixels across.
+Cell 8: two tiny final smoke puffs and two small dust pixels, about 10 pixels across.
+The images are visual game-effect assets only. Transparent alpha background throughout, including space between sprites. NO checkerboard painted into the image, no labels, no numbered cells, no grid lines, no ground, no background scene, no characters, no UI, no additional text besides the TNT lettering. Keep each sprite strictly inside its own grid cell.

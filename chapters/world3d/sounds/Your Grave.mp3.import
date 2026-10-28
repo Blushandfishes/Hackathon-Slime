@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dpsv6utq181e3"
+path="res://.godot/imported/Your Grave.mp3-538f1e7584f9bb628aa39edd2cc59899.mp3str"
+
+[deps]
+
+source_file="res://chapters/world3d/sounds/Your Grave.mp3"
+dest_files=["res://.godot/imported/Your Grave.mp3-538f1e7584f9bb628aa39edd2cc59899.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

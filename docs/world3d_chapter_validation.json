@@ -1,0 +1,12 @@
+{
+	"checks": 39,
+	"errors": [],
+	"passed": true,
+	"scenes": [
+		"res://chapters/world3d/scenes/main.tscn",
+		"res://chapters/world3d/scenes/room_2.tscn",
+		"res://chapters/world3d/scenes/room_3.tscn",
+		"res://chapters/world3d/scenes/boss.tscn",
+		"res://chapters/world3d/scenes/end.tscn"
+	]
+}

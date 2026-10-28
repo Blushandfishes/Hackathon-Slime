@@ -1,0 +1,8 @@
+Godot 4.7.2 optimized Windows x64 release template
+Official source commit: ed1daf0bf001b61586d9930840f2f1394092c079
+Source archive: https://codeload.github.com/godotengine/godot/zip/ed1daf0bf001b61586d9930840f2f1394092c079
+Compiler: Microsoft Visual Studio 18 Community, MSVC14.51 / Windows SDK10.0.26100.0
+Build: python -m SCons -j12 progress=no platform=windows target=template_release arch=x86_64 optimize=size_extra lto=full vulkan=no d3d12=no metal=no opengl3=yes angle=no accesskit=no sdl=no winrt=no
+Additional project-specific build flags: custom.py
+Retained: 2D/3D rendering, OpenGL compatibility, Jolt Physics3D, GodotPhysics2D, full advanced text and GUI, GDScript, textures and MP3/OGG/WAV audio.
+No executable compression packer used.

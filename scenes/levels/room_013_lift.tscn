@@ -1,0 +1,66 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/room_013_lift.gd" id="1_lift"]
+[ext_resource type="Texture2D" path="res://assets/tiles/vol2/native/gadgets/lever_off.png" id="2_lever"]
+[ext_resource type="Texture2D" path="res://assets/tiles/vol2/native/moving_platform/metal_left.png" id="3_left"]
+[ext_resource type="Texture2D" path="res://assets/tiles/vol2/native/moving_platform/metal_mid.png" id="4_mid"]
+[ext_resource type="Texture2D" path="res://assets/tiles/vol2/native/moving_platform/metal_right.png" id="5_right"]
+
+[sub_resource type="RectangleShape2D" id="Shape_lever"]
+size = Vector2(12, 10)
+
+[sub_resource type="RectangleShape2D" id="Shape_platform"]
+size = Vector2(32, 1.5)
+
+[node name="Room013Lift" type="Node2D"]
+texture_filter = 1
+script = ExtResource("1_lift")
+metadata/room_number = 13
+
+[node name="Spawn" type="Marker2D" parent="."]
+position = Vector2(300, 120)
+
+[node name="Lever" type="Area2D" parent="."]
+position = Vector2(284, 116)
+collision_layer = 0
+collision_mask = 4
+
+[node name="Trigger" type="CollisionShape2D" parent="Lever"]
+shape = SubResource("Shape_lever")
+
+[node name="Visual" type="Sprite2D" parent="Lever"]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_lever")
+
+[node name="Platform" type="AnimatableBody2D" parent="."]
+position = Vector2(200, 153.5)
+z_index = 3
+collision_layer = 2
+collision_mask = 4
+sync_to_physics = true
+
+[node name="Shape" type="CollisionShape2D" parent="Platform"]
+position = Vector2(16, 0.75)
+shape = SubResource("Shape_platform")
+one_way_collision = true
+one_way_collision_margin = 1.0
+
+[node name="Tile0" type="Sprite2D" parent="Platform"]
+position = Vector2(4, 2.5)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_left")
+
+[node name="Tile1" type="Sprite2D" parent="Platform"]
+position = Vector2(12, 2.5)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_mid")
+
+[node name="Tile2" type="Sprite2D" parent="Platform"]
+position = Vector2(20, 2.5)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_right")
+
+[node name="Tile3" type="Sprite2D" parent="Platform"]
+position = Vector2(28, 2.5)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_right")

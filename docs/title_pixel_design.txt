@@ -1,0 +1,8 @@
+维世界 · 菜单像素标题
+
+使用内置 image_gen 工具制作，参考本项目 014 房间的像素地图与蓝色史莱姆。
+透明 PNG 位于 assets/ui/title_pixel.png，菜单使用最近邻过滤显示。
+上方原有黑客松标志及开始游戏、一维展开的流程保留。
+
+生成提示词：
+Use case: logo-brand. Create a finished transparent PNG title logo for a Chinese pixel-art platform adventure game about unfolding dimensions. Exact and ONLY text: 维世界 . The three Chinese characters must be correctly formed, unmistakable and very legible; set in a single straight horizontal row. Use the supplied GAME SCREENSHOT solely as the style and palette reference: square-pixel sprites, cyan slime, muted stone brick dungeon and dark navy surroundings. Design large chunky custom Chinese PIXEL lettering, built on a consistent square grid with stair-step corners, no smooth curved outline, no anti-aliased illustration look. Pale icy cyan front faces with sparse white pixel highlights, slate-blue extruded edges offset slightly down-right, a deep navy one-pixel-style outline. A few subtle rectangular planar slice details in the letter depth evoke the game's dimensions. Restrained colors, limited 8–12-color sprite palette, clean retro game wordmark, flat crisp pixels. Each character should dominate its own square block and remain readable when the overall logo is displayed around 430 pixels wide. Compact wide composition, exactly three characters, generous transparent outer margin. No subtitle, no English, no extra glyphs, no decorative banner, no hackathon or esports style, no neon glow, no cloud, no scenery, no mascots, no stars, no soft gradients. Genuine transparent alpha outside the title.

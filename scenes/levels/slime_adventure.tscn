@@ -1,0 +1,50 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/whitebox_test1.tscn" id="1_map"]
+[ext_resource type="Script" path="res://scripts/gameplay/slime_adventure.gd" id="2_game"]
+[ext_resource type="PackedScene" path="res://scenes/player/normal_slime.tscn" id="3_slime"]
+[ext_resource type="PackedScene" path="res://scenes/tests/room_007_test.tscn" id="4_test"]
+[ext_resource type="PackedScene" path="res://scenes/levels/room_014_slice_wall.tscn" id="5_wall"]
+[ext_resource type="PackedScene" path="res://scenes/levels/room_019_tnt.tscn" id="6_room019"]
+[ext_resource type="PackedScene" path="res://scenes/items/tnt_chest.tscn" id="7_chest"]
+[ext_resource type="Script" path="res://scripts/items/tnt_ability.gd" id="8_tnt"]
+[ext_resource type="PackedScene" path="res://scenes/levels/room_013_lift.tscn" id="9_lift"]
+[ext_resource type="PackedScene" path="res://scenes/levels/room_017_breakable.tscn" id="10_breakable"]
+[ext_resource type="PackedScene" path="res://scenes/levels/room_001_breakable.tscn" id="11_soil"]
+[ext_resource type="Script" path="res://scripts/gameplay/dimension_gate_3d.gd" id="12_gate"]
+
+[node name="SlimeAdventure" instance=ExtResource("1_map")]
+script = ExtResource("2_game")
+preview_room = Vector2i(5, 1)
+show_guides_in_game = false
+show_preview_hud = false
+
+[node name="Room007" parent="." instance=ExtResource("4_test")]
+position = Vector2(1920, 0)
+
+[node name="NormalSlime" parent="." instance=ExtResource("3_slime")]
+position = Vector2(1764, 272)
+
+[node name="SliceWall" parent="." instance=ExtResource("5_wall")]
+
+[node name="Room019" parent="." instance=ExtResource("6_room019")]
+position = Vector2(640, 352)
+
+[node name="TNTChest" parent="Room019" instance=ExtResource("7_chest")]
+position = Vector2(124, 136)
+
+[node name="TNTAbility" type="Node2D" parent="."]
+script = ExtResource("8_tnt")
+player_path = NodePath("../NormalSlime")
+
+[node name="Room013" parent="." instance=ExtResource("9_lift")]
+position = Vector2(1280, 176)
+
+[node name="Room017" parent="." instance=ExtResource("10_breakable")]
+position = Vector2(0, 352)
+
+[node name="Room001" parent="." instance=ExtResource("11_soil")]
+
+[node name="DimensionGate" type="Node2D" parent="."]
+position = Vector2(276, 124)
+script = ExtResource("12_gate")

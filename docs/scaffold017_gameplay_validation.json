@@ -1,0 +1,6 @@
+{
+	"checks": 27,
+	"errors": [],
+	"failures": 0,
+	"scenario": "Real main-scene physical input, one-way scaffold, TNT fuse/pause, room017 destruction and session lifecycle"
+}

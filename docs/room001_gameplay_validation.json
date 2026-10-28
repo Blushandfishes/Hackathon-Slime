@@ -1,0 +1,6 @@
+{
+	"checks": 22,
+	"errors": [],
+	"failures": 0,
+	"scenario": "Real main scene F12, physical mouse TNT, two-second fuse, soil traversal, stone protection and session lifecycle"
+}

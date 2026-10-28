@@ -1,0 +1,210 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://chapters/world3d/scripts/player.gd" id="1"]
+[ext_resource type="PackedScene" path="res://chapters/world3d/models/man.tscn" id="2"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/25d_player_climb_1.png" id="3"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/25d_player_climb_2.png" id="4"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/25d_player_idle.png" id="5"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/2d_player_jump.png" id="6"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/25d_player_side_1.png" id="7"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/25d_player_side_2.png" id="8"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/25d_player_1.png" id="9"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/25d_player_front_1.png" id="10"]
+[ext_resource type="Texture2D" path="res://chapters/world3d/textures/25d_player_front_2.png" id="11"]
+[ext_resource type="Script" path="res://chapters/world3d/scripts/slime_visual.gd" id="12_slime"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_volume"]
+points = PackedVector3Array(-0.33, -0.55, -0.33, 0.33, -0.55, -0.33, 0.33, -0.55, 0.33, -0.33, -0.55, 0.33, -0.45, -0.4, -0.45, 0.45, -0.4, -0.45, 0.45, -0.4, 0.45, -0.45, -0.4, 0.45, -0.45, 0.55, -0.45, 0.45, 0.55, -0.45, 0.45, 0.55, 0.45, -0.45, 0.55, 0.45)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qhqgy"]
+size = Vector3(0.9, 1.0, 100)
+
+[sub_resource type="Animation" id="Animation_qhqgy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [-0.2]
+}
+
+[sub_resource type="Animation" id="Animation_g2els"]
+resource_name = "walk"
+length = 0.2
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [-0.2, 0.2, -0.2]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qhqgy"]
+_data = {
+&"RESET": SubResource("Animation_qhqgy"),
+&"walk": SubResource("Animation_g2els")
+}
+
+[sub_resource type="SphereMesh" id="SphereMesh_g2els"]
+radius = 0.1
+height = 0.2
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4ni07"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}],
+"loop": true,
+"name": &"climbing",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6")
+}],
+"loop": false,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7")
+}],
+"loop": true,
+"name": &"side_idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7")
+}],
+"loop": true,
+"name": &"side_walk",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_d2wvv"]
+radius = 0.4
+
+[node name="player" type="CharacterBody3D" unique_id=1724675261]
+collision_layer = 5
+floor_stop_on_slope = false
+floor_constant_speed = true
+floor_block_on_wall = false
+floor_max_angle = 1.3962634
+floor_snap_length = 2.0
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1463472592]
+position = Vector3(0, -0.45, 0)
+shape = SubResource("ConvexPolygonShape3D_volume")
+
+[node name="CollisionShape2D" type="CollisionShape3D" parent="." unique_id=1741138182]
+position = Vector3(0, -0.2, 0)
+shape = SubResource("BoxShape3D_qhqgy")
+disabled = true
+
+[node name="man" parent="." unique_id=2111329316 instance=ExtResource("2")]
+transform = Transform3D(0.65, 0, 0, 0, 0.65, 0, 0, 0, 0.65, 0, -0.2, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="man" unique_id=624926951]
+libraries/ = SubResource("AnimationLibrary_qhqgy")
+
+[node name="footsteps" type="Node3D" parent="man" unique_id=569581494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.108, 0)
+
+[node name="1" type="MeshInstance3D" parent="man/footsteps" unique_id=1916088929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20390813, 0, 0)
+cast_shadow = 3
+mesh = SubResource("SphereMesh_g2els")
+
+[node name="2" type="MeshInstance3D" parent="man/footsteps" unique_id=1453378785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.204, 0, 0)
+cast_shadow = 3
+mesh = SubResource("SphereMesh_g2els")
+
+[node name="25d_raycast_down" type="RayCast3D" parent="." unique_id=1572442411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0.18127298)
+target_position = Vector3(0, -2.9, 0)
+
+[node name="25d_raycast_up" type="RayCast3D" parent="." unique_id=915765056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, -0.19111165)
+target_position = Vector3(0, -2, 0)
+
+[node name="25d_raycast_left" type="RayCast3D" parent="." unique_id=43879723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, -0.5, -0.07364631)
+target_position = Vector3(0, -2.9, 0)
+
+[node name="25d_raycast_right" type="RayCast3D" parent="." unique_id=1467600903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, -0.5, -0.07364631)
+target_position = Vector3(0, -2.9, 0)
+
+[node name="25d_chara" type="AnimatedSprite3D" parent="." unique_id=230806017]
+transform = Transform3D(0.895, 0, 0, 0, 1.26, 0, 0, 0, 1, 0, 0, 0)
+visible = false
+pixel_size = 0.08
+alpha_cut = 1
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_4ni07")
+animation = &"walk"
+autoplay = "idle"
+
+[node name="2d_block_area" type="Area3D" parent="." unique_id=959713958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5311755, 0)
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="2d_block_area" unique_id=2063879929]
+shape = SubResource("SphereShape3D_d2wvv")
+
+[node name="SlimeVisual" type="Node3D" parent="."]
+script = ExtResource("12_slime")
+
+[connection signal="animation_finished" from="man/AnimationPlayer" to="." method="_player_walk_anim_finished"]
+
+[editable path="man"]

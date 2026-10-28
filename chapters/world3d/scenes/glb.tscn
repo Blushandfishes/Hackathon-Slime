@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://chapters/world3d/scripts/glb.gd" id="1"]
+
+[node name="Glb" type="Node" unique_id=680411637]
+script = ExtResource("1")
+
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=872236916]
+volume_db = -19.0
+
+[node name="sfx" type="AudioStreamPlayer" parent="." unique_id=2071967393]
+volume_db = -5.0
+max_polyphony = 10
+
+[node name="sfx_jump" type="AudioStreamPlayer" parent="."]
+volume_db = -5.0
+max_polyphony = 2
+
+[node name="sfx_typing" type="AudioStreamPlayer" parent="." unique_id=1157889300]
+volume_db = -5.0
+max_polyphony = 10
+
+[node name="sfx_step" type="AudioStreamPlayer" parent="." unique_id=2137467054]
+volume_db = -5.0
+max_polyphony = 10
+
+[node name="sfx_kotto" type="AudioStreamPlayer" parent="." unique_id=355414592]
+volume_db = -5.0
+max_polyphony = 10
+
+[node name="sfx_slice1" type="AudioStreamPlayer" parent="." unique_id=1937074315]
+volume_db = -5.0
+max_polyphony = 10
+
+[node name="sfx_slice2" type="AudioStreamPlayer" parent="." unique_id=858499862]
+volume_db = -5.0
+max_polyphony = 10
+
+[node name="sfx_piu" type="AudioStreamPlayer" parent="." unique_id=321551966]
+volume_db = -5.0
+max_polyphony = 10
+
+[connection signal="finished" from="music" to="." method="_on_music_finished"]

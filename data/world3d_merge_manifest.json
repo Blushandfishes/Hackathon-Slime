@@ -1,0 +1,3060 @@
+{
+  "source_project": "123D-动物守卫版-Godot与素材/123D_Godot",
+  "destination": "res://chapters/world3d/",
+  "files": [
+    {
+      "path": "favicon.ico",
+      "source_sha256": "989965db91e5b7b5674b63ba02a3e6e9d70d0364afe042f327233b43da2ae97d"
+    },
+    {
+      "path": "icon.png",
+      "source_sha256": "aa6df10b2f99175fa6a6cdbbff30324f69bf480ff9b0f898fb6faedf91c96d43"
+    },
+    {
+      "path": "icon.svg",
+      "source_sha256": "cf1085ba795801208896aa2a28b915312bb9e4f68e37a905b249d6bd526ef3ef"
+    },
+    {
+      "path": "修正版说明.txt",
+      "source_sha256": "6e01d18590a9614ac6416213a82f22ecb6cb0d9982b8f15edc942a776f0e0c07"
+    },
+    {
+      "path": "史莱姆版说明.txt",
+      "source_sha256": "03f03e341ffc44c8aadc8840da0a57ed6d4ba99779433c71fc95afadc6522180"
+    },
+    {
+      "path": "地编使用说明.txt",
+      "source_sha256": "59e2fc65ff458860c9f704f01c890309d7e1c8fbcf1144c6f8dc846d1f04b65d"
+    },
+    {
+      "path": "models/bob.png",
+      "source_sha256": "db994514d6121f9ed6c6f01dbd76ecde45748ee6364e8c6cd03c19ac5fc1f7cf"
+    },
+    {
+      "path": "models/bob.tscn",
+      "source_sha256": "65de8dcb0d986274e684005e356140324344884d78cdc07a4455c570fc0b5426"
+    },
+    {
+      "path": "models/man.tscn",
+      "source_sha256": "157f6a8b4802e7b3d1b241a483801c5c37e462ac083f86723b67dd7eca4da26f"
+    },
+    {
+      "path": "niche/noise.png",
+      "source_sha256": "fefa466a1bbe4426bf2c911072052608cce74915bf15290f2d21a32390dda9eb"
+    },
+    {
+      "path": "niche/Super Joyful.ttf",
+      "source_sha256": "a37e76157702d45aec3789532641fea165bfe9bd6ff750c595e90b27215ef229"
+    },
+    {
+      "path": "scenes/2d_snap_area.tscn",
+      "source_sha256": "eafb06b6b133dc7fb61a2b52de7a9dffcf4bbd0dfb769e08e310c8e0a9f342d3"
+    },
+    {
+      "path": "scenes/block.tscn",
+      "source_sha256": "047850486fa10980b60e75f1b3b0f092bf2e559863f49e704fb02ebc562012e0"
+    },
+    {
+      "path": "scenes/block_fence.tscn",
+      "source_sha256": "86bc9f389de5785a9169fa767b7e7cd60f54b88a0bdeec76cb7e5a4353fce800"
+    },
+    {
+      "path": "scenes/block_lantern.tscn",
+      "source_sha256": "0cf95d108b10cd93281861d82a9a92e8138af4f53676362347260bb9d23b48ee"
+    },
+    {
+      "path": "scenes/block_tree.tscn",
+      "source_sha256": "3f80eef02c3938657fcd115bfa8a9730ed25d07a12db6641a6bace4db42fda91"
+    },
+    {
+      "path": "scenes/block_under.tscn",
+      "source_sha256": "71ccfd748afd7267b500c1fc91419fa7d77e0354a4199aadfaa6e27785058957"
+    },
+    {
+      "path": "scenes/boss.tscn",
+      "source_sha256": "a5f9363df969acca0378bdd92ab23ec1a53259df24ea9c2a1f5d5f0942db5b89"
+    },
+    {
+      "path": "scenes/button_door.tscn",
+      "source_sha256": "cd4e1a3abf07cf6ff825a84ab0ee99b0047785333fc738365d7c1abc64baa855"
+    },
+    {
+      "path": "scenes/cam_root_1.tscn",
+      "source_sha256": "9d90358682267aca1efa9edf79249fac2d909e92257b7f484163686dac50222b"
+    },
+    {
+      "path": "scenes/end.tscn",
+      "source_sha256": "2590a9272ac7ecada1915d39dc706ea3195cef2131a64cba97a945f78bc9adf9"
+    },
+    {
+      "path": "scenes/glb.tscn",
+      "source_sha256": "e45e8b05d37339c6456a7a025f116202bbf78df74973f475a6acee4b5fe0c986"
+    },
+    {
+      "path": "scenes/main.tscn",
+      "source_sha256": "39f3dde737d87e9206a4a2c68958a6bc9b28ffee2f1da90694a0642ed432a72f"
+    },
+    {
+      "path": "scenes/player.tscn",
+      "source_sha256": "7e08ba1a7b82d13ce0ea4ffc2ed4ccd116bbaebba9ea3d3bf462ff6c4ce28e5a"
+    },
+    {
+      "path": "scenes/room_2.tscn",
+      "source_sha256": "22fc0e03ecea23561ecdaed86dab957cfffd2861eb95b39ef983c4fad7b1ffec"
+    },
+    {
+      "path": "scenes/room_3.tscn",
+      "source_sha256": "34dc743e67f136b94300df5ff5906cddc35b8e7d489a75d710e95ee2a65dd1d4"
+    },
+    {
+      "path": "scenes/stair_block.tscn",
+      "source_sha256": "ff6933cd3cf162e28ce66e1eb11dfaacff6c0dfccd0d7fbbabf1fc4da9d134dc"
+    },
+    {
+      "path": "scenes/ui.tscn",
+      "source_sha256": "cbda052f207a04b7a2c1d37dedb3ecca972077c2983c7290a37a668c4a95497b"
+    },
+    {
+      "path": "scripts/2d_snap_area.gd",
+      "source_sha256": "6fa3fc9c91d8568dfb82c31bb58ad7bfcddc44cd8b55783747f9c93cc8081e7f"
+    },
+    {
+      "path": "scripts/block_fence.gd",
+      "source_sha256": "4d72b4e17aa7024c00639fc7037a4eb923d621f9ecbf2ad276c13174e35572ed"
+    },
+    {
+      "path": "scripts/block_tree.gd",
+      "source_sha256": "08bddcec7d8499f86b75c542050ba548f8bd8a1d11206aab16355967776fb890"
+    },
+    {
+      "path": "scripts/bob_arc.gd",
+      "source_sha256": "4bdc67d3cf4b0d44f75842d78a6ea6c705c4bbc4da4c78f881b4eefea0d41135"
+    },
+    {
+      "path": "scripts/boss_guard.gd",
+      "source_sha256": "b24b6973e368f14dce7e159911d8b591ea44ffabb84bf182f88baa279190737b"
+    },
+    {
+      "path": "scripts/button_door.gd",
+      "source_sha256": "fc142e61b0ff6838cb697cc90a3f51cf758ead33e97902a89afeae8c1b750036"
+    },
+    {
+      "path": "scripts/chinese_font.gd",
+      "source_sha256": "543b46aa818c80fcb52a4e796fb4aa31aab9a69f91b8649fba6a19d54231c0dc"
+    },
+    {
+      "path": "scripts/chinese_label.gd",
+      "source_sha256": "29f41e3ad5464ebae915ca9cbb2549e16183f939821faf79572dcf541670cf7c"
+    },
+    {
+      "path": "scripts/chinese_surface_hint.gd",
+      "source_sha256": "f378551c5ce0fae29114ce8dc7efc2a8c8eaaf633653614e0675cdb62081dcef"
+    },
+    {
+      "path": "scripts/chinese_world_label.gd",
+      "source_sha256": "b3b3bb82e00ce13c59d2801a13208dc2e914b6f704676baf2650d038c3908373"
+    },
+    {
+      "path": "scripts/dimension_clearance.gd",
+      "source_sha256": "e3ff21b42f70ed54ffe87d2f6e8044282a139571c40f6e269ab49eccc159471e"
+    },
+    {
+      "path": "scripts/fence_block.gd",
+      "source_sha256": "58faf9986393e610d81493651aabce748bf88359522b389ddfa043d8a747d874"
+    },
+    {
+      "path": "scripts/flat_guard.gd",
+      "source_sha256": "34e0e7e36b0eec8c0ead1dcfd97887f6537d3d259fd326fae677b8bc05adadd5"
+    },
+    {
+      "path": "scripts/floor.gd",
+      "source_sha256": "9ac9f43e63a812ef1871b75a4215bb0c4ec979cc4a17b5996525e326213ada4a"
+    },
+    {
+      "path": "scripts/glb.gd",
+      "source_sha256": "8a35a954f05706ba641bee8a02be58a95731177a9984d6697b2b13ba759061ff"
+    },
+    {
+      "path": "scripts/guard_2.gd",
+      "source_sha256": "ef16eaea9c691866b63715288601cac27d0ac0bbeeff6176bd84f53034718b41"
+    },
+    {
+      "path": "scripts/hazard.gd",
+      "source_sha256": "1a81e558d034d05b46d6c31b84a2070d80e9a4600e16201c09edde21c6cd9a16"
+    },
+    {
+      "path": "scripts/hedgehog_flash.gdshader",
+      "source_sha256": "a4cc321202feca52d5a3430054104db6d1e3202542515671d909358d4f123e25"
+    },
+    {
+      "path": "scripts/hedgehog_sprite.gdshader",
+      "source_sha256": "aec0512dff9e8769732744a2ba9fddb14e470a13f09983a5cee6c1a4ab3faa6a"
+    },
+    {
+      "path": "scripts/hue_unshift.gd",
+      "source_sha256": "6fb6329dac430941be84dc67033461600975ffd4be62dd3ad467033451ce0d32"
+    },
+    {
+      "path": "scripts/kitty_arc.gd",
+      "source_sha256": "8fe7584843670a2bf96b8bb83cc7e72ffc4d606940eaba6d1b1ad3adbea3b84f"
+    },
+    {
+      "path": "scripts/kitty_boss.gd",
+      "source_sha256": "24c3039f2e38ae7836545ff0d6af5e61301a3b3e7dca045254836228a7a67dca"
+    },
+    {
+      "path": "scripts/parallax_bg.gd",
+      "source_sha256": "43abbf5307406788efca85735b1230803fb60ac5626349f168740ed220aa8350"
+    },
+    {
+      "path": "scripts/player.gd",
+      "source_sha256": "0669705fa4895100e1e77a0e41d739f45f97b55b02ec4167ded1827a70e352b6"
+    },
+    {
+      "path": "scripts/portal.gd",
+      "source_sha256": "544893f2180bd3b4835c47fb392b99359e35afbab77d5554be8e1cb56e34bf13"
+    },
+    {
+      "path": "scripts/room3_cutscenes.gd",
+      "source_sha256": "1cec3b465f7322aae60481ed6c7f1acedb354805243e2b268770e5e21dfb81c5"
+    },
+    {
+      "path": "scripts/safe_area.gd",
+      "source_sha256": "1f64f7e6a3c702a5413896cac67998257393917dbf124c5d4fe98787628376aa"
+    },
+    {
+      "path": "scripts/shader_hue_shift.gdshader",
+      "source_sha256": "a42210e0a5716f1af004108a366ab096977ce0e669920f9cc88deb91fe518283"
+    },
+    {
+      "path": "scripts/shader_hue_shift_not_screen.gdshader",
+      "source_sha256": "64dd3407a5d4a5e21ffec416e4e7cb52404dbd83dfb6f7022af837a5459a0123"
+    },
+    {
+      "path": "scripts/shader_squiggle.gdshader",
+      "source_sha256": "05beae940491f5898474ac570bc8214ae8b099eb191a73726ed3c2385a48f6b3"
+    },
+    {
+      "path": "scripts/slime_3d.gd",
+      "source_sha256": "88b39574765ac62954ad268df939d3ac5ac176a67a4f2155fe58df553b4671d4"
+    },
+    {
+      "path": "scripts/slime_3d.gdshader",
+      "source_sha256": "cb742587cad06448b996cfdb52210e4608e92b9077fe6982a6b603550ee1b380"
+    },
+    {
+      "path": "scripts/slime_visual.gd",
+      "source_sha256": "903661c39638cc562d4b4030f1607cb1b235a8fc9580d374b27709b7d6147ff1"
+    },
+    {
+      "path": "scripts/spinning_hazard.gd",
+      "source_sha256": "64f82a0a4b5e7e84bc4c452b9cdb435962d24f523fa44c53d5a6f9fe88e2ca81"
+    },
+    {
+      "path": "scripts/spinning_hazard_2.gd",
+      "source_sha256": "9ae1cdd457d237dc4a7b665966f662411304a36ecbed9d4c0cdb50964358aaf1"
+    },
+    {
+      "path": "scripts/stair_area.gd",
+      "source_sha256": "34dfdcc6984799bdcde2aadeb19a2c1df5e9901440b66c6d06ef146d382b6b38"
+    },
+    {
+      "path": "scripts/stair_block.gd",
+      "source_sha256": "cca982844ab3fc5e27bfc77a1abdacc509db4154765541c8647b1d6bad8a2d33"
+    },
+    {
+      "path": "scripts/tutorial.gd",
+      "source_sha256": "e2c86dce0cc35c926576cef12c57fcc89c5c6ced54f7f330c333c069977fe4d7"
+    },
+    {
+      "path": "scripts/ui.gd",
+      "source_sha256": "6210d9b75b8c5da973eec7211a0de1be0a7b72d849d9bcd6d5d4bf12b22f81d4"
+    },
+    {
+      "path": "scripts/world_backdrop.gd",
+      "source_sha256": "7b6cff89ed0b6e569a65e5402c28206a08f1b1230b66aadbe2c4b01bc78e9391"
+    },
+    {
+      "path": "scripts/world_button_art.gd",
+      "source_sha256": "2cfee7920916dbcab69072edd81794672f4de9683f36f5c74654302f6f51e04a"
+    },
+    {
+      "path": "scripts/world_button_surface.gdshader",
+      "source_sha256": "f2076574a437f93f3ad1bb11342319df0515c45c8bf3b11668c50fcff357c5ca"
+    },
+    {
+      "path": "scripts/world_ground.gdshader",
+      "source_sha256": "78f9f1085ae0a928e32e66c28d77f4c6ddb74fa14bc2e7293dcd8fffa79d85d9"
+    },
+    {
+      "path": "scripts/world_lamp_art.gd",
+      "source_sha256": "f8499291a9f8f7f81e11532c292deaf638f86b8b0c895284283e0b8e94da3117"
+    },
+    {
+      "path": "scripts/world_strata.gdshader",
+      "source_sha256": "4218d3ab00c66aed80100434a3cf79e576ff52f5778fc5eaa858bb938dbf338a"
+    },
+    {
+      "path": "sounds/button click.mp3",
+      "source_sha256": "d85fd699548158a40446af5b5d38b065c7ca1287a323aa0c681f25ea3636724a"
+    },
+    {
+      "path": "sounds/Encounter.mp3",
+      "source_sha256": "025a4dabac5d108c2769061b58440681f610c9b6e92cfca5a42e8dc5b410a6fa"
+    },
+    {
+      "path": "sounds/Encounter2.mp3",
+      "source_sha256": "bb3053209c0db92fdd094f3ef7196e6a1486707008e281ae36ded826c29a339a"
+    },
+    {
+      "path": "sounds/evil_text.mp3",
+      "source_sha256": "5fa0e83014f3db6c35a8c5e66e42d4674316e13c876e2b75fa2d21a7f1f2578f"
+    },
+    {
+      "path": "sounds/Fear The Fang.mp3",
+      "source_sha256": "8d9cb1ae73e635c252867eca10596bd666922999b2ee6315f4659a445caa3d7c"
+    },
+    {
+      "path": "sounds/hurt.mp3",
+      "source_sha256": "ed8aaeb806e17ad9d5035cdb44d8cc2941d8e8cc250ab692a30e1ef5fbffd0ac"
+    },
+    {
+      "path": "sounds/jump.wav",
+      "source_sha256": "c0d1ac855b82be603c058d781396f4ff0616dea355a0b68fdd40f0bcc4f704d4"
+    },
+    {
+      "path": "sounds/kotto_meow1.mp3",
+      "source_sha256": "05ec57c96adc354ed5759d10cb197601459ad35e635ca27b5793ad81069bed39"
+    },
+    {
+      "path": "sounds/kotto_meow2.mp3",
+      "source_sha256": "64b7230ffa12a8d555f9cf9aaa62c6b6b846565791befada951df533b64434d7"
+    },
+    {
+      "path": "sounds/kotto_meow3.mp3",
+      "source_sha256": "fc80a346e8701a9760f70e43575dd5e20db81a360c0e9bc9a651f9edf61dd64f"
+    },
+    {
+      "path": "sounds/kotto_meownoo.mp3",
+      "source_sha256": "d5499dcb3304d4b1bacebb19979e07c7bb0f22fc95d1e730cc97f09865d8b0c7"
+    },
+    {
+      "path": "sounds/kotto_muahaha.mp3",
+      "source_sha256": "6defe68d75c95e47734d9ee4f732133c594c48401a6d943a5910f34e30ea0c13"
+    },
+    {
+      "path": "sounds/perspective.mp3",
+      "source_sha256": "8b6094314465c3380465f011e3413f29367da07b1dc10041eb8d8bd1064224a3"
+    },
+    {
+      "path": "sounds/piu.mp3",
+      "source_sha256": "e39258a6d0534ad3379ade12e6be399fe7d29feb4ce020552e98485cc9b8c6a1"
+    },
+    {
+      "path": "sounds/SFX keyboard typing.mp3",
+      "source_sha256": "3699e48494f541b6b4b0ff76d5e47d81a61f3ff904e8777654fd64b607b77220"
+    },
+    {
+      "path": "sounds/slice1.mp3",
+      "source_sha256": "abcd14bd051183b3812fd68e87a87ab30116f30514c6328a108a36eb2863a8e3"
+    },
+    {
+      "path": "sounds/slice2.mp3",
+      "source_sha256": "13ec02f66b3dcfd89656830a0133831dde0a1519461c9c9deb7604aad7df849d"
+    },
+    {
+      "path": "sounds/step0.mp3",
+      "source_sha256": "a68a60611e9bc1f0f5512b7cb34c716e9a6f93047019f48a9134b3fbde8d1a8b"
+    },
+    {
+      "path": "sounds/step1.mp3",
+      "source_sha256": "cee5c1140f22a8d3cf533a965388a506c06850f58b10007bb6511ef55be3273d"
+    },
+    {
+      "path": "sounds/typing long.mp3",
+      "source_sha256": "b2f09090f0851fd23bb3411a356f14c8a87596124c3e7f8d86e9a050b71a7755"
+    },
+    {
+      "path": "sounds/typing short.mp3",
+      "source_sha256": "ef04d7744108fb455987d47bfdd94f4f609f1b1bf120b89a7c5966372d39e49f"
+    },
+    {
+      "path": "sounds/wrong.mp3",
+      "source_sha256": "5cf20149238c23468f6314b734fd14cc6323a4c1e92302775eea140954a033b8"
+    },
+    {
+      "path": "sounds/Your Grave.mp3",
+      "source_sha256": "0f92d88afea7687ba1f4a98adf162ca301ebba62a9752a57c352a9e856a11594"
+    },
+    {
+      "path": "textures/25d_player_1.png",
+      "source_sha256": "0ee3270da6e1b0f0e35ef326911ce2dd94b54cae9deb5b5129ab0f499d6713a6"
+    },
+    {
+      "path": "textures/25d_player_1_fix_wtf.png",
+      "source_sha256": "0ee3270da6e1b0f0e35ef326911ce2dd94b54cae9deb5b5129ab0f499d6713a6"
+    },
+    {
+      "path": "textures/25d_player_climb_1.png",
+      "source_sha256": "337aaa2fa45c45b35bab1c1bc087826e7790fb28f225119c35c60f12d9ce3b5e"
+    },
+    {
+      "path": "textures/25d_player_climb_2.png",
+      "source_sha256": "ff77ef0e032f4a2100cb48bc3267d7386be6de1f710a7782e57e0d6dd1a828c1"
+    },
+    {
+      "path": "textures/25d_player_front_1.png",
+      "source_sha256": "1b3d16fc7890c5612150645dc22ec3a80c786c61160b857417b10a769227a633"
+    },
+    {
+      "path": "textures/25d_player_front_2.png",
+      "source_sha256": "2a6caa17bde9c44a6e4427da7ea418cb4d3ab3de876761c227c8f94dcff0a17c"
+    },
+    {
+      "path": "textures/25d_player_idle.png",
+      "source_sha256": "5c853c80ea93815b0df71a27ce8273fe9e7a6f0aa37858faf85e8e4bcea7e650"
+    },
+    {
+      "path": "textures/25d_player_side_1.png",
+      "source_sha256": "cd8aeb4126f2247566dd03d9ec6011bc0dc3b7a7ea6b028b2ebbb175a701d6a2"
+    },
+    {
+      "path": "textures/25d_player_side_2.png",
+      "source_sha256": "e6e973dc321fb0dbd8ac429f64217c91db63818374ea1838cbb8015b6c5235c7"
+    },
+    {
+      "path": "textures/25d_player_side_idle.png",
+      "source_sha256": "5016b54e70a387dddecdde55b076c617305f58ccd2f74a65a0986603465b76e8"
+    },
+    {
+      "path": "textures/2d_bg_1.png",
+      "source_sha256": "eeccf9dbb3c2cc2a8bbf59f0540350a3bd059d2d0df5b0f4b0873ba05963d6c2"
+    },
+    {
+      "path": "textures/2d_bg_2.png",
+      "source_sha256": "9d793d18dcbc9d55dbf3b728251275674eb2c6bd18a3514e97f0dd41dbc30ac3"
+    },
+    {
+      "path": "textures/2d_ground.png",
+      "source_sha256": "84b02e78baa66d6c47c8cb81285b531f009866e3643f15be3bee6315583ccc65"
+    },
+    {
+      "path": "textures/2d_player_jump.png",
+      "source_sha256": "7be3cc8f7e898e1c1fc91f660c84e8d315962b1167edb7695aa01d7cdd008339"
+    },
+    {
+      "path": "textures/blue_fence_1.png",
+      "source_sha256": "e219ad67ff2e52ee2b5c1e49a2d57350fbbb97a1bfa419cf349c9babe8bec216"
+    },
+    {
+      "path": "textures/blue_fence_2.png",
+      "source_sha256": "65fa048fede22ee39bf5d6807c21aecfa9dbb6550efb01ef05e759bedaa79b8a"
+    },
+    {
+      "path": "textures/blue_fence_3.png",
+      "source_sha256": "f000b86b105bd7bfd2011a841606c6966cb244428121e2da37997e73d13fee1f"
+    },
+    {
+      "path": "textures/brick.png",
+      "source_sha256": "9d047ba3395df08f9d1a0de07cd9fb31551f86a87fd0df50e6524f6af581b60b"
+    },
+    {
+      "path": "textures/brick_grass.png",
+      "source_sha256": "652513c3e9655020a0f7dfcca9ce5fb2b6d52fe50e8e732edbe98e089463f01c"
+    },
+    {
+      "path": "textures/button_side.png",
+      "source_sha256": "029938d57a3a481db389cb46b72ab9befda0c361b8c2253ae1a29333a94b0ea2"
+    },
+    {
+      "path": "textures/button_top.png",
+      "source_sha256": "62082c74b8705bd38da1f33a765ecf52b7f738b56c4a63a2b1a1d8d89a60b90d"
+    },
+    {
+      "path": "textures/corner.png",
+      "source_sha256": "a7ed3decf2b61ac1d96887ac2019f89a164a228ee6e21494d6831fa15e6ebc7d"
+    },
+    {
+      "path": "textures/fence_1.png",
+      "source_sha256": "16ed6c8b071f758fdf5b851e665c9e66feb90c6fb4f36d7201eb7de49b6cfbcb"
+    },
+    {
+      "path": "textures/fence_2.png",
+      "source_sha256": "e02c266cdb27bd12e3d03ff07bc71f1fe1974b1f6ce16b742a2b3cb78b3d3159"
+    },
+    {
+      "path": "textures/fence_2_arrow.png",
+      "source_sha256": "9f7596b11ad21abbe6dcc98e7643bea7000db559cb7e6d10426a535f79cca2cc"
+    },
+    {
+      "path": "textures/fence_2_smile.png",
+      "source_sha256": "160c74ac615b0ae04ee7ad7a080abac332afc59ecb7e4eef4e041ce823ba3264"
+    },
+    {
+      "path": "textures/fence_3.png",
+      "source_sha256": "e92bd4d565fdbc4814a584d6ba82b6017f16254833240119996cc1fdfa4c6f4b"
+    },
+    {
+      "path": "textures/go back.png",
+      "source_sha256": "0b3a640e94fd7de9e3a09729b7ee79d29d808c567b8d8f09cdff521eded04fdd"
+    },
+    {
+      "path": "textures/grass.png",
+      "source_sha256": "9d8e050e0d60ac1fabc9b105ac570142c784d5d2cc9aee41cba5e86dcdd63d81"
+    },
+    {
+      "path": "textures/grass_patch_1.png",
+      "source_sha256": "1f088ad5e64c89a49c4a4483bd798d22e06e9c4bcb5410069311ca4e78566dc0"
+    },
+    {
+      "path": "textures/grass_patch_2.png",
+      "source_sha256": "69db05c098f1a252c7b76964c88a7cdfb863d4db4c7404324319b563c9b9deb0"
+    },
+    {
+      "path": "textures/grid.png",
+      "source_sha256": "c47f9a07c8367467f40535d8afe4d553e0405b07664f5a74f6ab2768e7426e2e"
+    },
+    {
+      "path": "textures/guard.png",
+      "source_sha256": "286a02f61f928cf02145c9b30c65a90fad6ac4c41e01a8c7821abddecaf3b023"
+    },
+    {
+      "path": "textures/guard2.png",
+      "source_sha256": "edc9c69c9a6fd317c49fbab4a766e7aab17b8e20fc1935af3fa897dcd00b5c47"
+    },
+    {
+      "path": "textures/guard2_evil.png",
+      "source_sha256": "789da7d25d9ccb48d23985650c605a68e209726a6f741a492bacca14cefe2f2e"
+    },
+    {
+      "path": "textures/guard_evil.png",
+      "source_sha256": "6154245b2b55b5a16de6b69cbf1f9f65fca55484fbe3ee7a3b0fb650b8f6ff6d"
+    },
+    {
+      "path": "textures/heart.png",
+      "source_sha256": "d1567ed0128ea6bc235b6f58dd05c84cda2f6e5aa30ea1686e4bf600e6062d7b"
+    },
+    {
+      "path": "textures/hurt_mask.png",
+      "source_sha256": "9fd947c46519469817840e689f89c54d99cece9970f832285323ace0cf5506ff"
+    },
+    {
+      "path": "textures/icons.png",
+      "source_sha256": "4a429c13acc4a1ccd8e09fe56b76e264c5f76a2da5fed3654bf8f457985aba2b"
+    },
+    {
+      "path": "textures/icons_arrows.png",
+      "source_sha256": "0f5888a5e6c49d70452967824b79b89d6246e98f6038c6fb6ba175c116d32874"
+    },
+    {
+      "path": "textures/KOTTO.jpg",
+      "source_sha256": "f3c033313da6b3f34350a3a349266be27f14944d62eda6dc568e45f7d65b232a"
+    },
+    {
+      "path": "textures/KOTTO_crying.png",
+      "source_sha256": "9648f3772285d7955a6f81e6a64a4110115ddc87286154015bc1cbae38acf940"
+    },
+    {
+      "path": "textures/kotto_help_1.png",
+      "source_sha256": "3cab9e4e0cebe3851815e78fbc1f957c998da8160b60cc717b096274be8be9a5"
+    },
+    {
+      "path": "textures/kotto_help_2.png",
+      "source_sha256": "117ecfad925240cc6490ba772c8c247282f6b0c92a1311e578fc4fe03a59025a"
+    },
+    {
+      "path": "textures/kotto_help_3.png",
+      "source_sha256": "cef60581aa8b3245852015c6d45735a4337ec533e4f6c72fc86b23d9101487a4"
+    },
+    {
+      "path": "textures/kotto_help_4.png",
+      "source_sha256": "834a860d6ce0bdf7c78898dbea48e8acebb595f729dc8ff5f40e83d207b0bc71"
+    },
+    {
+      "path": "textures/lantern_bulb.png",
+      "source_sha256": "6d4a2a76b2148cb233ccafbb08e693ffa5be071349bd281645f4a3f574c8a93c"
+    },
+    {
+      "path": "textures/lantern_top.png",
+      "source_sha256": "38f487363a5765a293de6e1df0151858cbb3e5dd6bcbd63ead83d7d0d18d026a"
+    },
+    {
+      "path": "textures/portal_layer_1.png",
+      "source_sha256": "385be933a3d062a875acad324568ebcc87bde8bb95a786e5f20f02627bec77e3"
+    },
+    {
+      "path": "textures/portal_layer_2.png",
+      "source_sha256": "677b39494757709418de92863eabc7484c88e7e7322cd64511d3e6986607b360"
+    },
+    {
+      "path": "textures/portal_layer_3.png",
+      "source_sha256": "352aa504c1e9e7b6eb4236a417d39c3a78df4630b83ae0f030fbb2fe5230b9e3"
+    },
+    {
+      "path": "textures/portal_layer_4.png",
+      "source_sha256": "9589eb862aa1bd1b1e807bc37c2f82eb76498deab4662195c66400101f86c803"
+    },
+    {
+      "path": "textures/stair.png",
+      "source_sha256": "a036356c9daed303fd7be64a9a053eacc3819b4784e4ce5fe57a15ea5ba76f93"
+    },
+    {
+      "path": "textures/stickman_finisher.png",
+      "source_sha256": "2a1e5b2a64e9e873f975e7b2b85231146f9e87b0fb85d0df17baf3283508b1a3"
+    },
+    {
+      "path": "textures/thanks.png",
+      "source_sha256": "8259de72d4608c860b4a5b5ffe21897ed0920a0458f0e22e61fb3013bb50ae0f"
+    },
+    {
+      "path": "textures/tree_leaves.png",
+      "source_sha256": "61bb11a22e5c890757c93ea6409afa3c5dd63ebc1bbef5333587e3684013a7a3"
+    },
+    {
+      "path": "textures/tree_trunk.png",
+      "source_sha256": "461936a07a51f6e4d17e48b9b055cd49dcc122b05032afb88b11f21cd91d38f6"
+    },
+    {
+      "path": "textures/Trollface.png",
+      "source_sha256": "83ef8b112cc9f37ef4fd6de35fddc78be573b739676b3658ed46b5252fc62046"
+    },
+    {
+      "path": "textures/wall warning.png",
+      "source_sha256": "25cc15e53470725fe4815d3b94e13141b656f517ddbaf623e5bcbe0c61f3b733"
+    },
+    {
+      "path": "textures/white_square_220.png",
+      "source_sha256": "bcde06f8732be4b7b9de7c496c382518fddcfe396792b479d7cf5921f6f3911c"
+    },
+    {
+      "path": "textures/YOUR HEALTH POINTS.png",
+      "source_sha256": "ff3de541aa84c07b1d3caaad146f0c85ba713eee6d11cb35f5c39793787c3e77"
+    },
+    {
+      "path": ".assets/models/bob.glb",
+      "source_sha256": "d1a1bb118969c82a2effc092fa94c9c0f49bd7ec495ee6bd082419953bc38146"
+    },
+    {
+      "path": ".assets/models/man.glb",
+      "source_sha256": "dd7c835022d34562a9a76fb7b9e7b595b6c11b381a6e41c4f61bac1d65fc4b5b"
+    },
+    {
+      "path": "assets/characters/hedgehog.tres",
+      "source_sha256": "185089263fb13a232066f67cba7656a3b9438c77b07bf26d385ee9fac1356e6b"
+    },
+    {
+      "path": "assets/characters/hedgehog_source.png",
+      "source_sha256": "085157acae8ea5414acc921a1e0e7556ab8082a9c7c1b51ceb0dc8e77deb8a25"
+    },
+    {
+      "path": "assets/fonts/NotoSansSC-VF.ttf",
+      "source_sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "source_sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/fonts/SOURCE.txt",
+      "source_sha256": "48e2f5458e2c4b8563d75b83278e2bab8cf84cb0934b3c2af9919673e0994b1c"
+    },
+    {
+      "path": "assets/slime/slime_base_sheet.json",
+      "source_sha256": "d4e59371f3c5cc42adff6b01702f592812d9f579f215f157de583152bf46f2d0"
+    },
+    {
+      "path": "assets/slime/slime_base_sheet.png",
+      "source_sha256": "134ab5699eae45b298bc248cca146083ffb7a58267a0a29fbecb0239e58d17b6"
+    },
+    {
+      "path": "assets/slime/slime_idle_20x18.png",
+      "source_sha256": "0ff293fbe3f04cc51c3594eaa2e1492f04ec8dc44b49762759f0bea2de5b54c2"
+    },
+    {
+      "path": "assets/world_pack/source_manifest.json",
+      "source_sha256": "fa3a16365ade92b10e366d0d806befa88e350f92b990d8fe02d51426361a1283"
+    },
+    {
+      "path": "assets/characters/guards/bear.tres",
+      "source_sha256": "8e486996b605426a0416d4c3d0bcfedfb16fae5b1537d5400736c7bb94f99662"
+    },
+    {
+      "path": "assets/characters/guards/bear_source.png",
+      "source_sha256": "145f49e8fbe5117a07a0809a5283e18889b6185d61170b9424fb1a65ba6607b6"
+    },
+    {
+      "path": "assets/characters/guards/owl.tres",
+      "source_sha256": "52a53230d503200da1fdbbaa643e6ad47dd5f64cca23ebfbc693bfceb9b0c00d"
+    },
+    {
+      "path": "assets/characters/guards/owl_source.png",
+      "source_sha256": "e41dda940c01424d2b6872f5318ba975e76f8368973b81e5200ce8be1080b386"
+    },
+    {
+      "path": "assets/characters/guards/生成提示词.json",
+      "source_sha256": "b20715e1f9fe077c083c23463300a59677f7dd00dd0819ede7a8f2a39f8a34e2"
+    },
+    {
+      "path": "assets/world_pack/00/forest/clouds_sky/cloud_large.png",
+      "source_sha256": "8bfdebc5b6d097519ba78af6ad3d3a33ff91f3e9f8578897a688921856beb253"
+    },
+    {
+      "path": "assets/world_pack/00/forest/clouds_sky/cloud_small.png",
+      "source_sha256": "5344a0cba3598a89b7d0472659e8d1e19bfa2209e99d0a802d148224881c9457"
+    },
+    {
+      "path": "assets/world_pack/00/forest/clouds_sky/sun.png",
+      "source_sha256": "4b81708dab15b78f9075c5bc09280ab506c558544fbf769b5ad6f6cdb5c2cc17"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/grass_bl.png",
+      "source_sha256": "9344e1d37b60af1d88bd951681bc0993a63f3ba8d65b16242aadd36015f594dc"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/grass_block.png",
+      "source_sha256": "6af5ed5502ae53c6b209811d2680345bb31445dc237382438f0ccf2a7adbc695"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/grass_bottom.png",
+      "source_sha256": "cd6c4f58e6d4ea9490c525686bb9cde28310cbbd14eb81ac598c1911191fc839"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/grass_br.png",
+      "source_sha256": "adec5aa23873c950f7e314a42bb8007fe5f437c6c98adc56faca1989fb26e6c8"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/grass_center.png",
+      "source_sha256": "e215ddea60f0178f22bb530701602d4275a0e2640ae7208c7cd5d5bc3c8dfd26"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/grass_fill_a.png",
+      "source_sha256": "e215ddea60f0178f22bb530701602d4275a0e2640ae7208c7cd5d5bc3c8dfd26"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/grass_fill_b.png",
+      "source_sha256": "9c289e5499957c60963d386ee0ab4aa64b6bfbb116090f561374edb4757e7a72"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/grass_left.png",
+      "source_sha256": "049bb3605783c86c7d880a1539388b6458cf6ddf695e23c5f35e40586a9ec411"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/grass_right.png",
+      "source_sha256": "5937b1c0620715685201af4bd2424a4c1dfff117bcc19df33c6db25bacd8c0d5"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/grass_tl.png",
+      "source_sha256": "b0e85e1c23821c7f28eb3e1b6ca76ae9168f68673f984ecb9488ad404b673862"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/grass_top.png",
+      "source_sha256": "e83a896fd287976605cfb2fb0db877a9a4e2ced37ef6388ce46a615f679885c2"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/grass_top_alt.png",
+      "source_sha256": "e83a896fd287976605cfb2fb0db877a9a4e2ced37ef6388ce46a615f679885c2"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/grass_tr.png",
+      "source_sha256": "785964c787833500b947132dbc284526b1e42df469a506908ecb211833d6f287"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/sand_bl.png",
+      "source_sha256": "afdb32234db02a87c41d9398dcb33b6a5a3e0e113659b8749d39b002a7223f43"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/sand_block.png",
+      "source_sha256": "945d058f0f6c7d54888486613d3b4c46fe7f1094967fc66ab4f95814db167d95"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/sand_bottom.png",
+      "source_sha256": "abb2958362e9506fac55d1387acbb773ccde4526ce64b5e40c8c4fb22417cdc6"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/sand_br.png",
+      "source_sha256": "72c6a62fb1253a6ecbfa65582a2a9cc2f98cd9c8436b52f99dd625e079cfd377"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/sand_center.png",
+      "source_sha256": "2f196a7e4b6e09c6e9275662629b7bef7e1b4874dc26ba0118918e520af9d54e"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/sand_fill_a.png",
+      "source_sha256": "2f196a7e4b6e09c6e9275662629b7bef7e1b4874dc26ba0118918e520af9d54e"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/sand_fill_b.png",
+      "source_sha256": "643a6b5e02a287b512fe907ccfb3e4aa2bd98818a36930756e53f58c0296981a"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/sand_left.png",
+      "source_sha256": "b0b86b36900145dc98b485dd94db1fe54c79e7527b6d5a3e029290702800423f"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/sand_right.png",
+      "source_sha256": "0f5561f08bd56fa48c903d61e04694470696b0f1dd53a35b02bf691913fc0fd1"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/sand_tl.png",
+      "source_sha256": "08786376dbd30afc8146e4ea4438e82504d9fe1e1d918bf5977c5d2cd0b77106"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/sand_top.png",
+      "source_sha256": "38397f8286ac5f1107e2791a98e7deb1201ad707b263acf87d2729cedcf70f75"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/sand_top_alt.png",
+      "source_sha256": "38397f8286ac5f1107e2791a98e7deb1201ad707b263acf87d2729cedcf70f75"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/sand_tr.png",
+      "source_sha256": "307a7a7e86198738863ac6a5a233104082084ae087a578ff1af9555eb4b79de1"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/snow_bl.png",
+      "source_sha256": "9c017a569a18a582be3c867f7b562d5914b64320e4bd80d74fd8a46bc1b40908"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/snow_block.png",
+      "source_sha256": "3bc985ff9e0409821d9ee2e1909c3cacad5a22d00aa0f68a302fb786f8971c80"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/snow_bottom.png",
+      "source_sha256": "e5912d0fefc69867ec317ea3a7caff5ba77757297691fa40317524b18aa0e0d6"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/snow_br.png",
+      "source_sha256": "5fbadcc98b74714d94d1f4670b1cfa8e7b4572bdd30869e8d7ece87c62ae76ac"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/snow_center.png",
+      "source_sha256": "f5393ee3ad85b3029c8caf9cb32dcb412daaa7eb93692a74aa91f49227f73d66"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/snow_fill_a.png",
+      "source_sha256": "f5393ee3ad85b3029c8caf9cb32dcb412daaa7eb93692a74aa91f49227f73d66"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/snow_fill_b.png",
+      "source_sha256": "dbd53e87d48727b016a44fcb3a09d87b7486efb86f207d84860fd705aec54fdb"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/snow_left.png",
+      "source_sha256": "0f039591be2d41cf6b33b5e01915dd790dff925b6a98159b1469da358ebaf66d"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/snow_right.png",
+      "source_sha256": "7300529e26d9323f045df021a0fa47122b44545a116d65615360e081966fccc8"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/snow_tl.png",
+      "source_sha256": "b46b12045fecc3a7f5dfed4148ca94a6b2b0111468ee08904f15893da9302fd3"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/snow_top.png",
+      "source_sha256": "4f01943e36a83099da10e7e2bc59fb25b95a25dc2b07f97d79d0d951ceebb004"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/snow_top_alt.png",
+      "source_sha256": "4f01943e36a83099da10e7e2bc59fb25b95a25dc2b07f97d79d0d951ceebb004"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/snow_tr.png",
+      "source_sha256": "dce1749b1b528aef0780d97b1aa7f4237ec11bd2fc9735c865080ef1381904d5"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/stone_bl.png",
+      "source_sha256": "95a5c5a50a4d3f0ce8ba93cb0ec2d8a6b667c98ecf9dfd042a8155840ec74737"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/stone_block.png",
+      "source_sha256": "542bda952ad74ba00979f2fc65ec345233c4920225d329dbec39367118d95512"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/stone_bottom.png",
+      "source_sha256": "10995cd1dbc351afa44bb314c67a409e923dcf91db8412f5cc92eb7e793a110d"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/stone_br.png",
+      "source_sha256": "8ada84fd36260c2bdfc46d888f2b109a5134505d62794ad8e2bfaeb799f48e47"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/stone_center.png",
+      "source_sha256": "bb8d1b1bfc08d4e0dba2bcf9d3901c61345a64eedd2cc7e381b71b1ee514d8ad"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/stone_fill_a.png",
+      "source_sha256": "bb8d1b1bfc08d4e0dba2bcf9d3901c61345a64eedd2cc7e381b71b1ee514d8ad"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/stone_fill_b.png",
+      "source_sha256": "aeb6d76624552198091889032504b8f2584f16ad2dcde345d2133ab2cca73549"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/stone_left.png",
+      "source_sha256": "888e3a97069de8bbdb406d2ef7cdaa67ba0818153462328e65849304bd6f865a"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/stone_right.png",
+      "source_sha256": "cd4b4c8c4c408da922b69b178084fab7c7f5c9c54794f62550d919b07a98d3d6"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/stone_tl.png",
+      "source_sha256": "c9b243f2ac2ee540746762e0bfbfed282d0ca7eb38952424743cede4fbdeea66"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/stone_top.png",
+      "source_sha256": "a1c319eb1d2b339deaf619d9be1c923a448bd54d218f32d987fca43f15673596"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/stone_top_alt.png",
+      "source_sha256": "a1c319eb1d2b339deaf619d9be1c923a448bd54d218f32d987fca43f15673596"
+    },
+    {
+      "path": "assets/world_pack/00/forest/terrain/stone_tr.png",
+      "source_sha256": "1204fe6613ff5d9e6ebb0b875f06c1c6c5fc94466a5a8ae4d6e7e8756e028c81"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/background/cave_wall_bg.png",
+      "source_sha256": "ca0d887a1769642add41c9a5f9c2e8caf539b26a4f11766141d35ecd37d9d0ac"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/background/ruins_wall_bg.png",
+      "source_sha256": "b259e0ad7fb1d4e214a73170c3a5fb3a11a10823c9a5810abb1fdbdd83c30367"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/cave/crystal_blue.png",
+      "source_sha256": "ea6e4eef4d346663d4a7f389a330312b9ed3981b98dacbd11889a835d3312398"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/cave/crystal_purple.png",
+      "source_sha256": "8434253f4c1333f0c8729afac39ea00da477c9dd0fbcae380073c34d1d1e0d9e"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/cave/glow_mushroom.png",
+      "source_sha256": "b71a105d673e20bf5cb697d9dcd7207f3438b778138bc6e75c735f1a58067703"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/cave/lantern.png",
+      "source_sha256": "d5e1cd09af2566573cf4cd11437dc829134a8185423b78873e02b2d79aefb822"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/cave/minecart.png",
+      "source_sha256": "1050b0d61cff998a98315d000b7cb36d76b4ca1bc9934ca94bdbeb8b78b0e41c"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/cave/rail.png",
+      "source_sha256": "b0e4bd32643ccbb9a9988a8fc5769f4260181e5a3cbc22958331c91f09d94dcc"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/cave/stalactite.png",
+      "source_sha256": "2850850a493e4f48b77757757eee3d8e4687a5fd1247499e317be35bea4432af"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/cave/stalagmite.png",
+      "source_sha256": "1fb0c5aa79b7269353a8bb30507a8fa32c1398d2808dc1c33576db08f54cb96c"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/ruins/ancient_tablet.png",
+      "source_sha256": "aba2c22ff52762a26888f53db681250fa4c3c82f7985f671946b1177df3e0ef5"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/ruins/moss_hanging.png",
+      "source_sha256": "f12c1b189b0d3a9848f5d93af72b86be92f3da867238d05ce1046d42ffb050d9"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/ruins/pillar_base.png",
+      "source_sha256": "5218ca2fafbe42ea10e9a2e0bd7a9a6300555b4cc45a0ee1d5826fc61588cd66"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/ruins/pillar_broken.png",
+      "source_sha256": "19f9aa2ce3ce4244cd0d427dd4176a422857f6962acea44294f0277b770382c1"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/ruins/pillar_mid.png",
+      "source_sha256": "25cbf10ac74a0e39351b5bde7a7123cf5c4163169c4d8a3d8f35039fa0697852"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/ruins/pillar_top.png",
+      "source_sha256": "88e54b9b2c581cc2a1dc13bb016065092f1c32a4463b36e018b39623d355b565"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/ruins/rubble.png",
+      "source_sha256": "fa996db6e310942beb3aa01d7b2150b381559fcca50c1d6b9f9224d3640af73e"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/ruins/statue_head.png",
+      "source_sha256": "6bd28f8c2d5f11eda9e2289f3725968bd2b14857acb7925062bc8e9a253cd665"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/ruins/urn.png",
+      "source_sha256": "7ecb5dce145c9af9fcf762192a1142cee8d9ae63d94bc44daa81facdc2138387"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/ruins/wall_torch.png",
+      "source_sha256": "f2d64a17737e6cca2342ada03479f48fd59d6581492d1e76631c94639ed4f958"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/sky/balloon.png",
+      "source_sha256": "40a8091f5328267f0ad5254584979db7cd49fb6791bb896697c35ec09594e500"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/sky/cloud_puff.png",
+      "source_sha256": "5344a0cba3598a89b7d0472659e8d1e19bfa2209e99d0a802d148224881c9457"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/sky/feather.png",
+      "source_sha256": "5d9b877b907366c7cfffdc33bb64712280184aa180b218add0f95722ed1bee9b"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/sky/floating_island.png",
+      "source_sha256": "2379f100d189b36491f73f98d585571a396144f8b93b0f9dde8c8cb75cfcd59c"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/sky/hanging_roots.png",
+      "source_sha256": "2bb0811c373ede89d60bd194133864bef40c9355d2aa4d82d3236fb8cd87693f"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/sky/wind_flower.png",
+      "source_sha256": "40340f73b36bd9e9f2dde9c4c12a7d19e84207a93a38ae307e0fb2d5e320bc1e"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/cave_bl.png",
+      "source_sha256": "8ad30a8fe5ee3871f5b04c84cbee8ea1e6ac77ca1fe95eba0812fa2d9f389a3e"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/cave_block.png",
+      "source_sha256": "3613eca44b12abde05a40b4bccc755a95f6aeafdef9f7b81b3c990962fdbecdc"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/cave_bottom.png",
+      "source_sha256": "67cdfef0d691c2b48847afe27d0e6dc358b2d34ffcaaec74ff24ec55fcc9845a"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/cave_br.png",
+      "source_sha256": "e4d174687ade88e39adca47852cd1b1c7dc6f03ce7ebf75359235c69e9da0548"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/cave_center.png",
+      "source_sha256": "a553b03abd582dac6dadcc5da8c06343474ca23142b34dc39ed66bf58a3747fd"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/cave_fill_b.png",
+      "source_sha256": "e791542acf9e7ded134c2720000356b90978b9b58b65903471251048d9ffb680"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/cave_left.png",
+      "source_sha256": "7fc5e6cf5fa9b4df22231d2c33fa5eef5e25cac026c62c7c55890bd3669206fc"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/cave_right.png",
+      "source_sha256": "6f50dceda3559ab64a533785ed4f7e796f1d5e28aab56713664db3c6db11aee5"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/cave_tl.png",
+      "source_sha256": "42308112ab8b50aa75f27cf35b72e31825b00fe9f108c4b846198439e7d3f35b"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/cave_top.png",
+      "source_sha256": "40e1d349e928eac7e680a702ed261cdc5da750fcca68efd8f2f3e91f6a3b8aeb"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/cave_tr.png",
+      "source_sha256": "7080b28b0e3324d3f37df2c4cdd66879eb31c78992edd37ffa4c7fab1006892a"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/lava_bl.png",
+      "source_sha256": "00bc8b4796915711a372dc05119e846e3af704f973aa8c7dc3938c1eec46de47"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/lava_block.png",
+      "source_sha256": "f609116a564855cccf4a34ad3f517dc8357af52affa41ffd010c86e9b90341c4"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/lava_bottom.png",
+      "source_sha256": "94fbe8597f0747973aeba83533d789710e0a44d899de800141a7d1ee37fce917"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/lava_br.png",
+      "source_sha256": "4ead2855d77657b70ed15aad334a8391b57e776c2e02e4e5ec7ca5486d46d07f"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/lava_center.png",
+      "source_sha256": "9002b2bb4801df2d3a9a798b5b57c4e91eb50d0be0be91b6ac6a649d73620c9d"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/lava_fill_b.png",
+      "source_sha256": "48ffcf12e12a9ccf526e2f8cfc8edf5822e7b2e04caa9e1f93ec6e036a28c100"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/lava_left.png",
+      "source_sha256": "d9b741074afb44a4c62ae31327b5ebf694b008613ae4eb488e897da507af4da6"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/lava_right.png",
+      "source_sha256": "fc21a8d7b1589a40e93b7f953bf26045f8eea4bee491a4b894f1cbde43c5fb89"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/lava_tl.png",
+      "source_sha256": "2cde4bb521d68f001b2e5ae690df930effae7892563142614a53ada689c049c3"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/lava_top.png",
+      "source_sha256": "47131ee74630ee32ae42e02750267d6b26c964f1fe3cd4a8fbb9c78ee45ee6a4"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/lava_tr.png",
+      "source_sha256": "323d33c43f7a7251e7251b341097b281fe48a3401313abda7cd1ed6f332a08df"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/ruins_bl.png",
+      "source_sha256": "2a6f6c2b54575fc9b1a700c9e0e262ae0dce022b610e0c1bfba9d415f6456b27"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/ruins_block.png",
+      "source_sha256": "327f5b5f01aa09a33936913bbc5440f686a10e89d51785f076911fecaa5b96b0"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/ruins_bottom.png",
+      "source_sha256": "3c2fff4b7a972e01134c90b308bb4f2422e107da4475a1388ad7e77662400400"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/ruins_br.png",
+      "source_sha256": "68bb137ec48088f23c3c5908e9ace9dd2c49691b674410233fdb8da4ae074dde"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/ruins_center.png",
+      "source_sha256": "7173184bdf38e0a25e1fb40e7c927af02235791fcba39b6caffa63847695e7aa"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/ruins_fill_b.png",
+      "source_sha256": "528ae82e34e7aaa3a682d01b17b58fb81421b9433afbdbb2f740917cc998a801"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/ruins_left.png",
+      "source_sha256": "87724b4027fa41fb4d320b3c4eca21a0798f37e3b55dfac6f9b62de64c486c29"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/ruins_right.png",
+      "source_sha256": "ed6ba2b51125219a7232a05ea80fcb27e83aa5a818f9bbcfce2230b04b1ffaf0"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/ruins_tl.png",
+      "source_sha256": "b145c021abf383d67fe2cd958a687de601f67e7027cc3a53a37172b938ec4bb9"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/ruins_top.png",
+      "source_sha256": "318c18cc051ada14c2be5265f9aec99b2a71d2b406c8bf2be7ca6477d403322a"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/ruins_tr.png",
+      "source_sha256": "e89eddc3117ee7d5bf33f9a67fe2b2b7782d6839227b15ce5a03880732b41cca"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/sky_bl.png",
+      "source_sha256": "c77b7eeecbd4c7c5821dcafca35c7d981c2137376443aefb977903c08aa7e397"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/sky_block.png",
+      "source_sha256": "fce91a8c05e17985f7a5dba4af67a735fa180ca61fa7247c42648ebf23b2f6e2"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/sky_bottom.png",
+      "source_sha256": "83fbb57453e72c4821dc03231162d84734973c680e6ddbd14223dd39a60c998f"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/sky_br.png",
+      "source_sha256": "946f49717c847f8a8034c894cac50eceb39078af5d19158e5fe152740d8b5f14"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/sky_center.png",
+      "source_sha256": "a5f2b3fb5ebf8f0fc3c9f9a7f6f2e49c7df29a93a4201482b40107317c5e5a6a"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/sky_fill_b.png",
+      "source_sha256": "3002f2b2e8763cfc81535bd3fa26a7f785f7c1b83e8149fe0e5beaacb9b829ed"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/sky_left.png",
+      "source_sha256": "8f40ebd174495837593dd547f75b0adaef19866bded017bdc77c31a00eb86e76"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/sky_right.png",
+      "source_sha256": "c93ef86243a484001b00df1583c1cfda286c3d3f1964e69d9b631f2a1113b148"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/sky_tl.png",
+      "source_sha256": "aa4c18474ebd964e55ad3aa164aa89d9442c73740318e0fc2f6e7976167f6778"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/sky_top.png",
+      "source_sha256": "6f69093bea1949aa13b0dacf4bf40cbcb353957a8c00de5ea2ea53e68b55ea0f"
+    },
+    {
+      "path": "assets/world_pack/00/vol2/terrain/sky_tr.png",
+      "source_sha256": "71991fb8bca22df49b29fae765ff1e3a26e95aaf7b0dccfc3c29188ea054e5bb"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/background/castle_wall_bg.png",
+      "source_sha256": "af2c87cd307d9af8cced2e4cba260128135a4466b1fcbe8a9dbe872cf7e5a05f"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/background/swamp_bg.png",
+      "source_sha256": "42631c816b62b35f5a7ace19f8e6c759e97c860b5cfa5001f4d4fa8804de0b44"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/arrow_slit.png",
+      "source_sha256": "e70b296e3e0709b19ac330882a795a5f6d001400e2644996461939a1f93fe37c"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/banner_blue.png",
+      "source_sha256": "ff4aeca7e2667cf4595ab54d12b962923df0a0c0197285fa8ae8b36524e84e7d"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/banner_red.png",
+      "source_sha256": "74862e496f5d50d72a5032d0839e32df17bab1dd9dd30f0c18ae0764ad1b435f"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/battlement.png",
+      "source_sha256": "6742071f2807fc8119893820b8106df6d9269bf505cf55c66e5e340f95bb94e6"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/candle.png",
+      "source_sha256": "ec34a4844ca0fd228e144762a18b549bf6050157aa78f2090445e46727470b08"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/cannon.png",
+      "source_sha256": "35b8e050889723bc5e365ee314a6bcbe7f88879999c16b54e3b2d3ff4f9b4e7e"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/cannonball.png",
+      "source_sha256": "014740124f5840ff9c81b5082e69853b787b160115839bca84ff3f885c7ec3e9"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/chandelier.png",
+      "source_sha256": "22177ea6d05fefe392efcb6763d131d9f7fd07a56308e2661da44fe88f8ceacd"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/portcullis.png",
+      "source_sha256": "2b441693f142ff59d8f7223eebb7ded1feea7fdf757258c822559e3afa01bc53"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/skeleton_guard.png",
+      "source_sha256": "20af2976fd6bf269c719e66f6495123890f92f6a705d8c3ba18cb528bd1c72aa"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/suit_of_armor.png",
+      "source_sha256": "a5eb03fbbc5b0f00854a1fb734ec839b22fde8f8c1f3a49f8c0f54e8ac196b2c"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/throne.png",
+      "source_sha256": "0982fefaa65b113fb0c632b4a27385bbedc400a26ddfa1f39d0570d1bb70bf3d"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/torch_stand.png",
+      "source_sha256": "9a0e2fef7e8b72e636ad96784ac1fadd7a26bb5710d561cb9e296e818b25fab3"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/castle/treasure_chest.png",
+      "source_sha256": "2b83bfb9a3f05b611d9955e95cea3b587825ec276339962a757423c444a0b628"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/castle_bl.png",
+      "source_sha256": "066f742296b87d950149896bd0fd898546b3d24af7aed47f4154fc48086c1f53"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/castle_block.png",
+      "source_sha256": "3c8989142acc79ea3ac34e1b10fb29e2c893c5254c8d05a157660e384ccea4dd"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/castle_bottom.png",
+      "source_sha256": "d7613e2f5a9f0c066907699731eef954237561200f4e3d4c3ae3a61ff3f23c83"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/castle_br.png",
+      "source_sha256": "2ebbd28ba24888bfc7d62e4731eb32da8047a4284e5fc99e1c199bdeb6e882e3"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/castle_center.png",
+      "source_sha256": "1828ae9958a9e3df3fe1a51468f0b1c039cef8998cfd18605d253c948e4473ee"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/castle_fill_b.png",
+      "source_sha256": "e749e40d52a8f64692d123e1ae53562865e04b23ac9ddd89ea262053157ac880"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/castle_left.png",
+      "source_sha256": "973f4f7b28ab6b83cddb621d9758e5fa5325dba3b5677a7680df07698a1c5fa3"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/castle_right.png",
+      "source_sha256": "1d0f78ccbdd21e416404471fe16be2d347c497e333775ae1a9903090141b23ce"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/castle_tl.png",
+      "source_sha256": "b348d8a918aa8e6750c4998789dbf0ed94cd0a7b690bd2628a1307eefd3706be"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/castle_top.png",
+      "source_sha256": "6b14c6b7005a5d66632b347f9ac04ce24b18496e0324dce8c92c0d24680b3820"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/castle_tr.png",
+      "source_sha256": "17f0263d8d5b058524506f37032f03da103fdf3469ae650b5fed4c89ea4a37f4"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/desert_bl.png",
+      "source_sha256": "9778e33bf5a1363a575535b1e6a32cff973e06c14e5369f81c448e55a87c68cc"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/desert_block.png",
+      "source_sha256": "7f391154cae89ca07737435aedfe5ad438255915c332c169e802773514351957"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/desert_bottom.png",
+      "source_sha256": "7f30d895fcae3fd465512d85e31aa99cf6416a8c847e6b4bd137cb93a900de31"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/desert_br.png",
+      "source_sha256": "502681248f589299c9c88e2b85fd2cac786c6f44b792318b49ed7b423b764eb1"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/desert_center.png",
+      "source_sha256": "160d5263b94747f261592918e062d6e7c6b3b48c7909ca8331c8f129746fcd04"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/desert_fill_b.png",
+      "source_sha256": "3ffadedf1f232e470d1793710bd8024fe0207016348a2c9b5be5fc3d3401c26e"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/desert_left.png",
+      "source_sha256": "b9c8c8d618538a3f1ae7c9ececf9ae4455eecf9020b754f7f5cd82cdf0e4c2a7"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/desert_right.png",
+      "source_sha256": "4994afdfa07059cd8061f31b761d02cb20ed3ec349b3d937ad30448c0254ac25"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/desert_tl.png",
+      "source_sha256": "7e3ab943b14e56abf353bb4fe133165089bcb743a23545f927935d974c2fc737"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/desert_top.png",
+      "source_sha256": "963fb18a5cb3b75154caf7bd7c0364d1602682164aa2b50ae5480a140f30fe64"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/desert_tr.png",
+      "source_sha256": "7623e5a72dbac2e8be7748755a536a6c28135013ef09659e05abca887c7edea8"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/ice_bl.png",
+      "source_sha256": "12f340b4f91e7741832a560acbe7c3a66e34e4ba5b33103f672974e29f9e2901"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/ice_block.png",
+      "source_sha256": "59525d730166717b6fa295756464e0b360158d50c257993968af530805bb055f"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/ice_bottom.png",
+      "source_sha256": "41c1017b8f76fbeb9f359d2cdbda8c060152e42b960d84e34b09c6b2d56145b8"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/ice_br.png",
+      "source_sha256": "be78c39f8fe79931eea1f0e09a1d8646ee7af4216158ad19ba0b6e474d3fa15e"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/ice_center.png",
+      "source_sha256": "d75ae63d7056b5fbb0bbe6a78cafbe313a598cc4e24abe29c4e615e077b1cf0d"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/ice_fill_b.png",
+      "source_sha256": "a551c260013ad594fa575365c0b32192cdd4a240667d83eac72b38d92a138dc1"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/ice_left.png",
+      "source_sha256": "dea49283475bb6064f64af40287a1cf38cc15ae1d1a8b87489184a01eed5e824"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/ice_right.png",
+      "source_sha256": "5a0c79da1b1282d44003f7d45226da30b34bfb7be54a43f6362c3fa4eff7eddc"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/ice_tl.png",
+      "source_sha256": "f1c133919474c44dac23db09d2a20af40cb1871e7aca4ef43691ec8292c45bdf"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/ice_top.png",
+      "source_sha256": "2f7c8d2005dd08d0479b2cb11bdf8d05f02a6491ec1b3cdbfe42756e61c2759a"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/ice_tr.png",
+      "source_sha256": "2689e08f25c947fa9873450cfaa58b0ccc4ea57ae1dbf31ae2789290154bffe5"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/swamp_bl.png",
+      "source_sha256": "eb7376da64baa1a0ab568adb7e7220d1551ebd0113fb2c3e20ffc58c558885b4"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/swamp_block.png",
+      "source_sha256": "a3b3998ad10f418c52766126c53d75d6457be2877ec131dd528549cf467209ff"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/swamp_bottom.png",
+      "source_sha256": "686fbc7e18ca18b135b2443ab0535aca9705c91ff6b0fa1ac09d8481ee89223b"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/swamp_br.png",
+      "source_sha256": "d2ceaa5e84b978ed56398b10cdaf123152781380e70f534fd51a52ccd0b23a99"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/swamp_center.png",
+      "source_sha256": "8707265f54f15ce2ffa3158129cdecc525ccb3026498d8329d4b4ec1908eb925"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/swamp_fill_b.png",
+      "source_sha256": "f60e77c46b14a4a1a1fba24ee5f0391d48eef20b67a6c0bbc17e9b481bb5af57"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/swamp_left.png",
+      "source_sha256": "85140c879810106fd1773c9d8bf04b38ed8c86a3d7c09cdd28600cfcd382910b"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/swamp_right.png",
+      "source_sha256": "1ab921091c99244ce843f4ae66d650222a854ee065d8095b0683895e657c9069"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/swamp_tl.png",
+      "source_sha256": "bc18fc6304c91fd67d2953437e780e385c152ab3ce2e9390291e4af6e1ffc430"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/swamp_top.png",
+      "source_sha256": "f19fdcfef3a5f33774e9e798b656288ae600f6438aed095e945aba51d6730c80"
+    },
+    {
+      "path": "assets/world_pack/00/vol3/terrain/swamp_tr.png",
+      "source_sha256": "cef8699887d258c324f71850962d84b8d7a50a2a5f38705d99ed1c888ac70afe"
+    },
+    {
+      "path": "assets/world_pack/10/forest/bushes/bush_dark.png",
+      "source_sha256": "ac03d0eddc14374ee07696981386846db43907be7d982c0aabf4e1382423761e"
+    },
+    {
+      "path": "assets/world_pack/10/forest/bushes/bush_green.png",
+      "source_sha256": "166f8b0fa421897b951fb46bf78619e63bd31dabebad957f4f31277e2f9b77e1"
+    },
+    {
+      "path": "assets/world_pack/10/forest/bushes/bush_large.png",
+      "source_sha256": "99b4b64aa58dfcd70d98d4bc1d234125514be8d71f7a874f36f214d1b11553fd"
+    },
+    {
+      "path": "assets/world_pack/10/forest/clouds_sky/cloud_large.png",
+      "source_sha256": "8bfdebc5b6d097519ba78af6ad3d3a33ff91f3e9f8578897a688921856beb253"
+    },
+    {
+      "path": "assets/world_pack/10/forest/clouds_sky/cloud_small.png",
+      "source_sha256": "5344a0cba3598a89b7d0472659e8d1e19bfa2209e99d0a802d148224881c9457"
+    },
+    {
+      "path": "assets/world_pack/10/forest/clouds_sky/sun.png",
+      "source_sha256": "4b81708dab15b78f9075c5bc09280ab506c558544fbf769b5ad6f6cdb5c2cc17"
+    },
+    {
+      "path": "assets/world_pack/10/forest/nature/flower_blue.png",
+      "source_sha256": "ef8a127ef6b96a6ece8b1963435a46c02e2495a3dae600fd56ad038df224c15d"
+    },
+    {
+      "path": "assets/world_pack/10/forest/nature/flower_pink.png",
+      "source_sha256": "073ea2a0c553641d4e89a3dcc83ba9fca97f3e2bb4d3ca5cebe95c4138c02f5d"
+    },
+    {
+      "path": "assets/world_pack/10/forest/nature/flower_red.png",
+      "source_sha256": "31c063624ad084f903cb23b529067b7e540a765d8e29bbd96475f8d6995e254c"
+    },
+    {
+      "path": "assets/world_pack/10/forest/nature/flower_white.png",
+      "source_sha256": "24cea0761f17d77f9d2d4144b588e39bf09a2a6dd5a07c91aebd5cec824ede63"
+    },
+    {
+      "path": "assets/world_pack/10/forest/nature/flower_yellow.png",
+      "source_sha256": "6184d5b2cae47bb74bee278a296a8bdd9faf594f953ea881b2a94f987b7fd9ce"
+    },
+    {
+      "path": "assets/world_pack/10/forest/nature/grass_tuft_small.png",
+      "source_sha256": "3828298f48426ff4f066cf4fa965d5946953a0e43eded8bd0cf7290ea21c61a9"
+    },
+    {
+      "path": "assets/world_pack/10/forest/nature/grass_tuft_tall.png",
+      "source_sha256": "35376318745850c4df5801e35bda252f917fe4fce9a908205a264282a6c85e28"
+    },
+    {
+      "path": "assets/world_pack/10/forest/nature/mushroom_brown.png",
+      "source_sha256": "df23d95a3ccea2f666170a3cb13075e5e6a1f1ebec9b4a60d7e122585359f8b0"
+    },
+    {
+      "path": "assets/world_pack/10/forest/nature/mushroom_red.png",
+      "source_sha256": "78ff024f590442c67755296a4bd0d6a873bd57f2fbf345628800c74f4f19af52"
+    },
+    {
+      "path": "assets/world_pack/10/forest/nature/rock_mossy.png",
+      "source_sha256": "6cbed94581f243d8cc4b745718fd50cc896b85598655aa7e1cbed042722b7d71"
+    },
+    {
+      "path": "assets/world_pack/10/forest/nature/rock_small.png",
+      "source_sha256": "e12fe46513822027546b72e0e0520552d41f150ca01b4ccfa56465f4b73e4cc7"
+    },
+    {
+      "path": "assets/world_pack/10/forest/props/fence_left.png",
+      "source_sha256": "6fd1cf28cd3294c4ed41c4cabca11f76981821e4a8f47a3e756b0d444002db62"
+    },
+    {
+      "path": "assets/world_pack/10/forest/props/fence_mid.png",
+      "source_sha256": "9d07d8e3fd149b9e2d4ffb3c381b9729dbb27b07b5e919616b175101c7f35668"
+    },
+    {
+      "path": "assets/world_pack/10/forest/props/fence_right.png",
+      "source_sha256": "d4e7b7f939b565c024a4add11ad1966414e9276c00e502e803e35d91e45a1814"
+    },
+    {
+      "path": "assets/world_pack/10/forest/props/log.png",
+      "source_sha256": "8d1c128d05a9b73525fc2fa74335985141202b9d200de9488343899719b3efa6"
+    },
+    {
+      "path": "assets/world_pack/10/forest/props/signpost.png",
+      "source_sha256": "cd3d196967aa584c87741f3897d0318cc535d4ef477e4978672c93e250477177"
+    },
+    {
+      "path": "assets/world_pack/10/forest/props/torch.png",
+      "source_sha256": "8cefedf54941405c8ab9020a2e4d6ebb5990b2d07816ea6b1138b8993ac6e84b"
+    },
+    {
+      "path": "assets/world_pack/10/forest/trees/tree_oak.png",
+      "source_sha256": "8016756e693754b91866cb50422e226e456757da404fb22feab6343ffaae57e0"
+    },
+    {
+      "path": "assets/world_pack/10/forest/trees/tree_pine.png",
+      "source_sha256": "1ab7a39249871110eecfdca34c6fa77e912e05084c0d8de3066f001cbf213b07"
+    },
+    {
+      "path": "assets/world_pack/10/forest/trees/tree_stump.png",
+      "source_sha256": "c98f0e352172489749bc8e2a94c7e90be0ec966646e9a9eb59eb4a0669be701c"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/background/cave_wall_bg.png",
+      "source_sha256": "ca0d887a1769642add41c9a5f9c2e8caf539b26a4f11766141d35ecd37d9d0ac"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/background/ruins_wall_bg.png",
+      "source_sha256": "b259e0ad7fb1d4e214a73170c3a5fb3a11a10823c9a5810abb1fdbdd83c30367"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/cave/crystal_blue.png",
+      "source_sha256": "ea6e4eef4d346663d4a7f389a330312b9ed3981b98dacbd11889a835d3312398"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/cave/crystal_purple.png",
+      "source_sha256": "8434253f4c1333f0c8729afac39ea00da477c9dd0fbcae380073c34d1d1e0d9e"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/cave/glow_mushroom.png",
+      "source_sha256": "b71a105d673e20bf5cb697d9dcd7207f3438b778138bc6e75c735f1a58067703"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/cave/lantern.png",
+      "source_sha256": "d5e1cd09af2566573cf4cd11437dc829134a8185423b78873e02b2d79aefb822"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/cave/minecart.png",
+      "source_sha256": "1050b0d61cff998a98315d000b7cb36d76b4ca1bc9934ca94bdbeb8b78b0e41c"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/cave/rail.png",
+      "source_sha256": "b0e4bd32643ccbb9a9988a8fc5769f4260181e5a3cbc22958331c91f09d94dcc"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/cave/stalactite.png",
+      "source_sha256": "2850850a493e4f48b77757757eee3d8e4687a5fd1247499e317be35bea4432af"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/cave/stalagmite.png",
+      "source_sha256": "1fb0c5aa79b7269353a8bb30507a8fa32c1398d2808dc1c33576db08f54cb96c"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/lava/charred_tree.png",
+      "source_sha256": "bdad40b7dfdc9984bedc6f261efea8d36238a2c5640313bb8ef81edef79b2087"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/lava/ember_vent.png",
+      "source_sha256": "0f424d72d5131f87b7079daf69ba73bf6b1cf48a224b97e4b07c8a1c3b0a1508"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/lava/lava_bubble.png",
+      "source_sha256": "c9cbbff1726135443a3ad041ab7ecc09ac0f662f1f9b0f4cf8d685aa6080dd0f"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/lava/obsidian_rock.png",
+      "source_sha256": "3a68251ded9fae029ad943f116108d3bf6efbfa2657bedf24dcacc67fc512ecc"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/lava/skull_bones.png",
+      "source_sha256": "2ef4f6fb99e553f372cbc9575da5399396a98fac44a92c1dc0ba66e12e7d2051"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/moving_platform/chain.png",
+      "source_sha256": "7054d42e20176565c95fed8400d75e44d04381f7f57a345477a163ebd3e81d03"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/ruins/ancient_tablet.png",
+      "source_sha256": "aba2c22ff52762a26888f53db681250fa4c3c82f7985f671946b1177df3e0ef5"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/ruins/moss_hanging.png",
+      "source_sha256": "f12c1b189b0d3a9848f5d93af72b86be92f3da867238d05ce1046d42ffb050d9"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/ruins/pillar_base.png",
+      "source_sha256": "5218ca2fafbe42ea10e9a2e0bd7a9a6300555b4cc45a0ee1d5826fc61588cd66"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/ruins/pillar_broken.png",
+      "source_sha256": "19f9aa2ce3ce4244cd0d427dd4176a422857f6962acea44294f0277b770382c1"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/ruins/pillar_mid.png",
+      "source_sha256": "25cbf10ac74a0e39351b5bde7a7123cf5c4163169c4d8a3d8f35039fa0697852"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/ruins/pillar_top.png",
+      "source_sha256": "88e54b9b2c581cc2a1dc13bb016065092f1c32a4463b36e018b39623d355b565"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/ruins/rubble.png",
+      "source_sha256": "fa996db6e310942beb3aa01d7b2150b381559fcca50c1d6b9f9224d3640af73e"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/ruins/statue_head.png",
+      "source_sha256": "6bd28f8c2d5f11eda9e2289f3725968bd2b14857acb7925062bc8e9a253cd665"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/ruins/urn.png",
+      "source_sha256": "7ecb5dce145c9af9fcf762192a1142cee8d9ae63d94bc44daa81facdc2138387"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/ruins/wall_torch.png",
+      "source_sha256": "f2d64a17737e6cca2342ada03479f48fd59d6581492d1e76631c94639ed4f958"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/sky/balloon.png",
+      "source_sha256": "40a8091f5328267f0ad5254584979db7cd49fb6791bb896697c35ec09594e500"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/sky/cloud_puff.png",
+      "source_sha256": "5344a0cba3598a89b7d0472659e8d1e19bfa2209e99d0a802d148224881c9457"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/sky/feather.png",
+      "source_sha256": "5d9b877b907366c7cfffdc33bb64712280184aa180b218add0f95722ed1bee9b"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/sky/floating_island.png",
+      "source_sha256": "2379f100d189b36491f73f98d585571a396144f8b93b0f9dde8c8cb75cfcd59c"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/sky/hanging_roots.png",
+      "source_sha256": "2bb0811c373ede89d60bd194133864bef40c9355d2aa4d82d3236fb8cd87693f"
+    },
+    {
+      "path": "assets/world_pack/10/vol2/sky/wind_flower.png",
+      "source_sha256": "40340f73b36bd9e9f2dde9c4c12a7d19e84207a93a38ae307e0fb2d5e320bc1e"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/background/castle_wall_bg.png",
+      "source_sha256": "af2c87cd307d9af8cced2e4cba260128135a4466b1fcbe8a9dbe872cf7e5a05f"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/background/swamp_bg.png",
+      "source_sha256": "42631c816b62b35f5a7ace19f8e6c759e97c860b5cfa5001f4d4fa8804de0b44"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/arrow_slit.png",
+      "source_sha256": "e70b296e3e0709b19ac330882a795a5f6d001400e2644996461939a1f93fe37c"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/banner_blue.png",
+      "source_sha256": "ff4aeca7e2667cf4595ab54d12b962923df0a0c0197285fa8ae8b36524e84e7d"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/banner_red.png",
+      "source_sha256": "74862e496f5d50d72a5032d0839e32df17bab1dd9dd30f0c18ae0764ad1b435f"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/battlement.png",
+      "source_sha256": "6742071f2807fc8119893820b8106df6d9269bf505cf55c66e5e340f95bb94e6"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/candle.png",
+      "source_sha256": "ec34a4844ca0fd228e144762a18b549bf6050157aa78f2090445e46727470b08"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/cannon.png",
+      "source_sha256": "35b8e050889723bc5e365ee314a6bcbe7f88879999c16b54e3b2d3ff4f9b4e7e"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/cannonball.png",
+      "source_sha256": "014740124f5840ff9c81b5082e69853b787b160115839bca84ff3f885c7ec3e9"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/chandelier.png",
+      "source_sha256": "22177ea6d05fefe392efcb6763d131d9f7fd07a56308e2661da44fe88f8ceacd"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/portcullis.png",
+      "source_sha256": "2b441693f142ff59d8f7223eebb7ded1feea7fdf757258c822559e3afa01bc53"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/skeleton_guard.png",
+      "source_sha256": "20af2976fd6bf269c719e66f6495123890f92f6a705d8c3ba18cb528bd1c72aa"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/suit_of_armor.png",
+      "source_sha256": "a5eb03fbbc5b0f00854a1fb734ec839b22fde8f8c1f3a49f8c0f54e8ac196b2c"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/throne.png",
+      "source_sha256": "0982fefaa65b113fb0c632b4a27385bbedc400a26ddfa1f39d0570d1bb70bf3d"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/torch_stand.png",
+      "source_sha256": "9a0e2fef7e8b72e636ad96784ac1fadd7a26bb5710d561cb9e296e818b25fab3"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/castle/treasure_chest.png",
+      "source_sha256": "2b83bfb9a3f05b611d9955e95cea3b587825ec276339962a757423c444a0b628"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/desert/cactus.png",
+      "source_sha256": "a59bb264ce38e768fca3ed2a19b32f68a8b3fc3968153cef407f451385a240a1"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/desert/cactus_small.png",
+      "source_sha256": "202b40ae853ecae79ee0c4348ba9d987a9d9e86df1c30e4ba429f9b4dfe063ab"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/desert/clay_pot.png",
+      "source_sha256": "81d3aa4bc5faaabee1b110f93f4099fcdcdd8cbebcf42ef2e9ea5d5dd729197e"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/desert/oasis_pool.png",
+      "source_sha256": "7e0f5b1474c7c464ec2b904ed56d134af3857e4bbeaf90a3bb12b8cd92389528"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/desert/palm_tree.png",
+      "source_sha256": "586c56dd3e0134e046ea0d897d4ee76a8d8a5560f89c6b030bc1f177bb577f44"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/desert/pyramid_small.png",
+      "source_sha256": "d7fe1617b0dcbf9b8c12712632177ccfe1083c9050c90cb76b3943ac1384fb17"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/desert/sandstone_arch.png",
+      "source_sha256": "079de7fdeb17975903a45ab5582a26e3bb6ec075e763f732ab7fc8996be20a7d"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/desert/sand_dune.png",
+      "source_sha256": "de5703ffa028477eb3b97d8d5b0a360171bbdc6420651717155e9e30d98bae20"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/desert/scarab.png",
+      "source_sha256": "eb99cb5a456300f1ffac2b6d2fb1ec82a78951b6fe1f22c88684adebb9212740"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/desert/skull_cow.png",
+      "source_sha256": "0aa3f0019a9c22f0ad45f15d5f46c5a06437b3a3de8900a8494c37eebac29d7f"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/desert/tumbleweed.png",
+      "source_sha256": "080484270101592f913cac5dbef69df58b7996a69c50fdc8d8d7abd7f7ca6dd4"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/ice/frozen_chest.png",
+      "source_sha256": "b007a09fb4c65119152c2ac8fa66af6d134e2d5a2dcc5cf6b9cdcd55dc00ac86"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/ice/ice_crystal.png",
+      "source_sha256": "0f2a04417c63664838c48753ff4e49ab69e41430e462c8c6c630e5dad5b63511"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/ice/icicle.png",
+      "source_sha256": "32ea89bdd9519d148b1a2bfb67ac889eb84e08851cfa62cdd71ce451d5484443"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/ice/igloo.png",
+      "source_sha256": "bff4aa78c8dc0ef111f68db6141cbf8904ee88b743e547b99da91d2589915ef0"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/ice/penguin.png",
+      "source_sha256": "52f41e319b363202b79d9c615821fcc6dd5cba5be4d9312ed530118c3a0760ee"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/ice/pine_snowy.png",
+      "source_sha256": "54e625bf09140fedf4429d17f1070ec4fd938d22cbb1cac69303fd0d7a44eb67"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/ice/scarf_post.png",
+      "source_sha256": "beab71070f4fcb8ee04739c7b6b46f7bf25c2c4484cc955aec80a6386822bdbe"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/ice/snowflake.png",
+      "source_sha256": "4301bfb4a98797adc7c7c3fe09f48f86aea67b990cfda829a5059684e9fa5c04"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/ice/snowman.png",
+      "source_sha256": "d592540f7a34a826a1646fb006924f2876cf3575fb3f846b1251789d19d1689a"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/ice/snow_pile.png",
+      "source_sha256": "b4fa55c7ce00e778e2184febdbccee1319d73d114e070aa79ccf8eb20a55af54"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/moving_platform/chain.png",
+      "source_sha256": "7054d42e20176565c95fed8400d75e44d04381f7f57a345477a163ebd3e81d03"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/swamp/cattail.png",
+      "source_sha256": "428a1314d3c91c790531480298ca93f3fd2c99177654c3db13a0e07e2d1ccf30"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/swamp/dead_tree.png",
+      "source_sha256": "8f3e89dd9a40397124dc9b5fefd55a4fde3e3e66dd704e3dd09c7a7df24a4df9"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/swamp/firefly.png",
+      "source_sha256": "a5da24c1e7d98a986fd7b9e0f4a668067922c528a1d8614966c23ef0785e2778"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/swamp/frog.png",
+      "source_sha256": "b9f194dbf9a7d9631b93672f46255d39f50c88629151baff894e571ed1e1e3a3"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/swamp/lily_pad.png",
+      "source_sha256": "2c7e3d40dd525648560220a735a74914a5be732fe0eb8e8eba368edd71ee137f"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/swamp/log.png",
+      "source_sha256": "099c0402600dee45574d4a809c28577d1c91508e52bc6e3a9431d2f656f70ac9"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/swamp/mossy_rock.png",
+      "source_sha256": "32dd203c91a3586e6666d57f684d8d8c044786b1d90d110d3f40584a355b6365"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/swamp/poison_bubble.png",
+      "source_sha256": "dffc313bca5e9c824c1749d2b4c6027842d49cca0fb756917d4149715ca0d90a"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/swamp/skull_post.png",
+      "source_sha256": "bd2ece815c88bc2ee82da32a3027abb7e2cdd753bf18bfe8e5fe72d4e27c8978"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/swamp/toadstool_red.png",
+      "source_sha256": "3cb41de5c459d8fc5fd8e2f67d0379f188f43dd08ee76db73a3e80c9c2331ee1"
+    },
+    {
+      "path": "assets/world_pack/10/vol3/swamp/vine_thick.png",
+      "source_sha256": "3b7393b10b0bfc25b8720e2e74f5a7975c8962a168240c440c367717de14926b"
+    },
+    {
+      "path": "assets/world_pack/20/forest/props/barrel.png",
+      "source_sha256": "d7ebe98e7ef463ec642528f54012d15bb823c078589a44a098150863430b21e0"
+    },
+    {
+      "path": "assets/world_pack/20/forest/props/crate.png",
+      "source_sha256": "8ba51818ca784651db3611a5f0b5ece382bccda4bb6dedd03bf3da175fd18e9d"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/grass_bl.png",
+      "source_sha256": "9344e1d37b60af1d88bd951681bc0993a63f3ba8d65b16242aadd36015f594dc"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/grass_block.png",
+      "source_sha256": "6af5ed5502ae53c6b209811d2680345bb31445dc237382438f0ccf2a7adbc695"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/grass_bottom.png",
+      "source_sha256": "cd6c4f58e6d4ea9490c525686bb9cde28310cbbd14eb81ac598c1911191fc839"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/grass_br.png",
+      "source_sha256": "adec5aa23873c950f7e314a42bb8007fe5f437c6c98adc56faca1989fb26e6c8"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/grass_center.png",
+      "source_sha256": "e215ddea60f0178f22bb530701602d4275a0e2640ae7208c7cd5d5bc3c8dfd26"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/grass_fill_a.png",
+      "source_sha256": "e215ddea60f0178f22bb530701602d4275a0e2640ae7208c7cd5d5bc3c8dfd26"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/grass_fill_b.png",
+      "source_sha256": "9c289e5499957c60963d386ee0ab4aa64b6bfbb116090f561374edb4757e7a72"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/grass_left.png",
+      "source_sha256": "049bb3605783c86c7d880a1539388b6458cf6ddf695e23c5f35e40586a9ec411"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/grass_right.png",
+      "source_sha256": "5937b1c0620715685201af4bd2424a4c1dfff117bcc19df33c6db25bacd8c0d5"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/grass_tl.png",
+      "source_sha256": "b0e85e1c23821c7f28eb3e1b6ca76ae9168f68673f984ecb9488ad404b673862"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/grass_top.png",
+      "source_sha256": "e83a896fd287976605cfb2fb0db877a9a4e2ced37ef6388ce46a615f679885c2"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/grass_top_alt.png",
+      "source_sha256": "e83a896fd287976605cfb2fb0db877a9a4e2ced37ef6388ce46a615f679885c2"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/grass_tr.png",
+      "source_sha256": "785964c787833500b947132dbc284526b1e42df469a506908ecb211833d6f287"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/sand_bl.png",
+      "source_sha256": "afdb32234db02a87c41d9398dcb33b6a5a3e0e113659b8749d39b002a7223f43"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/sand_block.png",
+      "source_sha256": "945d058f0f6c7d54888486613d3b4c46fe7f1094967fc66ab4f95814db167d95"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/sand_bottom.png",
+      "source_sha256": "abb2958362e9506fac55d1387acbb773ccde4526ce64b5e40c8c4fb22417cdc6"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/sand_br.png",
+      "source_sha256": "72c6a62fb1253a6ecbfa65582a2a9cc2f98cd9c8436b52f99dd625e079cfd377"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/sand_center.png",
+      "source_sha256": "2f196a7e4b6e09c6e9275662629b7bef7e1b4874dc26ba0118918e520af9d54e"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/sand_fill_a.png",
+      "source_sha256": "2f196a7e4b6e09c6e9275662629b7bef7e1b4874dc26ba0118918e520af9d54e"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/sand_fill_b.png",
+      "source_sha256": "643a6b5e02a287b512fe907ccfb3e4aa2bd98818a36930756e53f58c0296981a"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/sand_left.png",
+      "source_sha256": "b0b86b36900145dc98b485dd94db1fe54c79e7527b6d5a3e029290702800423f"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/sand_right.png",
+      "source_sha256": "0f5561f08bd56fa48c903d61e04694470696b0f1dd53a35b02bf691913fc0fd1"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/sand_tl.png",
+      "source_sha256": "08786376dbd30afc8146e4ea4438e82504d9fe1e1d918bf5977c5d2cd0b77106"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/sand_top.png",
+      "source_sha256": "38397f8286ac5f1107e2791a98e7deb1201ad707b263acf87d2729cedcf70f75"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/sand_top_alt.png",
+      "source_sha256": "38397f8286ac5f1107e2791a98e7deb1201ad707b263acf87d2729cedcf70f75"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/sand_tr.png",
+      "source_sha256": "307a7a7e86198738863ac6a5a233104082084ae087a578ff1af9555eb4b79de1"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/snow_bl.png",
+      "source_sha256": "9c017a569a18a582be3c867f7b562d5914b64320e4bd80d74fd8a46bc1b40908"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/snow_block.png",
+      "source_sha256": "3bc985ff9e0409821d9ee2e1909c3cacad5a22d00aa0f68a302fb786f8971c80"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/snow_bottom.png",
+      "source_sha256": "e5912d0fefc69867ec317ea3a7caff5ba77757297691fa40317524b18aa0e0d6"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/snow_br.png",
+      "source_sha256": "5fbadcc98b74714d94d1f4670b1cfa8e7b4572bdd30869e8d7ece87c62ae76ac"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/snow_center.png",
+      "source_sha256": "f5393ee3ad85b3029c8caf9cb32dcb412daaa7eb93692a74aa91f49227f73d66"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/snow_fill_a.png",
+      "source_sha256": "f5393ee3ad85b3029c8caf9cb32dcb412daaa7eb93692a74aa91f49227f73d66"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/snow_fill_b.png",
+      "source_sha256": "dbd53e87d48727b016a44fcb3a09d87b7486efb86f207d84860fd705aec54fdb"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/snow_left.png",
+      "source_sha256": "0f039591be2d41cf6b33b5e01915dd790dff925b6a98159b1469da358ebaf66d"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/snow_right.png",
+      "source_sha256": "7300529e26d9323f045df021a0fa47122b44545a116d65615360e081966fccc8"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/snow_tl.png",
+      "source_sha256": "b46b12045fecc3a7f5dfed4148ca94a6b2b0111468ee08904f15893da9302fd3"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/snow_top.png",
+      "source_sha256": "4f01943e36a83099da10e7e2bc59fb25b95a25dc2b07f97d79d0d951ceebb004"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/snow_top_alt.png",
+      "source_sha256": "4f01943e36a83099da10e7e2bc59fb25b95a25dc2b07f97d79d0d951ceebb004"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/snow_tr.png",
+      "source_sha256": "dce1749b1b528aef0780d97b1aa7f4237ec11bd2fc9735c865080ef1381904d5"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/stone_bl.png",
+      "source_sha256": "95a5c5a50a4d3f0ce8ba93cb0ec2d8a6b667c98ecf9dfd042a8155840ec74737"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/stone_block.png",
+      "source_sha256": "542bda952ad74ba00979f2fc65ec345233c4920225d329dbec39367118d95512"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/stone_bottom.png",
+      "source_sha256": "10995cd1dbc351afa44bb314c67a409e923dcf91db8412f5cc92eb7e793a110d"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/stone_br.png",
+      "source_sha256": "8ada84fd36260c2bdfc46d888f2b109a5134505d62794ad8e2bfaeb799f48e47"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/stone_center.png",
+      "source_sha256": "bb8d1b1bfc08d4e0dba2bcf9d3901c61345a64eedd2cc7e381b71b1ee514d8ad"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/stone_fill_a.png",
+      "source_sha256": "bb8d1b1bfc08d4e0dba2bcf9d3901c61345a64eedd2cc7e381b71b1ee514d8ad"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/stone_fill_b.png",
+      "source_sha256": "aeb6d76624552198091889032504b8f2584f16ad2dcde345d2133ab2cca73549"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/stone_left.png",
+      "source_sha256": "888e3a97069de8bbdb406d2ef7cdaa67ba0818153462328e65849304bd6f865a"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/stone_right.png",
+      "source_sha256": "cd4b4c8c4c408da922b69b178084fab7c7f5c9c54794f62550d919b07a98d3d6"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/stone_tl.png",
+      "source_sha256": "c9b243f2ac2ee540746762e0bfbfed282d0ca7eb38952424743cede4fbdeea66"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/stone_top.png",
+      "source_sha256": "a1c319eb1d2b339deaf619d9be1c923a448bd54d218f32d987fca43f15673596"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/stone_top_alt.png",
+      "source_sha256": "a1c319eb1d2b339deaf619d9be1c923a448bd54d218f32d987fca43f15673596"
+    },
+    {
+      "path": "assets/world_pack/20/forest/terrain/stone_tr.png",
+      "source_sha256": "1204fe6613ff5d9e6ebb0b875f06c1c6c5fc94466a5a8ae4d6e7e8756e028c81"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/gadgets/crumbling_block.png",
+      "source_sha256": "45e0500af54051f59e7678fb6ac2d204d7d78289aff8c60a7dc79321fb938645"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/gadgets/metal_crate.png",
+      "source_sha256": "c10c70445f0fe489df6fa821a9d1ae153a64fcf02f1ef7a73528a94fba7abcd5"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/gadgets/question_block.png",
+      "source_sha256": "f1cc2ee6f9fef28f00ca3a74e2629fdf617056ffd3d209f5bb8a79f571f35914"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/gadgets/used_block.png",
+      "source_sha256": "6759418aa878af0b19c159763d825c9c969673f7c2541a94e1df5b3dab7ba35d"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/cave_bl.png",
+      "source_sha256": "8ad30a8fe5ee3871f5b04c84cbee8ea1e6ac77ca1fe95eba0812fa2d9f389a3e"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/cave_block.png",
+      "source_sha256": "3613eca44b12abde05a40b4bccc755a95f6aeafdef9f7b81b3c990962fdbecdc"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/cave_bottom.png",
+      "source_sha256": "67cdfef0d691c2b48847afe27d0e6dc358b2d34ffcaaec74ff24ec55fcc9845a"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/cave_br.png",
+      "source_sha256": "e4d174687ade88e39adca47852cd1b1c7dc6f03ce7ebf75359235c69e9da0548"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/cave_center.png",
+      "source_sha256": "a553b03abd582dac6dadcc5da8c06343474ca23142b34dc39ed66bf58a3747fd"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/cave_fill_b.png",
+      "source_sha256": "e791542acf9e7ded134c2720000356b90978b9b58b65903471251048d9ffb680"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/cave_left.png",
+      "source_sha256": "7fc5e6cf5fa9b4df22231d2c33fa5eef5e25cac026c62c7c55890bd3669206fc"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/cave_right.png",
+      "source_sha256": "6f50dceda3559ab64a533785ed4f7e796f1d5e28aab56713664db3c6db11aee5"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/cave_tl.png",
+      "source_sha256": "42308112ab8b50aa75f27cf35b72e31825b00fe9f108c4b846198439e7d3f35b"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/cave_top.png",
+      "source_sha256": "40e1d349e928eac7e680a702ed261cdc5da750fcca68efd8f2f3e91f6a3b8aeb"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/cave_tr.png",
+      "source_sha256": "7080b28b0e3324d3f37df2c4cdd66879eb31c78992edd37ffa4c7fab1006892a"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/lava_bl.png",
+      "source_sha256": "00bc8b4796915711a372dc05119e846e3af704f973aa8c7dc3938c1eec46de47"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/lava_block.png",
+      "source_sha256": "f609116a564855cccf4a34ad3f517dc8357af52affa41ffd010c86e9b90341c4"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/lava_bottom.png",
+      "source_sha256": "94fbe8597f0747973aeba83533d789710e0a44d899de800141a7d1ee37fce917"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/lava_br.png",
+      "source_sha256": "4ead2855d77657b70ed15aad334a8391b57e776c2e02e4e5ec7ca5486d46d07f"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/lava_center.png",
+      "source_sha256": "9002b2bb4801df2d3a9a798b5b57c4e91eb50d0be0be91b6ac6a649d73620c9d"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/lava_fill_b.png",
+      "source_sha256": "48ffcf12e12a9ccf526e2f8cfc8edf5822e7b2e04caa9e1f93ec6e036a28c100"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/lava_left.png",
+      "source_sha256": "d9b741074afb44a4c62ae31327b5ebf694b008613ae4eb488e897da507af4da6"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/lava_right.png",
+      "source_sha256": "fc21a8d7b1589a40e93b7f953bf26045f8eea4bee491a4b894f1cbde43c5fb89"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/lava_tl.png",
+      "source_sha256": "2cde4bb521d68f001b2e5ae690df930effae7892563142614a53ada689c049c3"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/lava_top.png",
+      "source_sha256": "47131ee74630ee32ae42e02750267d6b26c964f1fe3cd4a8fbb9c78ee45ee6a4"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/lava_tr.png",
+      "source_sha256": "323d33c43f7a7251e7251b341097b281fe48a3401313abda7cd1ed6f332a08df"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/ruins_bl.png",
+      "source_sha256": "2a6f6c2b54575fc9b1a700c9e0e262ae0dce022b610e0c1bfba9d415f6456b27"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/ruins_block.png",
+      "source_sha256": "327f5b5f01aa09a33936913bbc5440f686a10e89d51785f076911fecaa5b96b0"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/ruins_bottom.png",
+      "source_sha256": "3c2fff4b7a972e01134c90b308bb4f2422e107da4475a1388ad7e77662400400"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/ruins_br.png",
+      "source_sha256": "68bb137ec48088f23c3c5908e9ace9dd2c49691b674410233fdb8da4ae074dde"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/ruins_center.png",
+      "source_sha256": "7173184bdf38e0a25e1fb40e7c927af02235791fcba39b6caffa63847695e7aa"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/ruins_fill_b.png",
+      "source_sha256": "528ae82e34e7aaa3a682d01b17b58fb81421b9433afbdbb2f740917cc998a801"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/ruins_left.png",
+      "source_sha256": "87724b4027fa41fb4d320b3c4eca21a0798f37e3b55dfac6f9b62de64c486c29"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/ruins_right.png",
+      "source_sha256": "ed6ba2b51125219a7232a05ea80fcb27e83aa5a818f9bbcfce2230b04b1ffaf0"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/ruins_tl.png",
+      "source_sha256": "b145c021abf383d67fe2cd958a687de601f67e7027cc3a53a37172b938ec4bb9"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/ruins_top.png",
+      "source_sha256": "318c18cc051ada14c2be5265f9aec99b2a71d2b406c8bf2be7ca6477d403322a"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/ruins_tr.png",
+      "source_sha256": "e89eddc3117ee7d5bf33f9a67fe2b2b7782d6839227b15ce5a03880732b41cca"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/sky_bl.png",
+      "source_sha256": "c77b7eeecbd4c7c5821dcafca35c7d981c2137376443aefb977903c08aa7e397"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/sky_block.png",
+      "source_sha256": "fce91a8c05e17985f7a5dba4af67a735fa180ca61fa7247c42648ebf23b2f6e2"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/sky_bottom.png",
+      "source_sha256": "83fbb57453e72c4821dc03231162d84734973c680e6ddbd14223dd39a60c998f"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/sky_br.png",
+      "source_sha256": "946f49717c847f8a8034c894cac50eceb39078af5d19158e5fe152740d8b5f14"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/sky_center.png",
+      "source_sha256": "a5f2b3fb5ebf8f0fc3c9f9a7f6f2e49c7df29a93a4201482b40107317c5e5a6a"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/sky_fill_b.png",
+      "source_sha256": "3002f2b2e8763cfc81535bd3fa26a7f785f7c1b83e8149fe0e5beaacb9b829ed"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/sky_left.png",
+      "source_sha256": "8f40ebd174495837593dd547f75b0adaef19866bded017bdc77c31a00eb86e76"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/sky_right.png",
+      "source_sha256": "c93ef86243a484001b00df1583c1cfda286c3d3f1964e69d9b631f2a1113b148"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/sky_tl.png",
+      "source_sha256": "aa4c18474ebd964e55ad3aa164aa89d9442c73740318e0fc2f6e7976167f6778"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/sky_top.png",
+      "source_sha256": "6f69093bea1949aa13b0dacf4bf40cbcb353957a8c00de5ea2ea53e68b55ea0f"
+    },
+    {
+      "path": "assets/world_pack/20/vol2/terrain/sky_tr.png",
+      "source_sha256": "71991fb8bca22df49b29fae765ff1e3a26e95aaf7b0dccfc3c29188ea054e5bb"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/gadgets/crumbling_block.png",
+      "source_sha256": "45e0500af54051f59e7678fb6ac2d204d7d78289aff8c60a7dc79321fb938645"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/gadgets/metal_crate.png",
+      "source_sha256": "c10c70445f0fe489df6fa821a9d1ae153a64fcf02f1ef7a73528a94fba7abcd5"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/gadgets/question_block.png",
+      "source_sha256": "f1cc2ee6f9fef28f00ca3a74e2629fdf617056ffd3d209f5bb8a79f571f35914"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/gadgets/used_block.png",
+      "source_sha256": "6759418aa878af0b19c159763d825c9c969673f7c2541a94e1df5b3dab7ba35d"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/ice/ice_block.png",
+      "source_sha256": "92887f38a8a095c0562d739871da7f67735943ec39109ff797a3d8006d75a5ac"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/castle_bl.png",
+      "source_sha256": "066f742296b87d950149896bd0fd898546b3d24af7aed47f4154fc48086c1f53"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/castle_block.png",
+      "source_sha256": "3c8989142acc79ea3ac34e1b10fb29e2c893c5254c8d05a157660e384ccea4dd"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/castle_bottom.png",
+      "source_sha256": "d7613e2f5a9f0c066907699731eef954237561200f4e3d4c3ae3a61ff3f23c83"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/castle_br.png",
+      "source_sha256": "2ebbd28ba24888bfc7d62e4731eb32da8047a4284e5fc99e1c199bdeb6e882e3"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/castle_center.png",
+      "source_sha256": "1828ae9958a9e3df3fe1a51468f0b1c039cef8998cfd18605d253c948e4473ee"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/castle_fill_b.png",
+      "source_sha256": "e749e40d52a8f64692d123e1ae53562865e04b23ac9ddd89ea262053157ac880"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/castle_left.png",
+      "source_sha256": "973f4f7b28ab6b83cddb621d9758e5fa5325dba3b5677a7680df07698a1c5fa3"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/castle_right.png",
+      "source_sha256": "1d0f78ccbdd21e416404471fe16be2d347c497e333775ae1a9903090141b23ce"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/castle_tl.png",
+      "source_sha256": "b348d8a918aa8e6750c4998789dbf0ed94cd0a7b690bd2628a1307eefd3706be"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/castle_top.png",
+      "source_sha256": "6b14c6b7005a5d66632b347f9ac04ce24b18496e0324dce8c92c0d24680b3820"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/castle_tr.png",
+      "source_sha256": "17f0263d8d5b058524506f37032f03da103fdf3469ae650b5fed4c89ea4a37f4"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/desert_bl.png",
+      "source_sha256": "9778e33bf5a1363a575535b1e6a32cff973e06c14e5369f81c448e55a87c68cc"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/desert_block.png",
+      "source_sha256": "7f391154cae89ca07737435aedfe5ad438255915c332c169e802773514351957"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/desert_bottom.png",
+      "source_sha256": "7f30d895fcae3fd465512d85e31aa99cf6416a8c847e6b4bd137cb93a900de31"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/desert_br.png",
+      "source_sha256": "502681248f589299c9c88e2b85fd2cac786c6f44b792318b49ed7b423b764eb1"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/desert_center.png",
+      "source_sha256": "160d5263b94747f261592918e062d6e7c6b3b48c7909ca8331c8f129746fcd04"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/desert_fill_b.png",
+      "source_sha256": "3ffadedf1f232e470d1793710bd8024fe0207016348a2c9b5be5fc3d3401c26e"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/desert_left.png",
+      "source_sha256": "b9c8c8d618538a3f1ae7c9ececf9ae4455eecf9020b754f7f5cd82cdf0e4c2a7"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/desert_right.png",
+      "source_sha256": "4994afdfa07059cd8061f31b761d02cb20ed3ec349b3d937ad30448c0254ac25"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/desert_tl.png",
+      "source_sha256": "7e3ab943b14e56abf353bb4fe133165089bcb743a23545f927935d974c2fc737"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/desert_top.png",
+      "source_sha256": "963fb18a5cb3b75154caf7bd7c0364d1602682164aa2b50ae5480a140f30fe64"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/desert_tr.png",
+      "source_sha256": "7623e5a72dbac2e8be7748755a536a6c28135013ef09659e05abca887c7edea8"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/ice_bl.png",
+      "source_sha256": "12f340b4f91e7741832a560acbe7c3a66e34e4ba5b33103f672974e29f9e2901"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/ice_block.png",
+      "source_sha256": "59525d730166717b6fa295756464e0b360158d50c257993968af530805bb055f"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/ice_bottom.png",
+      "source_sha256": "41c1017b8f76fbeb9f359d2cdbda8c060152e42b960d84e34b09c6b2d56145b8"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/ice_br.png",
+      "source_sha256": "be78c39f8fe79931eea1f0e09a1d8646ee7af4216158ad19ba0b6e474d3fa15e"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/ice_center.png",
+      "source_sha256": "d75ae63d7056b5fbb0bbe6a78cafbe313a598cc4e24abe29c4e615e077b1cf0d"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/ice_fill_b.png",
+      "source_sha256": "a551c260013ad594fa575365c0b32192cdd4a240667d83eac72b38d92a138dc1"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/ice_left.png",
+      "source_sha256": "dea49283475bb6064f64af40287a1cf38cc15ae1d1a8b87489184a01eed5e824"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/ice_right.png",
+      "source_sha256": "5a0c79da1b1282d44003f7d45226da30b34bfb7be54a43f6362c3fa4eff7eddc"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/ice_tl.png",
+      "source_sha256": "f1c133919474c44dac23db09d2a20af40cb1871e7aca4ef43691ec8292c45bdf"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/ice_top.png",
+      "source_sha256": "2f7c8d2005dd08d0479b2cb11bdf8d05f02a6491ec1b3cdbfe42756e61c2759a"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/ice_tr.png",
+      "source_sha256": "2689e08f25c947fa9873450cfaa58b0ccc4ea57ae1dbf31ae2789290154bffe5"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/swamp_bl.png",
+      "source_sha256": "eb7376da64baa1a0ab568adb7e7220d1551ebd0113fb2c3e20ffc58c558885b4"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/swamp_block.png",
+      "source_sha256": "a3b3998ad10f418c52766126c53d75d6457be2877ec131dd528549cf467209ff"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/swamp_bottom.png",
+      "source_sha256": "686fbc7e18ca18b135b2443ab0535aca9705c91ff6b0fa1ac09d8481ee89223b"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/swamp_br.png",
+      "source_sha256": "d2ceaa5e84b978ed56398b10cdaf123152781380e70f534fd51a52ccd0b23a99"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/swamp_center.png",
+      "source_sha256": "8707265f54f15ce2ffa3158129cdecc525ccb3026498d8329d4b4ec1908eb925"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/swamp_fill_b.png",
+      "source_sha256": "f60e77c46b14a4a1a1fba24ee5f0391d48eef20b67a6c0bbc17e9b481bb5af57"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/swamp_left.png",
+      "source_sha256": "85140c879810106fd1773c9d8bf04b38ed8c86a3d7c09cdd28600cfcd382910b"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/swamp_right.png",
+      "source_sha256": "1ab921091c99244ce843f4ae66d650222a854ee065d8095b0683895e657c9069"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/swamp_tl.png",
+      "source_sha256": "bc18fc6304c91fd67d2953437e780e385c152ab3ce2e9390291e4af6e1ffc430"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/swamp_top.png",
+      "source_sha256": "f19fdcfef3a5f33774e9e798b656288ae600f6438aed095e945aba51d6730c80"
+    },
+    {
+      "path": "assets/world_pack/20/vol3/terrain/swamp_tr.png",
+      "source_sha256": "cef8699887d258c324f71850962d84b8d7a50a2a5f38705d99ed1c888ac70afe"
+    },
+    {
+      "path": "assets/world_pack/30/forest/platforms/grass_plat_left.png",
+      "source_sha256": "bd74fd6dfed6ccd8f9e3fe31f19f3125959128161796e7e2d80240d504d419b2"
+    },
+    {
+      "path": "assets/world_pack/30/forest/platforms/grass_plat_mid.png",
+      "source_sha256": "99f3ffd45469add9cf960e61e14d5ac4dc95aa638c6b5a6e7e358a3f6692c527"
+    },
+    {
+      "path": "assets/world_pack/30/forest/platforms/grass_plat_right.png",
+      "source_sha256": "0eb62022d2b096d8b07b08495f7da8d99a89c5dbd3bc82974fd73c6a6364a63d"
+    },
+    {
+      "path": "assets/world_pack/30/forest/platforms/sand_plat_left.png",
+      "source_sha256": "9620b39160020a528ebd5962665b7b36c350e8580ebd68d17ac8d997746217f0"
+    },
+    {
+      "path": "assets/world_pack/30/forest/platforms/sand_plat_mid.png",
+      "source_sha256": "ae18ae4b4cb6a793589f4e48fc3e77f948b2d631c5908d3be9b88942324adbac"
+    },
+    {
+      "path": "assets/world_pack/30/forest/platforms/sand_plat_right.png",
+      "source_sha256": "d0ae58f37c9e4f34bf68894e9b67056ef18c73ac35e30bc14fdb9af53f08ea95"
+    },
+    {
+      "path": "assets/world_pack/30/forest/platforms/snow_plat_left.png",
+      "source_sha256": "f5dff3db2e256b3bad194212daa998c84cfcebd0c066961ac27485c9dbec1dba"
+    },
+    {
+      "path": "assets/world_pack/30/forest/platforms/snow_plat_mid.png",
+      "source_sha256": "03c535e2d7c269edd3e88ad6d06857d24e9a6bc3f1855707ee1d68f3345f0c53"
+    },
+    {
+      "path": "assets/world_pack/30/forest/platforms/snow_plat_right.png",
+      "source_sha256": "22224b5523eeba61a88dca5dd6bc3fdd613af4fcaba74b6cb43904d0a4260013"
+    },
+    {
+      "path": "assets/world_pack/30/forest/platforms/stone_plat_left.png",
+      "source_sha256": "21f57859aeaf67ae7f15afeee9bf0a4e37c0913c061d3a2c1a397ed18758f047"
+    },
+    {
+      "path": "assets/world_pack/30/forest/platforms/stone_plat_mid.png",
+      "source_sha256": "5939c503f47f0f0132d3aaafdfeb2c7333693409985320f35ff01c28e0130072"
+    },
+    {
+      "path": "assets/world_pack/30/forest/platforms/stone_plat_right.png",
+      "source_sha256": "c9f7f366c56ca9dee4d37aed0a9d2d0d4777e499683013fe2f618d812ccd51eb"
+    },
+    {
+      "path": "assets/world_pack/30/forest/props/wood_bridge.png",
+      "source_sha256": "4304d503afab6b51df93e78e0de1f954cc3f3817db32065ab0ebe10b84772241"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/moving_platform/cloud_left.png",
+      "source_sha256": "f683edaf50e1f79703571cf64e33fad097f812ab2ade554e569e78eb08a86e96"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/moving_platform/cloud_mid.png",
+      "source_sha256": "7a5b77c5c35aa08238d7dd01a697181e4ac4152ee539fb92b22569e6b1ea0e7b"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/moving_platform/cloud_right.png",
+      "source_sha256": "4e6039c4c40a9cf39d2ccbc4e7f8164ad6f5cb219d3b970bc10935a2e60032d3"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/moving_platform/metal_left.png",
+      "source_sha256": "d31ac711513dbb3497b352413ae2b4c986a8a1a01332c2036a32bb38402dc34b"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/moving_platform/metal_mid.png",
+      "source_sha256": "2f961a184e1fa46173a1e506cfa76859e6909f287b87c1c1123fc41762b4ab73"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/moving_platform/metal_right.png",
+      "source_sha256": "bdd3c81a258c6f4f9c6cdd5166c4256683b9c73bea6bfd2a4dd134767fb51c90"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/platforms/cave_plat_left.png",
+      "source_sha256": "7a9f7d2b52bdb14bc0b3d8c0e992fb192a5e5743d3e8c995ec2b8dadc1c57219"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/platforms/cave_plat_mid.png",
+      "source_sha256": "16e418cbd51fac07040f66f95f628c6fbf95364f64c0474acd00803406bc3390"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/platforms/cave_plat_right.png",
+      "source_sha256": "edb01a8c142a2bd47434e2fcb4249a9660b79439edd55c17d1e1c454093afccb"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/platforms/lava_plat_left.png",
+      "source_sha256": "ffe0f108285a16a3d2c6959cee6ee64e1f1e64a25df185143896f2ebfb44a26c"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/platforms/lava_plat_mid.png",
+      "source_sha256": "b9b1028877aece8713a0f1ef4eb4be081e0963439821a419a73770bea6c68851"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/platforms/lava_plat_right.png",
+      "source_sha256": "bd828c0a18031749183acb03f317413f4f19ec7a65ad1887198642f4edfd4ac0"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/platforms/ruins_plat_left.png",
+      "source_sha256": "05fbfd9638f065971cde1cefd67643d27fc0eb8dfff1382463b61cf6471f590c"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/platforms/ruins_plat_mid.png",
+      "source_sha256": "be4af02e3e110258a1a8af181caa965ef1158553c42ea851d42d1ddbd84be3ca"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/platforms/ruins_plat_right.png",
+      "source_sha256": "2f8638577471fa740628e211d3a6a38d7c02b15c03f3436ea8433a9ac44381ca"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/platforms/sky_plat_left.png",
+      "source_sha256": "e7d420cf08dccfdefdc34de9f55eba4fb163e4787b784deeb5edbf489799ef7d"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/platforms/sky_plat_mid.png",
+      "source_sha256": "e09c43ce7666aaeb8153ce87fb0bd2dc8f83f409c30d4889ad3bdebc15e4afae"
+    },
+    {
+      "path": "assets/world_pack/30/vol2/platforms/sky_plat_right.png",
+      "source_sha256": "3a1cb7a50d17af9161788a0a45008ca13b23ecf9b909ddf1dd2736f1b1de4094"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/moving_platform/cloud_left.png",
+      "source_sha256": "f683edaf50e1f79703571cf64e33fad097f812ab2ade554e569e78eb08a86e96"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/moving_platform/cloud_mid.png",
+      "source_sha256": "7a5b77c5c35aa08238d7dd01a697181e4ac4152ee539fb92b22569e6b1ea0e7b"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/moving_platform/cloud_right.png",
+      "source_sha256": "4e6039c4c40a9cf39d2ccbc4e7f8164ad6f5cb219d3b970bc10935a2e60032d3"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/moving_platform/metal_left.png",
+      "source_sha256": "d31ac711513dbb3497b352413ae2b4c986a8a1a01332c2036a32bb38402dc34b"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/moving_platform/metal_mid.png",
+      "source_sha256": "2f961a184e1fa46173a1e506cfa76859e6909f287b87c1c1123fc41762b4ab73"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/moving_platform/metal_right.png",
+      "source_sha256": "bdd3c81a258c6f4f9c6cdd5166c4256683b9c73bea6bfd2a4dd134767fb51c90"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/platforms/castle_plat_left.png",
+      "source_sha256": "112a6d1632ccd5e0eeede00c47d0201516be0375884b4f3f9d67437de51ca0be"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/platforms/castle_plat_mid.png",
+      "source_sha256": "a5e98edd30d6211ed6d5a5eb4b2390fc0aa44d5773d8e36e66955900084ef407"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/platforms/castle_plat_right.png",
+      "source_sha256": "3fbcfeae1c41752fb24b1c61b666f25022db1335f6080144e74bef0a68e10705"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/platforms/desert_plat_left.png",
+      "source_sha256": "1bb7fb5413163f27c99ebe10c4c8cb9a54e60755f0997e81cc6875192845d5b3"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/platforms/desert_plat_mid.png",
+      "source_sha256": "15f028c26cc1f755d392826fd0e5433309b7f84ed75f5bbdf2148926b64ae9fc"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/platforms/desert_plat_right.png",
+      "source_sha256": "ff8a0c450344a435684a5da293864f17bfbe60043ba95ef4c76bf29d400373be"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/platforms/ice_plat_left.png",
+      "source_sha256": "de40d5957e8bed44a784d6256e577998b0127dfb90b792d8229c35e87af2a047"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/platforms/ice_plat_mid.png",
+      "source_sha256": "44ae2d979f3a7b4cfe1d89901af228ad6b08963ece079f352df6d42fbc827a9a"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/platforms/ice_plat_right.png",
+      "source_sha256": "f24aa7a89523d4a91652877e5a8df4efce78ceef1e4feeaed13de0cf953cd694"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/platforms/swamp_plat_left.png",
+      "source_sha256": "9530b4a3bc862d4d99880dfe5d15e1da11a9265b08bc44e45963ddb5585a91ee"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/platforms/swamp_plat_mid.png",
+      "source_sha256": "8d505782a6313a3993f53ee0ee4bb015cdfe8d9fd2fad8f3e8eabed33e1fd79e"
+    },
+    {
+      "path": "assets/world_pack/30/vol3/platforms/swamp_plat_right.png",
+      "source_sha256": "e86641bcc56645aa340947a6cabaf90f5afda8a386ae67938cafd5e1d79b736f"
+    },
+    {
+      "path": "assets/world_pack/40/forest/props/ladder.png",
+      "source_sha256": "921db48b77a205546a3ead3629bd183a1439c8793ed711d8ca69953f849339f8"
+    },
+    {
+      "path": "assets/world_pack/40/forest/props/vine.png",
+      "source_sha256": "5030cc8602f5c25fd4bb78ac5c3da53f7241b84bb3885b5b6e40c7d7b6a8a3c3"
+    },
+    {
+      "path": "assets/world_pack/40/vol2/climb/ladder_mid.png",
+      "source_sha256": "921db48b77a205546a3ead3629bd183a1439c8793ed711d8ca69953f849339f8"
+    },
+    {
+      "path": "assets/world_pack/40/vol2/climb/ladder_top.png",
+      "source_sha256": "8c241cd8fbdccac378fed68b5f844974858374b3ab0eb7dd64dee36f5e3a7550"
+    },
+    {
+      "path": "assets/world_pack/40/vol2/climb/rope.png",
+      "source_sha256": "d9b5db710d0db6f1bd02e8b993347f321ff5e985df078d69fb5003b71602f9ef"
+    },
+    {
+      "path": "assets/world_pack/40/vol2/climb/vine_hanging.png",
+      "source_sha256": "5030cc8602f5c25fd4bb78ac5c3da53f7241b84bb3885b5b6e40c7d7b6a8a3c3"
+    },
+    {
+      "path": "assets/world_pack/40/vol3/climb/ladder_mid.png",
+      "source_sha256": "921db48b77a205546a3ead3629bd183a1439c8793ed711d8ca69953f849339f8"
+    },
+    {
+      "path": "assets/world_pack/40/vol3/climb/ladder_top.png",
+      "source_sha256": "8c241cd8fbdccac378fed68b5f844974858374b3ab0eb7dd64dee36f5e3a7550"
+    },
+    {
+      "path": "assets/world_pack/40/vol3/climb/rope.png",
+      "source_sha256": "d9b5db710d0db6f1bd02e8b993347f321ff5e985df078d69fb5003b71602f9ef"
+    },
+    {
+      "path": "assets/world_pack/40/vol3/climb/vine_hanging.png",
+      "source_sha256": "5030cc8602f5c25fd4bb78ac5c3da53f7241b84bb3885b5b6e40c7d7b6a8a3c3"
+    },
+    {
+      "path": "assets/world_pack/50/custom_liquids/整张动画图/blue.png",
+      "source_sha256": "844af08c6cac55298b0910003e98c1129f3b545326c8269f7c486556dc8d3831"
+    },
+    {
+      "path": "assets/world_pack/50/custom_liquids/整张动画图/crimson.png",
+      "source_sha256": "358f163ed20219b82a0611306171c40b8d1c102e42ce8b0453068b45c0fb2164"
+    },
+    {
+      "path": "assets/world_pack/50/vol2/liquid/lavafall.png",
+      "source_sha256": "69fb23658951d0cc4d5e16345d1aa69afde7c5cbbf1da1082a5d3523125ac2d5"
+    },
+    {
+      "path": "assets/world_pack/50/vol2/liquid/lava_fill.png",
+      "source_sha256": "a025827da44ddf72deeff82d432e1ee823bcd0f75aa3a4039c220929a815a945"
+    },
+    {
+      "path": "assets/world_pack/50/vol2/liquid/lava_top_a.png",
+      "source_sha256": "317c6d454fff0407067e9f652bacf8de46736e2b72cd2529dc1414f003277c23"
+    },
+    {
+      "path": "assets/world_pack/50/vol2/liquid/lava_top_b.png",
+      "source_sha256": "4dcb4b1e44bdca1926ec3176a6f9cd3cdfa2abe278989542b2093bce9760bac8"
+    },
+    {
+      "path": "assets/world_pack/50/vol2/动画条带/animated_vol2_lava_surface.png",
+      "source_sha256": "bc5c219a9681d23727292eed083992bf2fdea4c83c0200b1b959efa3d7b2796e"
+    },
+    {
+      "path": "assets/world_pack/50/vol3/liquid/swamp_fill.png",
+      "source_sha256": "18b487fed2b11a2aacc8d98197aa1e9d2754a8ee1fe7b8f44133fd9d957fb9d2"
+    },
+    {
+      "path": "assets/world_pack/50/vol3/liquid/swamp_top_a.png",
+      "source_sha256": "1506dd546826f4efbf9cc458a81b9bcb9fca1681567cbda529f8da1a98150720"
+    },
+    {
+      "path": "assets/world_pack/50/vol3/liquid/swamp_top_b.png",
+      "source_sha256": "721e0eb753e6f6bbbd50c50236798201a293f298c2a17a9532b3d34de1bc2476"
+    },
+    {
+      "path": "assets/world_pack/50/vol3/动画条带/animated_vol3_swamp_surface.png",
+      "source_sha256": "c768990dd5c9c3babbbe698aa1af93325ccc42b9d59a2c70db16504dba3891b1"
+    },
+    {
+      "path": "assets/world_pack/60/forest/hazards_gadgets/spikes.png",
+      "source_sha256": "2b4bc4f8c939dbc432fac586c7754de11ff7dcb04879f3f189d972c633e9776a"
+    },
+    {
+      "path": "assets/world_pack/60/vol2/hazards/falling_stalactite.png",
+      "source_sha256": "17aae0aa0e168467ada17e15ce17a9da9a1e5d3afed22a7a4ca4dc59aa9ff4ab"
+    },
+    {
+      "path": "assets/world_pack/60/vol2/hazards/fireball.png",
+      "source_sha256": "6576b66d5e092c1635155ad17d5aefda7fee14dbc03260f54b88fb2aaae42a0d"
+    },
+    {
+      "path": "assets/world_pack/60/vol2/hazards/saw_blade.png",
+      "source_sha256": "0c4c25ae4719313a12280c420b4fd8f011e11750ff4f6e8712d17390c32d2726"
+    },
+    {
+      "path": "assets/world_pack/60/vol2/hazards/spikes_down.png",
+      "source_sha256": "a2c360729b4199f852da3f3e84149db19c969412d9e648e7274b7e3d15734d8a"
+    },
+    {
+      "path": "assets/world_pack/60/vol2/hazards/spikes_left.png",
+      "source_sha256": "0f028cd304f42f2209614f9bbb9a340513bd9019a49efa9373c89ab87f418ca5"
+    },
+    {
+      "path": "assets/world_pack/60/vol2/hazards/spikes_right.png",
+      "source_sha256": "7ef0c69ba8e9c7b51a89483bd6a5c72ba7d9dda2ca3009971a85cb3e827cbb92"
+    },
+    {
+      "path": "assets/world_pack/60/vol2/hazards/spikes_up.png",
+      "source_sha256": "6b06168f5e5515461e48c28a90f9b1ec76da6de566e58260ca4c23b49f52b725"
+    },
+    {
+      "path": "assets/world_pack/60/vol3/hazards/falling_stalactite.png",
+      "source_sha256": "17aae0aa0e168467ada17e15ce17a9da9a1e5d3afed22a7a4ca4dc59aa9ff4ab"
+    },
+    {
+      "path": "assets/world_pack/60/vol3/hazards/fireball.png",
+      "source_sha256": "6576b66d5e092c1635155ad17d5aefda7fee14dbc03260f54b88fb2aaae42a0d"
+    },
+    {
+      "path": "assets/world_pack/60/vol3/hazards/saw_blade.png",
+      "source_sha256": "0c4c25ae4719313a12280c420b4fd8f011e11750ff4f6e8712d17390c32d2726"
+    },
+    {
+      "path": "assets/world_pack/60/vol3/hazards/spikes_down.png",
+      "source_sha256": "a2c360729b4199f852da3f3e84149db19c969412d9e648e7274b7e3d15734d8a"
+    },
+    {
+      "path": "assets/world_pack/60/vol3/hazards/spikes_left.png",
+      "source_sha256": "0f028cd304f42f2209614f9bbb9a340513bd9019a49efa9373c89ab87f418ca5"
+    },
+    {
+      "path": "assets/world_pack/60/vol3/hazards/spikes_right.png",
+      "source_sha256": "7ef0c69ba8e9c7b51a89483bd6a5c72ba7d9dda2ca3009971a85cb3e827cbb92"
+    },
+    {
+      "path": "assets/world_pack/60/vol3/hazards/spikes_up.png",
+      "source_sha256": "6b06168f5e5515461e48c28a90f9b1ec76da6de566e58260ca4c23b49f52b725"
+    },
+    {
+      "path": "assets/world_pack/70/forest/hazards_gadgets/flag.png",
+      "source_sha256": "540bcab641398e1023eff41b43866736f002d24c65cf6c02faeebe4dd540f4c8"
+    },
+    {
+      "path": "assets/world_pack/70/forest/hazards_gadgets/spring.png",
+      "source_sha256": "75a3fe79c2c3792c1969f0170770fc669d9cbd1a2d2e9dcf95cac461c2598d65"
+    },
+    {
+      "path": "assets/world_pack/70/forest/pickups/chest.png",
+      "source_sha256": "232e85bb3f47d55256995d92dcd0a91d81b5401ac10c4bc2bb1dd35ed04c8186"
+    },
+    {
+      "path": "assets/world_pack/70/forest/pickups/coin.png",
+      "source_sha256": "3a6d0d6eadef097a57ab299077890a218fa2a551c2d96a6192fbf37fedb30775"
+    },
+    {
+      "path": "assets/world_pack/70/forest/pickups/gem_blue.png",
+      "source_sha256": "5f6416615de12a32804404755f6ee39760c731288567f5ee59f54abe7b560b7f"
+    },
+    {
+      "path": "assets/world_pack/70/forest/pickups/heart.png",
+      "source_sha256": "e614cf23bc4e04289c0e1087aba759eb9dec4b07d38fc4e4f9af1c616e8ab1bc"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/collectibles/coin_spin_0.png",
+      "source_sha256": "733cd6cadcc05449f4d6c2bbdf4044931c49f6f02f3f127af212a4591d84a73a"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/collectibles/coin_spin_1.png",
+      "source_sha256": "cb4bc575ba2a95daf78aebe7be4f2da5925503d07970f048ceb489df3dc2d626"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/collectibles/coin_spin_2.png",
+      "source_sha256": "75d31faebc8d18eb9d20d83d23c13997b941212cfc58534ca149848943e2eaad"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/collectibles/coin_spin_3.png",
+      "source_sha256": "cb4bc575ba2a95daf78aebe7be4f2da5925503d07970f048ceb489df3dc2d626"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/collectibles/gem_green.png",
+      "source_sha256": "17bf26ae0b6765632cec99c99c00a4fc50edc3c6908eb80a1a788573a7c3d691"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/collectibles/gem_red.png",
+      "source_sha256": "30df96dc282bfeeaa037a8bbab08e66a9b3001b8d2ece461291ab3e3068e838a"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/collectibles/heart.png",
+      "source_sha256": "e614cf23bc4e04289c0e1087aba759eb9dec4b07d38fc4e4f9af1c616e8ab1bc"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/collectibles/key_gold.png",
+      "source_sha256": "9abb45623743d20b94ec7e3d31f7182692de038a739e947e3e7619b8b49320f1"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/collectibles/star.png",
+      "source_sha256": "b1883d918ab7705db4996663670ccec487cedf995d8d741cde9a0c8b7d134fbe"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/doors/door_closed.png",
+      "source_sha256": "5985aa3e2078a938ee16efa5c8a3dca86bbac825b2d9e70ffb66ea63fa3cd4c0"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/doors/door_locked.png",
+      "source_sha256": "832fcb314ffa19b53cbb87450007ab7dc12865dceab9ba648ec67acd4c5d3f53"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/doors/door_open.png",
+      "source_sha256": "b08a2e48221de8d6d4bae9af04cb2c2092c610051e733be0f2aa61be62d24f40"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/doors/exit_sign.png",
+      "source_sha256": "46663d5d9559246610c15f5c210b87318a151d01c7f9c3ffe1c7f4022fa4ced6"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/gadgets/button_pressed.png",
+      "source_sha256": "6967f73ff687e5cab21d3683c362881108a78a61ab8899b9a913b3b966586637"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/gadgets/button_up.png",
+      "source_sha256": "7c32b25b92f46e06766ead497e11c42ccaf37909393dc8c14436c6cf6db7e3d6"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/gadgets/checkpoint_off.png",
+      "source_sha256": "4a3b3d8b90bf4cf2156788dcf567832314b353177d087549feb907dc22ae4c8d"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/gadgets/checkpoint_on.png",
+      "source_sha256": "3aeb20828c7942947bd9c1478d60813aaa731020b42e75d161728ed4dc028d3e"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/gadgets/lever_off.png",
+      "source_sha256": "a8e8557c3c7a70924ff387aab4f2062ae12a9401fea6834d40dbe79741999864"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/gadgets/lever_on.png",
+      "source_sha256": "0e3cbc9c299b41d3ec44f9e9a0b234d9bb05a529688513a4b81e2e59b1cf2d1e"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/gadgets/spring_extended.png",
+      "source_sha256": "74fc510ec52ede1ced28f095276bdd78087f62413d0db84b33d6df9d5af221d4"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/gadgets/spring_idle.png",
+      "source_sha256": "9bb783c3798a12c60560272bd643f345c79302ae369ea15744168c95762280f3"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/动画条带/animated_vol2_checkpoint_preview.png",
+      "source_sha256": "e72dd325001f5884bc1fa5479d78ca7d3bc0db57e7f5ca487ee650335aaf8081"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/动画条带/animated_vol2_coin_spin.png",
+      "source_sha256": "1dd5227dc2bf7a11f1df450e70e187e219718ebb28454f9920059debebce8e37"
+    },
+    {
+      "path": "assets/world_pack/70/vol2/动画条带/animated_vol2_spring_preview.png",
+      "source_sha256": "c1732f127f0804e6a85a81d1810811940b772d0c0672f44b114932c3d2276a07"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/collectibles/coin_spin_0.png",
+      "source_sha256": "733cd6cadcc05449f4d6c2bbdf4044931c49f6f02f3f127af212a4591d84a73a"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/collectibles/coin_spin_1.png",
+      "source_sha256": "cb4bc575ba2a95daf78aebe7be4f2da5925503d07970f048ceb489df3dc2d626"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/collectibles/coin_spin_2.png",
+      "source_sha256": "75d31faebc8d18eb9d20d83d23c13997b941212cfc58534ca149848943e2eaad"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/collectibles/coin_spin_3.png",
+      "source_sha256": "cb4bc575ba2a95daf78aebe7be4f2da5925503d07970f048ceb489df3dc2d626"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/collectibles/gem_green.png",
+      "source_sha256": "17bf26ae0b6765632cec99c99c00a4fc50edc3c6908eb80a1a788573a7c3d691"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/collectibles/gem_red.png",
+      "source_sha256": "30df96dc282bfeeaa037a8bbab08e66a9b3001b8d2ece461291ab3e3068e838a"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/collectibles/heart.png",
+      "source_sha256": "e614cf23bc4e04289c0e1087aba759eb9dec4b07d38fc4e4f9af1c616e8ab1bc"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/collectibles/key_gold.png",
+      "source_sha256": "9abb45623743d20b94ec7e3d31f7182692de038a739e947e3e7619b8b49320f1"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/collectibles/star.png",
+      "source_sha256": "b1883d918ab7705db4996663670ccec487cedf995d8d741cde9a0c8b7d134fbe"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/doors/door_closed.png",
+      "source_sha256": "5985aa3e2078a938ee16efa5c8a3dca86bbac825b2d9e70ffb66ea63fa3cd4c0"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/doors/door_locked.png",
+      "source_sha256": "832fcb314ffa19b53cbb87450007ab7dc12865dceab9ba648ec67acd4c5d3f53"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/doors/door_open.png",
+      "source_sha256": "b08a2e48221de8d6d4bae9af04cb2c2092c610051e733be0f2aa61be62d24f40"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/doors/exit_sign.png",
+      "source_sha256": "46663d5d9559246610c15f5c210b87318a151d01c7f9c3ffe1c7f4022fa4ced6"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/gadgets/button_pressed.png",
+      "source_sha256": "6967f73ff687e5cab21d3683c362881108a78a61ab8899b9a913b3b966586637"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/gadgets/button_up.png",
+      "source_sha256": "7c32b25b92f46e06766ead497e11c42ccaf37909393dc8c14436c6cf6db7e3d6"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/gadgets/checkpoint_off.png",
+      "source_sha256": "4a3b3d8b90bf4cf2156788dcf567832314b353177d087549feb907dc22ae4c8d"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/gadgets/checkpoint_on.png",
+      "source_sha256": "3aeb20828c7942947bd9c1478d60813aaa731020b42e75d161728ed4dc028d3e"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/gadgets/lever_off.png",
+      "source_sha256": "a8e8557c3c7a70924ff387aab4f2062ae12a9401fea6834d40dbe79741999864"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/gadgets/lever_on.png",
+      "source_sha256": "0e3cbc9c299b41d3ec44f9e9a0b234d9bb05a529688513a4b81e2e59b1cf2d1e"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/gadgets/spring_extended.png",
+      "source_sha256": "74fc510ec52ede1ced28f095276bdd78087f62413d0db84b33d6df9d5af221d4"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/gadgets/spring_idle.png",
+      "source_sha256": "9bb783c3798a12c60560272bd643f345c79302ae369ea15744168c95762280f3"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/动画条带/animated_vol3_checkpoint_preview.png",
+      "source_sha256": "e72dd325001f5884bc1fa5479d78ca7d3bc0db57e7f5ca487ee650335aaf8081"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/动画条带/animated_vol3_coin_spin.png",
+      "source_sha256": "1dd5227dc2bf7a11f1df450e70e187e219718ebb28454f9920059debebce8e37"
+    },
+    {
+      "path": "assets/world_pack/70/vol3/动画条带/animated_vol3_spring_preview.png",
+      "source_sha256": "c1732f127f0804e6a85a81d1810811940b772d0c0672f44b114932c3d2276a07"
+    },
+    {
+      "path": "scenes/player/slime_3d.tscn",
+      "source_sha256": "0896355b3b81325b23a9a9fe72f806f5742aa2e7d8b7ffb9a10ef77391724daa"
+    },
+    {
+      "path": "scenes/world_art/tileset_gallery.tscn",
+      "source_sha256": "5dc8f226ed792680c87aa583b79a949704ce72c43d8ea5a4d9357fea219b29d7"
+    },
+    {
+      "path": "scripts/world_art/boundary_fence.gdshader",
+      "source_sha256": "e5fca8de6808c52e5c8bf425c20b04b939789385b69dad22ae259154510ae0d2"
+    },
+    {
+      "path": "scripts/world_art/gallery.gd",
+      "source_sha256": "6954a106314db9acccf300bb4e1d92816712f163e4ab71709ea053ebadb6673a"
+    },
+    {
+      "path": "scripts/world_art/level_boundary.gd",
+      "source_sha256": "80584b14da3400318adfec48d88e4b5f53f0080b4f586d7f7fc9ff76ac8f95a3"
+    },
+    {
+      "path": "scripts/world_art/mesh_builder.gd",
+      "source_sha256": "76cf7a8a200eb7bef4e83cd652f63bee869a86b4761563f0b173cf79168bce13"
+    },
+    {
+      "path": "scripts/world_art/solid_art.gd",
+      "source_sha256": "7a8f25052cc0b5a3748ddc12a9bf1b7d746ddce69e9223208f0202cce3ae1bc4"
+    },
+    {
+      "path": "scripts/world_art/terrain_surface.gdshader",
+      "source_sha256": "abd3bf6192113f775e0af858ff18bac1a3ba8f85f235c51205aefb20fe728217"
+    }
+  ],
+  "resource_count": 763,
+  "note": "Resource paths are namespaced; source UID/import caches are regenerated. The original source project is unchanged."
+}
