@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://assets/animals/Snake/stone_snake_frames_16.tres" id="1_abne7"]
+
+[node name="Snake_16_uncoil" type="Node2D" unique_id=838342389]
+texture_filter = 1
+metadata/category = "40_animals_动物"
+metadata/animation = "uncoil"
+metadata/source_pixel_size = 16
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1356613243]
+position = Vector2(-8, -8)
+sprite_frames = ExtResource("1_abne7")
+animation = &"uncoil"
+autoplay = "uncoil"
+centered = false

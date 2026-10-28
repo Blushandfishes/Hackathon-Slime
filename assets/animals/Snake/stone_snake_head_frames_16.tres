@@ -1,9 +1,9 @@
-[gd_resource type="SpriteFrames" format=3]
+[gd_resource type="SpriteFrames" format=3 uid="uid://dimvnjd72nkf"]
 
-[ext_resource type="Texture2D" path="res://assets/animals/Snake/animation/eye_heads_16/head_down_sheet.png" id="1_hro64"]
-[ext_resource type="Texture2D" path="res://assets/animals/Snake/animation/eye_heads_16/head_left_sheet.png" id="2_ru0hf"]
-[ext_resource type="Texture2D" path="res://assets/animals/Snake/animation/eye_heads_16/head_right_sheet.png" id="3_j06f4"]
-[ext_resource type="Texture2D" path="res://assets/animals/Snake/animation/eye_heads_16/head_up_sheet.png" id="4_4y8s2"]
+[ext_resource type="Texture2D" uid="uid://rwkejcpdgpom" path="res://assets/animals/Snake/animation/eye_heads_16/head_down_sheet.png" id="1_hro64"]
+[ext_resource type="Texture2D" uid="uid://feyxdlucw44p" path="res://assets/animals/Snake/animation/eye_heads_16/head_left_sheet.png" id="2_ru0hf"]
+[ext_resource type="Texture2D" uid="uid://dbbeimmrxkurs" path="res://assets/animals/Snake/animation/eye_heads_16/head_right_sheet.png" id="3_j06f4"]
+[ext_resource type="Texture2D" uid="uid://cst1c64sibk17" path="res://assets/animals/Snake/animation/eye_heads_16/head_up_sheet.png" id="4_4y8s2"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_s2264"]
 atlas = ExtResource("1_hro64")

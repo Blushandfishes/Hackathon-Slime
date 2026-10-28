@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://assets/animals/Snake/stone_snake_head_frames_32.tres" id="1_np6aq"]
+
+[node name="Snake_32_head_down_eye_to_red" type="Node2D" unique_id=465994746]
+texture_filter = 1
+metadata/category = "40_animals_动物"
+metadata/animation = "head_down_eye_to_red"
+metadata/source_pixel_size = 32
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1318134002]
+scale = Vector2(0.5, 0.5)
+sprite_frames = ExtResource("1_np6aq")
+animation = &"head_down_eye_to_red"
+autoplay = "head_down_eye_to_red"

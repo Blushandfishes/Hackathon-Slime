@@ -10,7 +10,7 @@
 - 内部预览画面 320×180，房间上下各多显示 2 像素，与参考项目一致。
 - 项目保留参考工程的 640×360 全局画面、1280×720 窗口、GL Compatibility、最近邻过滤、物理层和像素吸附设置。
 
-当前场景采用 8×3 房间规格，十个绘制图层（含独立泡泡层）支持继续摆放关卡；房间标尺、素材和预览功能保留。标尺只是辅助线，没有墙体碰撞；布局预览不包含测试角色。
+当前场景采用 8×3 房间规格，十一个绘制图层（含独立泡泡层和动物层）支持继续摆放关卡；房间标尺、素材和预览功能保留。标尺只是辅助线，没有墙体碰撞；布局预览不包含测试角色。
 
 ## 绘制关卡
 
@@ -22,7 +22,7 @@
 
 选择场景树中的 `TileMapLayer`，在底部 TileMap 面板选择图集和瓦片并绘制。来源列表和 **图案 / Patterns** 中分别以 **低饱和素材 / …**、**阴影素材 / …**、**ADVE / …**、**Caves of Gallet / …** 标注，可以在同一图层混合摆放。
 
-除独立泡泡层和分离后的普通单向平台外，其余分类层使用 `assets/tiles/tilesets/library_all/shadow_low_saturation/` 中的分类素材库。原“旧素材”已替换为桌面 `黑客松Jam/分类` 的图片，并命名为“阴影素材”；原“新素材”改名为“低饱和素材”。阴影图集位于 `assets/tiles/shadow_materials/atlases/`，582 张原图副本保存在同目录的 `source/`。各套来源使用独立编号，已有地编和动画配置均保留。
+分类素材以 `assets/tiles/tilesets/library_all/shadow_low_saturation/` 为基础；背景、后景、动物、交互标记和前景层使用 `assets/tiles/tilesets/library_all/animals_and_caves/` 中的最新分类集，普通单向平台与泡泡使用各自的专用集。原“旧素材”已替换为桌面 `黑客松Jam/分类` 的图片，并命名为“阴影素材”；原“新素材”改名为“低饱和素材”。阴影图集位于 `assets/tiles/shadow_materials/atlases/`，582 张原图副本保存在同目录的 `source/`。各套来源使用独立编号，已有地编和动画配置均保留。
 
 ADVE 来自 `C:\Users\24569\Desktop\黑客松Jam\白盒素材\adve`，已按背景、装饰、实体地形、单向平台、攀爬、液体、危险物和交互标记分类。六套地形提供完整地块图案和边缘连接；桥、梯子、旗帜和背景框架等也可直接从图案盖章。液体按原图提供静态的水面、水流、熔岩面及熔岩管分段。
 
@@ -32,13 +32,17 @@ ADVE 地形更外一圈现已单独整理在 **ADVE / 前景装饰 / …** 来�
 
 Caves of Gallet 同样按原生 8×8 切片并最近邻放大为 16×16，已按八种用途整理，包含洞窟地形、背景、木桥、梯子与链条、静态液体、火焰、终端箱体和装饰。独立分类集在 `assets/tiles/tilesets/cavesofgallet/`，图集与原文件在 `assets/tiles/cavesofgallet/`；水流和熔岩按原图的静态拼接段提供。
 
+`00_Background_背景墙` 和 `10_BackDecor_后景装饰` 现均已补齐 Caves 图集左下的 15 格流水、6 格岩浆，每层提供 12 个图案。选择对应图层，在来源中选 **Caves of Gallet / 流水 / …** 或 **Caves of Gallet / 岩浆 / …**，可逐格绘制，也可在 **图案 / Patterns** 中直接选择直瀑、水花、水池边缘或垂直岩浆流整段。它们使用透明背景、没有碰撞，均为原图的静态分段；原版与 V2 共用这一区域，使用同一套切片即可。
+
 Caves 原版与 V2 共用的三种藤蔓已从普通植物装饰中识别出来；现统一归入 `80_Foreground_前景装饰` 的 **Caves of Gallet / 藤蔓 / 分枝·直垂·弯曲** 来源。图案中可以单独选择分枝藤叶、直垂藤蔓和弯曲藤蔓；旧装饰来源继续兼容已有摆放。此前含藤蔓的原版独立分类集仍保留在 `assets/tiles/tilesets/cavesofgallet/with_vines/`。
 
 补充的 `cog_tileset_version2.png` 已归入 **Caves of Gallet / V2 / …** 来源：六套扩展地形、内角和宽梯保持独立分类；拼接示例和黑白辅助模板放在装饰类的参考来源中。V2 原图为 8×8 网格，绘制版同样使用 16×16 切片；有效美术已去除半透明辅助底，参考模板另保留原样。原有 Caves 瓦片编号和已摆内容继续保留。
 
-当前场景的大部分分类素材库位于 `assets/tiles/tilesets/library_all/classified/`，包含前景补充和已确认用途的素材。40 和 80 两层使用 `assets/tiles/tilesets/library_all/vines_foreground/` 的专用分类集：**40_Climb_梯子** 保留梯子、绳索和铁链；原先攀爬类的新旧森林藤蔓、悬挂藤蔓和 Caves 藤蔓共 9 格素材、3 个藤蔓图案统一移入 **80_Foreground_前景装饰**。已摆的 10 格藤蔓同步原位移到前景，其余地编保留。前景现在有独立素材集，后景继续使用原装饰集。`docs/vines_foreground_build.json` 和 `docs/vines_foreground_independent_audit.json` 记录迁移及核验结果。
+此前的分类集位于 `assets/tiles/tilesets/library_all/classified/` 和 `vines_foreground/`；当前场景引用以上述最新分类集为准。**32_Climb_梯子** 保留梯子、绳索和铁链；原先攀爬类的新旧森林藤蔓、悬挂藤蔓和 Caves 藤蔓共 9 格素材、3 个藤蔓图案统一移入 **80_Foreground_前景装饰**。已摆的 10 格藤蔓同步原位移到前景，其余地编保留。前景和后景分别使用独立素材集。`docs/vines_foreground_build.json` 和 `docs/vines_foreground_independent_audit.json` 记录此前的藤蔓迁移及核验结果。
 
-已确认的生物来源在 `70_Interactables_交互标记`：**ADVE / 生物 / 地面生物**、**Caves of Gallet / 生物 / 蓝色飞行生物·姿态** 和 **橙色飞行生物·姿态**。来源内的姿态可逐格选取，图案中也有单格预设。绿色卷曲物归入装饰类的 **ADVE / 植物装饰 / 绿色卷曲植物**；蓝绿方块归入背景类的 **Caves of Gallet / 背景装饰 / 蓝绿方块**。
+动物素材与动画统一在 `40_animals_动物`，专用瓦片集为 `assets/tiles/tilesets/library_all/animals_and_caves/40_animals_动物.tres`，包含 **ADVE / 生物 / 地面生物**、**Caves of Gallet / 生物 / 蓝色飞行生物·姿态**、**橙色飞行生物·姿态**、阴影与低饱和素材中的萤火虫和青蛙、Snake 拼接模块与动画，以及鼠鼠翻转素材。来源内的静态姿态可逐格选取，图案中也有预设；其他没有原生动画的动物继续使用原姿态。绿色卷曲物归入装饰类的 **ADVE / 植物装饰 / 绿色卷曲植物**；蓝绿方块归入背景类的 **Caves of Gallet / 背景装饰 / 蓝绿方块**。
+
+绘制动物时选中 `40_animals_动物`，在 **图案 / Patterns** 中直接选静态姿态或动画。鼠鼠翻转按 4 FPS 循环；Snake 来源提供 16/32 像素共 20 段场景动画，展开与变红眼等单次动画播放后停在末帧。通过左侧来源选择 Snake 场景动画时，还须点击右侧具体动画条目再绘制。
 
 火把、木支架、工业壁灯与顶灯已在装饰类独立命名，木告示牌在交互标记类，带土壁出水口在液体类。原有混合来源继续保留并标注“旧分类兼容”，用于兼容既有摆放；新绘制优先选清楚命名的分类来源。本次新增来源和原位置对照见 `data/confirmed_classification_manifest.json`，资源核对见 `docs/confirmed_classification_build.json`。
 
@@ -54,8 +58,9 @@ Caves 原版与 V2 共用的三种藤蔓已从普通植物装饰中识别出来�
 | 10_BackDecor_后景装饰 | 树木、岩石等后景 |
 | 20_Solid_实体地形 | 实体地形和箱子 |
 | 30_OneWay_单向平台 | 普通单向穿越平台 |
-| 35_Bubbles_泡泡 | 蓝色、灰白泡泡平台 |
-| 40_Climb_梯子 | 梯子、绳索和铁链 |
+| 31_Bubbles_泡泡 | 蓝色、灰白泡泡平台 |
+| 32_Climb_梯子 | 梯子、绳索和铁链 |
+| 40_animals_动物 | 动物静态姿态、拼接模块与原版动画 |
 | 50_Liquids_液体 | 液体及表面动画 |
 | 60_Hazards_危险物 | 尖刺等危险标记 |
 | 70_Interactables_交互标记 | 门、钥匙、开关等标记 |
@@ -63,25 +68,25 @@ Caves 原版与 V2 共用的三种藤蔓已从普通植物装饰中识别出来�
 
 ### 独立泡泡平台
 
-两套泡泡已从 `30_OneWay_单向平台` 独立到 **`35_Bubbles_泡泡`**。专用瓦片集为 `assets/tiles/tilesets/library_all/bubbles/35_Bubbles_泡泡.tres`，只包含蓝色与灰白泡泡；原来摆放的 33 颗已按相同坐标、来源编号和方向迁移。30 层只保留普通单向平台，其余地编保持原样。
+两套泡泡已从 `30_OneWay_单向平台` 独立到 **`31_Bubbles_泡泡`**。专用瓦片集为 `assets/tiles/tilesets/library_all/bubbles/35_Bubbles_泡泡.tres`，只包含蓝色与灰白泡泡；原来摆放的 33 颗已按相同坐标、来源编号和方向迁移。30 层只保留普通单向平台，其余地编保持原样。
 
 美术保留作者原始的圆形、透明边缘、阴影与完整动画，没有缩成新的像素块。蓝色完整画面为 8×8 世界像素；灰白按原图比例适配在同一个 8×8 格内。原图、原始帧表和两套独立的 SpriteFrames 都保留。只把顶面碰撞收窄为 **4×1 世界像素**，并将其顶边移到图像方格上方 **2 像素**；碰撞底边与图像方格之间留 1 像素空隙，使角色站立面与圆形画面分开。
 
 只有角色从上方落到平台时才开始独立的 **1 秒**倒计时，离开或重复踩踏不会重置。到时立即失去支撑并播放约 0.5 秒的原生爆裂动画；动画结束后完全隐藏，隐藏满 **3 秒**原位重现，恢复碰撞并可再次触发。侧面和下方穿过不触发，未踩踏的泡泡不会自行消失。
 
-绘制时选中 `35_Bubbles_泡泡`，打开底部 **TileMap** 面板。在左侧选蓝色或灰白来源后，**再点击右侧对应的场景名称**：蓝色 `blue_water_bubble`，灰白 `slowdevelopment_bubble`，然后用绘制工具（D）放置。只切换左侧来源会保留上一次的画笔。左侧相同的白色场记板是 Godot 的通用场景图标；红色箭头是编辑器的单向碰撞辅助标记，运行时不会显示。
+绘制时选中 `31_Bubbles_泡泡`，打开底部 **TileMap** 面板。在左侧选蓝色或灰白来源后，**再点击右侧对应的场景名称**：蓝色 `blue_water_bubble`，灰白 `slowdevelopment_bubble`，然后用绘制工具（D）放置。只切换左侧来源会保留上一次的画笔。左侧相同的白色场记板是 Godot 的通用场景图标；红色箭头是编辑器的单向碰撞辅助标记，运行时不会显示。
 
 可复用场景位于 `scenes/platforms/`；脚本的 `pop_delay` 默认 1 秒、`respawn_delay` 默认 3 秒。试玩场景为 `scenes/levels/tests/bubble_platform_test.tscn` 和 `scenes/levels/tests/slowdevelopment_bubble_test.tscn`。`slime_test` 继承白盒，因此同步获得独立泡泡层。实际画面对比见 `docs/bubble_grid8_preview.png`，碰撞间距示意见 `docs/bubble_platform_spacing_preview.png`；全部帧、生命周期和原地迁移核验记录在 `docs/bubble_grid_bounds_validation.json`、两套 `bubble_behavior_validation.json`、`docs/bubble_separation_validation.json` 中。
 
 ### Snake 素材与动画预览
 
-`70_Interactables_交互标记` 使用 `assets/tiles/tilesets/library_all/Snake/` 中的素材集，在原有分类素材上增加 **Snake / 青眼拼接模块** 和 **Snake / 红眼四向蛇头**，共 22 格、2 个完整拼接图案。原有来源编号与已摆内容保留；独立素材集位于 `assets/tiles/tilesets/animals/Snake/`。
+`40_animals_动物` 集中 **Snake / 青眼拼接模块** 和 **Snake / 红眼四向蛇头**，共 22 格、2 个完整拼接图案，并提供原版 20 段动画场景。原来位于交互标记层的 20 格 Snake 已按原坐标和方向迁入动物层，来源编号保留；独立 Snake 素材集仍位于 `assets/tiles/tilesets/animals/Snake/`。
 
 `assets/animals/Snake/` 保留原稿、16/32 像素素材、动画帧表和可直接使用的 SpriteFrames。打开 `scenes/levels/tests/snake_preview.tscn` 按 F6 可观看盘绕、展开、青眼变红眼，R 重新播放。该场景展示美术与动画，没有添加敌人行为。`data/snake_manifest.json` 与 `docs/stone_snake_import_validation.json` 记录导入及核验结果；素材准备脚本默认读取项目自带 `source/`，无需原电脑的桌面目录。
 
 可复用的整蛇预制体为 `scenes/animals/Snake/Snake.tscn`，保持固定左上原点；16 像素版在项目的 0.5 缩放下每节为 8 像素。展开动画按 10 FPS 播放 12 帧，红眼变化按 12.5 FPS 播放 8 帧，结束后保持对应姿态。完整蛇和四向蛇头分别提供 16/32 两档 SpriteFrames，合计 20 段动画资源。`docs/stone_snake_animation_validation.json` 记录帧数、帧率、画布和实际播放衔接检查。
 
-低饱和素材按原图像素切成 16×16 TileSet，阴影素材保留原有切割、完整物件、碰撞、地形连接和动画。十层继续统一缩放为 0.5，因此实际世界格为 8×8。房间仍为 320×176，8×3 房间范围不变；普通节点在世界坐标中使用 8 像素步长。
+低饱和素材按原图像素切成 16×16 TileSet，阴影素材保留原有切割、完整物件、碰撞、地形连接和动画。十一个绘制层统一缩放为 0.5，因此实际世界格为 8×8。房间仍为 320×176，8×3 房间范围不变；普通节点在世界坐标中使用 8 像素步长。
 
 ## 运行时预览
 

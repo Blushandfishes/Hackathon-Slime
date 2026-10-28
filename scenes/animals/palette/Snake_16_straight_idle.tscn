@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://assets/animals/Snake/stone_snake_frames_16.tres" id="1_yq7o5"]
+
+[node name="Snake_16_straight_idle" type="Node2D" unique_id=1626005154]
+texture_filter = 1
+metadata/category = "40_animals_动物"
+metadata/animation = "straight_idle"
+metadata/source_pixel_size = 16
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1454323574]
+position = Vector2(-8, -8)
+sprite_frames = ExtResource("1_yq7o5")
+animation = &"straight_idle"
+autoplay = "straight_idle"
+centered = false

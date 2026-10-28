@@ -80,7 +80,7 @@ func _run() -> void:
 		_report_path = "res://docs/slowdevelopment_bubble_behavior_validation.json"
 	Engine.physics_ticks_per_second = 60
 	var main: Node = (load("res://scenes/levels/main/main_levels.tscn") as PackedScene).instantiate()
-	var palette: TileSet = (main.get_node("35_Bubbles_泡泡") as TileMapLayer).tile_set
+	var palette: TileSet = (main.get_node("31_Bubbles_泡泡") as TileMapLayer).tile_set
 	main.free()
 	_arena = Node2D.new()
 	root.add_child(_arena)

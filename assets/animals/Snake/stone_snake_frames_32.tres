@@ -1,8 +1,8 @@
-[gd_resource type="SpriteFrames" format=3]
+[gd_resource type="SpriteFrames" format=3 uid="uid://74agvl2stxde"]
 
-[ext_resource type="Texture2D" path="res://assets/animals/Snake/animation/uncoil_sheet_32.png" id="1_ibpge"]
-[ext_resource type="Texture2D" path="res://assets/animals/Snake/sprites/coiled_red_idle_full_512x160.png" id="2_7o0ks"]
-[ext_resource type="Texture2D" path="res://assets/animals/Snake/animation/eye_to_red_sheet_32.png" id="3_84ndv"]
+[ext_resource type="Texture2D" uid="uid://c3h5jvoshiwhr" path="res://assets/animals/Snake/animation/uncoil_sheet_32.png" id="1_ibpge"]
+[ext_resource type="Texture2D" uid="uid://dng7lfg87xwoo" path="res://assets/animals/Snake/sprites/coiled_red_idle_full_512x160.png" id="2_7o0ks"]
+[ext_resource type="Texture2D" uid="uid://7d5u2boehfda" path="res://assets/animals/Snake/animation/eye_to_red_sheet_32.png" id="3_84ndv"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wwma3"]
 atlas = ExtResource("1_ibpge")

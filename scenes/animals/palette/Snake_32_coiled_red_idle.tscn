@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://assets/animals/Snake/stone_snake_frames_32.tres" id="1_jsi4t"]
+
+[node name="Snake_32_coiled_red_idle" type="Node2D" unique_id=277320002]
+texture_filter = 1
+metadata/category = "40_animals_动物"
+metadata/animation = "coiled_red_idle"
+metadata/source_pixel_size = 32
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=244704433]
+position = Vector2(-8, -8)
+scale = Vector2(0.5, 0.5)
+sprite_frames = ExtResource("1_jsi4t")
+animation = &"coiled_red_idle"
+autoplay = "coiled_red_idle"
+centered = false

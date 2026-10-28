@@ -1,0 +1,1254 @@
+[gd_resource type="TileSet" format=3 uid="uid://cmhqp5f0nmjf0"]
+
+[ext_resource type="Texture2D" uid="uid://bftrw1u5y0tkr" path="res://assets/tiles/jam_scene/atlases/70_vol2_animations_074.png" id="1_0cdii"]
+[ext_resource type="Texture2D" uid="uid://55lumw812lxg" path="res://assets/tiles/jam_scene/atlases/70_vol3_animations_078.png" id="2_kq5ii"]
+[ext_resource type="Texture2D" uid="uid://dw88370t4brub" path="res://assets/tiles/shadow_materials/atlases/forest_hazards_gadgets.png" id="3_5lhac"]
+[ext_resource type="Texture2D" uid="uid://cpk6bpnijlfoj" path="res://assets/tiles/shadow_materials/atlases/forest_pickups.png" id="4_rtihb"]
+[ext_resource type="Texture2D" uid="uid://bw3geww4fg4aq" path="res://assets/tiles/shadow_materials/atlases/vol2_collectibles.png" id="5_r6k7l"]
+[ext_resource type="Texture2D" uid="uid://cwgr6o18ii7u8" path="res://assets/tiles/shadow_materials/atlases/vol2_doors.png" id="6_vsoxx"]
+[ext_resource type="Texture2D" uid="uid://bt1kjmp6phjv4" path="res://assets/tiles/shadow_materials/atlases/vol2_gadgets.png" id="7_tdn31"]
+[ext_resource type="Texture2D" uid="uid://ns2viy4u1bup" path="res://assets/tiles/shadow_materials/atlases/vol3_collectibles.png" id="8_1fly2"]
+[ext_resource type="Texture2D" uid="uid://dl6g0pj5rs8la" path="res://assets/tiles/shadow_materials/atlases/vol3_doors.png" id="9_q4nfk"]
+[ext_resource type="Texture2D" uid="uid://br3iblxtsik4a" path="res://assets/tiles/shadow_materials/atlases/vol3_gadgets.png" id="10_n5pam"]
+[ext_resource type="Texture2D" uid="uid://54l7b4kem0ho" path="res://assets/tiles/shadow_materials/atlases/animated_vol2_coin_spin.png" id="11_nsyoi"]
+[ext_resource type="Texture2D" uid="uid://b0kg4q7ydfy76" path="res://assets/tiles/shadow_materials/atlases/animated_vol2_spring_preview.png" id="12_ty5pq"]
+[ext_resource type="Texture2D" uid="uid://cnv4fwigm5hfk" path="res://assets/tiles/shadow_materials/atlases/animated_vol2_checkpoint_preview.png" id="13_mv6en"]
+[ext_resource type="Texture2D" uid="uid://c3pkan2pjr2fa" path="res://assets/tiles/shadow_materials/atlases/animated_vol3_coin_spin.png" id="14_d38bp"]
+[ext_resource type="Texture2D" uid="uid://cttlp6b2jpmsv" path="res://assets/tiles/shadow_materials/atlases/animated_vol3_spring_preview.png" id="15_p31n0"]
+[ext_resource type="Texture2D" uid="uid://x8vyuxylcvr6" path="res://assets/tiles/shadow_materials/atlases/animated_vol3_checkpoint_preview.png" id="16_dkwi8"]
+[ext_resource type="Texture2D" uid="uid://bgop5aphlrwbw" path="res://assets/tiles/adve/adve_objects_16.png" id="17_y4u6f"]
+[ext_resource type="Texture2D" uid="uid://by7xpyqx7dvxw" path="res://assets/tiles/cavesofgallet/objects_16.png" id="18_2ofj3"]
+[ext_resource type="Texture2D" uid="uid://cllqct46vyyra" path="res://assets/tiles/jam_scene/atlases/70_forest_hazards_gadgets_069.png" id="19_q5d7k"]
+[ext_resource type="Texture2D" uid="uid://b83tqk8gtiq1w" path="res://assets/tiles/jam_scene/atlases/70_forest_pickups_070.png" id="20_tey0n"]
+[ext_resource type="Texture2D" uid="uid://cyy4sly4mwuni" path="res://assets/tiles/jam_scene/atlases/70_vol2_collectibles_071.png" id="21_vjyf2"]
+[ext_resource type="Texture2D" uid="uid://b8lmaxnjq80ev" path="res://assets/tiles/jam_scene/atlases/70_vol2_doors_072.png" id="22_tej0s"]
+[ext_resource type="Texture2D" uid="uid://kje88xtywgst" path="res://assets/tiles/jam_scene/atlases/70_vol2_gadgets_073.png" id="23_nk72y"]
+[ext_resource type="Texture2D" uid="uid://hyw62e8vy56q" path="res://assets/tiles/jam_scene/atlases/70_vol3_collectibles_075.png" id="24_3jx1b"]
+[ext_resource type="Texture2D" uid="uid://dvy7t3jme4x3t" path="res://assets/tiles/jam_scene/atlases/70_vol3_doors_076.png" id="25_ydr0p"]
+[ext_resource type="Texture2D" uid="uid://b0jbpfs2qxdwl" path="res://assets/tiles/jam_scene/atlases/70_vol3_gadgets_077.png" id="26_rwwk7"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_18ehs"]
+resource_name = "低饱和素材 / door_closed"
+tile_data = PackedInt32Array(0, 72, 0, 1, 65608, 0, 65536, 72, 1, 65537, 65608, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_62ora"]
+resource_name = "低饱和素材 / door_locked"
+tile_data = PackedInt32Array(0, 131144, 0, 1, 196680, 0, 65536, 131144, 1, 65537, 196680, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_1ub8a"]
+resource_name = "低饱和素材 / vol3 / 动画 / animated_vol3_coin_spin"
+tile_data = PackedInt32Array(0, 132080, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_0gnvf"]
+resource_name = "低饱和素材 / vol3 / 动画 / animated_vol3_spring_preview"
+tile_data = PackedInt32Array(0, 394225, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_iyg6f"]
+resource_name = "ADVE / 蓝色旗帜"
+tile_data = PackedInt32Array(0, 1444817, 10, 65536, 1444817, 11)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_8vdr7"]
+resource_name = "Caves of Gallet / 终端箱体"
+tile_data = PackedInt32Array(0, 331698, 2, 65536, 331698, 3)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_nekrt"]
+resource_name = "ADVE / 交互标记 / 木告示牌 / 木告示牌"
+tile_data = PackedInt32Array(0, 1315924, 12)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_8exlx"]
+resource_name = "低饱和素材 / door_open"
+tile_data = PackedInt32Array(0, 262216, 0, 1, 327752, 0, 65536, 262216, 1, 65537, 327752, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ksf44"]
+resource_name = "低饱和素材 / vol2 / 动画 / animated_vol2_checkpoint_preview"
+tile_data = PackedInt32Array(0, 1004, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_41x3b"]
+resource_name = "低饱和素材 / vol2 / 动画 / animated_vol2_coin_spin"
+tile_data = PackedInt32Array(0, 132077, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_esjel"]
+resource_name = "低饱和素材 / vol2 / 动画 / animated_vol2_spring_preview"
+tile_data = PackedInt32Array(0, 394222, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_54jip"]
+resource_name = "低饱和素材 / door_closed"
+tile_data = PackedInt32Array(0, 76, 0, 1, 65612, 0, 65536, 76, 1, 65537, 65612, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_7vxcp"]
+resource_name = "低饱和素材 / door_locked"
+tile_data = PackedInt32Array(0, 131148, 0, 1, 196684, 0, 65536, 131148, 1, 65537, 196684, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_cw6yt"]
+resource_name = "低饱和素材 / door_open"
+tile_data = PackedInt32Array(0, 262220, 0, 1, 327756, 0, 65536, 262220, 1, 65537, 327756, 1)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_l8dmw"]
+resource_name = "低饱和素材 / vol3 / 动画 / animated_vol3_checkpoint_preview"
+tile_data = PackedInt32Array(0, 1007, 0)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lkm8p"]
+resource_name = "低饱和素材 / vol2 / 动画 / animated_vol2_checkpoint_preview"
+texture = ExtResource("1_0cdii")
+0:0/animation_columns = 2
+0:0/animation_speed = 8.0
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/0 = 0
+0:0/0/custom_data_0 = "animated_vol2_checkpoint_preview"
+0:0/0/custom_data_1 = "animated_vol2_checkpoint_preview"
+0:0/0/custom_data_2 = "70_Interactables_交互标记"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5ybkl"]
+resource_name = "低饱和素材 / vol2 / 动画 / animated_vol2_coin_spin"
+texture = ExtResource("1_0cdii")
+2:0/animation_columns = 4
+2:0/animation_speed = 8.0
+2:0/animation_frame_0/duration = 1.0
+2:0/animation_frame_1/duration = 1.0
+2:0/animation_frame_2/duration = 1.0
+2:0/animation_frame_3/duration = 1.0
+2:0/0 = 0
+2:0/0/custom_data_0 = "animated_vol2_coin_spin"
+2:0/0/custom_data_1 = "animated_vol2_coin_spin"
+2:0/0/custom_data_2 = "70_Interactables_交互标记"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_trxci"]
+resource_name = "低饱和素材 / vol2 / 动画 / animated_vol2_spring_preview"
+texture = ExtResource("1_0cdii")
+6:0/animation_columns = 2
+6:0/animation_speed = 8.0
+6:0/animation_frame_0/duration = 1.0
+6:0/animation_frame_1/duration = 1.0
+6:0/0 = 0
+6:0/0/custom_data_0 = "animated_vol2_spring_preview"
+6:0/0/custom_data_1 = "animated_vol2_spring_preview"
+6:0/0/custom_data_2 = "70_Interactables_交互标记"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_75j6w"]
+resource_name = "低饱和素材 / vol3 / 动画 / animated_vol3_checkpoint_preview"
+texture = ExtResource("2_kq5ii")
+0:0/animation_columns = 2
+0:0/animation_speed = 8.0
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/0 = 0
+0:0/0/custom_data_0 = "animated_vol3_checkpoint_preview"
+0:0/0/custom_data_1 = "animated_vol3_checkpoint_preview"
+0:0/0/custom_data_2 = "70_Interactables_交互标记"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tgmwu"]
+resource_name = "低饱和素材 / vol3 / 动画 / animated_vol3_coin_spin"
+texture = ExtResource("2_kq5ii")
+2:0/animation_columns = 4
+2:0/animation_speed = 8.0
+2:0/animation_frame_0/duration = 1.0
+2:0/animation_frame_1/duration = 1.0
+2:0/animation_frame_2/duration = 1.0
+2:0/animation_frame_3/duration = 1.0
+2:0/0 = 0
+2:0/0/custom_data_0 = "animated_vol3_coin_spin"
+2:0/0/custom_data_1 = "animated_vol3_coin_spin"
+2:0/0/custom_data_2 = "70_Interactables_交互标记"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3lfto"]
+resource_name = "低饱和素材 / vol3 / 动画 / animated_vol3_spring_preview"
+texture = ExtResource("2_kq5ii")
+6:0/animation_columns = 2
+6:0/animation_speed = 8.0
+6:0/animation_frame_0/duration = 1.0
+6:0/animation_frame_1/duration = 1.0
+6:0/0 = 0
+6:0/0/custom_data_0 = "animated_vol3_spring_preview"
+6:0/0/custom_data_1 = "animated_vol3_spring_preview"
+6:0/0/custom_data_2 = "70_Interactables_交互标记"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ujyek"]
+resource_name = "阴影素材 / 森林 · 危险物与机关 | Forest / Hazards and Gadgets"
+texture = ExtResource("3_5lhac")
+0:0/0 = 0
+0:0/0/custom_data_0 = "forest/hazards_gadgets/flag"
+0:0/0/custom_data_1 = "flag"
+0:0/0/custom_data_2 = "hazards_gadgets"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "forest"
+2:0/0 = 0
+2:0/0/custom_data_0 = "forest/hazards_gadgets/spring"
+2:0/0/custom_data_1 = "spring"
+2:0/0/custom_data_2 = "hazards_gadgets"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "forest"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jkdqr"]
+resource_name = "阴影素材 / 森林 · 拾取物 | Forest / Pickups"
+texture = ExtResource("4_rtihb")
+0:0/0 = 0
+0:0/0/custom_data_0 = "forest/pickups/chest"
+0:0/0/custom_data_1 = "chest"
+0:0/0/custom_data_2 = "pickups"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "forest"
+1:0/0 = 0
+1:0/0/custom_data_0 = "forest/pickups/coin"
+1:0/0/custom_data_1 = "coin"
+1:0/0/custom_data_2 = "pickups"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "forest"
+2:0/0 = 0
+2:0/0/custom_data_0 = "forest/pickups/gem_blue"
+2:0/0/custom_data_1 = "gem_blue"
+2:0/0/custom_data_2 = "pickups"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "forest"
+3:0/0 = 0
+3:0/0/custom_data_0 = "forest/pickups/heart"
+3:0/0/custom_data_1 = "heart"
+3:0/0/custom_data_2 = "pickups"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "forest"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c0r2o"]
+resource_name = "阴影素材 / 洞穴与遗迹 · 收集物 | Vol. 2 / Collectibles"
+texture = ExtResource("5_r6k7l")
+0:0/0 = 0
+0:0/0/custom_data_0 = "vol2/collectibles/coin_spin_0"
+0:0/0/custom_data_1 = "coin_spin_0"
+0:0/0/custom_data_2 = "collectibles"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol2"
+1:0/0 = 0
+1:0/0/custom_data_0 = "vol2/collectibles/coin_spin_1"
+1:0/0/custom_data_1 = "coin_spin_1"
+1:0/0/custom_data_2 = "collectibles"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "vol2"
+2:0/0 = 0
+2:0/0/custom_data_0 = "vol2/collectibles/coin_spin_2"
+2:0/0/custom_data_1 = "coin_spin_2"
+2:0/0/custom_data_2 = "collectibles"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol2"
+3:0/0 = 0
+3:0/0/custom_data_0 = "vol2/collectibles/coin_spin_3"
+3:0/0/custom_data_1 = "coin_spin_3"
+3:0/0/custom_data_2 = "collectibles"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "vol2"
+4:0/0 = 0
+4:0/0/custom_data_0 = "vol2/collectibles/gem_green"
+4:0/0/custom_data_1 = "gem_green"
+4:0/0/custom_data_2 = "collectibles"
+4:0/0/custom_data_3 = "marker"
+4:0/0/custom_data_4 = "vol2"
+5:0/0 = 0
+5:0/0/custom_data_0 = "vol2/collectibles/gem_red"
+5:0/0/custom_data_1 = "gem_red"
+5:0/0/custom_data_2 = "collectibles"
+5:0/0/custom_data_3 = "marker"
+5:0/0/custom_data_4 = "vol2"
+6:0/0 = 0
+6:0/0/custom_data_0 = "vol2/collectibles/heart"
+6:0/0/custom_data_1 = "heart"
+6:0/0/custom_data_2 = "collectibles"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol2"
+7:0/0 = 0
+7:0/0/custom_data_0 = "vol2/collectibles/key_gold"
+7:0/0/custom_data_1 = "key_gold"
+7:0/0/custom_data_2 = "collectibles"
+7:0/0/custom_data_3 = "marker"
+7:0/0/custom_data_4 = "vol2"
+8:0/0 = 0
+8:0/0/custom_data_0 = "vol2/collectibles/star"
+8:0/0/custom_data_1 = "star"
+8:0/0/custom_data_2 = "collectibles"
+8:0/0/custom_data_3 = "marker"
+8:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1nmt5"]
+resource_name = "阴影素材 / 洞穴与遗迹 · 门与出口 | Vol. 2 / Doors and Exits"
+texture = ExtResource("6_vsoxx")
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+0:0/0/custom_data_0 = "vol2/doors/door_closed"
+0:0/0/custom_data_1 = "door_closed"
+0:0/0/custom_data_2 = "doors"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol2"
+2:0/size_in_atlas = Vector2i(2, 2)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(-8, -8)
+2:0/0/custom_data_0 = "vol2/doors/door_locked"
+2:0/0/custom_data_1 = "door_locked"
+2:0/0/custom_data_2 = "doors"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol2"
+4:0/size_in_atlas = Vector2i(2, 2)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(-8, -8)
+4:0/0/custom_data_0 = "vol2/doors/door_open"
+4:0/0/custom_data_1 = "door_open"
+4:0/0/custom_data_2 = "doors"
+4:0/0/custom_data_3 = "marker"
+4:0/0/custom_data_4 = "vol2"
+6:0/0 = 0
+6:0/0/custom_data_0 = "vol2/doors/exit_sign"
+6:0/0/custom_data_1 = "exit_sign"
+6:0/0/custom_data_2 = "doors"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_if345"]
+resource_name = "阴影素材 / 洞穴与遗迹 · 机关状态 | Vol. 2 / Gadget States"
+texture = ExtResource("7_tdn31")
+0:0/0 = 0
+0:0/0/custom_data_0 = "vol2/gadgets/button_pressed"
+0:0/0/custom_data_1 = "button_pressed"
+0:0/0/custom_data_2 = "gadgets"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol2"
+1:0/0 = 0
+1:0/0/custom_data_0 = "vol2/gadgets/button_up"
+1:0/0/custom_data_1 = "button_up"
+1:0/0/custom_data_2 = "gadgets"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "vol2"
+2:0/0 = 0
+2:0/0/custom_data_0 = "vol2/gadgets/checkpoint_off"
+2:0/0/custom_data_1 = "checkpoint_off"
+2:0/0/custom_data_2 = "gadgets"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol2"
+3:0/0 = 0
+3:0/0/custom_data_0 = "vol2/gadgets/checkpoint_on"
+3:0/0/custom_data_1 = "checkpoint_on"
+3:0/0/custom_data_2 = "gadgets"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "vol2"
+5:0/0 = 0
+5:0/0/custom_data_0 = "vol2/gadgets/lever_off"
+5:0/0/custom_data_1 = "lever_off"
+5:0/0/custom_data_2 = "gadgets"
+5:0/0/custom_data_3 = "marker"
+5:0/0/custom_data_4 = "vol2"
+6:0/0 = 0
+6:0/0/custom_data_0 = "vol2/gadgets/lever_on"
+6:0/0/custom_data_1 = "lever_on"
+6:0/0/custom_data_2 = "gadgets"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol2"
+9:0/0 = 0
+9:0/0/custom_data_0 = "vol2/gadgets/spring_extended"
+9:0/0/custom_data_1 = "spring_extended"
+9:0/0/custom_data_2 = "gadgets"
+9:0/0/custom_data_3 = "marker"
+9:0/0/custom_data_4 = "vol2"
+10:0/0 = 0
+10:0/0/custom_data_0 = "vol2/gadgets/spring_idle"
+10:0/0/custom_data_1 = "spring_idle"
+10:0/0/custom_data_2 = "gadgets"
+10:0/0/custom_data_3 = "marker"
+10:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rgc11"]
+resource_name = "阴影素材 / 城堡与沼泽 · 收集物 | Vol. 3 / Collectibles"
+texture = ExtResource("8_1fly2")
+0:0/0 = 0
+0:0/0/custom_data_0 = "vol3/collectibles/coin_spin_0"
+0:0/0/custom_data_1 = "coin_spin_0"
+0:0/0/custom_data_2 = "collectibles"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol3"
+1:0/0 = 0
+1:0/0/custom_data_0 = "vol3/collectibles/coin_spin_1"
+1:0/0/custom_data_1 = "coin_spin_1"
+1:0/0/custom_data_2 = "collectibles"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "vol3"
+2:0/0 = 0
+2:0/0/custom_data_0 = "vol3/collectibles/coin_spin_2"
+2:0/0/custom_data_1 = "coin_spin_2"
+2:0/0/custom_data_2 = "collectibles"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol3"
+3:0/0 = 0
+3:0/0/custom_data_0 = "vol3/collectibles/coin_spin_3"
+3:0/0/custom_data_1 = "coin_spin_3"
+3:0/0/custom_data_2 = "collectibles"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "vol3"
+4:0/0 = 0
+4:0/0/custom_data_0 = "vol3/collectibles/gem_green"
+4:0/0/custom_data_1 = "gem_green"
+4:0/0/custom_data_2 = "collectibles"
+4:0/0/custom_data_3 = "marker"
+4:0/0/custom_data_4 = "vol3"
+5:0/0 = 0
+5:0/0/custom_data_0 = "vol3/collectibles/gem_red"
+5:0/0/custom_data_1 = "gem_red"
+5:0/0/custom_data_2 = "collectibles"
+5:0/0/custom_data_3 = "marker"
+5:0/0/custom_data_4 = "vol3"
+6:0/0 = 0
+6:0/0/custom_data_0 = "vol3/collectibles/heart"
+6:0/0/custom_data_1 = "heart"
+6:0/0/custom_data_2 = "collectibles"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol3"
+7:0/0 = 0
+7:0/0/custom_data_0 = "vol3/collectibles/key_gold"
+7:0/0/custom_data_1 = "key_gold"
+7:0/0/custom_data_2 = "collectibles"
+7:0/0/custom_data_3 = "marker"
+7:0/0/custom_data_4 = "vol3"
+8:0/0 = 0
+8:0/0/custom_data_0 = "vol3/collectibles/star"
+8:0/0/custom_data_1 = "star"
+8:0/0/custom_data_2 = "collectibles"
+8:0/0/custom_data_3 = "marker"
+8:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_atdh1"]
+resource_name = "阴影素材 / 城堡与沼泽 · 门与出口 | Vol. 3 / Doors and Exits"
+texture = ExtResource("9_q4nfk")
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+0:0/0/custom_data_0 = "vol3/doors/door_closed"
+0:0/0/custom_data_1 = "door_closed"
+0:0/0/custom_data_2 = "doors"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol3"
+2:0/size_in_atlas = Vector2i(2, 2)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(-8, -8)
+2:0/0/custom_data_0 = "vol3/doors/door_locked"
+2:0/0/custom_data_1 = "door_locked"
+2:0/0/custom_data_2 = "doors"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol3"
+4:0/size_in_atlas = Vector2i(2, 2)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(-8, -8)
+4:0/0/custom_data_0 = "vol3/doors/door_open"
+4:0/0/custom_data_1 = "door_open"
+4:0/0/custom_data_2 = "doors"
+4:0/0/custom_data_3 = "marker"
+4:0/0/custom_data_4 = "vol3"
+6:0/0 = 0
+6:0/0/custom_data_0 = "vol3/doors/exit_sign"
+6:0/0/custom_data_1 = "exit_sign"
+6:0/0/custom_data_2 = "doors"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pkmsv"]
+resource_name = "阴影素材 / 城堡与沼泽 · 机关状态 | Vol. 3 / Gadget States"
+texture = ExtResource("10_n5pam")
+0:0/0 = 0
+0:0/0/custom_data_0 = "vol3/gadgets/button_pressed"
+0:0/0/custom_data_1 = "button_pressed"
+0:0/0/custom_data_2 = "gadgets"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol3"
+1:0/0 = 0
+1:0/0/custom_data_0 = "vol3/gadgets/button_up"
+1:0/0/custom_data_1 = "button_up"
+1:0/0/custom_data_2 = "gadgets"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "vol3"
+2:0/0 = 0
+2:0/0/custom_data_0 = "vol3/gadgets/checkpoint_off"
+2:0/0/custom_data_1 = "checkpoint_off"
+2:0/0/custom_data_2 = "gadgets"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol3"
+3:0/0 = 0
+3:0/0/custom_data_0 = "vol3/gadgets/checkpoint_on"
+3:0/0/custom_data_1 = "checkpoint_on"
+3:0/0/custom_data_2 = "gadgets"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "vol3"
+5:0/0 = 0
+5:0/0/custom_data_0 = "vol3/gadgets/lever_off"
+5:0/0/custom_data_1 = "lever_off"
+5:0/0/custom_data_2 = "gadgets"
+5:0/0/custom_data_3 = "marker"
+5:0/0/custom_data_4 = "vol3"
+6:0/0 = 0
+6:0/0/custom_data_0 = "vol3/gadgets/lever_on"
+6:0/0/custom_data_1 = "lever_on"
+6:0/0/custom_data_2 = "gadgets"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol3"
+9:0/0 = 0
+9:0/0/custom_data_0 = "vol3/gadgets/spring_extended"
+9:0/0/custom_data_1 = "spring_extended"
+9:0/0/custom_data_2 = "gadgets"
+9:0/0/custom_data_3 = "marker"
+9:0/0/custom_data_4 = "vol3"
+10:0/0 = 0
+10:0/0/custom_data_0 = "vol3/gadgets/spring_idle"
+10:0/0/custom_data_1 = "spring_idle"
+10:0/0/custom_data_2 = "gadgets"
+10:0/0/custom_data_3 = "marker"
+10:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_y2uxi"]
+resource_name = "阴影素材 / 动画 / vol2 / coin_spin"
+texture = ExtResource("11_nsyoi")
+0:0/animation_columns = 4
+0:0/animation_speed = 8.333333
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/animation_frame_3/duration = 1.0
+0:0/0 = 0
+0:0/0/custom_data_0 = "vol2/animated/coin_spin"
+0:0/0/custom_data_1 = "coin_spin"
+0:0/0/custom_data_2 = "collectibles"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_elbw6"]
+resource_name = "阴影素材 / 动画 / vol2 / spring_preview"
+texture = ExtResource("12_ty5pq")
+0:0/animation_columns = 2
+0:0/animation_speed = 5.0
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/0 = 0
+0:0/0/custom_data_0 = "vol2/animated/spring_preview"
+0:0/0/custom_data_1 = "spring_preview"
+0:0/0/custom_data_2 = "gadgets"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j6n5o"]
+resource_name = "阴影素材 / 动画 / vol2 / checkpoint_preview"
+texture = ExtResource("13_mv6en")
+0:0/animation_columns = 2
+0:0/animation_speed = 2.5
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/0 = 0
+0:0/0/custom_data_0 = "vol2/animated/checkpoint_preview"
+0:0/0/custom_data_1 = "checkpoint_preview"
+0:0/0/custom_data_2 = "gadgets"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_23lo8"]
+resource_name = "阴影素材 / 动画 / vol3 / coin_spin"
+texture = ExtResource("14_d38bp")
+0:0/animation_columns = 4
+0:0/animation_speed = 8.333333
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/animation_frame_3/duration = 1.0
+0:0/0 = 0
+0:0/0/custom_data_0 = "vol3/animated/coin_spin"
+0:0/0/custom_data_1 = "coin_spin"
+0:0/0/custom_data_2 = "collectibles"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ey6i0"]
+resource_name = "阴影素材 / 动画 / vol3 / spring_preview"
+texture = ExtResource("15_p31n0")
+0:0/animation_columns = 2
+0:0/animation_speed = 5.0
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/0 = 0
+0:0/0/custom_data_0 = "vol3/animated/spring_preview"
+0:0/0/custom_data_1 = "spring_preview"
+0:0/0/custom_data_2 = "gadgets"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pwup6"]
+resource_name = "阴影素材 / 动画 / vol3 / checkpoint_preview"
+texture = ExtResource("16_dkwi8")
+0:0/animation_columns = 2
+0:0/animation_speed = 2.5
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/0 = 0
+0:0/0/custom_data_0 = "vol3/animated/checkpoint_preview"
+0:0/0/custom_data_1 = "checkpoint_preview"
+0:0/0/custom_data_2 = "gadgets"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w3t3l"]
+resource_name = "ADVE / 金币与罐"
+texture = ExtResource("17_y4u6f")
+21:8/0 = 0
+21:8/0/custom_data_0 = "adve/21_8"
+21:8/0/custom_data_1 = "金币与罐 [21,8]"
+21:8/0/custom_data_2 = "70_Interactables_交互标记"
+21:8/0/custom_data_3 = "marker"
+21:8/0/custom_data_4 = "adve"
+22:8/0 = 0
+22:8/0/custom_data_0 = "adve/22_8"
+22:8/0/custom_data_1 = "金币与罐 [22,8]"
+22:8/0/custom_data_2 = "70_Interactables_交互标记"
+22:8/0/custom_data_3 = "marker"
+22:8/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g50t6"]
+resource_name = "ADVE / 蓝色旗帜"
+texture = ExtResource("17_y4u6f")
+22:10/0 = 0
+22:10/0/custom_data_0 = "adve/22_10"
+22:10/0/custom_data_1 = "蓝色旗帜 [22,10]"
+22:10/0/custom_data_2 = "70_Interactables_交互标记"
+22:10/0/custom_data_3 = "marker"
+22:10/0/custom_data_4 = "adve"
+22:11/0 = 0
+22:11/0/custom_data_0 = "adve/22_11"
+22:11/0/custom_data_1 = "蓝色旗帜 [22,11]"
+22:11/0/custom_data_2 = "70_Interactables_交互标记"
+22:11/0/custom_data_3 = "marker"
+22:11/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w8auo"]
+resource_name = "Caves of Gallet / 终端与箱体"
+texture = ExtResource("18_2ofj3")
+5:2/0 = 0
+5:2/0/custom_data_0 = "cavesofgallet/5_2"
+5:2/0/custom_data_1 = "终端与箱体 [5,2]"
+5:2/0/custom_data_2 = "70_Interactables_交互标记"
+5:2/0/custom_data_3 = "marker"
+5:2/0/custom_data_4 = "cavesofgallet"
+5:3/0 = 0
+5:3/0/custom_data_0 = "cavesofgallet/5_3"
+5:3/0/custom_data_1 = "终端与箱体 [5,3]"
+5:3/0/custom_data_2 = "70_Interactables_交互标记"
+5:3/0/custom_data_3 = "marker"
+5:3/0/custom_data_4 = "cavesofgallet"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qwt2y"]
+resource_name = "ADVE / 交互标记 / 木告示牌"
+texture = ExtResource("17_y4u6f")
+20:12/0 = 0
+20:12/0/custom_data_0 = "adve/classified/20_12"
+20:12/0/custom_data_1 = "木告示牌 [20,12]"
+20:12/0/custom_data_2 = "70_Interactables_交互标记"
+20:12/0/custom_data_3 = "marker"
+20:12/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_oex4l"]
+resource_name = "低饱和素材 / forest / hazards_gadgets"
+texture = ExtResource("19_q5d7k")
+0:0/0 = 0
+0:0/0/custom_data_0 = "分类/70_Interactables_交互标记/forest/hazards_gadgets/flag.png"
+0:0/0/custom_data_1 = "flag"
+0:0/0/custom_data_2 = "70_Interactables_交互标记"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "forest"
+1:0/0 = 0
+1:0/0/custom_data_0 = "分类/70_Interactables_交互标记/forest/hazards_gadgets/spring.png"
+1:0/0/custom_data_1 = "spring"
+1:0/0/custom_data_2 = "70_Interactables_交互标记"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "forest"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ppms6"]
+resource_name = "低饱和素材 / forest / pickups"
+texture = ExtResource("20_tey0n")
+0:0/0 = 0
+0:0/0/custom_data_0 = "分类/70_Interactables_交互标记/forest/pickups/chest.png"
+0:0/0/custom_data_1 = "chest"
+0:0/0/custom_data_2 = "70_Interactables_交互标记"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "forest"
+1:0/0 = 0
+1:0/0/custom_data_0 = "分类/70_Interactables_交互标记/forest/pickups/coin.png"
+1:0/0/custom_data_1 = "coin"
+1:0/0/custom_data_2 = "70_Interactables_交互标记"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "forest"
+2:0/0 = 0
+2:0/0/custom_data_0 = "分类/70_Interactables_交互标记/forest/pickups/gem_blue.png"
+2:0/0/custom_data_1 = "gem_blue"
+2:0/0/custom_data_2 = "70_Interactables_交互标记"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "forest"
+3:0/0 = 0
+3:0/0/custom_data_0 = "分类/70_Interactables_交互标记/forest/pickups/heart.png"
+3:0/0/custom_data_1 = "heart"
+3:0/0/custom_data_2 = "70_Interactables_交互标记"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "forest"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l1je8"]
+resource_name = "低饱和素材 / vol2 / collectibles"
+texture = ExtResource("21_vjyf2")
+0:0/0 = 0
+0:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/collectibles/coin_spin_0.png"
+0:0/0/custom_data_1 = "coin_spin_0"
+0:0/0/custom_data_2 = "70_Interactables_交互标记"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol2"
+1:0/0 = 0
+1:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/collectibles/coin_spin_1.png"
+1:0/0/custom_data_1 = "coin_spin_1"
+1:0/0/custom_data_2 = "70_Interactables_交互标记"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "vol2"
+2:0/0 = 0
+2:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/collectibles/coin_spin_2.png"
+2:0/0/custom_data_1 = "coin_spin_2"
+2:0/0/custom_data_2 = "70_Interactables_交互标记"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol2"
+3:0/0 = 0
+3:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/collectibles/coin_spin_3.png"
+3:0/0/custom_data_1 = "coin_spin_3"
+3:0/0/custom_data_2 = "70_Interactables_交互标记"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "vol2"
+4:0/0 = 0
+4:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/collectibles/gem_green.png"
+4:0/0/custom_data_1 = "gem_green"
+4:0/0/custom_data_2 = "70_Interactables_交互标记"
+4:0/0/custom_data_3 = "marker"
+4:0/0/custom_data_4 = "vol2"
+5:0/0 = 0
+5:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/collectibles/gem_red.png"
+5:0/0/custom_data_1 = "gem_red"
+5:0/0/custom_data_2 = "70_Interactables_交互标记"
+5:0/0/custom_data_3 = "marker"
+5:0/0/custom_data_4 = "vol2"
+6:0/0 = 0
+6:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/collectibles/heart.png"
+6:0/0/custom_data_1 = "heart"
+6:0/0/custom_data_2 = "70_Interactables_交互标记"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol2"
+7:0/0 = 0
+7:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/collectibles/key_gold.png"
+7:0/0/custom_data_1 = "key_gold"
+7:0/0/custom_data_2 = "70_Interactables_交互标记"
+7:0/0/custom_data_3 = "marker"
+7:0/0/custom_data_4 = "vol2"
+0:1/0 = 0
+0:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/collectibles/star.png"
+0:1/0/custom_data_1 = "star"
+0:1/0/custom_data_2 = "70_Interactables_交互标记"
+0:1/0/custom_data_3 = "marker"
+0:1/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bcghm"]
+resource_name = "低饱和素材 / vol2 / doors"
+texture = ExtResource("22_tej0s")
+0:0/0 = 0
+0:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/doors/door_closed.png"
+0:0/0/custom_data_1 = "door_closed [0,0]"
+0:0/0/custom_data_2 = "70_Interactables_交互标记"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol2"
+1:0/0 = 0
+1:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/doors/door_closed.png"
+1:0/0/custom_data_1 = "door_closed [1,0]"
+1:0/0/custom_data_2 = "70_Interactables_交互标记"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "vol2"
+0:1/0 = 0
+0:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/doors/door_closed.png"
+0:1/0/custom_data_1 = "door_closed [0,1]"
+0:1/0/custom_data_2 = "70_Interactables_交互标记"
+0:1/0/custom_data_3 = "marker"
+0:1/0/custom_data_4 = "vol2"
+1:1/0 = 0
+1:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/doors/door_closed.png"
+1:1/0/custom_data_1 = "door_closed [1,1]"
+1:1/0/custom_data_2 = "70_Interactables_交互标记"
+1:1/0/custom_data_3 = "marker"
+1:1/0/custom_data_4 = "vol2"
+2:0/0 = 0
+2:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/doors/door_locked.png"
+2:0/0/custom_data_1 = "door_locked [0,0]"
+2:0/0/custom_data_2 = "70_Interactables_交互标记"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol2"
+3:0/0 = 0
+3:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/doors/door_locked.png"
+3:0/0/custom_data_1 = "door_locked [1,0]"
+3:0/0/custom_data_2 = "70_Interactables_交互标记"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "vol2"
+2:1/0 = 0
+2:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/doors/door_locked.png"
+2:1/0/custom_data_1 = "door_locked [0,1]"
+2:1/0/custom_data_2 = "70_Interactables_交互标记"
+2:1/0/custom_data_3 = "marker"
+2:1/0/custom_data_4 = "vol2"
+3:1/0 = 0
+3:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/doors/door_locked.png"
+3:1/0/custom_data_1 = "door_locked [1,1]"
+3:1/0/custom_data_2 = "70_Interactables_交互标记"
+3:1/0/custom_data_3 = "marker"
+3:1/0/custom_data_4 = "vol2"
+4:0/0 = 0
+4:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/doors/door_open.png"
+4:0/0/custom_data_1 = "door_open [0,0]"
+4:0/0/custom_data_2 = "70_Interactables_交互标记"
+4:0/0/custom_data_3 = "marker"
+4:0/0/custom_data_4 = "vol2"
+5:0/0 = 0
+5:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/doors/door_open.png"
+5:0/0/custom_data_1 = "door_open [1,0]"
+5:0/0/custom_data_2 = "70_Interactables_交互标记"
+5:0/0/custom_data_3 = "marker"
+5:0/0/custom_data_4 = "vol2"
+4:1/0 = 0
+4:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/doors/door_open.png"
+4:1/0/custom_data_1 = "door_open [0,1]"
+4:1/0/custom_data_2 = "70_Interactables_交互标记"
+4:1/0/custom_data_3 = "marker"
+4:1/0/custom_data_4 = "vol2"
+5:1/0 = 0
+5:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/doors/door_open.png"
+5:1/0/custom_data_1 = "door_open [1,1]"
+5:1/0/custom_data_2 = "70_Interactables_交互标记"
+5:1/0/custom_data_3 = "marker"
+5:1/0/custom_data_4 = "vol2"
+6:0/0 = 0
+6:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/doors/exit_sign.png"
+6:0/0/custom_data_1 = "exit_sign"
+6:0/0/custom_data_2 = "70_Interactables_交互标记"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_apdoh"]
+resource_name = "低饱和素材 / vol2 / gadgets"
+texture = ExtResource("23_nk72y")
+0:0/0 = 0
+0:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/gadgets/button_pressed.png"
+0:0/0/custom_data_1 = "button_pressed"
+0:0/0/custom_data_2 = "70_Interactables_交互标记"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol2"
+1:0/0 = 0
+1:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/gadgets/button_up.png"
+1:0/0/custom_data_1 = "button_up"
+1:0/0/custom_data_2 = "70_Interactables_交互标记"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "vol2"
+2:0/0 = 0
+2:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/gadgets/checkpoint_off.png"
+2:0/0/custom_data_1 = "checkpoint_off"
+2:0/0/custom_data_2 = "70_Interactables_交互标记"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol2"
+3:0/0 = 0
+3:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/gadgets/checkpoint_on.png"
+3:0/0/custom_data_1 = "checkpoint_on"
+3:0/0/custom_data_2 = "70_Interactables_交互标记"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "vol2"
+4:0/0 = 0
+4:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/gadgets/lever_off.png"
+4:0/0/custom_data_1 = "lever_off"
+4:0/0/custom_data_2 = "70_Interactables_交互标记"
+4:0/0/custom_data_3 = "marker"
+4:0/0/custom_data_4 = "vol2"
+5:0/0 = 0
+5:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/gadgets/lever_on.png"
+5:0/0/custom_data_1 = "lever_on"
+5:0/0/custom_data_2 = "70_Interactables_交互标记"
+5:0/0/custom_data_3 = "marker"
+5:0/0/custom_data_4 = "vol2"
+6:0/0 = 0
+6:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/gadgets/spring_extended.png"
+6:0/0/custom_data_1 = "spring_extended"
+6:0/0/custom_data_2 = "70_Interactables_交互标记"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol2"
+7:0/0 = 0
+7:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/gadgets/spring_idle.png"
+7:0/0/custom_data_1 = "spring_idle"
+7:0/0/custom_data_2 = "70_Interactables_交互标记"
+7:0/0/custom_data_3 = "marker"
+7:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qypcl"]
+resource_name = "低饱和素材 / vol2 / 动画条带"
+texture = ExtResource("1_0cdii")
+0:0/0 = 0
+0:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/动画条带/animated_vol2_checkpoint_preview.png"
+0:0/0/custom_data_1 = "animated_vol2_checkpoint_preview [0,0]"
+0:0/0/custom_data_2 = "70_Interactables_交互标记"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol2"
+1:0/0 = 0
+1:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/动画条带/animated_vol2_checkpoint_preview.png"
+1:0/0/custom_data_1 = "animated_vol2_checkpoint_preview [1,0]"
+1:0/0/custom_data_2 = "70_Interactables_交互标记"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "vol2"
+2:0/0 = 0
+2:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/动画条带/animated_vol2_coin_spin.png"
+2:0/0/custom_data_1 = "animated_vol2_coin_spin [0,0]"
+2:0/0/custom_data_2 = "70_Interactables_交互标记"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol2"
+3:0/0 = 0
+3:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/动画条带/animated_vol2_coin_spin.png"
+3:0/0/custom_data_1 = "animated_vol2_coin_spin [1,0]"
+3:0/0/custom_data_2 = "70_Interactables_交互标记"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "vol2"
+4:0/0 = 0
+4:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/动画条带/animated_vol2_coin_spin.png"
+4:0/0/custom_data_1 = "animated_vol2_coin_spin [2,0]"
+4:0/0/custom_data_2 = "70_Interactables_交互标记"
+4:0/0/custom_data_3 = "marker"
+4:0/0/custom_data_4 = "vol2"
+5:0/0 = 0
+5:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/动画条带/animated_vol2_coin_spin.png"
+5:0/0/custom_data_1 = "animated_vol2_coin_spin [3,0]"
+5:0/0/custom_data_2 = "70_Interactables_交互标记"
+5:0/0/custom_data_3 = "marker"
+5:0/0/custom_data_4 = "vol2"
+6:0/0 = 0
+6:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/动画条带/animated_vol2_spring_preview.png"
+6:0/0/custom_data_1 = "animated_vol2_spring_preview [0,0]"
+6:0/0/custom_data_2 = "70_Interactables_交互标记"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol2"
+7:0/0 = 0
+7:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol2/动画条带/animated_vol2_spring_preview.png"
+7:0/0/custom_data_1 = "animated_vol2_spring_preview [1,0]"
+7:0/0/custom_data_2 = "70_Interactables_交互标记"
+7:0/0/custom_data_3 = "marker"
+7:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nrntk"]
+resource_name = "低饱和素材 / vol3 / collectibles"
+texture = ExtResource("24_3jx1b")
+0:0/0 = 0
+0:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/collectibles/coin_spin_0.png"
+0:0/0/custom_data_1 = "coin_spin_0"
+0:0/0/custom_data_2 = "70_Interactables_交互标记"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol3"
+1:0/0 = 0
+1:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/collectibles/coin_spin_1.png"
+1:0/0/custom_data_1 = "coin_spin_1"
+1:0/0/custom_data_2 = "70_Interactables_交互标记"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "vol3"
+2:0/0 = 0
+2:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/collectibles/coin_spin_2.png"
+2:0/0/custom_data_1 = "coin_spin_2"
+2:0/0/custom_data_2 = "70_Interactables_交互标记"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol3"
+3:0/0 = 0
+3:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/collectibles/coin_spin_3.png"
+3:0/0/custom_data_1 = "coin_spin_3"
+3:0/0/custom_data_2 = "70_Interactables_交互标记"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "vol3"
+4:0/0 = 0
+4:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/collectibles/gem_green.png"
+4:0/0/custom_data_1 = "gem_green"
+4:0/0/custom_data_2 = "70_Interactables_交互标记"
+4:0/0/custom_data_3 = "marker"
+4:0/0/custom_data_4 = "vol3"
+5:0/0 = 0
+5:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/collectibles/gem_red.png"
+5:0/0/custom_data_1 = "gem_red"
+5:0/0/custom_data_2 = "70_Interactables_交互标记"
+5:0/0/custom_data_3 = "marker"
+5:0/0/custom_data_4 = "vol3"
+6:0/0 = 0
+6:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/collectibles/heart.png"
+6:0/0/custom_data_1 = "heart"
+6:0/0/custom_data_2 = "70_Interactables_交互标记"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol3"
+7:0/0 = 0
+7:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/collectibles/key_gold.png"
+7:0/0/custom_data_1 = "key_gold"
+7:0/0/custom_data_2 = "70_Interactables_交互标记"
+7:0/0/custom_data_3 = "marker"
+7:0/0/custom_data_4 = "vol3"
+0:1/0 = 0
+0:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/collectibles/star.png"
+0:1/0/custom_data_1 = "star"
+0:1/0/custom_data_2 = "70_Interactables_交互标记"
+0:1/0/custom_data_3 = "marker"
+0:1/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lfjsf"]
+resource_name = "低饱和素材 / vol3 / doors"
+texture = ExtResource("25_ydr0p")
+0:0/0 = 0
+0:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/doors/door_closed.png"
+0:0/0/custom_data_1 = "door_closed [0,0]"
+0:0/0/custom_data_2 = "70_Interactables_交互标记"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol3"
+1:0/0 = 0
+1:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/doors/door_closed.png"
+1:0/0/custom_data_1 = "door_closed [1,0]"
+1:0/0/custom_data_2 = "70_Interactables_交互标记"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "vol3"
+0:1/0 = 0
+0:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/doors/door_closed.png"
+0:1/0/custom_data_1 = "door_closed [0,1]"
+0:1/0/custom_data_2 = "70_Interactables_交互标记"
+0:1/0/custom_data_3 = "marker"
+0:1/0/custom_data_4 = "vol3"
+1:1/0 = 0
+1:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/doors/door_closed.png"
+1:1/0/custom_data_1 = "door_closed [1,1]"
+1:1/0/custom_data_2 = "70_Interactables_交互标记"
+1:1/0/custom_data_3 = "marker"
+1:1/0/custom_data_4 = "vol3"
+2:0/0 = 0
+2:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/doors/door_locked.png"
+2:0/0/custom_data_1 = "door_locked [0,0]"
+2:0/0/custom_data_2 = "70_Interactables_交互标记"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol3"
+3:0/0 = 0
+3:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/doors/door_locked.png"
+3:0/0/custom_data_1 = "door_locked [1,0]"
+3:0/0/custom_data_2 = "70_Interactables_交互标记"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "vol3"
+2:1/0 = 0
+2:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/doors/door_locked.png"
+2:1/0/custom_data_1 = "door_locked [0,1]"
+2:1/0/custom_data_2 = "70_Interactables_交互标记"
+2:1/0/custom_data_3 = "marker"
+2:1/0/custom_data_4 = "vol3"
+3:1/0 = 0
+3:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/doors/door_locked.png"
+3:1/0/custom_data_1 = "door_locked [1,1]"
+3:1/0/custom_data_2 = "70_Interactables_交互标记"
+3:1/0/custom_data_3 = "marker"
+3:1/0/custom_data_4 = "vol3"
+4:0/0 = 0
+4:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/doors/door_open.png"
+4:0/0/custom_data_1 = "door_open [0,0]"
+4:0/0/custom_data_2 = "70_Interactables_交互标记"
+4:0/0/custom_data_3 = "marker"
+4:0/0/custom_data_4 = "vol3"
+5:0/0 = 0
+5:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/doors/door_open.png"
+5:0/0/custom_data_1 = "door_open [1,0]"
+5:0/0/custom_data_2 = "70_Interactables_交互标记"
+5:0/0/custom_data_3 = "marker"
+5:0/0/custom_data_4 = "vol3"
+4:1/0 = 0
+4:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/doors/door_open.png"
+4:1/0/custom_data_1 = "door_open [0,1]"
+4:1/0/custom_data_2 = "70_Interactables_交互标记"
+4:1/0/custom_data_3 = "marker"
+4:1/0/custom_data_4 = "vol3"
+5:1/0 = 0
+5:1/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/doors/door_open.png"
+5:1/0/custom_data_1 = "door_open [1,1]"
+5:1/0/custom_data_2 = "70_Interactables_交互标记"
+5:1/0/custom_data_3 = "marker"
+5:1/0/custom_data_4 = "vol3"
+6:0/0 = 0
+6:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/doors/exit_sign.png"
+6:0/0/custom_data_1 = "exit_sign"
+6:0/0/custom_data_2 = "70_Interactables_交互标记"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hnser"]
+resource_name = "低饱和素材 / vol3 / gadgets"
+texture = ExtResource("26_rwwk7")
+0:0/0 = 0
+0:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/gadgets/button_pressed.png"
+0:0/0/custom_data_1 = "button_pressed"
+0:0/0/custom_data_2 = "70_Interactables_交互标记"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol3"
+1:0/0 = 0
+1:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/gadgets/button_up.png"
+1:0/0/custom_data_1 = "button_up"
+1:0/0/custom_data_2 = "70_Interactables_交互标记"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "vol3"
+2:0/0 = 0
+2:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/gadgets/checkpoint_off.png"
+2:0/0/custom_data_1 = "checkpoint_off"
+2:0/0/custom_data_2 = "70_Interactables_交互标记"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol3"
+3:0/0 = 0
+3:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/gadgets/checkpoint_on.png"
+3:0/0/custom_data_1 = "checkpoint_on"
+3:0/0/custom_data_2 = "70_Interactables_交互标记"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "vol3"
+4:0/0 = 0
+4:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/gadgets/lever_off.png"
+4:0/0/custom_data_1 = "lever_off"
+4:0/0/custom_data_2 = "70_Interactables_交互标记"
+4:0/0/custom_data_3 = "marker"
+4:0/0/custom_data_4 = "vol3"
+5:0/0 = 0
+5:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/gadgets/lever_on.png"
+5:0/0/custom_data_1 = "lever_on"
+5:0/0/custom_data_2 = "70_Interactables_交互标记"
+5:0/0/custom_data_3 = "marker"
+5:0/0/custom_data_4 = "vol3"
+6:0/0 = 0
+6:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/gadgets/spring_extended.png"
+6:0/0/custom_data_1 = "spring_extended"
+6:0/0/custom_data_2 = "70_Interactables_交互标记"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol3"
+7:0/0 = 0
+7:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/gadgets/spring_idle.png"
+7:0/0/custom_data_1 = "spring_idle"
+7:0/0/custom_data_2 = "70_Interactables_交互标记"
+7:0/0/custom_data_3 = "marker"
+7:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7f50w"]
+resource_name = "低饱和素材 / vol3 / 动画条带"
+texture = ExtResource("2_kq5ii")
+0:0/0 = 0
+0:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/动画条带/animated_vol3_checkpoint_preview.png"
+0:0/0/custom_data_1 = "animated_vol3_checkpoint_preview [0,0]"
+0:0/0/custom_data_2 = "70_Interactables_交互标记"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "vol3"
+1:0/0 = 0
+1:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/动画条带/animated_vol3_checkpoint_preview.png"
+1:0/0/custom_data_1 = "animated_vol3_checkpoint_preview [1,0]"
+1:0/0/custom_data_2 = "70_Interactables_交互标记"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "vol3"
+2:0/0 = 0
+2:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/动画条带/animated_vol3_coin_spin.png"
+2:0/0/custom_data_1 = "animated_vol3_coin_spin [0,0]"
+2:0/0/custom_data_2 = "70_Interactables_交互标记"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "vol3"
+3:0/0 = 0
+3:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/动画条带/animated_vol3_coin_spin.png"
+3:0/0/custom_data_1 = "animated_vol3_coin_spin [1,0]"
+3:0/0/custom_data_2 = "70_Interactables_交互标记"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "vol3"
+4:0/0 = 0
+4:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/动画条带/animated_vol3_coin_spin.png"
+4:0/0/custom_data_1 = "animated_vol3_coin_spin [2,0]"
+4:0/0/custom_data_2 = "70_Interactables_交互标记"
+4:0/0/custom_data_3 = "marker"
+4:0/0/custom_data_4 = "vol3"
+5:0/0 = 0
+5:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/动画条带/animated_vol3_coin_spin.png"
+5:0/0/custom_data_1 = "animated_vol3_coin_spin [3,0]"
+5:0/0/custom_data_2 = "70_Interactables_交互标记"
+5:0/0/custom_data_3 = "marker"
+5:0/0/custom_data_4 = "vol3"
+6:0/0 = 0
+6:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/动画条带/animated_vol3_spring_preview.png"
+6:0/0/custom_data_1 = "animated_vol3_spring_preview [0,0]"
+6:0/0/custom_data_2 = "70_Interactables_交互标记"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "vol3"
+7:0/0 = 0
+7:0/0/custom_data_0 = "分类/70_Interactables_交互标记/vol3/动画条带/animated_vol3_spring_preview.png"
+7:0/0/custom_data_1 = "animated_vol3_spring_preview [1,0]"
+7:0/0/custom_data_2 = "70_Interactables_交互标记"
+7:0/0/custom_data_3 = "marker"
+7:0/0/custom_data_4 = "vol3"
+
+[resource]
+resource_name = "素材共用 / 70_Interactables_交互标记"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/69 = SubResource("TileSetAtlasSource_oex4l")
+sources/70 = SubResource("TileSetAtlasSource_ppms6")
+sources/71 = SubResource("TileSetAtlasSource_l1je8")
+sources/72 = SubResource("TileSetAtlasSource_bcghm")
+sources/73 = SubResource("TileSetAtlasSource_apdoh")
+sources/74 = SubResource("TileSetAtlasSource_qypcl")
+sources/75 = SubResource("TileSetAtlasSource_nrntk")
+sources/76 = SubResource("TileSetAtlasSource_lfjsf")
+sources/77 = SubResource("TileSetAtlasSource_hnser")
+sources/78 = SubResource("TileSetAtlasSource_7f50w")
+sources/1004 = SubResource("TileSetAtlasSource_lkm8p")
+sources/1005 = SubResource("TileSetAtlasSource_5ybkl")
+sources/1006 = SubResource("TileSetAtlasSource_trxci")
+sources/1007 = SubResource("TileSetAtlasSource_75j6w")
+sources/1008 = SubResource("TileSetAtlasSource_tgmwu")
+sources/1009 = SubResource("TileSetAtlasSource_3lfto")
+sources/2002 = SubResource("TileSetAtlasSource_ujyek")
+sources/2004 = SubResource("TileSetAtlasSource_jkdqr")
+sources/2018 = SubResource("TileSetAtlasSource_c0r2o")
+sources/2019 = SubResource("TileSetAtlasSource_1nmt5")
+sources/2020 = SubResource("TileSetAtlasSource_if345")
+sources/2038 = SubResource("TileSetAtlasSource_rgc11")
+sources/2040 = SubResource("TileSetAtlasSource_atdh1")
+sources/2041 = SubResource("TileSetAtlasSource_pkmsv")
+sources/2055 = SubResource("TileSetAtlasSource_y2uxi")
+sources/2056 = SubResource("TileSetAtlasSource_elbw6")
+sources/2057 = SubResource("TileSetAtlasSource_j6n5o")
+sources/2058 = SubResource("TileSetAtlasSource_23lo8")
+sources/2059 = SubResource("TileSetAtlasSource_ey6i0")
+sources/2060 = SubResource("TileSetAtlasSource_pwup6")
+sources/3024 = SubResource("TileSetAtlasSource_w3t3l")
+sources/3025 = SubResource("TileSetAtlasSource_g50t6")
+sources/4018 = SubResource("TileSetAtlasSource_w8auo")
+sources/5204 = SubResource("TileSetAtlasSource_qwt2y")
+pattern_0 = SubResource("TileMapPattern_18ehs")
+pattern_1 = SubResource("TileMapPattern_62ora")
+pattern_2 = SubResource("TileMapPattern_8exlx")
+pattern_3 = SubResource("TileMapPattern_ksf44")
+pattern_4 = SubResource("TileMapPattern_41x3b")
+pattern_5 = SubResource("TileMapPattern_esjel")
+pattern_6 = SubResource("TileMapPattern_54jip")
+pattern_7 = SubResource("TileMapPattern_7vxcp")
+pattern_8 = SubResource("TileMapPattern_cw6yt")
+pattern_9 = SubResource("TileMapPattern_l8dmw")
+pattern_10 = SubResource("TileMapPattern_1ub8a")
+pattern_11 = SubResource("TileMapPattern_0gnvf")
+pattern_12 = SubResource("TileMapPattern_iyg6f")
+pattern_13 = SubResource("TileMapPattern_8vdr7")
+pattern_14 = SubResource("TileMapPattern_nekrt")

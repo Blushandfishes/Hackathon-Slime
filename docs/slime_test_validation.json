@@ -28,8 +28,8 @@
 	},
 	"unobstructed_blast_distance": 80,
 	"water_deaths_observed": 2,
-	"whitebox_sha256_after": "b85d712b077e60471565698f7c0238eca3dc699210f9edd7f923ad94ceadf839",
-	"whitebox_sha256_before": "b85d712b077e60471565698f7c0238eca3dc699210f9edd7f923ad94ceadf839",
+	"whitebox_sha256_after": "c4807f2c538eb2f7879d53674a26d66cf850c7891713a28287357e8ef434d0c7",
+	"whitebox_sha256_before": "c4807f2c538eb2f7879d53674a26d66cf850c7891713a28287357e8ef434d0c7",
 	"world_view_size": [
 		320,
 		180

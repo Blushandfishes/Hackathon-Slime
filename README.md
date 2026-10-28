@@ -41,21 +41,23 @@ godot --headless --fixed-fps 60 --path . --script res://tools/test_ported_room_m
 | 蓝色泡泡平台 | `scenes/levels/tests/bubble_platform_test.tscn` | 打开后 F6，用史莱姆测试落地触发、穿透和爆裂 |
 | SlowDevelopment 泡泡平台 | `scenes/levels/tests/slowdevelopment_bubble_test.tscn` | 打开后 F6，使用同一套平台逻辑测试另一套美术 |
 | Snake 动画 | `scenes/levels/tests/snake_preview.tscn` | 打开后 F6，播放盘绕、展开和变红眼；R 重新播放 |
-| 鼠鼠翻转素材 | `assets/animals/mouse/round_flip_16x16/` | 四张 16×16 关键帧与原尺寸 GIF 动画 |
+| 鼠鼠翻转素材 | `assets/animals/mouse/round_flip_16x16/` | 四张 16×16 关键帧与原尺寸 GIF；在 `40_animals_动物` 中可绘制 4 FPS 循环动画 |
 
 普通史莱姆保留正面姿态与像素对齐，支持跳跃缓冲、游泳和攀爬。宿主场景通过 `in_water`、`on_climbable` 设置环境状态；`controls_enabled` 可冻结控制，`respawn()` 可重置位置。主白盒没有自动加入测试角色。
 
-两种泡泡保留原始圆形与动画，独立到 `35_Bubbles_泡泡`。顶面碰撞为 4×1，顶边位于 8×8 图像格上方 2 世界像素，留出空隙。只有顶面落地才触发 1 秒倒计时；爆裂动画结束后隐藏 3 秒，再原位恢复碰撞并可重复触发。切换画笔时选完左侧来源，还须点选右侧对应的场景条目。
+两种泡泡保留原始圆形与动画，独立到 `31_Bubbles_泡泡`。顶面碰撞为 4×1，顶边位于 8×8 图像格上方 2 世界像素，留出空隙。只有顶面落地才触发 1 秒倒计时；爆裂动画结束后隐藏 3 秒，再原位恢复碰撞并可重复触发。切换画笔时选完左侧来源，还须点选右侧对应的场景条目。
 
-Snake 提供拼接模块、16/32 像素动画资源和独立预览，目前用于美术展示。鼠鼠保留为独立素材包，尚未添加角色控制或场景播放逻辑。`assets/characters/slime/` 仅放史莱姆资源，动物资源统一在 `assets/animals/`。
+Snake 提供拼接模块、16/32 像素动画资源和独立预览；20 段原版动画现可在 `40_animals_动物` 中直接绘制，展开和变红眼等单次动画播放后停在末帧。鼠鼠的四帧翻转动画也已接入动物层，按 4 FPS 循环播放。它们用于美术与动画展示；`assets/characters/slime/` 仅放史莱姆资源，动物资源统一在 `assets/animals/`。
 
 ## 当前素材库
 
-阴影素材、低饱和素材、ADVE、Caves of Gallet 及确认后的分类素材共同保留。原分类素材保留在 `assets/tiles/tilesets/library_all/shadow_low_saturation/`；当前普通单向平台和泡泡使用分离后的专用瓦片集：
+阴影素材、低饱和素材、ADVE、Caves of Gallet 及确认后的分类素材共同保留。原分类素材保留在 `assets/tiles/tilesets/library_all/shadow_low_saturation/`；背景、后景、动物、交互标记和前景层使用 `assets/tiles/tilesets/library_all/animals_and_caves/` 中的最新分类集，普通单向平台与泡泡使用各自的专用集：
 
 - `阴影素材 / …`：使用桌面 `黑客松Jam/分类` 的全部 582 张图片，替换原来的“旧素材”。65 张图集保留原坐标与尺寸，并保留碰撞、地形连接及动画。
 - `低饱和素材 / …`：原来的“新素材”，仅更改来源、地形与图案名称。
-- `30_OneWay_单向平台` 仅保留普通平台，泡泡独立在 `35_Bubbles_泡泡`（`assets/tiles/tilesets/library_all/bubbles/35_Bubbles_泡泡.tres`）；藤蔓仍在 `80_Foreground_前景装饰`，梯子、绳索和铁链仍在 `40_Climb_梯子`；`70_Interactables_交互标记` 保留 Snake。
+- `30_OneWay_单向平台` 仅保留普通平台，泡泡独立在 `31_Bubbles_泡泡`（`assets/tiles/tilesets/library_all/bubbles/35_Bubbles_泡泡.tres`）；藤蔓在 `80_Foreground_前景装饰`，梯子、绳索和铁链在 `32_Climb_梯子`。
+- `40_animals_动物` 使用 `animals_and_caves/40_animals_动物.tres`，集中 ADVE、Caves、Snake、萤火虫、青蛙和鼠鼠。原来已摆放的 20 格 Snake 按原坐标和方向迁入；未有原生动画的动物保留原姿态。选择动物层后，在 **图案 / Patterns** 中可直接选择静态姿态或动画；选 Snake 场景来源时再点击右侧具体动画条目。
+- `00_Background_背景墙` 与 `10_BackDecor_后景装饰` 每层补齐 Caves 左下角的 21 格静态流水与岩浆、12 个图案。来源中可逐格选择，**图案 / Patterns** 中可直接盖章直瀑、水花、水池边缘和垂直岩浆流；这些切片没有碰撞。原版与 V2 共用这一区域，沿用同一套原图切片。
 
 原始阴影图片在 `assets/tiles/shadow_materials/source/`，绘制图集在 `assets/tiles/shadow_materials/atlases/`。013 房间的拉杆和移动平台同步使用阴影贴图。`slime_test` 继承当前白盒，会同步使用这套瓦片集。导入与地编保留检查见 `docs/shadow_material_validation.json` 和 `docs/shadow_scene_preservation.json`。
 

@@ -104,7 +104,7 @@ func _physics_process(delta: float) -> void:
 		return
 	player.in_water = false
 	var center := player.global_position + Vector2(0, -4)
-	player.on_climbable = _tile_at("40_Climb_梯子", center)
+	player.on_climbable = _tile_at("32_Climb_梯子", center)
 	for area: Node in get_tree().get_nodes_in_group("slime_climbable"):
 		if is_ancestor_of(area) and area is Area2D and area.overlaps_body(player):
 			player.on_climbable = true

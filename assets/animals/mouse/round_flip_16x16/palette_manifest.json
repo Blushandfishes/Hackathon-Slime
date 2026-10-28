@@ -1,0 +1,69 @@
+{
+  "category": "40_animals_动物",
+  "source_gif": "res://assets/animals/mouse/round_flip_16x16/鼠鼠_四帧上下翻转_16x16.gif",
+  "gif_sha256": "fd41dd158afbac595e21d19a59bbc2fa2c6236d37a143960c593faf910aeff17",
+  "atlas": "res://assets/animals/mouse/round_flip_16x16/palette_16.png",
+  "atlas_size": [
+    64,
+    16
+  ],
+  "tile_size": [
+    16,
+    16
+  ],
+  "frame_count": 4,
+  "fps": 4.0,
+  "loop": true,
+  "gif_loop": 0,
+  "gif_frames_pixel_identical_to_source_pngs": true,
+  "frames": [
+    {
+      "index": 0,
+      "source_png": "res://assets/animals/mouse/round_flip_16x16/关键帧_16x16/01_正面_0度.png",
+      "duration_ms": 250,
+      "region": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "sha256": "fff8069a4da19743a51f6c70fd690e931f1c5c9816c72c6e37b9526efa0c3e0e"
+    },
+    {
+      "index": 1,
+      "source_png": "res://assets/animals/mouse/round_flip_16x16/关键帧_16x16/02_圆润头顶_90度.png",
+      "duration_ms": 250,
+      "region": [
+        16,
+        0,
+        16,
+        16
+      ],
+      "sha256": "276642c98e7947ab97bc458d36f248e77f65aa73f44279991b30a14d1536b266"
+    },
+    {
+      "index": 2,
+      "source_png": "res://assets/animals/mouse/round_flip_16x16/关键帧_16x16/03_倒置背面_180度.png",
+      "duration_ms": 250,
+      "region": [
+        32,
+        0,
+        16,
+        16
+      ],
+      "sha256": "c869aaac44b13d399f87690b482f035c56696ce192ae8c50991a945d5139dfb5"
+    },
+    {
+      "index": 3,
+      "source_png": "res://assets/animals/mouse/round_flip_16x16/关键帧_16x16/04_圆润腹底_270度.png",
+      "duration_ms": 250,
+      "region": [
+        48,
+        0,
+        16,
+        16
+      ],
+      "sha256": "77eefe6f32f1862f6e4ff5358274e42b552c37eece390cb8c9c935878678726b"
+    }
+  ]
+}

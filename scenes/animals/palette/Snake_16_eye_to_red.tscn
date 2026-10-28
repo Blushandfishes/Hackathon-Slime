@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://assets/animals/Snake/stone_snake_frames_16.tres" id="1_7l5p7"]
+
+[node name="Snake_16_eye_to_red" type="Node2D" unique_id=702544496]
+texture_filter = 1
+metadata/category = "40_animals_动物"
+metadata/animation = "eye_to_red"
+metadata/source_pixel_size = 16
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=811140741]
+position = Vector2(-8, -8)
+sprite_frames = ExtResource("1_7l5p7")
+animation = &"eye_to_red"
+autoplay = "eye_to_red"
+centered = false
