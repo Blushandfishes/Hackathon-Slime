@@ -1,0 +1,22 @@
+{
+	"capture": "",
+	"checks": 49,
+	"collision": false,
+	"errors": [],
+	"mural_size_cells": [
+		6,
+		6
+	],
+	"mural_size_world_px": [
+		48,
+		48
+	],
+	"room": 2,
+	"scene_written": false,
+	"status": "passed",
+	"top_left_world_px": [
+		440,
+		64
+	],
+	"world_cell_size_px": 8
+}

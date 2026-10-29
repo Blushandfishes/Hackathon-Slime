@@ -1,0 +1,36 @@
+{
+  "scene_sha256_before": "ed8912c5da3b61a61658044cf3e85204ac03bb74a55ee98f42850eb161aef37a",
+  "scene_sha256_after": "022d675c9d72fdaecc8f15a5d965eeb2e14abe15742d75bf06aa9246a0ceaf93",
+  "placeholder_reused": "11_Mural_壁画",
+  "room": 2,
+  "world_size_px": [
+    48,
+    48
+  ],
+  "original_source_preserved": true,
+  "preserved_tilemap_data_layers": 11,
+  "validation": {
+    "capture": "res://docs/murals/slime_king_room002.png",
+    "checks": 51,
+    "collision": false,
+    "errors": [],
+    "mural_size_cells": [
+      6,
+      6
+    ],
+    "mural_size_world_px": [
+      48,
+      48
+    ],
+    "room": 2,
+    "scene_written": false,
+    "status": "passed",
+    "top_left_world_px": [
+      440,
+      64
+    ],
+    "world_cell_size_px": 8
+  },
+  "status": "passed",
+  "source_copy_sha256": "8171217f73f2f7f02261324f350e2312fb3dce141a3c9c8638487cd1f406f12c"
+}

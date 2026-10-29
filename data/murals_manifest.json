@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "world_tile_size_px": 8,
+  "category": "background_murals",
+  "murals": [
+    {
+      "id": "slime_king",
+      "title": "史莱姆王",
+      "texture": "res://assets/backgrounds/murals/textures/slime_king.png",
+      "scene": "res://scenes/backgrounds/murals/slime_king.tscn",
+      "source_file": "C:\\Users\\24569\\Desktop\\黑客松Jam\\壁画美术\\史莱姆王.png",
+      "sha256": "8171217f73f2f7f02261324f350e2312fb3dce141a3c9c8638487cd1f406f12c",
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "footprint_cells": [
+        6,
+        6
+      ],
+      "world_size_px": [
+        48,
+        48
+      ],
+      "preserve_aspect": true,
+      "original_alpha_preserved": true,
+      "original_canvas_and_transparent_margins_preserved": true,
+      "collision": false,
+      "placements": [
+        {
+          "scene": "res://scenes/levels/main/main_levels.tscn",
+          "node": "11_Mural_壁画/SlimeKing_Room002",
+          "room": 2,
+          "top_left_world_px": [
+            440,
+            64
+          ],
+          "grid_top_left": [
+            55,
+            8
+          ],
+          "z_index": -20
+        }
+      ]
+    }
+  ]
+}

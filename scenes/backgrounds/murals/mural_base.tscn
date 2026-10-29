@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/backgrounds/mural_2d.gd" id="1_mural"]
+
+[node name="Mural" type="Node2D" groups=["background_murals"]]
+texture_filter = 1
+z_index = -20
+z_as_relative = false
+script = ExtResource("1_mural")
+
+[node name="Artwork" type="Sprite2D" parent="."]
+centered = false

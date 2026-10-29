@@ -20,6 +20,7 @@
 | `assets/ui/themes/` | Godot 界面主题资源。 |
 | `assets/ui/fonts/` | 界面字体及其授权文件。 |
 | `assets/backgrounds/` | 独立背景图片；用于绘制地图的背景墙瓦片仍放在 `tiles`。 |
+| `assets/backgrounds/murals/textures/` | 壁画系列原图；对应可复用场景位于 `scenes/backgrounds/murals/`，尺寸按世界格数配置。 |
 
 `assets/tiles/` 下保留各素材包和用途分组：
 
