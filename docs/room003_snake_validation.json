@@ -1,0 +1,57 @@
+{
+	"checks": 24508,
+	"collected": [
+		{
+			"cell": [
+				112,
+				17
+			],
+			"length": 21,
+			"step": 15
+		},
+		{
+			"cell": [
+				104,
+				13
+			],
+			"length": 22,
+			"step": 27
+		},
+		{
+			"cell": [
+				107,
+				7
+			],
+			"length": 23,
+			"step": 36
+		},
+		{
+			"cell": [
+				115,
+				10
+			],
+			"length": 24,
+			"step": 47
+		},
+		{
+			"cell": [
+				95,
+				9
+			],
+			"length": 25,
+			"step": 68
+		}
+	],
+	"errors": [],
+	"loop_laps_checked": 3,
+	"loop_period_steps": 80,
+	"loop_steps_checked": 240,
+	"main_scene_disk_unchanged": true,
+	"original_coins": 5,
+	"original_snake_segments": 20,
+	"palette_disk_unchanged": true,
+	"recorded_path_cells": 69,
+	"room": 3,
+	"route_steps": 68,
+	"status": "passed"
+}

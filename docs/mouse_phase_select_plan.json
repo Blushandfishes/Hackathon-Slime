@@ -1,0 +1,98 @@
+{
+	"errors": [],
+	"frame_pattern_indexes": {
+		"6200/0": 7,
+		"6200/1": 8,
+		"6200/2": 9,
+		"6200/3": 10,
+		"6201/0": 11,
+		"6201/1": 17,
+		"6201/2": 18,
+		"6201/3": 19
+	},
+	"initial_frame_choices": [
+		{
+			"atlas": [
+				0,
+				0
+			],
+			"initial_frame": 0,
+			"source_id": 6200
+		},
+		{
+			"atlas": [
+				1,
+				0
+			],
+			"initial_frame": 1,
+			"source_id": 6200
+		},
+		{
+			"atlas": [
+				2,
+				0
+			],
+			"initial_frame": 2,
+			"source_id": 6200
+		},
+		{
+			"atlas": [
+				3,
+				0
+			],
+			"initial_frame": 3,
+			"source_id": 6200
+		},
+		{
+			"atlas": [
+				0,
+				0
+			],
+			"initial_frame": 0,
+			"source_id": 6201
+		},
+		{
+			"atlas": [
+				1,
+				0
+			],
+			"initial_frame": 1,
+			"source_id": 6201
+		},
+		{
+			"atlas": [
+				2,
+				0
+			],
+			"initial_frame": 2,
+			"source_id": 6201
+		},
+		{
+			"atlas": [
+				3,
+				0
+			],
+			"initial_frame": 3,
+			"source_id": 6201
+		}
+	],
+	"initial_frames_per_source": 4,
+	"layer_name": "40_animals_动物",
+	"main_scene_modified": false,
+	"non_mouse_patterns_preserved": 12,
+	"non_mouse_sources_preserved": 6,
+	"non_mouse_verified_unchanged": true,
+	"original_palette_modified": false,
+	"resource_path": "res://assets/tiles/tilesets/library_all/mouse_phase_select/40_animals_动物.tres",
+	"result_pattern_count": 20,
+	"result_source_count": 8,
+	"saved_palette_loads": true,
+	"scene_sha256": "dffcc882431be8b3c330b7180091d0cf9b4802563dd3f40c5a99e1e06e825859",
+	"source_palette": "res://assets/tiles/tilesets/library_all/room004_mouse/40_animals_动物.tres",
+	"source_palette_sha256": "374944e6db1c520c2f51e97a08b1b6ce1ce23a7bc6b0a912479dbb25d5a4b5c2",
+	"sources_with_all_four_initial_frames": [
+		6200,
+		6201
+	],
+	"status": "passed"
+}

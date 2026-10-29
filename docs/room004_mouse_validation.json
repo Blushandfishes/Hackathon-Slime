@@ -1,0 +1,22 @@
+{
+	"checks": 9218,
+	"connected_group_sizes": [
+		16,
+		17
+	],
+	"errors": [],
+	"flip_fps": 4,
+	"main_scene_disk_unchanged": true,
+	"motion_period_seconds": 2,
+	"mouse_count": 33,
+	"palette_disk_unchanged": true,
+	"q_freezes_translation_and_frame": true,
+	"q_resumes_without_reset": true,
+	"room": 4,
+	"selectable_initial_frame_sources": [
+		6200,
+		6201
+	],
+	"selectable_initial_frames": 4,
+	"status": "passed"
+}

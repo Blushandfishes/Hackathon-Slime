@@ -1,0 +1,338 @@
+[gd_resource type="TileSet" format=3 uid="uid://c33fjo71bdmul"]
+
+[ext_resource type="Texture2D" uid="uid://cy1cg4308dh46" path="res://assets/tiles/shadow_materials/atlases/vol3_swamp.png" id="1_5bmne"]
+[ext_resource type="Texture2D" uid="uid://b1pdgm08tfi3s" path="res://assets/tiles/jam_scene/atlases/10_vol3_swamp_035.png" id="2_jj0u6"]
+[ext_resource type="Texture2D" uid="uid://bgop5aphlrwbw" path="res://assets/tiles/adve/adve_objects_16.png" id="3_q3vgc"]
+[ext_resource type="Texture2D" uid="uid://by7xpyqx7dvxw" path="res://assets/tiles/cavesofgallet/objects_16.png" id="4_el6qr"]
+[ext_resource type="Texture2D" uid="uid://c706tsojak6bu" path="res://assets/animals/Snake/tiles_atlas_16.png" id="5_xs45d"]
+[ext_resource type="Texture2D" uid="uid://3rmxkr32h76k" path="res://assets/animals/mouse/round_flip_16x16/palette_16.png" id="6_tqshl"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_g2og6"]
+resource_name = "Caves of Gallet / 生物 / 橙色飞行生物·姿态 / 橙色飞行生物·姿态3"
+tile_data = PackedInt32Array(0, 463958, 4)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_s1l58"]
+resource_name = "Caves of Gallet / 生物 / 橙色飞行生物·姿态 / 橙色飞行生物·姿态2"
+tile_data = PackedInt32Array(0, 398422, 4)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_o80fk"]
+resource_name = "鼠鼠 / 上下翻转动画 / 起始第4帧 / 腹底270度"
+tile_data = PackedInt32Array(0, 202808, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_3d8sd"]
+resource_name = "鼠鼠 / 上下翻转动画 / 已摆放来源 / 起始第1帧 / 正面0度"
+tile_data = PackedInt32Array(0, 6201, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_bnwa7"]
+resource_name = "阴影素材 / 动物 / 萤火虫与青蛙 / 萤火虫"
+tile_data = PackedInt32Array(0, 131107, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_drjwm"]
+resource_name = "阴影素材 / 动物 / 萤火虫与青蛙 / 青蛙"
+tile_data = PackedInt32Array(0, 196643, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_8efy1"]
+resource_name = "低饱和素材 / 动物 / 萤火虫与青蛙 / 萤火虫"
+tile_data = PackedInt32Array(0, 133122, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_0c5s6"]
+resource_name = "低饱和素材 / 动物 / 萤火虫与青蛙 / 青蛙"
+tile_data = PackedInt32Array(0, 198658, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_px0rx"]
+resource_name = "Snake / 房间003 / 当前初始形态"
+tile_data = PackedInt32Array(0, 202708, 1342177282, 65536, 137172, 1342177282, 1, 137172, 1, 65537, 202708, 1, 2, 268244, 1, 65538, 137172, 1, 3, 268244, 1, 65539, 202708, 1, 4, 137172, 1, 65540, 137172, 1, 5, 202708, 1, 65541, 202708, 1, 6, 71636, 1342177282, 65542, 202708, 1, 7, 137172, 1342177280, 65543, 202708, 1, 65544, 202708, 1, 65545, 202708, 1, 65546, 202708, 1, 65547, 71636, 1610612737)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_i36dq"]
+resource_name = "鼠鼠 / 上下翻转动画 / 已摆放来源 / 起始第2帧 / 头顶90度"
+tile_data = PackedInt32Array(0, 71737, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_mk8fc"]
+resource_name = "鼠鼠 / 上下翻转动画 / 已摆放来源 / 起始第3帧 / 倒置180度"
+tile_data = PackedInt32Array(0, 137273, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_bfb4u"]
+resource_name = "鼠鼠 / 上下翻转动画 / 已摆放来源 / 起始第4帧 / 腹底270度"
+tile_data = PackedInt32Array(0, 202809, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_73gls"]
+resource_name = "Caves of Gallet / 生物 / 橙色飞行生物·姿态 / 橙色飞行生物·姿态1"
+tile_data = PackedInt32Array(0, 463958, 3)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_ct7g7"]
+resource_name = "Caves of Gallet / 生物 / 蓝色飞行生物·姿态 / 蓝色飞行生物·姿态3"
+tile_data = PackedInt32Array(0, 70741, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_fmwx3"]
+resource_name = "Caves of Gallet / 生物 / 蓝色飞行生物·姿态 / 蓝色飞行生物·姿态2"
+tile_data = PackedInt32Array(0, 5205, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_det63"]
+resource_name = "Caves of Gallet / 生物 / 蓝色飞行生物·姿态 / 蓝色飞行生物·姿态1"
+tile_data = PackedInt32Array(0, 70741, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_hhxva"]
+resource_name = "ADVE / 生物 / 地面生物 / 红色地面生物"
+tile_data = PackedInt32Array(0, 1512528, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_77juw"]
+resource_name = "鼠鼠 / 上下翻转动画 / 起始第1帧 / 正面0度"
+tile_data = PackedInt32Array(0, 6200, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_kv1jv"]
+resource_name = "鼠鼠 / 上下翻转动画 / 起始第2帧 / 头顶90度"
+tile_data = PackedInt32Array(0, 71736, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_gm0k7"]
+resource_name = "鼠鼠 / 上下翻转动画 / 起始第3帧 / 倒置180度"
+tile_data = PackedInt32Array(0, 137272, 0)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dgsn7"]
+resource_name = "低饱和素材 / 动物 / 萤火虫与青蛙"
+texture = ExtResource("1_5bmne")
+2:0/0 = 0
+2:0/0/custom_data_0 = "vol3/swamp/firefly"
+2:0/0/custom_data_1 = "firefly"
+2:0/0/custom_data_2 = "40_animals_动物"
+2:0/0/custom_data_3 = "flying_creature"
+2:0/0/custom_data_4 = "vol3"
+3:0/0 = 0
+3:0/0/custom_data_0 = "vol3/swamp/frog"
+3:0/0/custom_data_1 = "frog"
+3:0/0/custom_data_2 = "40_animals_动物"
+3:0/0/custom_data_3 = "ground_creature"
+3:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kap1p"]
+resource_name = "阴影素材 / 动物 / 萤火虫与青蛙"
+texture = ExtResource("2_jj0u6")
+2:0/0 = 0
+2:0/0/custom_data_0 = "分类/10_装饰_前后景共用/vol3/swamp/firefly.png"
+2:0/0/custom_data_1 = "firefly"
+2:0/0/custom_data_2 = "40_animals_动物"
+2:0/0/custom_data_3 = "flying_creature"
+2:0/0/custom_data_4 = "vol3"
+3:0/0 = 0
+3:0/0/custom_data_0 = "分类/10_装饰_前后景共用/vol3/swamp/frog.png"
+3:0/0/custom_data_1 = "frog"
+3:0/0/custom_data_2 = "40_animals_动物"
+3:0/0/custom_data_3 = "ground_creature"
+3:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tyrht"]
+resource_name = "ADVE / 生物 / 地面生物"
+texture = ExtResource("3_q3vgc")
+23:0/0 = 0
+23:0/0/custom_data_0 = "adve/classified/23_0"
+23:0/0/custom_data_1 = "红色地面生物 [23,0]"
+23:0/0/custom_data_2 = "40_animals_动物"
+23:0/0/custom_data_3 = "ground_creature"
+23:0/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8lkow"]
+resource_name = "Caves of Gallet / 生物 / 蓝色飞行生物·姿态"
+texture = ExtResource("4_el6qr")
+1:5/0 = 0
+1:5/0/custom_data_0 = "cavesofgallet/classified/1_5"
+1:5/0/custom_data_1 = "蓝色飞行生物·姿态1 [1,5]"
+1:5/0/custom_data_2 = "40_animals_动物"
+1:5/0/custom_data_3 = "flying_creature"
+1:5/0/custom_data_4 = "cavesofgallet"
+0:6/0 = 0
+0:6/0/custom_data_0 = "cavesofgallet/classified/0_6"
+0:6/0/custom_data_1 = "蓝色飞行生物·姿态2 [0,6]"
+0:6/0/custom_data_2 = "40_animals_动物"
+0:6/0/custom_data_3 = "flying_creature"
+0:6/0/custom_data_4 = "cavesofgallet"
+1:6/0 = 0
+1:6/0/custom_data_0 = "cavesofgallet/classified/1_6"
+1:6/0/custom_data_1 = "蓝色飞行生物·姿态3 [1,6]"
+1:6/0/custom_data_2 = "40_animals_动物"
+1:6/0/custom_data_3 = "flying_creature"
+1:6/0/custom_data_4 = "cavesofgallet"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s85vy"]
+resource_name = "Caves of Gallet / 生物 / 橙色飞行生物·姿态"
+texture = ExtResource("4_el6qr")
+7:3/0 = 0
+7:3/0/custom_data_0 = "cavesofgallet/classified/7_3"
+7:3/0/custom_data_1 = "橙色飞行生物·姿态1 [7,3]"
+7:3/0/custom_data_2 = "40_animals_动物"
+7:3/0/custom_data_3 = "flying_creature"
+7:3/0/custom_data_4 = "cavesofgallet"
+6:4/0 = 0
+6:4/0/custom_data_0 = "cavesofgallet/classified/6_4"
+6:4/0/custom_data_1 = "橙色飞行生物·姿态2 [6,4]"
+6:4/0/custom_data_2 = "40_animals_动物"
+6:4/0/custom_data_3 = "flying_creature"
+6:4/0/custom_data_4 = "cavesofgallet"
+7:4/0 = 0
+7:4/0/custom_data_0 = "cavesofgallet/classified/7_4"
+7:4/0/custom_data_1 = "橙色飞行生物·姿态3 [7,4]"
+7:4/0/custom_data_2 = "40_animals_动物"
+7:4/0/custom_data_3 = "flying_creature"
+7:4/0/custom_data_4 = "cavesofgallet"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hk8e1"]
+resource_name = "Snake / 房间003 / 当前初始青眼形态"
+texture = ExtResource("5_xs45d")
+2:0/0 = 0
+2:0/0/custom_data_0 = "stone_scale_snake/head_up"
+2:0/0/custom_data_1 = "上向蛇头"
+2:0/0/custom_data_2 = "40_animals_动物"
+2:0/0/custom_data_3 = "ground_creature"
+2:0/0/custom_data_4 = "stone_scale_snake"
+1:1/0 = 0
+1:1/0/custom_data_0 = "stone_scale_snake/tail_down"
+1:1/0/custom_data_1 = "下向蛇尾"
+1:1/0/custom_data_2 = "40_animals_动物"
+1:1/0/custom_data_3 = "ground_creature"
+1:1/0/custom_data_4 = "stone_scale_snake"
+2:1/0 = 0
+2:1/0/custom_data_0 = "stone_scale_snake/body_h_a"
+2:1/0/custom_data_1 = "横向身体A"
+2:1/0/custom_data_2 = "40_animals_动物"
+2:1/0/custom_data_3 = "ground_creature"
+2:1/0/custom_data_4 = "stone_scale_snake"
+3:1/0 = 0
+3:1/0/custom_data_0 = "stone_scale_snake/body_h_b"
+3:1/0/custom_data_1 = "横向身体B"
+3:1/0/custom_data_2 = "40_animals_动物"
+3:1/0/custom_data_3 = "ground_creature"
+3:1/0/custom_data_4 = "stone_scale_snake"
+4:1/0 = 0
+4:1/0/custom_data_0 = "stone_scale_snake/body_h_c"
+4:1/0/custom_data_1 = "横向身体C"
+4:1/0/custom_data_2 = "40_animals_动物"
+4:1/0/custom_data_3 = "ground_creature"
+4:1/0/custom_data_4 = "stone_scale_snake"
+1:2/0 = 0
+1:2/0/custom_data_0 = "stone_scale_snake/body_v_c"
+1:2/0/custom_data_1 = "竖向身体C"
+1:2/0/custom_data_2 = "40_animals_动物"
+1:2/0/custom_data_3 = "ground_creature"
+1:2/0/custom_data_4 = "stone_scale_snake"
+2:2/0 = 0
+2:2/0/custom_data_0 = "stone_scale_snake/corner_nw"
+2:2/0/custom_data_1 = "西北转角"
+2:2/0/custom_data_2 = "40_animals_动物"
+2:2/0/custom_data_3 = "ground_creature"
+2:2/0/custom_data_4 = "stone_scale_snake"
+3:2/0 = 0
+3:2/0/custom_data_0 = "stone_scale_snake/corner_ne"
+3:2/0/custom_data_1 = "东北转角"
+3:2/0/custom_data_2 = "40_animals_动物"
+3:2/0/custom_data_3 = "ground_creature"
+3:2/0/custom_data_4 = "stone_scale_snake"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qv3il"]
+resource_name = "鼠鼠 / 上下翻转动画 / 选择起始帧1—4"
+texture = ExtResource("6_tqshl")
+0:0/animation_columns = 1
+0:0/0 = 0
+0:0/0/custom_data_0 = "mouse/round_flip/frame_0"
+0:0/0/custom_data_1 = "鼠鼠 / 上下翻转动画 / 起始第1帧 / 正面0度"
+0:0/0/custom_data_2 = "40_animals_动物"
+0:0/0/custom_data_3 = "mouse_initial_pose"
+0:0/0/custom_data_4 = "mouse"
+1:0/animation_columns = 1
+1:0/0 = 0
+1:0/0/custom_data_0 = "mouse/round_flip/frame_1"
+1:0/0/custom_data_1 = "鼠鼠 / 上下翻转动画 / 起始第2帧 / 头顶90度"
+1:0/0/custom_data_2 = "40_animals_动物"
+1:0/0/custom_data_3 = "mouse_initial_pose"
+1:0/0/custom_data_4 = "mouse"
+2:0/animation_columns = 1
+2:0/0 = 0
+2:0/0/custom_data_0 = "mouse/round_flip/frame_2"
+2:0/0/custom_data_1 = "鼠鼠 / 上下翻转动画 / 起始第3帧 / 倒置180度"
+2:0/0/custom_data_2 = "40_animals_动物"
+2:0/0/custom_data_3 = "mouse_initial_pose"
+2:0/0/custom_data_4 = "mouse"
+3:0/animation_columns = 1
+3:0/0 = 0
+3:0/0/custom_data_0 = "mouse/round_flip/frame_3"
+3:0/0/custom_data_1 = "鼠鼠 / 上下翻转动画 / 起始第4帧 / 腹底270度"
+3:0/0/custom_data_2 = "40_animals_动物"
+3:0/0/custom_data_3 = "mouse_initial_pose"
+3:0/0/custom_data_4 = "mouse"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_eo4ud"]
+resource_name = "鼠鼠 / 上下翻转动画 / 已摆放来源·起始帧1—4"
+texture = ExtResource("6_tqshl")
+0:0/animation_columns = 1
+0:0/animation_speed = 4.0
+0:0/0 = 0
+0:0/0/custom_data_0 = "mouse/round_flip/frame_0"
+0:0/0/custom_data_1 = "鼠鼠 / 上下翻转动画 / 已摆放来源 / 起始第1帧 / 正面0度"
+0:0/0/custom_data_2 = "40_animals_动物"
+0:0/0/custom_data_3 = "mouse_initial_pose"
+0:0/0/custom_data_4 = "mouse"
+1:0/animation_columns = 1
+1:0/0 = 0
+1:0/0/custom_data_0 = "mouse/round_flip/frame_1"
+1:0/0/custom_data_1 = "鼠鼠 / 上下翻转动画 / 已摆放来源 / 起始第2帧 / 头顶90度"
+1:0/0/custom_data_2 = "40_animals_动物"
+1:0/0/custom_data_3 = "mouse_initial_pose"
+1:0/0/custom_data_4 = "mouse"
+2:0/animation_columns = 1
+2:0/0 = 0
+2:0/0/custom_data_0 = "mouse/round_flip/frame_2"
+2:0/0/custom_data_1 = "鼠鼠 / 上下翻转动画 / 已摆放来源 / 起始第3帧 / 倒置180度"
+2:0/0/custom_data_2 = "40_animals_动物"
+2:0/0/custom_data_3 = "mouse_initial_pose"
+2:0/0/custom_data_4 = "mouse"
+3:0/animation_columns = 1
+3:0/0 = 0
+3:0/0/custom_data_0 = "mouse/round_flip/frame_3"
+3:0/0/custom_data_1 = "鼠鼠 / 上下翻转动画 / 已摆放来源 / 起始第4帧 / 腹底270度"
+3:0/0/custom_data_2 = "40_animals_动物"
+3:0/0/custom_data_3 = "mouse_initial_pose"
+3:0/0/custom_data_4 = "mouse"
+
+[resource]
+resource_name = "动物 / 鼠鼠翻转起始帧1—4与Snake初态"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/5200 = SubResource("TileSetAtlasSource_tyrht")
+sources/5205 = SubResource("TileSetAtlasSource_8lkow")
+sources/5206 = SubResource("TileSetAtlasSource_s85vy")
+sources/6100 = SubResource("TileSetAtlasSource_hk8e1")
+sources/35 = SubResource("TileSetAtlasSource_kap1p")
+sources/2050 = SubResource("TileSetAtlasSource_dgsn7")
+sources/6200 = SubResource("TileSetAtlasSource_qv3il")
+sources/6201 = SubResource("TileSetAtlasSource_eo4ud")
+pattern_0 = SubResource("TileMapPattern_g2og6")
+pattern_1 = SubResource("TileMapPattern_s1l58")
+pattern_2 = SubResource("TileMapPattern_73gls")
+pattern_3 = SubResource("TileMapPattern_ct7g7")
+pattern_4 = SubResource("TileMapPattern_fmwx3")
+pattern_5 = SubResource("TileMapPattern_det63")
+pattern_6 = SubResource("TileMapPattern_hhxva")
+pattern_7 = SubResource("TileMapPattern_77juw")
+pattern_8 = SubResource("TileMapPattern_kv1jv")
+pattern_9 = SubResource("TileMapPattern_gm0k7")
+pattern_10 = SubResource("TileMapPattern_o80fk")
+pattern_11 = SubResource("TileMapPattern_3d8sd")
+pattern_12 = SubResource("TileMapPattern_bnwa7")
+pattern_13 = SubResource("TileMapPattern_drjwm")
+pattern_14 = SubResource("TileMapPattern_8efy1")
+pattern_15 = SubResource("TileMapPattern_0c5s6")
+pattern_16 = SubResource("TileMapPattern_px0rx")
+pattern_17 = SubResource("TileMapPattern_i36dq")
+pattern_18 = SubResource("TileMapPattern_mk8fc")
+pattern_19 = SubResource("TileMapPattern_bfb4u")

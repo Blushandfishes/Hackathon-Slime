@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cmjy3da1o7qdm"]
+
+[ext_resource type="PackedScene" uid="uid://xf2ya40jxdwa" path="res://scenes/levels/main/main_levels.tscn" id="1_map"]
+[ext_resource type="Script" uid="uid://71q3qoivemh1" path="res://scripts/levels/tests/room003_snake_test.gd" id="2_test"]
+
+[node name="Room003SnakeTest" unique_id=150432317 instance=ExtResource("1_map")]
+script = ExtResource("2_test")
+preview_room = Vector2i(2, 0)
+show_guides_in_game = false
+wrap_preview_navigation = false
+show_preview_hud = false
+
+[node name="Camera2D" parent="." index="11" unique_id=2005359501]
+position = Vector2(800, 88)
+
+[node name="90_LayoutGuides_房间标尺" parent="." index="12" unique_id=1735619975]
+active_room = Vector2i(2, 0)
+show_in_game = false

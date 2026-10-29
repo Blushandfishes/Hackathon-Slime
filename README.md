@@ -41,22 +41,29 @@ godot --headless --fixed-fps 60 --path . --script res://tools/test_ported_room_m
 | 蓝色泡泡平台 | `scenes/levels/tests/bubble_platform_test.tscn` | 打开后 F6，用史莱姆测试落地触发、穿透和爆裂 |
 | SlowDevelopment 泡泡平台 | `scenes/levels/tests/slowdevelopment_bubble_test.tscn` | 打开后 F6，使用同一套平台逻辑测试另一套美术 |
 | Snake 动画 | `scenes/levels/tests/snake_preview.tscn` | 打开后 F6，播放盘绕、展开和变红眼；R 重新播放 |
-| 鼠鼠翻转素材 | `assets/animals/mouse/round_flip_16x16/` | 四张 16×16 关键帧与原尺寸 GIF；在 `40_animals_动物` 中可绘制 4 FPS 循环动画 |
+| 003 Snake 玩法测试 | `scenes/levels/tests/room003_snake_test.tscn` | 打开后 F6；Q 变红眼，WASD 移动吃金币，R 重置 |
+| 004 Mouse 玩法测试 | `scenes/levels/tests/room004_mouse_test.tscn` | 打开后 F6；Q 暂停／继续上下位移和翻转，R 重置 |
+| 鼠鼠翻转素材 | `assets/animals/mouse/round_flip_16x16/` | 四张 16×16 关键帧与原尺寸 GIF；可选择任意一帧作为地图初态 |
 
 普通史莱姆保留正面姿态与像素对齐，支持跳跃缓冲、游泳和攀爬。宿主场景通过 `in_water`、`on_climbable` 设置环境状态；`controls_enabled` 可冻结控制，`respawn()` 可重置位置。主白盒没有自动加入测试角色。
 
 两种泡泡保留原始圆形与动画，独立到 `31_Bubbles_泡泡`。顶面碰撞为 4×1，顶边位于 8×8 图像格上方 2 世界像素，留出空隙。只有顶面落地才触发 1 秒倒计时；爆裂动画结束后隐藏 3 秒，再原位恢复碰撞并可重复触发。切换画笔时选完左侧来源，还须点选右侧对应的场景条目。
 
-Snake 提供拼接模块、16/32 像素动画资源和独立预览；20 段原版动画现可在 `40_animals_动物` 中直接绘制，展开和变红眼等单次动画播放后停在末帧。鼠鼠的四帧翻转动画也已接入动物层，按 4 FPS 循环播放。它们用于美术与动画展示；`assets/characters/slime/` 仅放史莱姆资源，动物资源统一在 `assets/animals/`。
+003 Snake 测试保留房间中当前的 20 格青眼初态。按 **Q** 后原地播放 0.64 秒变红眼动画，随后用 **WASD** 手动连续逐格移动；003 的 `20_Solid_实体地形`、房间边界和蛇身会阻挡前进。吃掉 `70_Interactables_交互标记` 中现有的 5 个金币，每枚增加一格蛇身；吃完最后一枚后，蛇自动沿真实成功移动的记录路线循环，首尾未闭合时先接回起点。循环阶段自动行进，**WASD** 只在手动阶段控制；**R** 恢复初始蛇身，重置轨迹和金币。控制器只在这个独立测试中启用，MainLevels 继续普通预览，项目启动场景保留。
+
+Snake 原版 16/32 像素 SpriteFrames 和动画预览继续保留，绘制面板只提供003当前初始形态。其他动物素材保持原样；动物资源位于 `assets/animals/`。
+
+004 Mouse 测试读取当前33只鼠鼠的摆放，按左右相邻（含斜向相邻）分成17只和16只两条波浪链。保留原先高低形状，各列在现有通道内以2秒周期依次起伏，翻转按原4 FPS从所选初帧播放。按 **Q** 暂停当下的位置和翻转画面，再按 **Q** 从暂停的位置、帧和进度继续；按 **R** 才回到所摆位置、所选初帧并重新运动。该场景只测试鼠鼠，不启用003的 Snake 玩法；运行不写回 MainLevels 地编，项目启动场景保留。
 
 ## 当前素材库
 
-阴影素材、低饱和素材、ADVE、Caves of Gallet 及确认后的分类素材共同保留。原分类素材保留在 `assets/tiles/tilesets/library_all/shadow_low_saturation/`；背景、后景、动物、交互标记和前景层使用 `assets/tiles/tilesets/library_all/animals_and_caves/` 中的最新分类集，普通单向平台与泡泡使用各自的专用集：
+阴影素材、低饱和素材、ADVE、Caves of Gallet 及确认后的分类素材共同保留。原分类素材保留在 `assets/tiles/tilesets/library_all/shadow_low_saturation/`；背景、后景、交互标记和前景层使用 `assets/tiles/tilesets/library_all/animals_and_caves/` 中的分类集，动物层、普通单向平台与泡泡使用各自的专用集：
 
 - `阴影素材 / …`：使用桌面 `黑客松Jam/分类` 的全部 582 张图片，替换原来的“旧素材”。65 张图集保留原坐标与尺寸，并保留碰撞、地形连接及动画。
 - `低饱和素材 / …`：原来的“新素材”，仅更改来源、地形与图案名称。
 - `30_OneWay_单向平台` 仅保留普通平台，泡泡独立在 `31_Bubbles_泡泡`（`assets/tiles/tilesets/library_all/bubbles/35_Bubbles_泡泡.tres`）；藤蔓在 `80_Foreground_前景装饰`，梯子、绳索和铁链在 `32_Climb_梯子`。
-- `40_animals_动物` 使用 `animals_and_caves/40_animals_动物.tres`，集中 ADVE、Caves、Snake、萤火虫、青蛙和鼠鼠。原来已摆放的 20 格 Snake 按原坐标和方向迁入；未有原生动画的动物保留原姿态。选择动物层后，在 **图案 / Patterns** 中可直接选择静态姿态或动画；选 Snake 场景来源时再点击右侧具体动画条目。
+- `40_animals_动物` 使用 `assets/tiles/tilesets/library_all/mouse_phase_select/40_animals_动物.tres`。Snake 只保留003当前初态使用的 8 种静态切片和“Snake / 房间003 / 当前初始形态”图案，20 格已摆放位置、方向保留；原20段场景选项不再展示，SpriteFrames 原资源供运行时使用。ADVE、Caves、萤火虫、青蛙和鼠鼠等其他动物继续保留。
+- 鼠鼠的两个来源都能直接点选四格中的任意一格：`6200`“鼠鼠 / 上下翻转动画 / 选择起始帧1—4”和 `6201`“鼠鼠 / 上下翻转动画 / 已摆放来源·起始帧1—4”。所选的是翻转过程中的起始相位，004运行时从这一帧继续按4 FPS播放，无需旋转底图；也可用对应的 **图案 / Patterns** 摆放。原33个第1帧摆位保留。
 - `00_Background_背景墙` 与 `10_BackDecor_后景装饰` 每层补齐 Caves 左下角的 21 格静态流水与岩浆、12 个图案。来源中可逐格选择，**图案 / Patterns** 中可直接盖章直瀑、水花、水池边缘和垂直岩浆流；这些切片没有碰撞。原版与 V2 共用这一区域，沿用同一套原图切片。
 
 原始阴影图片在 `assets/tiles/shadow_materials/source/`，绘制图集在 `assets/tiles/shadow_materials/atlases/`。013 房间的拉杆和移动平台同步使用阴影贴图。`slime_test` 继承当前白盒，会同步使用这套瓦片集。导入与地编保留检查见 `docs/shadow_material_validation.json` 和 `docs/shadow_scene_preservation.json`。

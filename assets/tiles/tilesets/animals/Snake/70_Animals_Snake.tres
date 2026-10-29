@@ -1,7 +1,7 @@
-[gd_resource type="TileSet" format=3]
+[gd_resource type="TileSet" format=3 uid="uid://bec8kqag6atqm"]
 
-[ext_resource type="Texture2D" path="res://assets/animals/Snake/tiles_atlas_16.png" id="1_6j2tj"]
-[ext_resource type="Texture2D" path="res://assets/animals/Snake/red_heads_16.png" id="2_cjmu4"]
+[ext_resource type="Texture2D" uid="uid://c706tsojak6bu" path="res://assets/animals/Snake/tiles_atlas_16.png" id="1_6j2tj"]
+[ext_resource type="Texture2D" uid="uid://5rshxefa3uq4" path="res://assets/animals/Snake/red_heads_16.png" id="2_cjmu4"]
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_ptdr3"]
 resource_name = "Snake / 盘绕拼接"

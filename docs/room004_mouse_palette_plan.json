@@ -1,0 +1,63 @@
+{
+	"compatibility_initial_frame": 0,
+	"compatibility_source_id": 6201,
+	"errors": [],
+	"initial_frame_choices": [
+		{
+			"atlas": [
+				0,
+				0
+			],
+			"initial_frame": 0,
+			"label": "正面0度",
+			"source_id": 6200
+		},
+		{
+			"atlas": [
+				1,
+				0
+			],
+			"initial_frame": 1,
+			"label": "头顶90度",
+			"source_id": 6200
+		},
+		{
+			"atlas": [
+				2,
+				0
+			],
+			"initial_frame": 2,
+			"label": "倒置180度",
+			"source_id": 6200
+		},
+		{
+			"atlas": [
+				3,
+				0
+			],
+			"initial_frame": 3,
+			"label": "腹底270度",
+			"source_id": 6200
+		}
+	],
+	"initial_frame_pattern_indexes": [
+		7,
+		8,
+		9,
+		10
+	],
+	"layer_name": "40_animals_动物",
+	"main_scene_modified": false,
+	"mouse_animation_fps_in_test": 4.0,
+	"non_mouse_patterns_preserved": 12,
+	"non_mouse_sources_preserved": 6,
+	"original_palette_modified": false,
+	"resource_path": "res://assets/tiles/tilesets/library_all/room004_mouse/40_animals_动物.tres",
+	"result_pattern_count": 17,
+	"result_source_count": 8,
+	"saved_palette_loads": true,
+	"scene_sha256": "c1a885a6afa3bf4857a14df8204187276e9af167e0be94af6e86a9fae5798b2a",
+	"source_palette": "res://assets/tiles/tilesets/library_all/room003_snake/40_animals_动物.tres",
+	"source_palette_sha256": "6e59e9e8c47ba1a3867f8c1a93edcdd3a74e05f9ec71be210b380feabaf3d1dc",
+	"status": "passed"
+}
