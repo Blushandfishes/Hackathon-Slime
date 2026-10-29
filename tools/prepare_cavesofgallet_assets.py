@@ -104,8 +104,9 @@ def main():
     add("20", "泥土边缘", dirt, opaque=True, patterns=[("泥土地块", dirt)])
     add("20", "雪地斜坡", snow, opaque=True, patterns=[("雪地斜坡", snow)])
     add("20", "工业框架", industrial, opaque=True, patterns=[("工业框架", industrial)])
-    add("00", "深色底墙", [(0, 0)], opaque=True)
-    add("00", "岩砖与梁柱", [(x, 0) for x in range(1, 7)] + [(3, 7), (2, 7), (5, 7)])
+    # Retire source 4005 after merging its tile into 4006; keep later IDs stable.
+    next_id += 1
+    add("00", "岩砖与梁柱", [(x, 0) for x in range(7)] + [(3, 7), (2, 7), (5, 7)], opaque=True)
     for name, cells in [("苔藓背景", moss), ("灰岩背景", gray), ("泥土背景", dirt)]:
         add("00", name, cells, opaque=True, patterns=[(name, cells)], primary=False)
     platforms = [(6, 1), (7, 1)]
@@ -145,7 +146,7 @@ def main():
     stats = {
         "native_tile_px": 8, "working_tile_px": 16, "native_grid": [8, 12],
         "visible_art_cells": len(visible), "covered_unique_art_cells": len(visible & covered),
-        "category_count": len(categories), "source_count": next_id - 4000,
+        "category_count": len(categories), "source_count": sum(len(c["groups"]) for c in categories),
         "tile_count": sum(len(g["cells"]) for c in categories for g in c["groups"]),
         "category_tile_counts": {c["key"]: sum(len(g["cells"]) for g in c["groups"]) for c in categories},
         "pattern_count": sum(len(g["patterns"]) for c in categories for g in c["groups"]),

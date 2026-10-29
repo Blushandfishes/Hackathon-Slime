@@ -33,7 +33,6 @@
 [ext_resource type="Texture2D" uid="uid://c512xthgipy11" path="res://assets/tiles/shadow_materials/atlases/vol3_terrain_swamp.png" id="31_5nddy"]
 [ext_resource type="Texture2D" uid="uid://bqsn4rwy5j3y3" path="res://assets/tiles/jam_scene/atlases/00_forest_terrain_snow_003.png" id="32_lkqpv"]
 [ext_resource type="Texture2D" uid="uid://b4sb10wfrohjt" path="res://assets/tiles/adve/adve_tiles_16.png" id="33_oehc6"]
-[ext_resource type="Texture2D" uid="uid://bgop5aphlrwbw" path="res://assets/tiles/adve/adve_objects_16.png" id="34_51xw7"]
 [ext_resource type="Texture2D" uid="uid://1tsm3wfkt0g3" path="res://assets/tiles/jam_scene/atlases/00_forest_terrain_stone_004.png" id="35_ixmta"]
 [ext_resource type="Texture2D" uid="uid://bl8i2cijsk3lo" path="res://assets/tiles/cavesofgallet/tiles_16.png" id="36_5pk57"]
 [ext_resource type="Texture2D" uid="uid://by7xpyqx7dvxw" path="res://assets/tiles/cavesofgallet/objects_16.png" id="37_mle7e"]
@@ -4635,7 +4634,7 @@ texture = ExtResource("33_oehc6")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qctwr"]
 resource_name = "ADVE / 暗砖背景"
-texture = ExtResource("34_51xw7")
+texture = ExtResource("33_oehc6")
 19:14/0 = 0
 19:14/0/custom_data_0 = "adve/19_14"
 19:14/0/custom_data_1 = "暗砖背景 [19,14]"
@@ -4816,19 +4815,15 @@ texture = ExtResource("35_ixmta")
 4:1/0/custom_data_3 = "background"
 4:1/0/custom_data_4 = "forest"
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_eqwme"]
-resource_name = "Caves of Gallet / 深色底墙"
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p18fa"]
+resource_name = "Caves of Gallet / 岩砖与梁柱"
 texture = ExtResource("36_5pk57")
 0:0/0 = 0
 0:0/0/custom_data_0 = "cavesofgallet/0_0"
-0:0/0/custom_data_1 = "深色底墙 [0,0]"
+0:0/0/custom_data_1 = "岩砖与梁柱 [0,0]"
 0:0/0/custom_data_2 = "00_Background_背景墙"
 0:0/0/custom_data_3 = "background"
 0:0/0/custom_data_4 = "cavesofgallet"
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p18fa"]
-resource_name = "Caves of Gallet / 岩砖与梁柱"
-texture = ExtResource("37_mle7e")
 1:0/0 = 0
 1:0/0/custom_data_0 = "cavesofgallet/1_0"
 1:0/0/custom_data_1 = "岩砖与梁柱 [1,0]"
@@ -6181,7 +6176,6 @@ sources/3011 = SubResource("TileSetAtlasSource_8gdc7")
 sources/3013 = SubResource("TileSetAtlasSource_1gmnq")
 sources/3014 = SubResource("TileSetAtlasSource_u1cxv")
 sources/3015 = SubResource("TileSetAtlasSource_qctwr")
-sources/4005 = SubResource("TileSetAtlasSource_eqwme")
 sources/4006 = SubResource("TileSetAtlasSource_p18fa")
 sources/4007 = SubResource("TileSetAtlasSource_kpl2h")
 sources/4008 = SubResource("TileSetAtlasSource_q3abv")

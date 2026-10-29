@@ -95,7 +95,7 @@ def main():
     add("20", "石雕方块", set(rect(17, 8, 3, 3)) & visible, opaque=True, pattern=True)
     add("00", "深色底墙", [(0, 0)], opaque=True)
     add("00", "背景框架", rect(17, 3, 3, 4), opaque=True, pattern=True)
-    add("00", "暗砖背景", set(rect(19, 14, 3, 2)) & visible, pattern=True)
+    add("00", "暗砖背景", set(rect(19, 14, 3, 2)) & visible, opaque=True, pattern=True)
     add("30", "木桥平台", rect(17, 2, 5, 1), pattern=True)
     add("40", "木梯", rect(17, 12, 1, 3), pattern=True)
     add("40", "铁链", [(18, 12)])

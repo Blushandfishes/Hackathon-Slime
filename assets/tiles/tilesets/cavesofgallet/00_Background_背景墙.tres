@@ -15,19 +15,15 @@ tile_data = PackedInt32Array(0, 4008, 4, 1, 69544, 4, 2, 135080, 4, 65536, 4008,
 resource_name = "Caves of Gallet / 泥土背景"
 tile_data = PackedInt32Array(0, 200617, 4, 1, 266153, 4, 2, 331689, 4, 65536, 200617, 5, 65537, 266153, 5, 131072, 200617, 6, 131073, 266153, 6, 131074, 331689, 6)
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gx5ll"]
-resource_name = "Caves of Gallet / 深色底墙"
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_162xr"]
+resource_name = "Caves of Gallet / 岩砖与梁柱"
 texture = ExtResource("1_kcs2y")
 0:0/0 = 0
 0:0/0/custom_data_0 = "cavesofgallet/0_0"
-0:0/0/custom_data_1 = "深色底墙 [0,0]"
+0:0/0/custom_data_1 = "岩砖与梁柱 [0,0]"
 0:0/0/custom_data_2 = "00_Background_背景墙"
 0:0/0/custom_data_3 = "background"
 0:0/0/custom_data_4 = "cavesofgallet"
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_162xr"]
-resource_name = "Caves of Gallet / 岩砖与梁柱"
-texture = ExtResource("2_s2ykt")
 1:0/0 = 0
 1:0/0/custom_data_0 = "cavesofgallet/1_0"
 1:0/0/custom_data_1 = "岩砖与梁柱 [1,0]"
@@ -251,7 +247,6 @@ custom_data_layer_3/name = "behavior"
 custom_data_layer_3/type = 4
 custom_data_layer_4/name = "pack"
 custom_data_layer_4/type = 4
-sources/4005 = SubResource("TileSetAtlasSource_gx5ll")
 sources/4006 = SubResource("TileSetAtlasSource_162xr")
 sources/4007 = SubResource("TileSetAtlasSource_v4mhp")
 sources/4008 = SubResource("TileSetAtlasSource_u23w1")

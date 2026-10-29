@@ -1047,7 +1047,7 @@ texture = ExtResource("1_4vimg")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_64agc"]
 resource_name = "ADVE / 暗砖背景"
-texture = ExtResource("2_fqnko")
+texture = ExtResource("1_4vimg")
 19:14/0 = 0
 19:14/0/custom_data_0 = "adve/19_14"
 19:14/0/custom_data_1 = "暗砖背景 [19,14]"

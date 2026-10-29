@@ -19,8 +19,8 @@
       "scene_node": "00_Background_背景墙",
       "groups": [
         {
-          "id": 4005,
-          "name": "Caves of Gallet / 深色底墙",
+          "id": 4006,
+          "name": "Caves of Gallet / 岩砖与梁柱",
           "texture": "res://assets/tiles/cavesofgallet/tiles_16.png",
           "terrain_rect": null,
           "cells": [
@@ -29,7 +29,7 @@
                 0,
                 0
               ],
-              "display_name": "深色底墙 [0,0]",
+              "display_name": "岩砖与梁柱 [0,0]",
               "asset_key": "cavesofgallet/0_0",
               "alpha_bounds": [
                 0,
@@ -37,16 +37,7 @@
                 16,
                 16
               ]
-            }
-          ],
-          "patterns": []
-        },
-        {
-          "id": 4006,
-          "name": "Caves of Gallet / 岩砖与梁柱",
-          "texture": "res://assets/tiles/cavesofgallet/objects_16.png",
-          "terrain_rect": null,
-          "cells": [
+            },
             {
               "coords": [
                 1,
@@ -56,9 +47,9 @@
               "asset_key": "cavesofgallet/1_0",
               "alpha_bounds": [
                 0,
-                4,
-                14,
-                12
+                0,
+                16,
+                16
               ]
             },
             {
@@ -70,9 +61,9 @@
               "asset_key": "cavesofgallet/2_0",
               "alpha_bounds": [
                 0,
-                4,
-                14,
-                10
+                0,
+                16,
+                16
               ]
             },
             {
@@ -86,7 +77,7 @@
                 0,
                 0,
                 16,
-                14
+                16
               ]
             },
             {
@@ -100,7 +91,7 @@
                 0,
                 0,
                 16,
-                14
+                16
               ]
             },
             {
@@ -111,9 +102,9 @@
               "display_name": "岩砖与梁柱 [5,0]",
               "asset_key": "cavesofgallet/5_0",
               "alpha_bounds": [
-                2,
                 0,
-                12,
+                0,
+                16,
                 16
               ]
             },
@@ -128,7 +119,7 @@
                 0,
                 0,
                 16,
-                14
+                16
               ]
             },
             {
@@ -140,9 +131,9 @@
               "asset_key": "cavesofgallet/2_7",
               "alpha_bounds": [
                 0,
-                2,
-                14,
-                14
+                0,
+                16,
+                16
               ]
             },
             {
@@ -154,9 +145,9 @@
               "asset_key": "cavesofgallet/3_7",
               "alpha_bounds": [
                 0,
-                8,
-                14,
-                4
+                0,
+                16,
+                16
               ]
             },
             {
@@ -2909,7 +2900,7 @@
     "visible_art_cells": 92,
     "covered_unique_art_cells": 92,
     "category_count": 8,
-    "source_count": 23,
+    "source_count": 22,
     "tile_count": 117,
     "category_tile_counts": {
       "00_Background_背景墙": 33,

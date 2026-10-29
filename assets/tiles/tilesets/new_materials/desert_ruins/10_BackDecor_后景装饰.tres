@@ -1,0 +1,44 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiles/new_materials/desert_ruins/tiles_16.png" id="1_mogp0"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_s4cdr"]
+resource_name = "Desert Ruins / 细石柱"
+tile_data = PackedInt32Array(0, 76043, 6, 1, 141579, 6)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ke2lr"]
+resource_name = "Desert Ruins / 细石柱"
+texture = ExtResource("1_mogp0")
+1:6/0 = 0
+1:6/0/custom_data_0 = "desert_ruins/main/1_6"
+1:6/0/custom_data_1 = "细石柱 [1,6]"
+1:6/0/custom_data_2 = "10_BackDecor_后景装饰"
+1:6/0/custom_data_3 = "decoration"
+1:6/0/custom_data_4 = "desert_ruins"
+2:6/0 = 0
+2:6/0/custom_data_0 = "desert_ruins/main/2_6"
+2:6/0/custom_data_1 = "细石柱 [2,6]"
+2:6/0/custom_data_2 = "10_BackDecor_后景装饰"
+2:6/0/custom_data_3 = "decoration"
+2:6/0/custom_data_4 = "desert_ruins"
+
+[resource]
+resource_name = "Desert Ruins / 10_BackDecor_后景装饰"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/10507 = SubResource("TileSetAtlasSource_ke2lr")
+pattern_0 = SubResource("TileMapPattern_s4cdr")

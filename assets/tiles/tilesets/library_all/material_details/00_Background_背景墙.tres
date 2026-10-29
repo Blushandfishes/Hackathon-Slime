@@ -4579,7 +4579,7 @@ texture = ExtResource("33_sgxfc")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ju4mv"]
 resource_name = "ADVE / 暗砖背景"
-texture = ExtResource("34_hok8c")
+texture = ExtResource("33_sgxfc")
 19:14/0 = 0
 19:14/0/custom_data_0 = "adve/19_14"
 19:14/0/custom_data_1 = "暗砖背景 [19,14]"
@@ -4760,19 +4760,15 @@ texture = ExtResource("35_fi0tr")
 4:1/0/custom_data_3 = "background"
 4:1/0/custom_data_4 = "forest"
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sbr1b"]
-resource_name = "Caves of Gallet / 深色底墙"
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t0hto"]
+resource_name = "Caves of Gallet / 岩砖与梁柱"
 texture = ExtResource("36_n3ckp")
 0:0/0 = 0
 0:0/0/custom_data_0 = "cavesofgallet/0_0"
-0:0/0/custom_data_1 = "深色底墙 [0,0]"
+0:0/0/custom_data_1 = "岩砖与梁柱 [0,0]"
 0:0/0/custom_data_2 = "00_Background_背景墙"
 0:0/0/custom_data_3 = "background"
 0:0/0/custom_data_4 = "cavesofgallet"
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t0hto"]
-resource_name = "Caves of Gallet / 岩砖与梁柱"
-texture = ExtResource("37_xaetv")
 1:0/0 = 0
 1:0/0/custom_data_0 = "cavesofgallet/1_0"
 1:0/0/custom_data_1 = "岩砖与梁柱 [1,0]"
@@ -5975,7 +5971,6 @@ sources/3011 = SubResource("TileSetAtlasSource_lett2")
 sources/3013 = SubResource("TileSetAtlasSource_i2cxc")
 sources/3014 = SubResource("TileSetAtlasSource_36y11")
 sources/3015 = SubResource("TileSetAtlasSource_ju4mv")
-sources/4005 = SubResource("TileSetAtlasSource_sbr1b")
 sources/4006 = SubResource("TileSetAtlasSource_t0hto")
 sources/4007 = SubResource("TileSetAtlasSource_duskj")
 sources/4008 = SubResource("TileSetAtlasSource_rcupc")

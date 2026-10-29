@@ -1,0 +1,211 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiles/new_materials/tileset_0x72/tiles_16.png" id="1_2sy8a"]
+[ext_resource type="Texture2D" path="res://assets/npcs/new_materials/tileset_0x72/poses_16.png" id="2_sfnd3"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_bou8v"]
+resource_name = "0x72 / 人形姿态00"
+tile_data = PackedInt32Array(0, 10013, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_7jbtg"]
+resource_name = "0x72 / 人形姿态01"
+tile_data = PackedInt32Array(0, 75549, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_jsexu"]
+resource_name = "0x72 / 人形姿态10"
+tile_data = PackedInt32Array(0, 665373, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_x8ue4"]
+resource_name = "0x72 / 人形姿态11"
+tile_data = PackedInt32Array(0, 730909, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_pnf5q"]
+resource_name = "0x72 / 人形姿态12"
+tile_data = PackedInt32Array(0, 796445, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_r56fq"]
+resource_name = "0x72 / 人形姿态13"
+tile_data = PackedInt32Array(0, 861981, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_7v4pa"]
+resource_name = "0x72 / 人形姿态02"
+tile_data = PackedInt32Array(0, 141085, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_327kt"]
+resource_name = "0x72 / 人形姿态03"
+tile_data = PackedInt32Array(0, 206621, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_easyj"]
+resource_name = "0x72 / 人形姿态04"
+tile_data = PackedInt32Array(0, 272157, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_7xsvo"]
+resource_name = "0x72 / 人形姿态05"
+tile_data = PackedInt32Array(0, 337693, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_12ij1"]
+resource_name = "0x72 / 人形姿态06"
+tile_data = PackedInt32Array(0, 403229, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_8105p"]
+resource_name = "0x72 / 人形姿态07"
+tile_data = PackedInt32Array(0, 468765, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_yi74c"]
+resource_name = "0x72 / 人形姿态08"
+tile_data = PackedInt32Array(0, 534301, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_eypgw"]
+resource_name = "0x72 / 人形姿态09"
+tile_data = PackedInt32Array(0, 599837, 0)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5xxxs"]
+resource_name = "0x72 / 光点姿态"
+texture = ExtResource("1_2sy8a")
+12:1/0 = 0
+12:1/0/custom_data_0 = "tileset_0x72/main/12_1"
+12:1/0/custom_data_1 = "光点姿态 [12,1]"
+12:1/0/custom_data_2 = "70_Interactables_交互标记"
+12:1/0/custom_data_3 = "marker"
+12:1/0/custom_data_4 = "tileset_0x72"
+13:1/0 = 0
+13:1/0/custom_data_0 = "tileset_0x72/main/13_1"
+13:1/0/custom_data_1 = "光点姿态 [13,1]"
+13:1/0/custom_data_2 = "70_Interactables_交互标记"
+13:1/0/custom_data_3 = "marker"
+13:1/0/custom_data_4 = "tileset_0x72"
+14:1/0 = 0
+14:1/0/custom_data_0 = "tileset_0x72/main/14_1"
+14:1/0/custom_data_1 = "光点姿态 [14,1]"
+14:1/0/custom_data_2 = "70_Interactables_交互标记"
+14:1/0/custom_data_3 = "marker"
+14:1/0/custom_data_4 = "tileset_0x72"
+15:1/0 = 0
+15:1/0/custom_data_0 = "tileset_0x72/main/15_1"
+15:1/0/custom_data_1 = "光点姿态 [15,1]"
+15:1/0/custom_data_2 = "70_Interactables_交互标记"
+15:1/0/custom_data_3 = "marker"
+15:1/0/custom_data_4 = "tileset_0x72"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c304k"]
+resource_name = "0x72 / 人形角色静态姿态"
+texture = ExtResource("2_sfnd3")
+0:0/0 = 0
+0:0/0/custom_data_0 = "tileset_0x72/poses/0_0"
+0:0/0/custom_data_1 = "人形角色静态姿态 [0,0]"
+0:0/0/custom_data_2 = "70_Interactables_交互标记"
+0:0/0/custom_data_3 = "marker"
+0:0/0/custom_data_4 = "tileset_0x72"
+1:0/0 = 0
+1:0/0/custom_data_0 = "tileset_0x72/poses/1_0"
+1:0/0/custom_data_1 = "人形角色静态姿态 [1,0]"
+1:0/0/custom_data_2 = "70_Interactables_交互标记"
+1:0/0/custom_data_3 = "marker"
+1:0/0/custom_data_4 = "tileset_0x72"
+2:0/0 = 0
+2:0/0/custom_data_0 = "tileset_0x72/poses/2_0"
+2:0/0/custom_data_1 = "人形角色静态姿态 [2,0]"
+2:0/0/custom_data_2 = "70_Interactables_交互标记"
+2:0/0/custom_data_3 = "marker"
+2:0/0/custom_data_4 = "tileset_0x72"
+3:0/0 = 0
+3:0/0/custom_data_0 = "tileset_0x72/poses/3_0"
+3:0/0/custom_data_1 = "人形角色静态姿态 [3,0]"
+3:0/0/custom_data_2 = "70_Interactables_交互标记"
+3:0/0/custom_data_3 = "marker"
+3:0/0/custom_data_4 = "tileset_0x72"
+4:0/0 = 0
+4:0/0/custom_data_0 = "tileset_0x72/poses/4_0"
+4:0/0/custom_data_1 = "人形角色静态姿态 [4,0]"
+4:0/0/custom_data_2 = "70_Interactables_交互标记"
+4:0/0/custom_data_3 = "marker"
+4:0/0/custom_data_4 = "tileset_0x72"
+5:0/0 = 0
+5:0/0/custom_data_0 = "tileset_0x72/poses/5_0"
+5:0/0/custom_data_1 = "人形角色静态姿态 [5,0]"
+5:0/0/custom_data_2 = "70_Interactables_交互标记"
+5:0/0/custom_data_3 = "marker"
+5:0/0/custom_data_4 = "tileset_0x72"
+6:0/0 = 0
+6:0/0/custom_data_0 = "tileset_0x72/poses/6_0"
+6:0/0/custom_data_1 = "人形角色静态姿态 [6,0]"
+6:0/0/custom_data_2 = "70_Interactables_交互标记"
+6:0/0/custom_data_3 = "marker"
+6:0/0/custom_data_4 = "tileset_0x72"
+7:0/0 = 0
+7:0/0/custom_data_0 = "tileset_0x72/poses/7_0"
+7:0/0/custom_data_1 = "人形角色静态姿态 [7,0]"
+7:0/0/custom_data_2 = "70_Interactables_交互标记"
+7:0/0/custom_data_3 = "marker"
+7:0/0/custom_data_4 = "tileset_0x72"
+8:0/0 = 0
+8:0/0/custom_data_0 = "tileset_0x72/poses/8_0"
+8:0/0/custom_data_1 = "人形角色静态姿态 [8,0]"
+8:0/0/custom_data_2 = "70_Interactables_交互标记"
+8:0/0/custom_data_3 = "marker"
+8:0/0/custom_data_4 = "tileset_0x72"
+9:0/0 = 0
+9:0/0/custom_data_0 = "tileset_0x72/poses/9_0"
+9:0/0/custom_data_1 = "人形角色静态姿态 [9,0]"
+9:0/0/custom_data_2 = "70_Interactables_交互标记"
+9:0/0/custom_data_3 = "marker"
+9:0/0/custom_data_4 = "tileset_0x72"
+10:0/0 = 0
+10:0/0/custom_data_0 = "tileset_0x72/poses/10_0"
+10:0/0/custom_data_1 = "人形角色静态姿态 [10,0]"
+10:0/0/custom_data_2 = "70_Interactables_交互标记"
+10:0/0/custom_data_3 = "marker"
+10:0/0/custom_data_4 = "tileset_0x72"
+11:0/0 = 0
+11:0/0/custom_data_0 = "tileset_0x72/poses/11_0"
+11:0/0/custom_data_1 = "人形角色静态姿态 [11,0]"
+11:0/0/custom_data_2 = "70_Interactables_交互标记"
+11:0/0/custom_data_3 = "marker"
+11:0/0/custom_data_4 = "tileset_0x72"
+12:0/0 = 0
+12:0/0/custom_data_0 = "tileset_0x72/poses/12_0"
+12:0/0/custom_data_1 = "人形角色静态姿态 [12,0]"
+12:0/0/custom_data_2 = "70_Interactables_交互标记"
+12:0/0/custom_data_3 = "marker"
+12:0/0/custom_data_4 = "tileset_0x72"
+13:0/0 = 0
+13:0/0/custom_data_0 = "tileset_0x72/poses/13_0"
+13:0/0/custom_data_1 = "人形角色静态姿态 [13,0]"
+13:0/0/custom_data_2 = "70_Interactables_交互标记"
+13:0/0/custom_data_3 = "marker"
+13:0/0/custom_data_4 = "tileset_0x72"
+
+[resource]
+resource_name = "0x72 / 70_Interactables_交互标记"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/10012 = SubResource("TileSetAtlasSource_5xxxs")
+sources/10013 = SubResource("TileSetAtlasSource_c304k")
+pattern_0 = SubResource("TileMapPattern_bou8v")
+pattern_1 = SubResource("TileMapPattern_7jbtg")
+pattern_2 = SubResource("TileMapPattern_7v4pa")
+pattern_3 = SubResource("TileMapPattern_327kt")
+pattern_4 = SubResource("TileMapPattern_easyj")
+pattern_5 = SubResource("TileMapPattern_7xsvo")
+pattern_6 = SubResource("TileMapPattern_12ij1")
+pattern_7 = SubResource("TileMapPattern_8105p")
+pattern_8 = SubResource("TileMapPattern_yi74c")
+pattern_9 = SubResource("TileMapPattern_eypgw")
+pattern_10 = SubResource("TileMapPattern_jsexu")
+pattern_11 = SubResource("TileMapPattern_x8ue4")
+pattern_12 = SubResource("TileMapPattern_pnf5q")
+pattern_13 = SubResource("TileMapPattern_r56fq")

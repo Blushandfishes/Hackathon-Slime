@@ -1,8 +1,8 @@
 {
 	"counts": {
-		"resources": 150,
+		"resources": 193,
 		"scenes": 36,
-		"scripts": 57
+		"scripts": 59
 	},
 	"errors": [],
 	"status": "passed"

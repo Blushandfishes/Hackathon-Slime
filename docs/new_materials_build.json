@@ -1,0 +1,270 @@
+{
+	"errors": [],
+	"original_resource_hashes": {
+		"res://assets/tiles/tilesets/library_all/animals_and_caves/00_Background_背景墙.tres": "3703eb9d9bd4284a7166526edc34e1a9695c32e4125d6eac4c63695334d23560",
+		"res://assets/tiles/tilesets/library_all/animals_and_caves/10_BackDecor_后景装饰.tres": "f33302c77aa2da5e6bd686588cd3db03ba3ff3c36e6995dcba99b912defc348d",
+		"res://assets/tiles/tilesets/library_all/animals_and_caves/70_Interactables_交互标记.tres": "772f32b5c6be9462de5898ae349014eef2ebcac06a82dad1677e1615326365df",
+		"res://assets/tiles/tilesets/library_all/animals_and_caves/80_Foreground_前景装饰.tres": "bc7d00c41ffa52a4323cb471c32d90779fd4ff74040335bd4a5ab3dd1da916a1",
+		"res://assets/tiles/tilesets/library_all/platforms_without_bubbles/30_OneWay_单向平台.tres": "c9d44dd5255cbf239f811dea9a3efc307f864b6337bdd6827a5f415d45878e42",
+		"res://assets/tiles/tilesets/library_all/shadow_low_saturation/20_Solid_实体地形.tres": "0b56eda50d2c094e1b6c4c8aeb4bb2da6b9df9fc326badc58b2f373ef52fea8c",
+		"res://assets/tiles/tilesets/library_all/shadow_low_saturation/40_Climb_梯子.tres": "6469e5ff5596b90baade5f34c200d4c90b657c68f1637fc0e9c63f6dc5675a77",
+		"res://assets/tiles/tilesets/library_all/shadow_low_saturation/50_Liquids_液体.tres": "526e69873ec8601610c98650e4e659bcad6433f77aaf8b72d95283ad36a70f17",
+		"res://assets/tiles/tilesets/library_all/shadow_low_saturation/60_Hazards_危险物.tres": "ca0e612c4da3b2b4834d9ffb98e4943f67434220893d9baaa1be6245f2595678"
+	},
+	"outputs": {
+		"00_Background_背景墙": {
+			"added_patterns": 20,
+			"added_sources": 15,
+			"added_tiles": 571,
+			"existing_sources": 55,
+			"original_path": "res://assets/tiles/tilesets/library_all/animals_and_caves/00_Background_背景墙.tres",
+			"path": "res://assets/tiles/tilesets/library_all/new_materials/00_Background_背景墙.tres"
+		},
+		"10_BackDecor_后景装饰": {
+			"added_patterns": 17,
+			"added_sources": 12,
+			"added_tiles": 376,
+			"existing_sources": 71,
+			"original_path": "res://assets/tiles/tilesets/library_all/animals_and_caves/10_BackDecor_后景装饰.tres",
+			"path": "res://assets/tiles/tilesets/library_all/new_materials/10_BackDecor_后景装饰.tres"
+		},
+		"20_Solid_实体地形": {
+			"added_patterns": 104,
+			"added_sources": 25,
+			"added_tiles": 266,
+			"existing_sources": 56,
+			"original_path": "res://assets/tiles/tilesets/library_all/shadow_low_saturation/20_Solid_实体地形.tres",
+			"path": "res://assets/tiles/tilesets/library_all/new_materials/20_Solid_实体地形.tres"
+		},
+		"30_OneWay_单向平台": {
+			"added_patterns": 6,
+			"added_sources": 3,
+			"added_tiles": 56,
+			"existing_sources": 23,
+			"original_path": "res://assets/tiles/tilesets/library_all/platforms_without_bubbles/30_OneWay_单向平台.tres",
+			"path": "res://assets/tiles/tilesets/library_all/new_materials/30_OneWay_单向平台.tres"
+		},
+		"32_Climb_梯子": {
+			"added_patterns": 3,
+			"added_sources": 3,
+			"added_tiles": 28,
+			"existing_sources": 13,
+			"original_path": "res://assets/tiles/tilesets/library_all/shadow_low_saturation/40_Climb_梯子.tres",
+			"path": "res://assets/tiles/tilesets/library_all/new_materials/32_Climb_梯子.tres"
+		},
+		"50_Liquids_液体": {
+			"added_patterns": 10,
+			"added_sources": 2,
+			"added_tiles": 13,
+			"existing_sources": 23,
+			"original_path": "res://assets/tiles/tilesets/library_all/shadow_low_saturation/50_Liquids_液体.tres",
+			"path": "res://assets/tiles/tilesets/library_all/new_materials/50_Liquids_液体.tres"
+		},
+		"60_Hazards_危险物": {
+			"added_patterns": 2,
+			"added_sources": 4,
+			"added_tiles": 13,
+			"existing_sources": 8,
+			"original_path": "res://assets/tiles/tilesets/library_all/shadow_low_saturation/60_Hazards_危险物.tres",
+			"path": "res://assets/tiles/tilesets/library_all/new_materials/60_Hazards_危险物.tres"
+		},
+		"70_Interactables_交互标记": {
+			"added_patterns": 25,
+			"added_sources": 7,
+			"added_tiles": 37,
+			"existing_sources": 34,
+			"original_path": "res://assets/tiles/tilesets/library_all/animals_and_caves/70_Interactables_交互标记.tres",
+			"path": "res://assets/tiles/tilesets/library_all/new_materials/70_Interactables_交互标记.tres"
+		},
+		"80_Foreground_前景装饰": {
+			"added_patterns": 6,
+			"added_sources": 9,
+			"added_tiles": 96,
+			"existing_sources": 75,
+			"original_path": "res://assets/tiles/tilesets/library_all/animals_and_caves/80_Foreground_前景装饰.tres",
+			"path": "res://assets/tiles/tilesets/library_all/new_materials/80_Foreground_前景装饰.tres"
+		}
+	},
+	"scene": "res://scenes/levels/main/main_levels.tscn",
+	"scene_sha256": "bfa790238b3328e3ec331029c348a4650998a6687a19bb548995cec1e25c8797",
+	"standalone": [
+		{
+			"category": "00_Background_背景墙",
+			"pack": "tileset_0x72",
+			"path": "res://assets/tiles/tilesets/new_materials/tileset_0x72/00_Background_背景墙.tres"
+		},
+		{
+			"category": "00_Background_背景墙",
+			"pack": "desert_ruins",
+			"path": "res://assets/tiles/tilesets/new_materials/desert_ruins/00_Background_背景墙.tres"
+		},
+		{
+			"category": "00_Background_背景墙",
+			"pack": "temple",
+			"path": "res://assets/tiles/tilesets/new_materials/temple/00_Background_背景墙.tres"
+		},
+		{
+			"category": "00_Background_背景墙",
+			"pack": "cave_starter",
+			"path": "res://assets/tiles/tilesets/new_materials/cave_starter/00_Background_背景墙.tres"
+		},
+		{
+			"category": "00_Background_背景墙",
+			"pack": "stringstar",
+			"path": "res://assets/tiles/tilesets/new_materials/stringstar/00_Background_背景墙.tres"
+		},
+		{
+			"category": "00_Background_背景墙",
+			"pack": "ruin_entrance",
+			"path": "res://assets/tiles/tilesets/new_materials/ruin_entrance/00_Background_背景墙.tres"
+		},
+		{
+			"category": "10_BackDecor_后景装饰",
+			"pack": "tileset_0x72",
+			"path": "res://assets/tiles/tilesets/new_materials/tileset_0x72/10_BackDecor_后景装饰.tres"
+		},
+		{
+			"category": "10_BackDecor_后景装饰",
+			"pack": "desert_ruins",
+			"path": "res://assets/tiles/tilesets/new_materials/desert_ruins/10_BackDecor_后景装饰.tres"
+		},
+		{
+			"category": "10_BackDecor_后景装饰",
+			"pack": "temple",
+			"path": "res://assets/tiles/tilesets/new_materials/temple/10_BackDecor_后景装饰.tres"
+		},
+		{
+			"category": "10_BackDecor_后景装饰",
+			"pack": "stringstar",
+			"path": "res://assets/tiles/tilesets/new_materials/stringstar/10_BackDecor_后景装饰.tres"
+		},
+		{
+			"category": "10_BackDecor_后景装饰",
+			"pack": "ruin_entrance",
+			"path": "res://assets/tiles/tilesets/new_materials/ruin_entrance/10_BackDecor_后景装饰.tres"
+		},
+		{
+			"category": "20_Solid_实体地形",
+			"pack": "tileset_0x72",
+			"path": "res://assets/tiles/tilesets/new_materials/tileset_0x72/20_Solid_实体地形.tres"
+		},
+		{
+			"category": "20_Solid_实体地形",
+			"pack": "desert_ruins",
+			"path": "res://assets/tiles/tilesets/new_materials/desert_ruins/20_Solid_实体地形.tres"
+		},
+		{
+			"category": "20_Solid_实体地形",
+			"pack": "temple",
+			"path": "res://assets/tiles/tilesets/new_materials/temple/20_Solid_实体地形.tres"
+		},
+		{
+			"category": "20_Solid_实体地形",
+			"pack": "stringstar",
+			"path": "res://assets/tiles/tilesets/new_materials/stringstar/20_Solid_实体地形.tres"
+		},
+		{
+			"category": "20_Solid_实体地形",
+			"pack": "ruin_entrance",
+			"path": "res://assets/tiles/tilesets/new_materials/ruin_entrance/20_Solid_实体地形.tres"
+		},
+		{
+			"category": "30_OneWay_单向平台",
+			"pack": "temple",
+			"path": "res://assets/tiles/tilesets/new_materials/temple/30_OneWay_单向平台.tres"
+		},
+		{
+			"category": "30_OneWay_单向平台",
+			"pack": "stringstar",
+			"path": "res://assets/tiles/tilesets/new_materials/stringstar/30_OneWay_单向平台.tres"
+		},
+		{
+			"category": "30_OneWay_单向平台",
+			"pack": "ruin_entrance",
+			"path": "res://assets/tiles/tilesets/new_materials/ruin_entrance/30_OneWay_单向平台.tres"
+		},
+		{
+			"category": "32_Climb_梯子",
+			"pack": "tileset_0x72",
+			"path": "res://assets/tiles/tilesets/new_materials/tileset_0x72/32_Climb_梯子.tres"
+		},
+		{
+			"category": "32_Climb_梯子",
+			"pack": "temple",
+			"path": "res://assets/tiles/tilesets/new_materials/temple/32_Climb_梯子.tres"
+		},
+		{
+			"category": "32_Climb_梯子",
+			"pack": "ruin_entrance",
+			"path": "res://assets/tiles/tilesets/new_materials/ruin_entrance/32_Climb_梯子.tres"
+		},
+		{
+			"category": "50_Liquids_液体",
+			"pack": "ruin_entrance",
+			"path": "res://assets/tiles/tilesets/new_materials/ruin_entrance/50_Liquids_液体.tres"
+		},
+		{
+			"category": "60_Hazards_危险物",
+			"pack": "desert_ruins",
+			"path": "res://assets/tiles/tilesets/new_materials/desert_ruins/60_Hazards_危险物.tres"
+		},
+		{
+			"category": "60_Hazards_危险物",
+			"pack": "temple",
+			"path": "res://assets/tiles/tilesets/new_materials/temple/60_Hazards_危险物.tres"
+		},
+		{
+			"category": "60_Hazards_危险物",
+			"pack": "ruin_entrance",
+			"path": "res://assets/tiles/tilesets/new_materials/ruin_entrance/60_Hazards_危险物.tres"
+		},
+		{
+			"category": "70_Interactables_交互标记",
+			"pack": "tileset_0x72",
+			"path": "res://assets/tiles/tilesets/new_materials/tileset_0x72/70_Interactables_交互标记.tres"
+		},
+		{
+			"category": "70_Interactables_交互标记",
+			"pack": "desert_ruins",
+			"path": "res://assets/tiles/tilesets/new_materials/desert_ruins/70_Interactables_交互标记.tres"
+		},
+		{
+			"category": "70_Interactables_交互标记",
+			"pack": "temple",
+			"path": "res://assets/tiles/tilesets/new_materials/temple/70_Interactables_交互标记.tres"
+		},
+		{
+			"category": "70_Interactables_交互标记",
+			"pack": "ruin_entrance",
+			"path": "res://assets/tiles/tilesets/new_materials/ruin_entrance/70_Interactables_交互标记.tres"
+		},
+		{
+			"category": "80_Foreground_前景装饰",
+			"pack": "tileset_0x72",
+			"path": "res://assets/tiles/tilesets/new_materials/tileset_0x72/80_Foreground_前景装饰.tres"
+		},
+		{
+			"category": "80_Foreground_前景装饰",
+			"pack": "desert_ruins",
+			"path": "res://assets/tiles/tilesets/new_materials/desert_ruins/80_Foreground_前景装饰.tres"
+		},
+		{
+			"category": "80_Foreground_前景装饰",
+			"pack": "stringstar",
+			"path": "res://assets/tiles/tilesets/new_materials/stringstar/80_Foreground_前景装饰.tres"
+		},
+		{
+			"category": "80_Foreground_前景装饰",
+			"pack": "ruin_entrance",
+			"path": "res://assets/tiles/tilesets/new_materials/ruin_entrance/80_Foreground_前景装饰.tres"
+		}
+	],
+	"stats": {
+		"categories": 9.0,
+		"classified_tiles": 1456.0,
+		"packs": 6.0,
+		"patterns": 193.0,
+		"source_groups": 80.0
+	},
+	"status": "passed"
+}

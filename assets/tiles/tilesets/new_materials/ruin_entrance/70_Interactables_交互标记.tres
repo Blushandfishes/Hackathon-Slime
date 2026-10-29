@@ -1,0 +1,86 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiles/new_materials/ruin_entrance/tiles_16.png" id="1_eyqsj"]
+[ext_resource type="Texture2D" path="res://assets/tiles/cavesofgallet/objects_16.png" id="2_qba3f"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_5ppik"]
+resource_name = "Ruin Entrance / 复用 / Caves of Gallet / 终端与箱体 [5,27]"
+tile_data = PackedInt32Array(0, 331698, 3)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mujy2"]
+resource_name = "Ruin Entrance / 小型拾取物与标记"
+texture = ExtResource("1_eyqsj")
+1:28/0 = 0
+1:28/0/custom_data_0 = "ruin_entrance/main/10_26"
+1:28/0/custom_data_1 = "小型拾取物与标记 [10,26]"
+1:28/0/custom_data_2 = "70_Interactables_交互标记"
+1:28/0/custom_data_3 = "marker"
+1:28/0/custom_data_4 = "ruin_entrance"
+2:28/0 = 0
+2:28/0/custom_data_0 = "ruin_entrance/main/10_27"
+2:28/0/custom_data_1 = "小型拾取物与标记 [10,27]"
+2:28/0/custom_data_2 = "70_Interactables_交互标记"
+2:28/0/custom_data_3 = "marker"
+2:28/0/custom_data_4 = "ruin_entrance"
+3:28/0 = 0
+3:28/0/custom_data_0 = "ruin_entrance/main/11_27"
+3:28/0/custom_data_1 = "小型拾取物与标记 [11,27]"
+3:28/0/custom_data_2 = "70_Interactables_交互标记"
+3:28/0/custom_data_3 = "marker"
+3:28/0/custom_data_4 = "ruin_entrance"
+4:28/0 = 0
+4:28/0/custom_data_0 = "ruin_entrance/main/0_40"
+4:28/0/custom_data_1 = "小型拾取物与标记 [0,40]"
+4:28/0/custom_data_2 = "70_Interactables_交互标记"
+4:28/0/custom_data_3 = "marker"
+4:28/0/custom_data_4 = "ruin_entrance"
+5:28/0 = 0
+5:28/0/custom_data_0 = "ruin_entrance/main/1_40"
+5:28/0/custom_data_1 = "小型拾取物与标记 [1,40]"
+5:28/0/custom_data_2 = "70_Interactables_交互标记"
+5:28/0/custom_data_3 = "marker"
+5:28/0/custom_data_4 = "ruin_entrance"
+6:28/0 = 0
+6:28/0/custom_data_0 = "ruin_entrance/main/2_40"
+6:28/0/custom_data_1 = "小型拾取物与标记 [2,40]"
+6:28/0/custom_data_2 = "70_Interactables_交互标记"
+6:28/0/custom_data_3 = "marker"
+6:28/0/custom_data_4 = "ruin_entrance"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pmky6"]
+resource_name = "Caves of Gallet / 终端与箱体"
+texture = ExtResource("2_qba3f")
+5:2/0 = 0
+5:2/0/custom_data_0 = "cavesofgallet/5_2"
+5:2/0/custom_data_1 = "终端与箱体 [5,2]"
+5:2/0/custom_data_2 = "70_Interactables_交互标记"
+5:2/0/custom_data_3 = "marker"
+5:2/0/custom_data_4 = "cavesofgallet"
+5:3/0 = 0
+5:3/0/custom_data_0 = "cavesofgallet/5_3"
+5:3/0/custom_data_1 = "终端与箱体 [5,3]"
+5:3/0/custom_data_2 = "70_Interactables_交互标记"
+5:3/0/custom_data_3 = "marker"
+5:3/0/custom_data_4 = "cavesofgallet"
+
+[resource]
+resource_name = "Ruin Entrance / 70_Interactables_交互标记"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/4018 = SubResource("TileSetAtlasSource_pmky6")
+sources/12531 = SubResource("TileSetAtlasSource_mujy2")
+pattern_0 = SubResource("TileMapPattern_5ppik")

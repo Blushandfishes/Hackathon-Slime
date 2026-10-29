@@ -1,0 +1,357 @@
+{
+  "texture": "res://assets/tiles/adve/adve_tiles_16.png",
+  "source_id": 3015,
+  "tile_size": [
+    16,
+    16
+  ],
+  "tile_count": 6,
+  "updated_palettes": [
+    {
+      "path": "assets/tiles/tilesets/adve/00_Background_背景墙.tres",
+      "source_id": 3015,
+      "atlas_coords": [
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ]
+      ],
+      "old_texture": "res://assets/tiles/adve/adve_objects_16.png",
+      "new_texture": "res://assets/tiles/adve/adve_tiles_16.png",
+      "only_texture_reference_changed": true
+    },
+    {
+      "path": "assets/tiles/tilesets/adve/with_foreground/00_Background_背景墙.tres",
+      "source_id": 3015,
+      "atlas_coords": [
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ]
+      ],
+      "old_texture": "res://assets/tiles/adve/adve_objects_16.png",
+      "new_texture": "res://assets/tiles/adve/adve_tiles_16.png",
+      "only_texture_reference_changed": true
+    },
+    {
+      "path": "assets/tiles/tilesets/library/00_Background_背景墙.tres",
+      "source_id": 3015,
+      "atlas_coords": [
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ]
+      ],
+      "old_texture": "res://assets/tiles/adve/adve_objects_16.png",
+      "new_texture": "res://assets/tiles/adve/adve_tiles_16.png",
+      "only_texture_reference_changed": true
+    },
+    {
+      "path": "assets/tiles/tilesets/library_all/00_Background_背景墙.tres",
+      "source_id": 3015,
+      "atlas_coords": [
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ]
+      ],
+      "old_texture": "res://assets/tiles/adve/adve_objects_16.png",
+      "new_texture": "res://assets/tiles/adve/adve_tiles_16.png",
+      "only_texture_reference_changed": true
+    },
+    {
+      "path": "assets/tiles/tilesets/library_all/animals_and_caves/00_Background_背景墙.tres",
+      "source_id": 3015,
+      "atlas_coords": [
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ]
+      ],
+      "old_texture": "res://assets/tiles/adve/adve_objects_16.png",
+      "new_texture": "res://assets/tiles/adve/adve_tiles_16.png",
+      "only_texture_reference_changed": true
+    },
+    {
+      "path": "assets/tiles/tilesets/library_all/caves_v2/00_Background_背景墙.tres",
+      "source_id": 3015,
+      "atlas_coords": [
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ]
+      ],
+      "old_texture": "res://assets/tiles/adve/adve_objects_16.png",
+      "new_texture": "res://assets/tiles/adve/adve_tiles_16.png",
+      "only_texture_reference_changed": true
+    },
+    {
+      "path": "assets/tiles/tilesets/library_all/classified/00_Background_背景墙.tres",
+      "source_id": 3015,
+      "atlas_coords": [
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ]
+      ],
+      "old_texture": "res://assets/tiles/adve/adve_objects_16.png",
+      "new_texture": "res://assets/tiles/adve/adve_tiles_16.png",
+      "only_texture_reference_changed": true
+    },
+    {
+      "path": "assets/tiles/tilesets/library_all/material_details/00_Background_背景墙.tres",
+      "source_id": 3015,
+      "atlas_coords": [
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ]
+      ],
+      "old_texture": "res://assets/tiles/adve/adve_objects_16.png",
+      "new_texture": "res://assets/tiles/adve/adve_tiles_16.png",
+      "only_texture_reference_changed": true
+    },
+    {
+      "path": "assets/tiles/tilesets/library_all/shadow_low_saturation/00_Background_背景墙.tres",
+      "source_id": 3015,
+      "atlas_coords": [
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ]
+      ],
+      "old_texture": "res://assets/tiles/adve/adve_objects_16.png",
+      "new_texture": "res://assets/tiles/adve/adve_tiles_16.png",
+      "only_texture_reference_changed": true
+    }
+  ],
+  "scene_sha256_before_validation": {
+    "scenes/items/tnt_charge.tscn": "6b7186ebc273e6cfd65e09c25a2c3f7c283276fcd9c693dc0ce1bf7f2e0272ca",
+    "scenes/platforms/blue_water_bubble.tscn": "a3d2271d63cc00da758e52def3ad3c4cd12708870f70a4aa66be50ecc23242b6",
+    "scenes/platforms/slowdevelopment_bubble.tscn": "1d219d3f3cfbe5785f96748dc0d9fc61f4ad3af449992c3463c4d3844c0958a6",
+    "scenes/player/normal_slime.tscn": "9ae09767d1158a463241f5088c78c73e7110e54be5f47db7c6377379a95fd2b2",
+    "scenes/ui/ability_selector.tscn": "a88bae66709df3c706ce91c86da34ed9a8b01fc87a0e5f410ff2ae1ea6aa8550",
+    "scenes/levels/main/main_levels.tscn": "c54fbb37739642d5597ecdddd6c83b8c5a1d651d6902eb13295b9b291f7f4f0c",
+    "scenes/levels/tests/bubble_platform_test.tscn": "6c6878b904a28eb10441bd5972d3059d1723369e15440bde7adfbb6a732ffb27",
+    "scenes/levels/tests/room003_snake_test.tscn": "1ccc868e26b9c614151cb72e545774d9cb188f7db5f35c5db2ecba3b14948e7c",
+    "scenes/levels/tests/room004_mouse_test.tscn": "bf8f6ecf5e8aaec4f039f2b8f2b1415d7795a4139e5d1421fe6beadba054c958",
+    "scenes/levels/tests/slime_test.tscn": "7a0d9b14dd15bdf39ee3b81a1f61e547b940ce46e9a2e9d45bb2e604ae67a0d1",
+    "scenes/levels/tests/slowdevelopment_bubble_test.tscn": "a71cd8f8246cd1b5177c4e2e65623061376f3aed3d01b67af411db0f6abceb80",
+    "scenes/levels/tests/snake_preview.tscn": "67e91b54074d98ab45eddd43bdac7d2e2d0d6fae71e907b9945a8cc5f7e02c43",
+    "scenes/levels/rooms/room_001/room_001_breakable.tscn": "16cd0b6b3c9acbfe847cf68abd64074ad0dbd4f04be0554d5dfd3e7bbce0de9c",
+    "scenes/levels/rooms/room_013/room_013_lift.tscn": "16bb99b45214e365eb27e96b065478ac6d0070699ea115f62d85dc5bdf732ed5",
+    "scenes/levels/rooms/room_017/room_017_breakable.tscn": "3e3b53eb5bc3b7d775aa209457cb74bf69127b6e0ab774a0b5ef695d58309cc3",
+    "scenes/animals/palette/Snake_16_coiled_idle.tscn": "5dd99ffe9e46ab4248affe2db8d1c23eb0e642a21b34f70caa2c2cf7984d83a6",
+    "scenes/animals/palette/Snake_16_coiled_red_idle.tscn": "728d256ceaf2c0d64c156c22ba041c578a6a6e5a5592004cbd751e0b268542ba",
+    "scenes/animals/palette/Snake_16_eye_to_red.tscn": "024c2e28ddc7be57a459807e1d7c6e0dc7506e14fcd8b97ffedb7cfd06779d1b",
+    "scenes/animals/palette/Snake_16_head_down_eye_to_red.tscn": "4bc1c15139fd1205c28c0c198d9e1bb53021c15e3fcba234918955fa38e5b488",
+    "scenes/animals/palette/Snake_16_head_left_eye_to_red.tscn": "285902c56df9a3309d32423603bd31a3a15fce08221842407372824558535cc6",
+    "scenes/animals/palette/Snake_16_head_right_eye_to_red.tscn": "98854b14068d7984417c91b94bc5c0621d82c6ec23746fc2d81f74d7dd42186b",
+    "scenes/animals/palette/Snake_16_head_up_eye_to_red.tscn": "fd61538052fc12f9af6a993db30a36e91fc25dac8a3a2c5a342a770916878a2a",
+    "scenes/animals/palette/Snake_16_red_idle.tscn": "ef5f5aea7340a62e82fec79ebc2b13eabad41695d82508a8e556e3ff7049987b",
+    "scenes/animals/palette/Snake_16_straight_idle.tscn": "fc4f5355866cf2af67b76d761e9126a294a88d40bfc993011fb44b961de99ed0",
+    "scenes/animals/palette/Snake_16_uncoil.tscn": "45a40ad4ff92ee8e6d032248263975e792f422aea59472d8ecf0a379166e3529",
+    "scenes/animals/palette/Snake_32_coiled_idle.tscn": "4969babab2ca4a0eea217ab0a7565da21b3ec9a4e0ac8d652359522307f56ba8",
+    "scenes/animals/palette/Snake_32_coiled_red_idle.tscn": "aae1033ab58ade70b0636084f316d57aaddb093d0c808b616bcf640ace50e022",
+    "scenes/animals/palette/Snake_32_eye_to_red.tscn": "92ad038e99d304eebb353cbf5bcad620dd36502241603ba175042ddb90f82acf",
+    "scenes/animals/palette/Snake_32_head_down_eye_to_red.tscn": "5b3e96ef78be4853e1d2ca9e4ef54dd65aba14ff448a524e207a6ea0e2143079",
+    "scenes/animals/palette/Snake_32_head_left_eye_to_red.tscn": "f93244c2356b81007ede461ee43ae1e9cf53dc31e46c113f8cb5432f5a5f0b18",
+    "scenes/animals/palette/Snake_32_head_right_eye_to_red.tscn": "3d5f2ca241c54e16c4aa75bd3a268caacb5cc1df5a7d6191c89f21f453025042",
+    "scenes/animals/palette/Snake_32_head_up_eye_to_red.tscn": "9a5e44f9e7a85dcee667abd0f50caa47608a290bb669b8310dbc0dc5487244c9",
+    "scenes/animals/palette/Snake_32_red_idle.tscn": "b63721747d4d4c0e99e7073a4834e15d3342573f9a997821b17b01b18ac36121",
+    "scenes/animals/palette/Snake_32_straight_idle.tscn": "f160bfd98620c90a8e2270a61f745606c200687e74d32c1127d4fd6e37b8d1aa",
+    "scenes/animals/palette/Snake_32_uncoil.tscn": "23cce7541c47acd080bd0d6a8248529a14e262207677e5997db3790510250b69",
+    "scenes/animals/Snake/Snake.tscn": "042d4f825790bd3ca0dac51e3285e3f1745e4421aa8160cba392755b3da102cc"
+  },
+  "generator_uses_opaque_sheet": true,
+  "engine_validation": {
+    "active_main_level_texture": "res://assets/tiles/adve/adve_tiles_16.png",
+    "errors": [],
+    "palettes_checked": 9,
+    "status": "passed",
+    "tile_count_per_palette": 6
+  },
+  "live_editor_atlas_matches_adve_tiles_16": true,
+  "scene_changes_during_validation": [],
+  "status": "passed"
+}

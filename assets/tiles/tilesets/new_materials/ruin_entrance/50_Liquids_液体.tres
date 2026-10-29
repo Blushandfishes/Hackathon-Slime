@@ -1,0 +1,315 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiles/new_materials/ruin_entrance/tiles_16.png" id="1_vli67"]
+[ext_resource type="Texture2D" path="res://assets/tiles/cavesofgallet/objects_16.png" id="2_3fcgd"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_0b3ru"]
+resource_name = "Ruin Entrance / 蓝色水流"
+tile_data = PackedInt32Array(0, 274673, 27, 1, 69550, 8, 2, 340209, 27, 65536, 405745, 27, 65537, 69550, 9, 65538, 471281, 27, 131072, 602353, 27, 131073, 69550, 10, 131074, 135086, 10, 196608, 667889, 27, 196609, 733425, 27, 196610, 135086, 11)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_0vseu"]
+resource_name = "Ruin Entrance / 复用 / Caves of Gallet / 静态水面与水流（含旧分类兼容的蓝方块和灯具） [1,32]"
+tile_data = PackedInt32Array(0, 69550, 8)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_685lo"]
+resource_name = "Ruin Entrance / 复用 / Caves of Gallet / 静态水面与水流（含旧分类兼容的蓝方块和灯具） [1,33]"
+tile_data = PackedInt32Array(0, 69550, 9)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_4loy3"]
+resource_name = "Ruin Entrance / 复用 / Caves of Gallet / 静态水面与水流（含旧分类兼容的蓝方块和灯具） [1,34]"
+tile_data = PackedInt32Array(0, 69550, 10)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_dn57t"]
+resource_name = "Ruin Entrance / 复用 / Caves of Gallet / 静态水面与水流（含旧分类兼容的蓝方块和灯具） [2,34]"
+tile_data = PackedInt32Array(0, 135086, 10)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_l45ym"]
+resource_name = "Ruin Entrance / 复用 / Caves of Gallet / 静态水面与水流（含旧分类兼容的蓝方块和灯具） [3,34]"
+tile_data = PackedInt32Array(0, 200622, 10)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_l21rd"]
+resource_name = "Ruin Entrance / 复用 / Caves of Gallet / 静态水面与水流（含旧分类兼容的蓝方块和灯具） [2,35]"
+tile_data = PackedInt32Array(0, 135086, 11)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_yevic"]
+resource_name = "Ruin Entrance / 复用 / Caves of Gallet / 静态熔岩 [4,32]"
+tile_data = PackedInt32Array(0, 266160, 8)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_3xcgb"]
+resource_name = "Ruin Entrance / 复用 / Caves of Gallet / 静态熔岩 [4,33]"
+tile_data = PackedInt32Array(0, 266160, 9)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_vnwla"]
+resource_name = "Ruin Entrance / 复用 / Caves of Gallet / 静态熔岩 [4,34]"
+tile_data = PackedInt32Array(0, 266160, 10)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_iclmv"]
+resource_name = "Ruin Entrance / 静态水流水池与水花"
+texture = ExtResource("1_vli67")
+4:27/0 = 0
+4:27/0/custom_data_0 = "ruin_entrance/main/0_32"
+4:27/0/custom_data_1 = "静态水流水池与水花 [0,32]"
+4:27/0/custom_data_2 = "50_Liquids_液体"
+4:27/0/custom_data_3 = "liquid"
+4:27/0/custom_data_4 = "ruin_entrance"
+5:27/0 = 0
+5:27/0/custom_data_0 = "ruin_entrance/main/2_32"
+5:27/0/custom_data_1 = "静态水流水池与水花 [2,32]"
+5:27/0/custom_data_2 = "50_Liquids_液体"
+5:27/0/custom_data_3 = "liquid"
+5:27/0/custom_data_4 = "ruin_entrance"
+6:27/0 = 0
+6:27/0/custom_data_0 = "ruin_entrance/main/0_33"
+6:27/0/custom_data_1 = "静态水流水池与水花 [0,33]"
+6:27/0/custom_data_2 = "50_Liquids_液体"
+6:27/0/custom_data_3 = "liquid"
+6:27/0/custom_data_4 = "ruin_entrance"
+7:27/0 = 0
+7:27/0/custom_data_0 = "ruin_entrance/main/2_33"
+7:27/0/custom_data_1 = "静态水流水池与水花 [2,33]"
+7:27/0/custom_data_2 = "50_Liquids_液体"
+7:27/0/custom_data_3 = "liquid"
+7:27/0/custom_data_4 = "ruin_entrance"
+8:27/0 = 0
+8:27/0/custom_data_0 = "ruin_entrance/main/3_33"
+8:27/0/custom_data_1 = "静态水流水池与水花 [3,33]"
+8:27/0/custom_data_2 = "50_Liquids_液体"
+8:27/0/custom_data_3 = "liquid"
+8:27/0/custom_data_4 = "ruin_entrance"
+9:27/0 = 0
+9:27/0/custom_data_0 = "ruin_entrance/main/0_34"
+9:27/0/custom_data_1 = "静态水流水池与水花 [0,34]"
+9:27/0/custom_data_2 = "50_Liquids_液体"
+9:27/0/custom_data_3 = "liquid"
+9:27/0/custom_data_4 = "ruin_entrance"
+10:27/0 = 0
+10:27/0/custom_data_0 = "ruin_entrance/main/0_35"
+10:27/0/custom_data_1 = "静态水流水池与水花 [0,35]"
+10:27/0/custom_data_2 = "50_Liquids_液体"
+10:27/0/custom_data_3 = "liquid"
+10:27/0/custom_data_4 = "ruin_entrance"
+11:27/0 = 0
+11:27/0/custom_data_0 = "ruin_entrance/main/1_35"
+11:27/0/custom_data_1 = "静态水流水池与水花 [1,35]"
+11:27/0/custom_data_2 = "50_Liquids_液体"
+11:27/0/custom_data_3 = "liquid"
+11:27/0/custom_data_4 = "ruin_entrance"
+12:27/0 = 0
+12:27/0/custom_data_0 = "ruin_entrance/main/3_35"
+12:27/0/custom_data_1 = "静态水流水池与水花 [3,35]"
+12:27/0/custom_data_2 = "50_Liquids_液体"
+12:27/0/custom_data_3 = "liquid"
+12:27/0/custom_data_4 = "ruin_entrance"
+13:27/0 = 0
+13:27/0/custom_data_0 = "ruin_entrance/main/5_35"
+13:27/0/custom_data_1 = "静态水流水池与水花 [5,35]"
+13:27/0/custom_data_2 = "50_Liquids_液体"
+13:27/0/custom_data_3 = "liquid"
+13:27/0/custom_data_4 = "ruin_entrance"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fstnf"]
+resource_name = "Ruin Entrance / 静态熔岩与灼热碎块"
+texture = ExtResource("1_vli67")
+14:27/0 = 0
+14:27/0/custom_data_0 = "ruin_entrance/main/4_31"
+14:27/0/custom_data_1 = "静态熔岩与灼热碎块 [4,31]"
+14:27/0/custom_data_2 = "50_Liquids_液体"
+14:27/0/custom_data_3 = "liquid"
+14:27/0/custom_data_4 = "ruin_entrance"
+15:27/0 = 0
+15:27/0/custom_data_0 = "ruin_entrance/main/14_39"
+15:27/0/custom_data_1 = "静态熔岩与灼热碎块 [14,39]"
+15:27/0/custom_data_2 = "50_Liquids_液体"
+15:27/0/custom_data_3 = "liquid"
+15:27/0/custom_data_4 = "ruin_entrance"
+0:28/0 = 0
+0:28/0/custom_data_0 = "ruin_entrance/main/15_39"
+0:28/0/custom_data_1 = "静态熔岩与灼热碎块 [15,39]"
+0:28/0/custom_data_2 = "50_Liquids_液体"
+0:28/0/custom_data_3 = "liquid"
+0:28/0/custom_data_4 = "ruin_entrance"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s6vhq"]
+resource_name = "Caves of Gallet / 静态水面与水流（含旧分类兼容的蓝方块和灯具）"
+texture = ExtResource("2_3fcgd")
+0:7/0 = 0
+0:7/0/custom_data_0 = "cavesofgallet/0_7"
+0:7/0/custom_data_1 = "静态水面与水流 [0,7]"
+0:7/0/custom_data_2 = "50_Liquids_液体"
+0:7/0/custom_data_3 = "liquid"
+0:7/0/custom_data_4 = "cavesofgallet"
+6:7/0 = 0
+6:7/0/custom_data_0 = "cavesofgallet/6_7"
+6:7/0/custom_data_1 = "静态水面与水流 [6,7]"
+6:7/0/custom_data_2 = "50_Liquids_液体"
+6:7/0/custom_data_3 = "liquid"
+6:7/0/custom_data_4 = "cavesofgallet"
+7:7/0 = 0
+7:7/0/custom_data_0 = "cavesofgallet/7_7"
+7:7/0/custom_data_1 = "静态水面与水流 [7,7]"
+7:7/0/custom_data_2 = "50_Liquids_液体"
+7:7/0/custom_data_3 = "liquid"
+7:7/0/custom_data_4 = "cavesofgallet"
+0:8/0 = 0
+0:8/0/custom_data_0 = "cavesofgallet/0_8"
+0:8/0/custom_data_1 = "静态水面与水流 [0,8]"
+0:8/0/custom_data_2 = "50_Liquids_液体"
+0:8/0/custom_data_3 = "liquid"
+0:8/0/custom_data_4 = "cavesofgallet"
+1:8/0 = 0
+1:8/0/custom_data_0 = "cavesofgallet/1_8"
+1:8/0/custom_data_1 = "静态水面与水流 [1,8]"
+1:8/0/custom_data_2 = "50_Liquids_液体"
+1:8/0/custom_data_3 = "liquid"
+1:8/0/custom_data_4 = "cavesofgallet"
+2:8/0 = 0
+2:8/0/custom_data_0 = "cavesofgallet/2_8"
+2:8/0/custom_data_1 = "静态水面与水流 [2,8]"
+2:8/0/custom_data_2 = "50_Liquids_液体"
+2:8/0/custom_data_3 = "liquid"
+2:8/0/custom_data_4 = "cavesofgallet"
+0:9/0 = 0
+0:9/0/custom_data_0 = "cavesofgallet/0_9"
+0:9/0/custom_data_1 = "静态水面与水流 [0,9]"
+0:9/0/custom_data_2 = "50_Liquids_液体"
+0:9/0/custom_data_3 = "liquid"
+0:9/0/custom_data_4 = "cavesofgallet"
+1:9/0 = 0
+1:9/0/custom_data_0 = "cavesofgallet/1_9"
+1:9/0/custom_data_1 = "静态水面与水流 [1,9]"
+1:9/0/custom_data_2 = "50_Liquids_液体"
+1:9/0/custom_data_3 = "liquid"
+1:9/0/custom_data_4 = "cavesofgallet"
+2:9/0 = 0
+2:9/0/custom_data_0 = "cavesofgallet/2_9"
+2:9/0/custom_data_1 = "静态水面与水流 [2,9]"
+2:9/0/custom_data_2 = "50_Liquids_液体"
+2:9/0/custom_data_3 = "liquid"
+2:9/0/custom_data_4 = "cavesofgallet"
+3:9/0 = 0
+3:9/0/custom_data_0 = "cavesofgallet/3_9"
+3:9/0/custom_data_1 = "静态水面与水流 [3,9]"
+3:9/0/custom_data_2 = "50_Liquids_液体"
+3:9/0/custom_data_3 = "liquid"
+3:9/0/custom_data_4 = "cavesofgallet"
+0:10/0 = 0
+0:10/0/custom_data_0 = "cavesofgallet/0_10"
+0:10/0/custom_data_1 = "静态水面与水流 [0,10]"
+0:10/0/custom_data_2 = "50_Liquids_液体"
+0:10/0/custom_data_3 = "liquid"
+0:10/0/custom_data_4 = "cavesofgallet"
+1:10/0 = 0
+1:10/0/custom_data_0 = "cavesofgallet/1_10"
+1:10/0/custom_data_1 = "静态水面与水流 [1,10]"
+1:10/0/custom_data_2 = "50_Liquids_液体"
+1:10/0/custom_data_3 = "liquid"
+1:10/0/custom_data_4 = "cavesofgallet"
+2:10/0 = 0
+2:10/0/custom_data_0 = "cavesofgallet/2_10"
+2:10/0/custom_data_1 = "静态水面与水流 [2,10]"
+2:10/0/custom_data_2 = "50_Liquids_液体"
+2:10/0/custom_data_3 = "liquid"
+2:10/0/custom_data_4 = "cavesofgallet"
+3:10/0 = 0
+3:10/0/custom_data_0 = "cavesofgallet/3_10"
+3:10/0/custom_data_1 = "静态水面与水流 [3,10]"
+3:10/0/custom_data_2 = "50_Liquids_液体"
+3:10/0/custom_data_3 = "liquid"
+3:10/0/custom_data_4 = "cavesofgallet"
+0:11/0 = 0
+0:11/0/custom_data_0 = "cavesofgallet/0_11"
+0:11/0/custom_data_1 = "静态水面与水流 [0,11]"
+0:11/0/custom_data_2 = "50_Liquids_液体"
+0:11/0/custom_data_3 = "liquid"
+0:11/0/custom_data_4 = "cavesofgallet"
+1:11/0 = 0
+1:11/0/custom_data_0 = "cavesofgallet/1_11"
+1:11/0/custom_data_1 = "静态水面与水流 [1,11]"
+1:11/0/custom_data_2 = "50_Liquids_液体"
+1:11/0/custom_data_3 = "liquid"
+1:11/0/custom_data_4 = "cavesofgallet"
+2:11/0 = 0
+2:11/0/custom_data_0 = "cavesofgallet/2_11"
+2:11/0/custom_data_1 = "静态水面与水流 [2,11]"
+2:11/0/custom_data_2 = "50_Liquids_液体"
+2:11/0/custom_data_3 = "liquid"
+2:11/0/custom_data_4 = "cavesofgallet"
+3:11/0 = 0
+3:11/0/custom_data_0 = "cavesofgallet/3_11"
+3:11/0/custom_data_1 = "静态水面与水流 [3,11]"
+3:11/0/custom_data_2 = "50_Liquids_液体"
+3:11/0/custom_data_3 = "liquid"
+3:11/0/custom_data_4 = "cavesofgallet"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e3a8f"]
+resource_name = "Caves of Gallet / 静态熔岩"
+texture = ExtResource("2_3fcgd")
+4:7/0 = 0
+4:7/0/custom_data_0 = "cavesofgallet/4_7"
+4:7/0/custom_data_1 = "静态熔岩 [4,7]"
+4:7/0/custom_data_2 = "50_Liquids_液体"
+4:7/0/custom_data_3 = "liquid"
+4:7/0/custom_data_4 = "cavesofgallet"
+3:8/0 = 0
+3:8/0/custom_data_0 = "cavesofgallet/3_8"
+3:8/0/custom_data_1 = "静态熔岩 [3,8]"
+3:8/0/custom_data_2 = "50_Liquids_液体"
+3:8/0/custom_data_3 = "liquid"
+3:8/0/custom_data_4 = "cavesofgallet"
+4:8/0 = 0
+4:8/0/custom_data_0 = "cavesofgallet/4_8"
+4:8/0/custom_data_1 = "静态熔岩 [4,8]"
+4:8/0/custom_data_2 = "50_Liquids_液体"
+4:8/0/custom_data_3 = "liquid"
+4:8/0/custom_data_4 = "cavesofgallet"
+4:9/0 = 0
+4:9/0/custom_data_0 = "cavesofgallet/4_9"
+4:9/0/custom_data_1 = "静态熔岩 [4,9]"
+4:9/0/custom_data_2 = "50_Liquids_液体"
+4:9/0/custom_data_3 = "liquid"
+4:9/0/custom_data_4 = "cavesofgallet"
+4:10/0 = 0
+4:10/0/custom_data_0 = "cavesofgallet/4_10"
+4:10/0/custom_data_1 = "静态熔岩 [4,10]"
+4:10/0/custom_data_2 = "50_Liquids_液体"
+4:10/0/custom_data_3 = "liquid"
+4:10/0/custom_data_4 = "cavesofgallet"
+4:11/0 = 0
+4:11/0/custom_data_0 = "cavesofgallet/4_11"
+4:11/0/custom_data_1 = "静态熔岩 [4,11]"
+4:11/0/custom_data_2 = "50_Liquids_液体"
+4:11/0/custom_data_3 = "liquid"
+4:11/0/custom_data_4 = "cavesofgallet"
+
+[resource]
+resource_name = "Ruin Entrance / 50_Liquids_液体"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/4014 = SubResource("TileSetAtlasSource_s6vhq")
+sources/4016 = SubResource("TileSetAtlasSource_e3a8f")
+sources/12529 = SubResource("TileSetAtlasSource_iclmv")
+sources/12530 = SubResource("TileSetAtlasSource_fstnf")
+pattern_0 = SubResource("TileMapPattern_0b3ru")
+pattern_1 = SubResource("TileMapPattern_0vseu")
+pattern_2 = SubResource("TileMapPattern_685lo")
+pattern_3 = SubResource("TileMapPattern_4loy3")
+pattern_4 = SubResource("TileMapPattern_dn57t")
+pattern_5 = SubResource("TileMapPattern_l45ym")
+pattern_6 = SubResource("TileMapPattern_l21rd")
+pattern_7 = SubResource("TileMapPattern_yevic")
+pattern_8 = SubResource("TileMapPattern_3xcgb")
+pattern_9 = SubResource("TileMapPattern_vnwla")

@@ -1,0 +1,67 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiles/new_materials/stringstar/front_tiles_16.png" id="1_el7nd"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cxnbl"]
+resource_name = "Stringstar Fields / 悬空木草平台"
+texture = ExtResource("1_el7nd")
+5:4/0 = 0
+5:4/0/physics_layer_1/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -5, -8, -5)
+5:4/0/physics_layer_1/polygon_0/one_way = true
+5:4/0/custom_data_0 = "stringstar/front_tiles_16.png/5_4"
+5:4/0/custom_data_1 = "悬空木草平台 [5,4]"
+5:4/0/custom_data_2 = "30_OneWay_单向平台"
+5:4/0/custom_data_3 = "oneway"
+5:4/0/custom_data_4 = "stringstar"
+6:4/0 = 0
+6:4/0/physics_layer_1/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -5, -8, -5)
+6:4/0/physics_layer_1/polygon_0/one_way = true
+6:4/0/custom_data_0 = "stringstar/front_tiles_16.png/6_4"
+6:4/0/custom_data_1 = "悬空木草平台 [6,4]"
+6:4/0/custom_data_2 = "30_OneWay_单向平台"
+6:4/0/custom_data_3 = "oneway"
+6:4/0/custom_data_4 = "stringstar"
+7:4/0 = 0
+7:4/0/physics_layer_1/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -5, -8, -5)
+7:4/0/physics_layer_1/polygon_0/one_way = true
+7:4/0/custom_data_0 = "stringstar/front_tiles_16.png/7_4"
+7:4/0/custom_data_1 = "悬空木草平台 [7,4]"
+7:4/0/custom_data_2 = "30_OneWay_单向平台"
+7:4/0/custom_data_3 = "oneway"
+7:4/0/custom_data_4 = "stringstar"
+8:4/0 = 0
+8:4/0/physics_layer_1/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -5, -8, -5)
+8:4/0/physics_layer_1/polygon_0/one_way = true
+8:4/0/custom_data_0 = "stringstar/front_tiles_16.png/8_4"
+8:4/0/custom_data_1 = "悬空木草平台 [8,4]"
+8:4/0/custom_data_2 = "30_OneWay_单向平台"
+8:4/0/custom_data_3 = "oneway"
+8:4/0/custom_data_4 = "stringstar"
+9:4/0 = 0
+9:4/0/physics_layer_1/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -5, -8, -5)
+9:4/0/physics_layer_1/polygon_0/one_way = true
+9:4/0/custom_data_0 = "stringstar/front_tiles_16.png/9_4"
+9:4/0/custom_data_1 = "悬空木草平台 [9,4]"
+9:4/0/custom_data_2 = "30_OneWay_单向平台"
+9:4/0/custom_data_3 = "oneway"
+9:4/0/custom_data_4 = "stringstar"
+
+[resource]
+resource_name = "Stringstar Fields / 30_OneWay_单向平台"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/12001 = SubResource("TileSetAtlasSource_cxnbl")

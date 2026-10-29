@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "physical_packed_size_px": [
+    256,
+    688
+  ],
+  "physical_tiles_checked": 682,
+  "physical_unique_hashes": 682,
+  "physical_duplicate_groups": {},
+  "duplicate_hashes_against_original_current_main": 0,
+  "blank_padding_tiles": 6,
+  "original_main_unique_hash_count": 1221,
+  "reused_original_cells_checked": 152,
+  "reused_unique_hashes": 99,
+  "original_ruin_art_cells": 887,
+  "original_ruin_unique_pixel_hashes": 781,
+  "all_original_art_cells_mapped": 887,
+  "missing_original_art": [],
+  "new_category_tile_definitions": 698,
+  "cross_category_definitions_sharing_pixels": 16,
+  "alias_pattern_cells_checked": 338,
+  "invalid_alias_pattern_cells": [],
+  "original_source_files_checked": [
+    {
+      "pack": "tileset_0x72",
+      "file": "0x72_8x8TilesetF24.v1.png",
+      "sha256_matches": true,
+      "supplied_copy_identical": true
+    },
+    {
+      "pack": "desert_ruins",
+      "file": "desert-ruins.png",
+      "sha256_matches": true,
+      "supplied_copy_identical": true
+    },
+    {
+      "pack": "temple",
+      "file": "temple-tileset.png",
+      "sha256_matches": true,
+      "supplied_copy_identical": true
+    },
+    {
+      "pack": "cave_starter",
+      "file": "Background.png",
+      "sha256_matches": true,
+      "supplied_copy_identical": true
+    },
+    {
+      "pack": "stringstar",
+      "file": "_stringstar_fields.aseprite",
+      "sha256_matches": true,
+      "supplied_copy_identical": true
+    },
+    {
+      "pack": "ruin_entrance",
+      "file": "Ruins entrance.aseprite",
+      "sha256_matches": true,
+      "supplied_copy_identical": true
+    },
+    {
+      "pack": "ruin_entrance",
+      "file": "Ruins.png",
+      "sha256_matches": true,
+      "supplied_copy_identical": true
+    },
+    {
+      "pack": "ruin_entrance",
+      "file": "demonstrate.png",
+      "sha256_matches": true,
+      "supplied_copy_identical": true
+    },
+    {
+      "pack": "ruin_entrance",
+      "file": "Ruins entrance.jpeg",
+      "sha256_matches": true,
+      "supplied_copy_identical": true
+    }
+  ],
+  "errors": []
+}

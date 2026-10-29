@@ -1,0 +1,12 @@
+{
+	"counts": {
+		"new_tiles": 1456,
+		"original_files": 9,
+		"sources": 80,
+		"standalone_palettes": 34,
+		"working_sheets": 10
+	},
+	"errors": [],
+	"scene_written": false,
+	"status": "passed"
+}

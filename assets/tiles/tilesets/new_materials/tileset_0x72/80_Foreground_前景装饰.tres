@@ -1,0 +1,143 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiles/new_materials/tileset_0x72/tiles_16.png" id="1_ggtqc"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_jtbtt"]
+resource_name = "0x72 / 垂挂青苔"
+tile_data = PackedInt32Array(0, 10003, 5, 1, 75539, 5, 2, 141075, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_k7v5e"]
+resource_name = "0x72 / 泥岩下沿"
+tile_data = PackedInt32Array(0, 337684, 5, 1, 403220, 5, 2, 468756, 5)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_is8qu"]
+resource_name = "0x72 / 垂挂青苔"
+texture = ExtResource("1_ggtqc")
+0:5/0 = 0
+0:5/0/custom_data_0 = "tileset_0x72/main/0_5"
+0:5/0/custom_data_1 = "垂挂青苔 [0,5]"
+0:5/0/custom_data_2 = "80_Foreground_前景装饰"
+0:5/0/custom_data_3 = "decoration"
+0:5/0/custom_data_4 = "tileset_0x72"
+1:5/0 = 0
+1:5/0/custom_data_0 = "tileset_0x72/main/1_5"
+1:5/0/custom_data_1 = "垂挂青苔 [1,5]"
+1:5/0/custom_data_2 = "80_Foreground_前景装饰"
+1:5/0/custom_data_3 = "decoration"
+1:5/0/custom_data_4 = "tileset_0x72"
+2:5/0 = 0
+2:5/0/custom_data_0 = "tileset_0x72/main/2_5"
+2:5/0/custom_data_1 = "垂挂青苔 [2,5]"
+2:5/0/custom_data_2 = "80_Foreground_前景装饰"
+2:5/0/custom_data_3 = "decoration"
+2:5/0/custom_data_4 = "tileset_0x72"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ypqha"]
+resource_name = "0x72 / 泥岩下沿"
+texture = ExtResource("1_ggtqc")
+5:5/0 = 0
+5:5/0/custom_data_0 = "tileset_0x72/main/5_5"
+5:5/0/custom_data_1 = "泥岩下沿 [5,5]"
+5:5/0/custom_data_2 = "80_Foreground_前景装饰"
+5:5/0/custom_data_3 = "decoration"
+5:5/0/custom_data_4 = "tileset_0x72"
+6:5/0 = 0
+6:5/0/custom_data_0 = "tileset_0x72/main/6_5"
+6:5/0/custom_data_1 = "泥岩下沿 [6,5]"
+6:5/0/custom_data_2 = "80_Foreground_前景装饰"
+6:5/0/custom_data_3 = "decoration"
+6:5/0/custom_data_4 = "tileset_0x72"
+7:5/0 = 0
+7:5/0/custom_data_0 = "tileset_0x72/main/7_5"
+7:5/0/custom_data_1 = "泥岩下沿 [7,5]"
+7:5/0/custom_data_2 = "80_Foreground_前景装饰"
+7:5/0/custom_data_3 = "decoration"
+7:5/0/custom_data_4 = "tileset_0x72"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fudsw"]
+resource_name = "0x72 / 花草与零星碎片"
+texture = ExtResource("1_ggtqc")
+0:1/0 = 0
+0:1/0/custom_data_0 = "tileset_0x72/main/0_1"
+0:1/0/custom_data_1 = "花草与零星碎片 [0,1]"
+0:1/0/custom_data_2 = "80_Foreground_前景装饰"
+0:1/0/custom_data_3 = "decoration"
+0:1/0/custom_data_4 = "tileset_0x72"
+1:1/0 = 0
+1:1/0/custom_data_0 = "tileset_0x72/main/1_1"
+1:1/0/custom_data_1 = "花草与零星碎片 [1,1]"
+1:1/0/custom_data_2 = "80_Foreground_前景装饰"
+1:1/0/custom_data_3 = "decoration"
+1:1/0/custom_data_4 = "tileset_0x72"
+2:1/0 = 0
+2:1/0/custom_data_0 = "tileset_0x72/main/2_1"
+2:1/0/custom_data_1 = "花草与零星碎片 [2,1]"
+2:1/0/custom_data_2 = "80_Foreground_前景装饰"
+2:1/0/custom_data_3 = "decoration"
+2:1/0/custom_data_4 = "tileset_0x72"
+3:1/0 = 0
+3:1/0/custom_data_0 = "tileset_0x72/main/3_1"
+3:1/0/custom_data_1 = "花草与零星碎片 [3,1]"
+3:1/0/custom_data_2 = "80_Foreground_前景装饰"
+3:1/0/custom_data_3 = "decoration"
+3:1/0/custom_data_4 = "tileset_0x72"
+4:1/0 = 0
+4:1/0/custom_data_0 = "tileset_0x72/main/4_1"
+4:1/0/custom_data_1 = "花草与零星碎片 [4,1]"
+4:1/0/custom_data_2 = "80_Foreground_前景装饰"
+4:1/0/custom_data_3 = "decoration"
+4:1/0/custom_data_4 = "tileset_0x72"
+5:1/0 = 0
+5:1/0/custom_data_0 = "tileset_0x72/main/5_1"
+5:1/0/custom_data_1 = "花草与零星碎片 [5,1]"
+5:1/0/custom_data_2 = "80_Foreground_前景装饰"
+5:1/0/custom_data_3 = "decoration"
+5:1/0/custom_data_4 = "tileset_0x72"
+6:1/0 = 0
+6:1/0/custom_data_0 = "tileset_0x72/main/6_1"
+6:1/0/custom_data_1 = "花草与零星碎片 [6,1]"
+6:1/0/custom_data_2 = "80_Foreground_前景装饰"
+6:1/0/custom_data_3 = "decoration"
+6:1/0/custom_data_4 = "tileset_0x72"
+7:1/0 = 0
+7:1/0/custom_data_0 = "tileset_0x72/main/7_1"
+7:1/0/custom_data_1 = "花草与零星碎片 [7,1]"
+7:1/0/custom_data_2 = "80_Foreground_前景装饰"
+7:1/0/custom_data_3 = "decoration"
+7:1/0/custom_data_4 = "tileset_0x72"
+8:1/0 = 0
+8:1/0/custom_data_0 = "tileset_0x72/main/8_1"
+8:1/0/custom_data_1 = "花草与零星碎片 [8,1]"
+8:1/0/custom_data_2 = "80_Foreground_前景装饰"
+8:1/0/custom_data_3 = "decoration"
+8:1/0/custom_data_4 = "tileset_0x72"
+9:1/0 = 0
+9:1/0/custom_data_0 = "tileset_0x72/main/9_1"
+9:1/0/custom_data_1 = "花草与零星碎片 [9,1]"
+9:1/0/custom_data_2 = "80_Foreground_前景装饰"
+9:1/0/custom_data_3 = "decoration"
+9:1/0/custom_data_4 = "tileset_0x72"
+
+[resource]
+resource_name = "0x72 / 80_Foreground_前景装饰"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/10003 = SubResource("TileSetAtlasSource_is8qu")
+sources/10004 = SubResource("TileSetAtlasSource_ypqha")
+sources/10011 = SubResource("TileSetAtlasSource_fudsw")
+pattern_0 = SubResource("TileMapPattern_jtbtt")
+pattern_1 = SubResource("TileMapPattern_k7v5e")

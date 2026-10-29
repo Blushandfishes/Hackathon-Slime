@@ -1,0 +1,417 @@
+[gd_resource type="TileSet" format=3 uid="uid://coe1brg5xldtd"]
+
+[ext_resource type="Texture2D" uid="uid://cchit3ujrni3r" path="res://assets/tiles/new_materials/desert_ruins/tiles_16.png" id="1_a8pad"]
+[ext_resource type="Texture2D" uid="uid://618k2oqwughh" path="res://assets/tiles/new_materials/temple/tiles_16.png" id="2_x01hh"]
+[ext_resource type="Texture2D" uid="uid://dbqys8h2ui7vw" path="res://assets/tiles/new_materials/ruin_entrance/tiles_16.png" id="3_w2wqg"]
+[ext_resource type="Texture2D" uid="uid://dw88370t4brub" path="res://assets/tiles/shadow_materials/atlases/forest_hazards_gadgets.png" id="4_40ax4"]
+[ext_resource type="Texture2D" uid="uid://0qyintnpm6p1" path="res://assets/tiles/shadow_materials/atlases/vol2_hazards.png" id="5_nou50"]
+[ext_resource type="Texture2D" uid="uid://dx6q3k2hioe6s" path="res://assets/tiles/shadow_materials/atlases/vol3_hazards.png" id="6_uxijv"]
+[ext_resource type="Texture2D" uid="uid://bgop5aphlrwbw" path="res://assets/tiles/adve/adve_objects_16.png" id="7_xukge"]
+[ext_resource type="Texture2D" uid="uid://by7xpyqx7dvxw" path="res://assets/tiles/cavesofgallet/objects_16.png" id="8_hrwpi"]
+[ext_resource type="Texture2D" uid="uid://dw766kt5m1wmi" path="res://assets/tiles/jam_scene/atlases/60_forest_hazards_gadgets_066.png" id="9_axlcq"]
+[ext_resource type="Texture2D" uid="uid://r2ehe8so6frj" path="res://assets/tiles/jam_scene/atlases/60_vol2_hazards_067.png" id="10_ej3o4"]
+[ext_resource type="Texture2D" uid="uid://hwbsbagwsmgu" path="res://assets/tiles/jam_scene/atlases/60_vol3_hazards_068.png" id="11_5o6nk"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_kxdyn"]
+resource_name = "Temple / 砂岩尖刺"
+tile_data = PackedInt32Array(0, 142077, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_a1qci"]
+resource_name = "Temple / 灰蓝石尖刺"
+tile_data = PackedInt32Array(0, 338690, 5)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_akk5u"]
+resource_name = "Desert Ruins / 金色尖刺"
+texture = ExtResource("1_a8pad")
+6:2/0 = 0
+6:2/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:2/0/custom_data_0 = "desert_ruins/main/6_2"
+6:2/0/custom_data_1 = "金色尖刺 [6,2]"
+6:2/0/custom_data_2 = "60_Hazards_危险物"
+6:2/0/custom_data_3 = "hazard"
+6:2/0/custom_data_4 = "desert_ruins"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k1ev6"]
+resource_name = "Temple / 砂岩尖刺"
+texture = ExtResource("2_x01hh")
+2:5/0 = 0
+2:5/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, 8, 0, -8, 8, 8)
+2:5/0/custom_data_0 = "temple/main/2_5"
+2:5/0/custom_data_1 = "Temple / 砂岩尖刺 [2,5]"
+2:5/0/custom_data_2 = "60_Hazards_危险物"
+2:5/0/custom_data_3 = "hazard"
+2:5/0/custom_data_4 = "temple"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8566f"]
+resource_name = "Temple / 灰蓝石尖刺"
+texture = ExtResource("2_x01hh")
+5:5/0 = 0
+5:5/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, 8, 0, -8, 8, 8)
+5:5/0/custom_data_0 = "temple/main/5_5"
+5:5/0/custom_data_1 = "Temple / 灰蓝石尖刺 [5,5]"
+5:5/0/custom_data_2 = "60_Hazards_危险物"
+5:5/0/custom_data_3 = "hazard"
+5:5/0/custom_data_4 = "temple"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_eekqb"]
+resource_name = "Ruin Entrance / 木尖桩"
+texture = ExtResource("3_w2wqg")
+7:10/0 = 0
+7:10/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:10/0/custom_data_0 = "ruin_entrance/main/15_6"
+7:10/0/custom_data_1 = "木尖桩 [15,6]"
+7:10/0/custom_data_2 = "60_Hazards_危险物"
+7:10/0/custom_data_3 = "hazard"
+7:10/0/custom_data_4 = "ruin_entrance"
+8:10/0 = 0
+8:10/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:10/0/custom_data_0 = "ruin_entrance/main/17_6"
+8:10/0/custom_data_1 = "木尖桩 [17,6]"
+8:10/0/custom_data_2 = "60_Hazards_危险物"
+8:10/0/custom_data_3 = "hazard"
+8:10/0/custom_data_4 = "ruin_entrance"
+9:10/0 = 0
+9:10/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:10/0/custom_data_0 = "ruin_entrance/main/18_6"
+9:10/0/custom_data_1 = "木尖桩 [18,6]"
+9:10/0/custom_data_2 = "60_Hazards_危险物"
+9:10/0/custom_data_3 = "hazard"
+9:10/0/custom_data_4 = "ruin_entrance"
+10:10/0 = 0
+10:10/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:10/0/custom_data_0 = "ruin_entrance/main/19_6"
+10:10/0/custom_data_1 = "木尖桩 [19,6]"
+10:10/0/custom_data_2 = "60_Hazards_危险物"
+10:10/0/custom_data_3 = "hazard"
+10:10/0/custom_data_4 = "ruin_entrance"
+11:10/0 = 0
+11:10/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:10/0/custom_data_0 = "ruin_entrance/main/20_6"
+11:10/0/custom_data_1 = "木尖桩 [20,6]"
+11:10/0/custom_data_2 = "60_Hazards_危险物"
+11:10/0/custom_data_3 = "hazard"
+11:10/0/custom_data_4 = "ruin_entrance"
+12:10/0 = 0
+12:10/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, 4, 0, -2, 6, -2, 8, 0, 8, 8, -6, 8, -8, 6)
+12:10/0/custom_data_0 = "ruin_entrance/main/22_6"
+12:10/0/custom_data_1 = "木尖桩 [22,6]"
+12:10/0/custom_data_2 = "60_Hazards_危险物"
+12:10/0/custom_data_3 = "hazard"
+12:10/0/custom_data_4 = "ruin_entrance"
+13:10/0 = 0
+13:10/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, 6, -2, -2, 8, -2, 8, 8, -8, 8)
+13:10/0/custom_data_0 = "ruin_entrance/main/24_6"
+13:10/0/custom_data_1 = "木尖桩 [24,6]"
+13:10/0/custom_data_2 = "60_Hazards_危险物"
+13:10/0/custom_data_3 = "hazard"
+13:10/0/custom_data_4 = "ruin_entrance"
+14:10/0 = 0
+14:10/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, 0, -4, -4, -2, -4, 6, -2, 6, 8, -6, 8, -8, 6)
+14:10/0/custom_data_0 = "ruin_entrance/main/25_6"
+14:10/0/custom_data_1 = "木尖桩 [25,6]"
+14:10/0/custom_data_2 = "60_Hazards_危险物"
+14:10/0/custom_data_3 = "hazard"
+14:10/0/custom_data_4 = "ruin_entrance"
+15:10/0 = 0
+15:10/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, 6, -2, -2, 0, -2, 2, 0, 4, 4, 4, 8, -8, 8)
+15:10/0/custom_data_0 = "ruin_entrance/main/26_6"
+15:10/0/custom_data_1 = "木尖桩 [26,6]"
+15:10/0/custom_data_2 = "60_Hazards_危险物"
+15:10/0/custom_data_3 = "hazard"
+15:10/0/custom_data_4 = "ruin_entrance"
+0:11/0 = 0
+0:11/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, 4, -6, 0, -4, -2, -2, -2, 4, 6, 4, 8, -8, 8)
+0:11/0/custom_data_0 = "ruin_entrance/main/27_6"
+0:11/0/custom_data_1 = "木尖桩 [27,6]"
+0:11/0/custom_data_2 = "60_Hazards_危险物"
+0:11/0/custom_data_3 = "hazard"
+0:11/0/custom_data_4 = "ruin_entrance"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n0k8b"]
+resource_name = "阴影素材 / 森林 · 危险物与机关 | Forest / Hazards and Gadgets"
+texture = ExtResource("4_40ax4")
+1:0/0 = 0
+1:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -4, 8, -4, 8, 8, -8, 8)
+1:0/0/custom_data_0 = "forest/hazards_gadgets/spikes"
+1:0/0/custom_data_1 = "spikes"
+1:0/0/custom_data_2 = "hazards_gadgets"
+1:0/0/custom_data_3 = "hazard"
+1:0/0/custom_data_4 = "forest"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jlpeg"]
+resource_name = "阴影素材 / 洞穴与遗迹 · 危险物 | Vol. 2 / Hazards"
+texture = ExtResource("5_nou50")
+0:0/0 = 0
+0:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-6, -8, 7, -8, 7, 8, -6, 8)
+0:0/0/custom_data_0 = "vol2/hazards/falling_stalactite"
+0:0/0/custom_data_1 = "falling_stalactite"
+0:0/0/custom_data_2 = "hazards"
+0:0/0/custom_data_3 = "hazard"
+0:0/0/custom_data_4 = "vol2"
+1:0/0 = 0
+1:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-7, -8, 8, -8, 8, 8, -7, 8)
+1:0/0/custom_data_0 = "vol2/hazards/fireball"
+1:0/0/custom_data_1 = "fireball"
+1:0/0/custom_data_2 = "hazards"
+1:0/0/custom_data_3 = "hazard"
+1:0/0/custom_data_4 = "vol2"
+2:0/0 = 0
+2:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0/custom_data_0 = "vol2/hazards/saw_blade"
+2:0/0/custom_data_1 = "saw_blade"
+2:0/0/custom_data_2 = "hazards"
+2:0/0/custom_data_3 = "hazard"
+2:0/0/custom_data_4 = "vol2"
+3:0/0 = 0
+3:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 6, -8, 6)
+3:0/0/custom_data_0 = "vol2/hazards/spikes_down"
+3:0/0/custom_data_1 = "spikes_down"
+3:0/0/custom_data_2 = "hazards"
+3:0/0/custom_data_3 = "hazard"
+3:0/0/custom_data_4 = "vol2"
+4:0/0 = 0
+4:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-6, -8, 8, -8, 8, 8, -6, 8)
+4:0/0/custom_data_0 = "vol2/hazards/spikes_left"
+4:0/0/custom_data_1 = "spikes_left"
+4:0/0/custom_data_2 = "hazards"
+4:0/0/custom_data_3 = "hazard"
+4:0/0/custom_data_4 = "vol2"
+5:0/0 = 0
+5:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 6, -8, 6, 8, -8, 8)
+5:0/0/custom_data_0 = "vol2/hazards/spikes_right"
+5:0/0/custom_data_1 = "spikes_right"
+5:0/0/custom_data_2 = "hazards"
+5:0/0/custom_data_3 = "hazard"
+5:0/0/custom_data_4 = "vol2"
+6:0/0 = 0
+6:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -6, 8, -6, 8, 8, -8, 8)
+6:0/0/custom_data_0 = "vol2/hazards/spikes_up"
+6:0/0/custom_data_1 = "spikes_up"
+6:0/0/custom_data_2 = "hazards"
+6:0/0/custom_data_3 = "hazard"
+6:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nea0b"]
+resource_name = "阴影素材 / 城堡与沼泽 · 危险物 | Vol. 3 / Hazards"
+texture = ExtResource("6_uxijv")
+0:0/0 = 0
+0:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-6, -8, 7, -8, 7, 8, -6, 8)
+0:0/0/custom_data_0 = "vol3/hazards/falling_stalactite"
+0:0/0/custom_data_1 = "falling_stalactite"
+0:0/0/custom_data_2 = "hazards"
+0:0/0/custom_data_3 = "hazard"
+0:0/0/custom_data_4 = "vol3"
+1:0/0 = 0
+1:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-7, -8, 8, -8, 8, 8, -7, 8)
+1:0/0/custom_data_0 = "vol3/hazards/fireball"
+1:0/0/custom_data_1 = "fireball"
+1:0/0/custom_data_2 = "hazards"
+1:0/0/custom_data_3 = "hazard"
+1:0/0/custom_data_4 = "vol3"
+2:0/0 = 0
+2:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0/custom_data_0 = "vol3/hazards/saw_blade"
+2:0/0/custom_data_1 = "saw_blade"
+2:0/0/custom_data_2 = "hazards"
+2:0/0/custom_data_3 = "hazard"
+2:0/0/custom_data_4 = "vol3"
+3:0/0 = 0
+3:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 6, -8, 6)
+3:0/0/custom_data_0 = "vol3/hazards/spikes_down"
+3:0/0/custom_data_1 = "spikes_down"
+3:0/0/custom_data_2 = "hazards"
+3:0/0/custom_data_3 = "hazard"
+3:0/0/custom_data_4 = "vol3"
+4:0/0 = 0
+4:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-6, -8, 8, -8, 8, 8, -6, 8)
+4:0/0/custom_data_0 = "vol3/hazards/spikes_left"
+4:0/0/custom_data_1 = "spikes_left"
+4:0/0/custom_data_2 = "hazards"
+4:0/0/custom_data_3 = "hazard"
+4:0/0/custom_data_4 = "vol3"
+5:0/0 = 0
+5:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 6, -8, 6, 8, -8, 8)
+5:0/0/custom_data_0 = "vol3/hazards/spikes_right"
+5:0/0/custom_data_1 = "spikes_right"
+5:0/0/custom_data_2 = "hazards"
+5:0/0/custom_data_3 = "hazard"
+5:0/0/custom_data_4 = "vol3"
+6:0/0 = 0
+6:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -6, 8, -6, 8, 8, -8, 8)
+6:0/0/custom_data_0 = "vol3/hazards/spikes_up"
+6:0/0/custom_data_1 = "spikes_up"
+6:0/0/custom_data_2 = "hazards"
+6:0/0/custom_data_3 = "hazard"
+6:0/0/custom_data_4 = "vol3"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_12d8e"]
+resource_name = "ADVE / 静态火焰"
+texture = ExtResource("7_xukge")
+22:0/0 = 0
+22:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -4, 8, -4, 8, 8, -8, 8)
+22:0/0/custom_data_0 = "adve/22_0"
+22:0/0/custom_data_1 = "静态火焰 [22,0]"
+22:0/0/custom_data_2 = "60_Hazards_危险物"
+22:0/0/custom_data_3 = "hazard"
+22:0/0/custom_data_4 = "adve"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qtc3n"]
+resource_name = "Caves of Gallet / 静态火焰"
+texture = ExtResource("8_hrwpi")
+4:7/0 = 0
+4:7/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:7/0/custom_data_0 = "cavesofgallet/4_7"
+4:7/0/custom_data_1 = "静态火焰 [4,7]"
+4:7/0/custom_data_2 = "60_Hazards_危险物"
+4:7/0/custom_data_3 = "hazard"
+4:7/0/custom_data_4 = "cavesofgallet"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ecw32"]
+resource_name = "低饱和素材 / forest / hazards_gadgets"
+texture = ExtResource("9_axlcq")
+0:0/0 = 0
+0:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -7, 8, -7, 8, 8, -8, 8)
+0:0/0/custom_data_0 = "分类/60_Hazards_危险物/forest/hazards_gadgets/spikes.png"
+0:0/0/custom_data_1 = "spikes"
+0:0/0/custom_data_2 = "60_Hazards_危险物"
+0:0/0/custom_data_3 = "hazard"
+0:0/0/custom_data_4 = "forest"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3vfm6"]
+resource_name = "低饱和素材 / vol2 / hazards"
+texture = ExtResource("10_ej3o4")
+0:0/0 = 0
+0:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol2/hazards/falling_stalactite.png"
+0:0/0/custom_data_1 = "falling_stalactite"
+0:0/0/custom_data_2 = "60_Hazards_危险物"
+0:0/0/custom_data_3 = "hazard"
+0:0/0/custom_data_4 = "vol2"
+1:0/0 = 0
+1:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol2/hazards/fireball.png"
+1:0/0/custom_data_1 = "fireball"
+1:0/0/custom_data_2 = "60_Hazards_危险物"
+1:0/0/custom_data_3 = "hazard"
+1:0/0/custom_data_4 = "vol2"
+2:0/0 = 0
+2:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol2/hazards/saw_blade.png"
+2:0/0/custom_data_1 = "saw_blade"
+2:0/0/custom_data_2 = "60_Hazards_危险物"
+2:0/0/custom_data_3 = "hazard"
+2:0/0/custom_data_4 = "vol2"
+3:0/0 = 0
+3:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 6, -8, 6)
+3:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol2/hazards/spikes_down.png"
+3:0/0/custom_data_1 = "spikes_down"
+3:0/0/custom_data_2 = "60_Hazards_危险物"
+3:0/0/custom_data_3 = "hazard"
+3:0/0/custom_data_4 = "vol2"
+4:0/0 = 0
+4:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-6, -8, 8, -8, 8, 8, -6, 8)
+4:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol2/hazards/spikes_left.png"
+4:0/0/custom_data_1 = "spikes_left"
+4:0/0/custom_data_2 = "60_Hazards_危险物"
+4:0/0/custom_data_3 = "hazard"
+4:0/0/custom_data_4 = "vol2"
+5:0/0 = 0
+5:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 6, -8, 6, 8, -8, 8)
+5:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol2/hazards/spikes_right.png"
+5:0/0/custom_data_1 = "spikes_right"
+5:0/0/custom_data_2 = "60_Hazards_危险物"
+5:0/0/custom_data_3 = "hazard"
+5:0/0/custom_data_4 = "vol2"
+6:0/0 = 0
+6:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -6, 8, -6, 8, 8, -8, 8)
+6:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol2/hazards/spikes_up.png"
+6:0/0/custom_data_1 = "spikes_up"
+6:0/0/custom_data_2 = "60_Hazards_危险物"
+6:0/0/custom_data_3 = "hazard"
+6:0/0/custom_data_4 = "vol2"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uxmf2"]
+resource_name = "低饱和素材 / vol3 / hazards"
+texture = ExtResource("11_5o6nk")
+0:0/0 = 0
+0:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol3/hazards/falling_stalactite.png"
+0:0/0/custom_data_1 = "falling_stalactite"
+0:0/0/custom_data_2 = "60_Hazards_危险物"
+0:0/0/custom_data_3 = "hazard"
+0:0/0/custom_data_4 = "vol3"
+1:0/0 = 0
+1:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol3/hazards/fireball.png"
+1:0/0/custom_data_1 = "fireball"
+1:0/0/custom_data_2 = "60_Hazards_危险物"
+1:0/0/custom_data_3 = "hazard"
+1:0/0/custom_data_4 = "vol3"
+2:0/0 = 0
+2:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol3/hazards/saw_blade.png"
+2:0/0/custom_data_1 = "saw_blade"
+2:0/0/custom_data_2 = "60_Hazards_危险物"
+2:0/0/custom_data_3 = "hazard"
+2:0/0/custom_data_4 = "vol3"
+3:0/0 = 0
+3:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 6, -8, 6)
+3:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol3/hazards/spikes_down.png"
+3:0/0/custom_data_1 = "spikes_down"
+3:0/0/custom_data_2 = "60_Hazards_危险物"
+3:0/0/custom_data_3 = "hazard"
+3:0/0/custom_data_4 = "vol3"
+4:0/0 = 0
+4:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-6, -8, 8, -8, 8, 8, -6, 8)
+4:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol3/hazards/spikes_left.png"
+4:0/0/custom_data_1 = "spikes_left"
+4:0/0/custom_data_2 = "60_Hazards_危险物"
+4:0/0/custom_data_3 = "hazard"
+4:0/0/custom_data_4 = "vol3"
+5:0/0 = 0
+5:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -8, 6, -8, 6, 8, -8, 8)
+5:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol3/hazards/spikes_right.png"
+5:0/0/custom_data_1 = "spikes_right"
+5:0/0/custom_data_2 = "60_Hazards_危险物"
+5:0/0/custom_data_3 = "hazard"
+5:0/0/custom_data_4 = "vol3"
+6:0/0 = 0
+6:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, -6, 8, -6, 8, 8, -8, 8)
+6:0/0/custom_data_0 = "分类/60_Hazards_危险物/vol3/hazards/spikes_up.png"
+6:0/0/custom_data_1 = "spikes_up"
+6:0/0/custom_data_2 = "60_Hazards_危险物"
+6:0/0/custom_data_3 = "hazard"
+6:0/0/custom_data_4 = "vol3"
+
+[resource]
+resource_name = "素材共用 / 60_Hazards_危险物"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/66 = SubResource("TileSetAtlasSource_ecw32")
+sources/67 = SubResource("TileSetAtlasSource_3vfm6")
+sources/68 = SubResource("TileSetAtlasSource_uxmf2")
+sources/2002 = SubResource("TileSetAtlasSource_n0k8b")
+sources/2021 = SubResource("TileSetAtlasSource_jlpeg")
+sources/2042 = SubResource("TileSetAtlasSource_nea0b")
+sources/3023 = SubResource("TileSetAtlasSource_12d8e")
+sources/4017 = SubResource("TileSetAtlasSource_qtc3n")
+sources/10503 = SubResource("TileSetAtlasSource_akk5u")
+sources/11005 = SubResource("TileSetAtlasSource_k1ev6")
+sources/11010 = SubResource("TileSetAtlasSource_8566f")
+sources/12507 = SubResource("TileSetAtlasSource_eekqb")
+pattern_0 = SubResource("TileMapPattern_kxdyn")
+pattern_1 = SubResource("TileMapPattern_a1qci")

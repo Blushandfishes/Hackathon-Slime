@@ -57,6 +57,8 @@ Snake 原版 16/32 像素 SpriteFrames 和动画预览继续保留，绘制面�
 
 ## 当前素材库
 
+桌面“黑客松Jam/素材”的六套新增资源已接入九类绘制图层，当前组合素材库位于 `assets/tiles/tilesets/library_all/new_materials/`，保留原有素材并追加新来源。新增资源的分类、独立瓦片集、完整图案和 Ruin 去重说明见 [新增素材使用说明](docs/new_materials_import.md)。
+
 阴影素材、低饱和素材、ADVE、Caves of Gallet 及确认后的分类素材共同保留。原分类素材保留在 `assets/tiles/tilesets/library_all/shadow_low_saturation/`；背景、后景、交互标记和前景层使用 `assets/tiles/tilesets/library_all/animals_and_caves/` 中的分类集，动物层、普通单向平台与泡泡使用各自的专用集：
 
 - `阴影素材 / …`：使用桌面 `黑客松Jam/分类` 的全部 582 张图片，替换原来的“旧素材”。65 张图集保留原坐标与尺寸，并保留碰撞、地形连接及动画。

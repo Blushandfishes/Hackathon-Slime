@@ -1,0 +1,56 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiles/new_materials/temple/tiles_16.png" id="1_feo0j"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_x6oty"]
+resource_name = "Temple / 砂岩尖刺"
+tile_data = PackedInt32Array(0, 142077, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_jqvcs"]
+resource_name = "Temple / 灰蓝石尖刺"
+tile_data = PackedInt32Array(0, 338690, 5)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fcwr0"]
+resource_name = "Temple / 砂岩尖刺"
+texture = ExtResource("1_feo0j")
+2:5/0 = 0
+2:5/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, 8, 0, -8, 8, 8)
+2:5/0/custom_data_0 = "temple/main/2_5"
+2:5/0/custom_data_1 = "Temple / 砂岩尖刺 [2,5]"
+2:5/0/custom_data_2 = "60_Hazards_危险物"
+2:5/0/custom_data_3 = "hazard"
+2:5/0/custom_data_4 = "temple"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_76yvv"]
+resource_name = "Temple / 灰蓝石尖刺"
+texture = ExtResource("1_feo0j")
+5:5/0 = 0
+5:5/0/physics_layer_2/polygon_0/points = PackedVector2Array(-8, 8, 0, -8, 8, 8)
+5:5/0/custom_data_0 = "temple/main/5_5"
+5:5/0/custom_data_1 = "Temple / 灰蓝石尖刺 [5,5]"
+5:5/0/custom_data_2 = "60_Hazards_危险物"
+5:5/0/custom_data_3 = "hazard"
+5:5/0/custom_data_4 = "temple"
+
+[resource]
+resource_name = "Temple / 60_Hazards_危险物"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/11005 = SubResource("TileSetAtlasSource_fcwr0")
+sources/11010 = SubResource("TileSetAtlasSource_76yvv")
+pattern_0 = SubResource("TileMapPattern_x6oty")
+pattern_1 = SubResource("TileMapPattern_jqvcs")

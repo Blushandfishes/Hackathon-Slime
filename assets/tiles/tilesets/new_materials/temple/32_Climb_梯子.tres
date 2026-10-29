@@ -1,0 +1,38 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiles/new_materials/temple/tiles_16.png" id="1_8wqn5"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_12027"]
+resource_name = "Temple / 木梯"
+tile_data = PackedInt32Array(0, 404229, 5)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4afp7"]
+resource_name = "Temple / 木梯"
+texture = ExtResource("1_8wqn5")
+6:5/0 = 0
+6:5/0/custom_data_0 = "temple/main/6_5"
+6:5/0/custom_data_1 = "Temple / 木梯 [6,5]"
+6:5/0/custom_data_2 = "32_Climb_梯子"
+6:5/0/custom_data_3 = "climb"
+6:5/0/custom_data_4 = "temple"
+
+[resource]
+resource_name = "Temple / 32_Climb_梯子"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/11013 = SubResource("TileSetAtlasSource_4afp7")
+pattern_0 = SubResource("TileMapPattern_12027")

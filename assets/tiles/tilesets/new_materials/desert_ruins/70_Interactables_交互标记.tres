@@ -1,0 +1,56 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiles/new_materials/desert_ruins/tiles_16.png" id="1_3tihi"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_f476p"]
+resource_name = "Desert Ruins / 石拱入口"
+tile_data = PackedInt32Array(0, 207114, 5, 1, 272650, 5, 65536, 207114, 6, 65537, 272650, 6)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v4qiw"]
+resource_name = "Desert Ruins / 废墟石拱门"
+texture = ExtResource("1_3tihi")
+3:5/0 = 0
+3:5/0/custom_data_0 = "desert_ruins/main/3_5"
+3:5/0/custom_data_1 = "废墟石拱门 [3,5]"
+3:5/0/custom_data_2 = "70_Interactables_交互标记"
+3:5/0/custom_data_3 = "marker"
+3:5/0/custom_data_4 = "desert_ruins"
+4:5/0 = 0
+4:5/0/custom_data_0 = "desert_ruins/main/4_5"
+4:5/0/custom_data_1 = "废墟石拱门 [4,5]"
+4:5/0/custom_data_2 = "70_Interactables_交互标记"
+4:5/0/custom_data_3 = "marker"
+4:5/0/custom_data_4 = "desert_ruins"
+3:6/0 = 0
+3:6/0/custom_data_0 = "desert_ruins/main/3_6"
+3:6/0/custom_data_1 = "废墟石拱门 [3,6]"
+3:6/0/custom_data_2 = "70_Interactables_交互标记"
+3:6/0/custom_data_3 = "marker"
+3:6/0/custom_data_4 = "desert_ruins"
+4:6/0 = 0
+4:6/0/custom_data_0 = "desert_ruins/main/4_6"
+4:6/0/custom_data_1 = "废墟石拱门 [4,6]"
+4:6/0/custom_data_2 = "70_Interactables_交互标记"
+4:6/0/custom_data_3 = "marker"
+4:6/0/custom_data_4 = "desert_ruins"
+
+[resource]
+resource_name = "Desert Ruins / 70_Interactables_交互标记"
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 4
+physics_layer_1/collision_layer = 2
+physics_layer_1/collision_mask = 4
+physics_layer_2/collision_layer = 8
+physics_layer_2/collision_mask = 4
+custom_data_layer_0/name = "asset_key"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "display_name"
+custom_data_layer_1/type = 4
+custom_data_layer_2/name = "category"
+custom_data_layer_2/type = 4
+custom_data_layer_3/name = "behavior"
+custom_data_layer_3/type = 4
+custom_data_layer_4/name = "pack"
+custom_data_layer_4/type = 4
+sources/10506 = SubResource("TileSetAtlasSource_v4qiw")
+pattern_0 = SubResource("TileMapPattern_f476p")
